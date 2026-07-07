@@ -1,0 +1,41 @@
+{
+  "video": { "width": 1080, "height": 1920, "fps": 30, "duration": 9.0 },
+  "pages": [
+    {
+      "template": "page_2w_big",
+      "t": [0.5, 2.4],
+      "slots": {
+        "WORD_1":   { "text": "SUCCESS", "at": 0.5 },
+        "WORD_2":   { "text": "ISN'T",   "at": 0.9 },
+        "WORD_BIG": { "text": "LUCK",    "at": 1.4 }
+      }
+    },
+    {
+      "template": "page_2w_big",
+      "t": [2.6, 4.8],
+      "slots": {
+        "WORD_1":   { "text": "IT'S",   "at": 2.6 },
+        "WORD_2":   { "text": "DAILY",  "at": 3.0 },
+        "WORD_BIG": { "text": "WORK",   "at": 3.6 }
+      }
+    },
+    {
+      "template": "page_2w_big",
+      "t": [5.0, 6.6],
+      "slots": {
+        "WORD_1":   { "text": "DONE",  "at": 5.0 },
+        "WORD_2":   { "text": "EVERY", "at": 5.4 },
+        "WORD_BIG": { "text": "DAY",   "at": 5.9 }
+      }
+    },
+    {
+      "template": "page_2w_big",
+      "t": [6.8, 8.8],
+      "slots": {
+        "WORD_1":   { "text": "FOR",   "at": 6.8 },
+        "WORD_2":   { "text": "TEN",   "at": 7.2 },
+        "WORD_BIG": { "text": "YEARS", "at": 7.7 }
+      }
+    }
+  ]
+}

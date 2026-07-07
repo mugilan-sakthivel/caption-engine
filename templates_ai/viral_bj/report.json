@@ -1,0 +1,22 @@
+{
+  "name": "viral_bj",
+  "comp": "Viral 2026 Short Linked Comp 01",
+  "iterations": [
+    {
+      "iter": 1,
+      "result": "assembler-error",
+      "log": "(no log written — script likely failed to parse/run)"
+    },
+    {
+      "iter": 2,
+      "result": "compared",
+      "meanSSIM": 1,
+      "worstFrame": {
+        "time": "6.08",
+        "ssim": 0.999997
+      }
+    }
+  ],
+  "finalSSIM": 1,
+  "passed": true
+}

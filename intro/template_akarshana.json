@@ -1,0 +1,33 @@
+{
+  "name": "akarshana",
+  "source": "/Users/mugilansakthivel/Downloads/Akarshana testimonial 02.aep",
+  "learnedFrom": { "comp": "subtitles - akarshana", "pages": 20, "icons": 6 },
+  "identity": {
+    "font": "Figtree-SemiBold", "baseSize": 100, "bigSize": 200, "bigSizeRatio": 2.0,
+    "fill": [1, 1, 1], "justification": "LEFT", "leadingBase": 108, "leadingWithBig": 150,
+    "fx": ["Glow"], "comp": [2160, 3840]
+  },
+  "motion": {
+    "animator": "Blur In By Word", "blur": [184, 277],
+    "selector": { "basedOn": "words", "shape": "rampUp", "start": 0, "end": 50 },
+    "offsetKeys": [-50, 100], "sweepRule": "clamp(dur*0.75, 0.28, 1.64)"
+  },
+  "layout": {
+    "blockCenterX": 1080, "centerJitterPx": 30, "textY": 2228,
+    "linesPerPage": [1, 3], "manualIndentSpaces": true
+  },
+  "rhythm": {
+    "pageDurSec": { "min": 0.32, "median": 1.2, "max": 2.44 },
+    "wordsPerPage": { "min": 1, "typical": [2, 6] },
+    "pagesBackToBack": true, "exitAnimation": "none"
+  },
+  "emphasis": {
+    "rate": 0.85, "form": "inline size 2x, same font/color",
+    "shapes": ["inline big word", "big closing line", "both"],
+    "wordKinds": ["content nouns/verbs", "punch words", "brand names", "enders"]
+  },
+  "aux": {
+    "icons": { "rate": 0.3, "y": [2700, 2800], "scale": [71, 100], "placement": "below text block, on-topic pages" },
+    "ender": "single whole-big line (e.g. 'thats it')"
+  }
+}

@@ -1,0 +1,432 @@
+{
+ "identity": {
+  "comp": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "motionBlur": true
+  },
+  "textLayerDoctrine": "Every caption element is made by copying an existing text layer from the source comp and changing only text/timing/position/scale when needed.",
+  "fonts": {
+   "plainRegular": "CreatoDisplay-Regular",
+   "plainMedium": "CreatoDisplay-Medium",
+   "plainLight": "CreatoDisplay-Light",
+   "plainBold": "CreatoDisplay-Bold",
+   "plainBlack": "CreatoDisplay-Black",
+   "emphasisSerifItalic": "AppleGaramond-BoldItalic",
+   "emphasisSerifBold": "AppleGaramond-Bold"
+  },
+  "baseSourceFontSize": 65,
+  "primaryFill": [
+   0.953,
+   0.953,
+   0.953
+  ],
+  "warmEmphasisFillTypical": [
+   0.91,
+   0.557,
+   0.243
+  ],
+  "orangeCalloutFill": [
+   1,
+   0.635,
+   0
+  ],
+  "darkOnLightFill": [
+   0.263,
+   0.176,
+   0.07
+  ],
+  "tracking": {
+   "usual": -65,
+   "exceptions": {
+    "FOOD": 97,
+    "Before Bed": 151,
+    "Wind Down": 0
+   }
+  },
+  "leading": {
+   "source": 53,
+   "policy": "All scanned single-line and multiline text uses leading 53 at the source text size; there is no mixed-size inline leading pattern in the first 10 seconds."
+  },
+  "justification": {
+   "centered": 7415,
+   "leftAnchored": 7413
+  },
+  "effectsPresent": {
+   "dropShadow": {
+    "color": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "opacityTypical": 107.5,
+    "direction": 135,
+    "distance": 5,
+    "softness": 40
+   },
+   "textAnimatorReveal": {
+    "position": [
+     53,
+     0,
+     0
+    ],
+    "opacity": 0,
+    "blur": [
+     7,
+     7
+    ]
+   },
+   "deepGlowOnSomeEmphasis": true,
+   "exitTransformOnSomeText": "Copied from master layer; do not rebuild."
+  },
+  "blendModes": {
+   "normal": 5212,
+   "bottomSpeakerId": 5233,
+   "orangeTimeCards": 5233
+  }
+ },
+ "motion": {
+  "entranceMechanism": "animator-sweep",
+  "textAnimator": {
+   "selector": "Animator 1 / Range Selector 1 / Start Index",
+   "advancedUnits": 2,
+   "basedOn": {
+    "plainText": 3,
+    "serifEmphasis": 1
+   },
+   "animatedProperties": {
+    "position": [
+     53,
+     0,
+     0
+    ],
+    "opacity": 0,
+    "blur": [
+     7,
+     7
+    ]
+   },
+   "easeInfluences": "key1 in/out 17/17, key2 in/out 17/17 as scanned; copied keyframes preserve speed values."
+  },
+  "sweepDurationRule": "Plain word-based layers usually sweep for about 1.33-1.77s regardless of shorter visible holds; serif emphasis layers sweep longer, about 2.27-4.53s. For new pages use sweep = clamp(pageDur*0.75, 1.20, 1.77) for plain text and clamp(pageDur*1.0, 2.20, 2.37) for normal emphasis, unless copying a specific scanned master with longer sweep.",
+  "exitMechanism": "Some layers carry an effect Transform fade/drop exit 0.5s after their spoken phrase; preserve by copying. Do not add exits to masters that do not have them.",
+  "specialFlicker": "10PM and 6PM use copied transform opacity flicker keyframes; do not approximate."
+ },
+ "layout": {
+  "alignment": "Mostly centered caption lockups, with several intentionally left/right placed lockups tied to footage composition.",
+  "anchorCoordinates": {
+   "centerMainY": [
+    1218,
+    1285,
+    1338
+   ],
+   "lowCenteredY": [
+    1308,
+    1372,
+    1378
+   ],
+   "firstHookY": [
+    1048,
+    1137,
+    1229
+   ],
+   "leftCalloutY": [
+    719,
+    782
+   ],
+   "bottomSpeakerIdY": [
+    1777,
+    1815
+   ],
+   "lightCardY": [
+    750,
+    850,
+    933,
+    1061
+   ],
+   "phoneRightLockup": {
+    "xRange": [
+     717,
+     866
+    ],
+    "yRange": [
+     418,
+     571
+    ]
+   }
+  },
+  "rowSpacing": "Manual, not algorithmic: common center stack baselines are about 64px apart for plain/plain, 66-88px when a large serif emphasis line is between.",
+  "indentPattern": "No fixed indent. Blocks wander by composition: centered pages cluster around x=540-552, left callouts around x=140-393, right phone callout around x=717-866. Preserve explicit positions in self-test; for new centered captions use comp center with measured centering.",
+  "maxWidth": {
+   "observedTextBlockMax": 729,
+   "usableVideoWidth": 920,
+   "policy": "In video mode measure every element and shrink/reposition if outside 80px side margins."
+  },
+  "scales": {
+   "plainSmall": [
+    54,
+    60,
+    62.6,
+    85.6,
+    87.9,
+    89
+   ],
+   "plainMain": [
+    101,
+    105.9,
+    109
+   ],
+   "plainBoldPunch": [
+    148,
+    151
+   ],
+   "serifEmphasis": [
+    155,
+    162.3,
+    169,
+    179.3,
+    206.8,
+    207.8,
+    266,
+    310.8
+   ]
+  }
+ },
+ "rhythm": {
+  "pageDurationStats": {
+   "observedPhraseGroups": [
+    [
+     0.0,
+     2.9
+    ],
+    [
+     2.9,
+     5.167
+    ],
+    [
+     5.167,
+     9.067
+    ],
+    [
+     9.067,
+     10.267
+    ],
+    [
+     10.267,
+     13.767
+    ],
+    [
+     13.767,
+     16.2
+    ],
+    [
+     16.2,
+     18.6
+    ],
+    [
+     18.6,
+     22.133
+    ],
+    [
+     22.133,
+     24.333
+    ]
+   ],
+   "rangeSeconds": [
+    1.2,
+    3.9
+   ],
+   "typicalSeconds": [
+    2.2,
+    3.5
+   ],
+   "backToBack": true
+  },
+  "wordsPerPage": {
+   "captionClusterRange": [
+    3,
+    9
+   ],
+   "individualElementRange": [
+    1,
+    6
+   ],
+   "observedMaxSingleLineElementWords": 6
+  }
+ },
+ "emphasis": {
+  "mechanism": "Separate copied emphasis text layers, not inline size changes. Some inline font-weight emphasis appears later ('60min' bold inside a regular line) but not in first 10s.",
+  "magnitudeRatio": "Visual emphasis is mostly layer scale: serif emphasis appears about 1.5x-3.5x the plain surrounding lines while keeping source font size 65.",
+  "rate": "Usually one large serif emphasis per main caption cluster; sometimes two/three key concept layers on light-card sections.",
+  "shapes": [
+   "large warm AppleGaramond-BoldItalic/Bold keyword or phrase",
+   "plain white CreatoDisplay setup line",
+   "small regular qualifier line"
+  ],
+  "whatKindsOfWords": "Numbers, concepts, health metrics, nouns and punch terms: 30,000ft, Perfect Sleep, Resting Heart Rate, Highest Value, Biomarker, FOOD, 60mins, ADDICTED, Wind Down.",
+  "emphasisSemantics": {
+   "emphasized": [
+    "30,000ft",
+    "Perfect Sleep",
+    "Resting Heart Rate",
+    "Highest Value",
+    "Biomarker",
+    "FOOD",
+    "10PM",
+    "6PM",
+    "60mins",
+    "ADDICTED",
+    "Wind Down",
+    "60min"
+   ],
+   "nonEmphasized": [
+    "What\u2019s the",
+    "view on",
+    "How to get",
+    "Lower Your",
+    "Before Bed",
+    "Health and wellness expert",
+    "Bryan Johnson",
+    "It\u2019s the",
+    "You can track on a daily basis",
+    "Timing of",
+    "is really important",
+    "If your bed time is",
+    "Have your final meal",
+    "Before bed",
+    "Screen\u2019s off",
+    "We\u2019re all",
+    "To our phones",
+    "You wanna have like a",
+    "so when screens are off...",
+    "You just need to kind of",
+    "Be with yourself"
+   ],
+   "impliedRule": "Emphasize the metric, action topic, time, or emotional punch noun; do not emphasize filler/setup words."
+  }
+ },
+ "aux": {
+  "icons": "No icon precomp accompanies the first 10s self-test captions. Shape layers and footage/adjustment layers are background/transition elements and are not copied in caption-only self-test.",
+  "copyPolicy": "Caption assembler copies text layers only. Video mode adds an equivalent dark scrim where needed."
+ },
+ "backdrops": {
+  "observed": [
+   "Black/darkened video under most white text sections via Adjustment Layer 9 Brightness -75.",
+   "Blur/darken adjustment under orange time cards later.",
+   "Light orange gradient card from 5.167-9.067 with dark brown text.",
+   "Pale Orange Solid behind 9.067-10.267 food caption."
+  ],
+  "videoModePolicy": "Because white text often relies on darkened footage and dark brown text relies on a pale-orange backdrop, video mode must add a semi-transparent black scrim behind white captions unless the page explicitly declares a light theme; light theme should copy/add a warm pale solid or use dark text masters."
+ },
+ "composition": {
+  "pages": {
+   "wordsPerPageRange": "3-9 words per visual caption cluster observed; never exceed 9 without wrapping/shrinking and WARN.",
+   "durationRange": "1.2-3.9s observed; clusters are back-to-back or overlapping with background segment cuts.",
+   "backToBackOrGapped": "Back-to-back by segment; individual elements often stagger in by 0.1-1.2s within the cluster."
+  },
+  "lines": {
+   "linesPerPageDistribution": "2-4 text elements/lines per cluster; first hook uses 3 stacked lines, main advice pages use 2-3, light-card explanation uses 4.",
+   "wordsPerLineDistribution": "Plain setup lines carry 2-6 words; emphasis lines carry 1-3 words; small qualifiers carry 2-4 words.",
+   "standaloneRule": "Only emphasized punch words/numbers may stand alone. Never put a filler word alone."
+  },
+  "emphasis": {
+   "rate": "Usually exactly one main serif emphasis per cluster; light educational card may use two conceptual emphasis phrases.",
+   "countPerPage": "1 typical, 2-3 only on graphic/card sections.",
+   "positionInLockup": "Usually middle or dominant top/middle line, with plain setup above and qualifier below."
+  },
+  "textPolicy": {
+   "casing": "Sentence/title case mixed. Acronyms and time abbreviations keep uppercase (FOOD, 10PM, 6PM). Punch words may be all caps.",
+   "punctuationObserved": "Apostrophes and ellipsis observed; no commas or terminal periods in early captions except ellipsis.",
+   "translationAbbreviationStyle": "Keep common units/times compact: 60mins, 30,000ft, 10PM."
+  },
+  "leadingByContext": "Use source leading 53 for all copied text. Since emphasis is separate layers with scale, vertical spacing is controlled by layer position rather than per-character leading.",
+  "never": [
+   "Never recreate drop shadows/glows manually.",
+   "Never add inline big-word size changes; this style uses separate scaled layers.",
+   "Never leave white captions directly on bright footage without a darken/scrim.",
+   "Never put more than one filler/setup line as a standalone word.",
+   "Never exceed observed width without measured fit/shrink."
+  ],
+  "confidence": "Medium: scan has many layers but only first 10s are needed for self-test; rules beyond observed clusters are conservative.",
+  "knownGaps": [
+   {
+    "gap": "No non-English text observed.",
+    "default": "Preserve source language casing where meaningful; still use emphasis only on semantic punch terms."
+   },
+   {
+    "gap": "No long technical acronyms beyond PM/FOOD observed.",
+    "default": "Keep acronyms uppercase."
+   },
+   {
+    "gap": "No page exceeds 9 words in one visual cluster.",
+    "default": "Wrap to extra plain line or shrink; never overflow."
+   },
+   {
+    "gap": "No question marks/commas observed in early captions.",
+    "default": "Avoid punctuation unless semantically required; ellipsis allowed for trailing thought."
+   }
+  ],
+  "colorVariants": {
+   "rule": "Pick each page's fill by contrast with the measured caption-zone scene luminance. Require |variantLuma - sceneLuma| >= 60. Dark variant ONLY on bright scenes (scene luma > 140); never below 100.",
+   "variants": [
+    {
+     "name": "primaryLight",
+     "fill": [
+      0.953,
+      0.953,
+      0.953
+     ],
+     "luma": 243,
+     "role": "default on dark/medium scenes"
+    },
+    {
+     "name": "warmEmphasis",
+     "fill": [
+      0.91,
+      0.557,
+      0.243
+     ],
+     "luma": 160,
+     "role": "serif emphasis on dark scenes"
+    },
+    {
+     "name": "orangeCallout",
+     "fill": [
+      1,
+      0.635,
+      0
+     ],
+     "luma": 171,
+     "role": "callout/time cards on dark scenes"
+    },
+    {
+     "name": "darkOnLight",
+     "fill": [
+      0.263,
+      0.176,
+      0.07
+     ],
+     "luma": 48,
+     "role": "BRIGHT scenes only (source uses it on light beige backgrounds); forbidden on scenes reading under 140"
+    }
+   ]
+  },
+  "editorAmendments": [
+   "2026-07-07 editor review: the dark text variant appeared over the speaker's dark shirt and was unreadable. The dark variant is exclusively for bright/light scenes as in the source (beige biomarker background); on dark or medium scenes always use primaryLight/warm variants."
+  ]
+ },
+ "sequencePatterns": {
+  "observed": "Hook question -> benefit callout -> health metric expert card -> light educational graphic -> punch food timing card -> time comparison -> screen/phone addiction -> wind-down instructions.",
+  "melody": "Plain setup appears first, warm serif concept arrives as dominant hit, then small explanatory/qualifier line appears."
+ },
+ "organicJitter": {
+  "centeredBlocks": "Block centers wander about \u00b112px around comp center on centered pages.",
+  "manualCompositionalPlacement": "Some clusters are deliberately far left/right to avoid subject matter; preserve explicit coordinates when supplied."
+ },
+ "extrapolation": {
+  "longWords": "Unobserved: shrink conservatively, never overflow.",
+  "crowdedPages": "Unobserved above 9 words: split into multiple caption clusters if possible; otherwise wrap/shrink with WARN."
+ }
+}

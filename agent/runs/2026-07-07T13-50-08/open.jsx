@@ -1,0 +1,1 @@
+try{app.project.close(CloseOptions.DO_NOT_SAVE_CHANGES);}catch(e){};app.beginSuppressDialogs();try{app.open(new File("/Users/mugilansakthivel/Downloads/Newest Viral Editing Style.aep"));}catch(e){};app.endSuppressDialogs(false);

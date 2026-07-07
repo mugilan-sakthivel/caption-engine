@@ -1,0 +1,1 @@
+try{app.project.close(CloseOptions.DO_NOT_SAVE_CHANGES);}catch(e){};app.beginSuppressDialogs();try{app.open(new File("/Users/mugilansakthivel/Downloads/EPHAPHRA STYLE/ephaphra.aep"));}catch(e){};app.endSuppressDialogs(false);

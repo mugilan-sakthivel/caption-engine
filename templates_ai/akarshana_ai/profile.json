@@ -1,0 +1,291 @@
+{
+ "identity": {
+  "templateName": "subtitles - akarshana",
+  "comp": {
+   "width": 2160,
+   "height": 3840,
+   "fps": 25,
+   "duration": 25.96,
+   "motionBlur": false,
+   "background": [
+    0,
+    0,
+    0
+   ]
+  },
+  "font": "Figtree-SemiBold",
+  "baseSize": 100,
+  "emphasisSize": 200,
+  "baseFill": [
+   1,
+   1,
+   1
+  ],
+  "emphasisFill": [
+   1,
+   1,
+   1
+  ],
+  "justification": 7413,
+  "tracking": 0,
+  "leading": {
+   "singleLineBase": 108,
+   "twoLineBigDefault": 158,
+   "twoLineTall": 173,
+   "twoLineTrip": 183,
+   "threeLinePattern": [
+    108,
+    126,
+    176
+   ],
+   "notes": "Leading is per-character. Base lines use 108; continuation lines often 126; terminal big lines usually 176; compact two-line pages use 158; travel/sleep pages use 173/183."
+  },
+  "effectsPresent": {
+   "textGlow": true,
+   "glow": {
+    "threshold": 153,
+    "radius": 17,
+    "intensity": 1,
+    "compositeOriginal": 2,
+    "operation": 3,
+    "colorA": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "textAnimator": "Blur In By Word Animator copied from master: word-based range selector, Offset -50 to 100, Opacity 0, Blur [184,277]"
+  },
+  "blendModes": {
+   "captionText": 5212,
+   "auxIcons": 5212
+  },
+  "copyPolicy": "Never create new text layers; copy the requested master layer when provided. If harness omits masterLayer, use the first text layer in the source comp that contains the copied blur/glow grammar."
+ },
+ "motion": {
+  "mechanism": "animator-sweep",
+  "animatorName": "Blur In By Word Animator",
+  "rangeSelector": {
+   "basedOn": "words",
+   "start": 0,
+   "end": 50,
+   "offsetFrom": -50,
+   "offsetTo": 100,
+   "shape": 2,
+   "smoothness": 100
+  },
+  "properties": {
+   "opacity": 0,
+   "blur": [
+    184,
+    277
+   ]
+  },
+  "ease": {
+   "offsetKey1": {
+    "inInfluence": 17,
+    "outInfluence": 17
+   },
+   "offsetKey2": {
+    "inInfluence": 17,
+    "outInfluence": 17
+   }
+  },
+  "sweepDurationRule": "Use explicit revealStart/revealEnd when present. For new content: sweep = clamp(pageDuration*0.78, 0.48, 1.64); dense 3-line pages use about 1.56-1.64s; very short final cards can use 0.28s.",
+  "startLaw": "Reveal normally starts at layer inPoint; a few source pages have layer start/reveal 0.08s after inPoint, preserve explicit timing."
+ },
+ "layout": {
+  "alignment": "centered text lockup",
+  "anchorCoordinates": {
+   "baselineY": 2228,
+   "centerX": 1080
+  },
+  "positioning": "Layer position is the left/anchor position that yields a centered block. In selftest preserve scanned positions exactly.",
+  "observedXRange": [
+   527.18,
+   834.84
+  ],
+  "observedY": 2228,
+  "blockCenterX": "Usually 1080/1084 with organic offsets from about -14px to +86px.",
+  "maxObservedWidth": 1137,
+  "usableWidthForVideo": 1500,
+  "lineSpacing": "Per-character leading from runs, not guessed paragraph spacing.",
+  "indentPattern": "Manual spaces indent continuation and punch lines; spaces are part of the design and must not be normalized."
+ },
+ "rhythm": {
+  "pageCountTextOnly": 20,
+  "pageDurationStats": {
+   "min": 0.32,
+   "max": 2.44,
+   "typical": "0.88-1.40s, dense pages 1.76-2.44s"
+  },
+  "wordsPerPage": {
+   "min": 2,
+   "max": 10,
+   "typical": "3-6"
+  },
+  "continuity": "Mostly back-to-back; occasional 0.04-0.08s overlaps."
+ },
+ "emphasis": {
+  "mechanism": "inline size-only",
+  "colorChange": false,
+  "baseSize": 100,
+  "emphasisSize": 200,
+  "magnitudeRatio": 2.0,
+  "rate": "0-2 emphasized semantic units per page; most pages have one.",
+  "shapes": [
+   "inline single big word",
+   "big second-line punch",
+   "big final third-line phrase",
+   "dense page with first-line and final-line emphasis"
+  ],
+  "whatKindsOfWords": "Semantic punch nouns/actions/brands: happy, KALVIUM, push myself, explore, tech field, other, IV, trips, visit, trip, hackathon, project, deploy, complete it, travel, roam around, sleep.",
+  "emphasisSemantics": {
+   "emphasized": [
+    "happy",
+    "KALVIUM",
+    "push myself",
+    "explore",
+    "tech field",
+    "other",
+    "IV",
+    "trips",
+    "visit",
+    "KALVIUM",
+    "trip",
+    "hackathon",
+    "hackathon",
+    "trip",
+    "what we do",
+    "over there",
+    "project",
+    "deploy",
+    "complete it",
+    "travel",
+    "roam around",
+    "sleep",
+    "thats it"
+   ],
+   "nonEmphasized": [
+    "I am",
+    "to join",
+    "the only thing is",
+    "I have to",
+    "even more better in",
+    "thats what I have to do",
+    "In",
+    "colleges",
+    "they go for",
+    "those kinds of",
+    "is not available",
+    "only",
+    "which we consider is",
+    "In name of",
+    "we go for a",
+    "but",
+    "even",
+    "we will do our",
+    "we have to",
+    "apart from that",
+    "we just",
+    "then we just"
+   ]
+  }
+ },
+ "aux": {
+  "icons": {
+   "selftestPolicy": "Verifier self-test excludes aux/icon layers; captions only.",
+   "observedNames": [
+    "39 Happy",
+    "13 Perseverance",
+    "30 Coding",
+    "2 Perseverance",
+    "03 CP_Backend",
+    "28 map",
+    "42 Sleep"
+   ],
+   "placement": "Below captions near x=1080, y=2701-2801; Happy at 71.2% scale, most others 100%.",
+   "rate": "Topic icons accompany sections."
+  }
+ },
+ "composition": {
+  "pages": {
+   "wordsPerPageRange": "2-10",
+   "pageDurationRange": "0.32-2.44s",
+   "backToBackOrGapped": "Mostly back-to-back with tiny overlaps/gaps only."
+  },
+  "lines": {
+   "linesPerPageDistribution": "1-line simple connector pages; 2-line setup+punch pages; 3-line dense idea pages.",
+   "wordsPerLineDistribution": "1-line: 2-6 words. 2-line: setup 1-4 words, punch 1-3 words. 3-line: line 1 often ends in an emphasized word, middle line is indented continuation, final line is emphasized punch.",
+   "standaloneRule": "Standalone lines are allowed only for meaningful punch/setup units; never isolate a filler word just to wrap."
+  },
+  "emphasis": {
+   "rate": "Most pages have one emphasized unit; dense pages can have two; plain connective pages have none.",
+   "position": "Usually final word/phrase of the lockup, often bottom line.",
+   "kinds": "Actions, nouns, brands, contrast anchors."
+  },
+  "textPolicy": {
+   "casing": "Mostly lowercase English paraphrase; KALVIUM and IV uppercase; 'I' and 'In' capitalized when used.",
+   "punctuationObserved": "No periods, commas, question marks, or quotes in captions.",
+   "translationStyle": "Conversational English paraphrase of Tamil speech."
+  },
+  "never": [
+   "Never use color emphasis.",
+   "Never use stroke/outline.",
+   "Never create fresh text layers.",
+   "Never exceed 200px emphasis in observed grammar.",
+   "Never place captions outside y=2228 lower-middle lockup.",
+   "Never normalize manual spaces in self-test.",
+   "Never use punctuation not observed."
+  ],
+  "confidence": "High for typography/motion/emphasis from 20 pages; moderate for extrapolated wrapping.",
+  "editorAmendments": [
+   {
+    "date": "2026-07-07",
+    "source": "editor review",
+    "rule": "LEADING IS CONDITIONAL ON LINE CONTENT: a page with NO enlarged (200px) run uses the base leading (108) on EVERY line \u2014 tight, connected lines. The bumped leadings (126 after a big line, 176 on the big line itself) exist ONLY to clear enlarged text. A small-only page with wide gaps between lines is a violation ('I tried to start / content creation' must sit tight)."
+   },
+   {
+    "date": "2026-07-07",
+    "source": "editor review",
+    "rule": "ACRONYMS/INITIALISMS ARE ALWAYS UPPERCASE regardless of the lowercase-conversational casing policy: AI (artificial intelligence), CEO, IIT, USA etc. An emphasized big word 'ai' must read 'AI'."
+   },
+   {
+    "date": "2026-07-07",
+    "source": "editor review",
+    "rule": "STAGGERED INDENTATION IS MANDATORY on every multi-line page: each subsequent line is offset with manual leading spaces (stair-step, like the original's 'the only thing is / >I have to / push myself'). Flush-left stacked lines are a violation. Also: a 2-word page is ALWAYS one line ('three times'), never split."
+   }
+  ]
+ },
+ "speechCoupling": {
+  "leadLagLaw": "English captions are semantic paraphrases of Tamil; align to phrase/topic beats rather than exact word timings.",
+  "revealEndWithSpeech": "Reveals finish before page out, leaving visible hold time.",
+  "pageBreaks": "Breaks follow semantic phrase changes more than ASR pauses.",
+  "holdAfterSpeech": "Uncertain due collapsed ASR timestamps; hold after reveal ranges roughly 0.12-0.84s.",
+  "confidence": "Conservative because transcript has many zero-length word timings."
+ },
+ "sequencePatterns": {
+  "opener": "Happy/join/KALVIUM opener.",
+  "middle": "Self-improvement, tech exploration, then comparison with other colleges.",
+  "contrast": "Other-college trip pages lead into KALVIUM not-available/only-hackathon contrast.",
+  "ending": "Project/deploy/complete, travel/roam/sleep, final 'thats it'.",
+  "melody": "Dense 3-line ideas alternate with lighter punch pages."
+ },
+ "organicJitter": {
+  "blockCenters": "Mostly centered with small hand-set deviations.",
+  "indentSpaces": "Irregular manual indentation is deliberate.",
+  "transitionOverlaps": "0.04-0.08s overlaps occur and should be preserved when supplied."
+ },
+ "extrapolation": {
+  "longWords": "Unobserved: shrink conservatively by measured width, never overflow.",
+  "crowdedPages": "If more than 10 words, warn and wrap/shrink safely.",
+  "otherLanguages": "Unobserved in rendered text; keep same font hierarchy and measure."
+ }
+}

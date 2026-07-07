@@ -1,0 +1,552 @@
+{
+  "video": {
+    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
+    "srcWidth": 2160,
+    "srcHeight": 3840,
+    "width": 2160,
+    "height": 3840,
+    "fps": 24,
+    "duration": 27.904
+  },
+  "pages": [
+    {
+      "in": 0.1,
+      "out": 2,
+      "start": 0.1,
+      "animIn": 0.1,
+      "animOut": 1.54,
+      "pos": [
+        548.6,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "I tried to start\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " content creation",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 2,
+      "out": 2.78,
+      "start": 2,
+      "animIn": 2,
+      "animOut": 2.6,
+      "pos": [
+        786.4,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "three ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "times",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 2.78,
+      "out": 4.48,
+      "start": 2.78,
+      "animIn": 2.78,
+      "animOut": 4.06,
+      "pos": [
+        602.2,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "and this is my\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " fourth time",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 4.48,
+      "out": 5.36,
+      "start": 4.48,
+      "animIn": 4.48,
+      "animOut": 5.08,
+      "pos": [
+        672.8,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "Every time",
+          "size": 200,
+          "leading": 108
+        },
+        {
+          "text": " I",
+          "size": 100,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 5.36,
+      "out": 6.66,
+      "start": 5.36,
+      "animIn": 5.36,
+      "animOut": 6.44,
+      "pos": [
+        603.7,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "quit because of\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " failure",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 6.66,
+      "out": 8.1,
+      "start": 6.66,
+      "animIn": 6.66,
+      "animOut": 7.74,
+      "pos": [
+        544.9,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "what if someone\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " judge me?",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 8.1,
+      "out": 9.92,
+      "start": 8.1,
+      "animIn": 8.1,
+      "animOut": 9.46,
+      "pos": [
+        521.3,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "I think everyone is\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " watching me",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 9.92,
+      "out": 10.76,
+      "start": 9.92,
+      "animIn": 9.92,
+      "animOut": 10.52,
+      "pos": [
+        714.5,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "But this ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "time",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 10.76,
+      "out": 11.96,
+      "start": 10.76,
+      "animIn": 10.76,
+      "animOut": 11.66,
+      "pos": [
+        606.8,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "I'm going to be\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " consistent",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 11.96,
+      "out": 13,
+      "start": 11.96,
+      "animIn": 11.96,
+      "animOut": 12.74,
+      "pos": [
+        624.2,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "I'm not going\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " to care",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 13,
+      "out": 13.76,
+      "start": 13,
+      "animIn": 13,
+      "animOut": 13.56,
+      "pos": [
+        756.7,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "about ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "anyone",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 13.76,
+      "out": 14.72,
+      "start": 13.76,
+      "animIn": 13.76,
+      "animOut": 14.48,
+      "pos": [
+        683.6,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "I'm going to\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " post",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 14.72,
+      "out": 16.52,
+      "start": 14.72,
+      "animIn": 14.72,
+      "animOut": 16.07,
+      "pos": [
+        631.4,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "the things I'm\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " learning",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 16.52,
+      "out": 18.48,
+      "start": 16.52,
+      "animIn": 16.52,
+      "animOut": 17.99,
+      "pos": [
+        590.8,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "what I am going\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " through",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 18.48,
+      "out": 19.28,
+      "start": 18.48,
+      "animIn": 18.48,
+      "animOut": 19.08,
+      "pos": [
+        756.9,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "and ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "everything",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 19.28,
+      "out": 20.36,
+      "start": 19.28,
+      "animIn": 19.28,
+      "animOut": 20.09,
+      "pos": [
+        666.2,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "So if you\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "   are a\n",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "student",
+          "size": 200,
+          "leading": 176
+        }
+      ]
+    },
+    {
+      "in": 20.36,
+      "out": 21.6,
+      "start": 20.36,
+      "animIn": 20.36,
+      "animOut": 21.29,
+      "pos": [
+        675.4,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "or working\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " professional",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 21.6,
+      "out": 22.34,
+      "start": 21.6,
+      "animIn": 21.6,
+      "animOut": 22.16,
+      "pos": [
+        651.8,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "if you want\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " to learn",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 22.34,
+      "out": 23.24,
+      "start": 22.34,
+      "animIn": 22.34,
+      "animOut": 23.02,
+      "pos": [
+        821.4,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "about ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "AI",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 23.24,
+      "out": 23.86,
+      "start": 23.24,
+      "animIn": 23.24,
+      "animOut": 23.7,
+      "pos": [
+        832.1,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "do ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "follow",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "in": 23.86,
+      "out": 25.38,
+      "start": 23.86,
+      "animIn": 23.86,
+      "animOut": 25,
+      "pos": [
+        610.5,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "because that's\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "      where my\n",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "expertise is",
+          "size": 200,
+          "leading": 176
+        }
+      ]
+    },
+    {
+      "in": 25.38,
+      "out": 26.94,
+      "start": 25.38,
+      "animIn": 25.38,
+      "animOut": 26.55,
+      "pos": [
+        574.6,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "and let's see\n",
+          "size": 100,
+          "leading": 173
+        },
+        {
+          "text": " where it goes",
+          "size": 200,
+          "leading": 173
+        }
+      ]
+    },
+    {
+      "in": 26.94,
+      "out": 27.904,
+      "start": 26.94,
+      "animIn": 26.94,
+      "animOut": 27.66,
+      "pos": [
+        840.3,
+        2228
+      ],
+      "runs": [
+        {
+          "text": "See ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "you",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    }
+  ]
+}

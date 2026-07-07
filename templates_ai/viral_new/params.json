@@ -1,0 +1,18 @@
+{
+  "mode": "video",
+  "pagesPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/viral_new/video_pages.json",
+  "srcComp": "NEWEST viral editing style Linked Comp 01",
+  "masterLayer": null,
+  "outComp": "MAIN",
+  "video": {
+    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
+    "srcWidth": 2160,
+    "srcHeight": 3840,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "duration": 27.904
+  },
+  "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/viral_new/assembler_video.log",
+  "saveAs": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/viral_new/video.aep"
+}

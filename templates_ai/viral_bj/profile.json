@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "templateName": "Viral 2026 title-card captions",
+    "comp": { "width": 1080, "height": 1920, "fps": 30, "duration": 35.43, "motionBlur": true },
+    "textSystem": "Designer text layers are copied and only text, timing, position, scale/opacity where scanned, and safe fitting are changed.",
+    "fonts": {
+      "centerMain": { "font": "Coolvetica-Regular", "fontSize": 180, "scale": [50, 50, 100], "fill": [0, 0, 0], "justification": 7415, "leading": 128, "tracking": -5 },
+      "centerSub": { "font": "Coolvetica-Italic", "fontSize": 90, "scale": [50, 50, 100], "fill": [0, 0, 0], "justification": 7415, "leading": 128, "tracking": -5 },
+      "bigNumber": { "font": "Coolvetica-Regular", "fontSize": 180, "scale": [185, 185, 100], "fill": [0, 0, 0], "justification": 7415, "leading": 128, "tracking": -5, "blend": 5216 },
+      "leftRegular": { "font": "SFUIDisplay-Regular", "fontSize": 180, "scale": [35, 35, 100], "fill": [0, 0, 0], "justification": 7413, "leading": 128, "tracking": -5 },
+      "leftSemi": { "font": "SFUIDisplay-Semibold", "fontSize": 206, "scale": [40, 40, 100], "fill": [0, 0, 0], "justification": 7413, "leading": 128, "tracking": -5 },
+      "orangeWord": { "font": "Coolvetica-Regular", "fontSize": 581, "scale": [40, 40, 100], "fill": [0, 0, 0], "justification": 7415, "leading": 128, "tracking": -5 }
+    },
+    "colors": {
+      "textBase": [0, 0, 0],
+      "grayRampEnd": [0.451, 0.451, 0.451, 1],
+      "numberRampStart": [0.698, 0.698, 0.698, 1],
+      "numberRampEnd": [1, 1, 1, 1],
+      "orangeRampStart": [1, 0.612, 0, 1],
+      "orangeRampEnd": [0.769, 0.262, 0.105, 1]
+    },
+    "effectsPresent": ["Gradient Ramp copied from source text layers", "special blend 5216 on number layers"],
+    "blendModes": { "normal": 5212, "number": 5216 }
+  },
+  "motion": {
+    "entranceMechanism": "transform-keys",
+    "actualTextMotion": "No position/opacity entrance keys on scanned text layers; captions enter by staggered layer in-points and hold to page out.",
+    "durationRule": "element.in = page.in + scanned role offset; element.out = page.out",
+    "staggerPatterns": {
+      "centerNumberCard": [0, 0.2, 0.767],
+      "lowerNumberCard": [0, 3.067, 3.634],
+      "leftEditorCard": [0, 1.633, 2.5]
+    },
+    "easeInfluences": "not applicable to text layers; copied layer keyframes, if any, are preserved unless position is overwritten"
+  },
+  "layout": {
+    "alignment": "Centered title cards around x=540; editor card is left-anchored for first two lines with x=126.443 and orange word centered at x=474.047.",
+    "nativeAnchors": {
+      "card1": { "number": [540, 629, 0], "main": [540, 606, 0], "sub": [540, 647.287, 0] },
+      "card2": { "number": [540, 1544.09, 0], "main": [540, 1444, 0], "sub": [540, 1485.287, 0] },
+      "card3": { "line1": [126.443, 746.443, 0], "line2": [126.443, 817.473, 0], "orange": [474.047, 985.054, 0] }
+    },
+    "lineSpacing": { "centerMainToSub": 41.287, "leftLine1ToLine2": 71.03, "leftLine2ToOrange": 167.581 },
+    "indentPattern": "No manual indentation in scanned text.",
+    "maxWidth": 980,
+    "videoSafety": "Video mode measures every layer and shrinks text if its scaled sourceRect width exceeds usable width."
+  },
+  "rhythm": {
+    "pageDurations": [5.333, 5.867, 3.9],
+    "durationStats": { "min": 3.9, "max": 5.867, "mean": 5.033 },
+    "wordsPerPage": [4, 8, 7],
+    "maxOriginalWords": 8,
+    "observedPageIntervals": [[4.1, 9.433], [13.333, 19.2], [24.467, 28.367]]
+  },
+  "emphasis": {
+    "mechanism": "none",
+    "magnitudeRatio": 1,
+    "rate": 0,
+    "shapes": [],
+    "whatKindsOfWords": "No inline emphasis runs; large numbers and orange Editors are separate layers."
+  },
+  "aux": {
+    "icons": {
+      "selftestPolicy": "excluded; captions/text only",
+      "observed": ["decorative pngs", "Pre-comp glow icons", "shape layers", "adjustment layers", "background solids"]
+    },
+    "placement": "Not recreated by caption assembler.",
+    "rate": 0
+  }
+}

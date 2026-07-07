@@ -1,0 +1,173 @@
+You are the caption composer for a template-driven caption engine.
+
+TEMPLATE PROFILE (the grammar you MUST obey — rhythm, emphasis rate/shapes, layout):
+{
+  "name": "akarshana",
+  "source": "/Users/mugilansakthivel/Downloads/Akarshana testimonial 02.aep",
+  "learnedFrom": { "comp": "subtitles - akarshana", "pages": 20, "icons": 6 },
+  "identity": {
+    "font": "Figtree-SemiBold", "baseSize": 100, "bigSize": 200, "bigSizeRatio": 2.0,
+    "fill": [1, 1, 1], "justification": "LEFT", "leadingBase": 108, "leadingWithBig": 150,
+    "fx": ["Glow"], "comp": [2160, 3840]
+  },
+  "motion": {
+    "animator": "Blur In By Word", "blur": [184, 277],
+    "selector": { "basedOn": "words", "shape": "rampUp", "start": 0, "end": 50 },
+    "offsetKeys": [-50, 100], "sweepRule": "clamp(dur*0.75, 0.28, 1.64)"
+  },
+  "layout": {
+    "blockCenterX": 1080, "centerJitterPx": 30, "textY": 2228,
+    "linesPerPage": [1, 3], "manualIndentSpaces": true
+  },
+  "rhythm": {
+    "pageDurSec": { "min": 0.32, "median": 1.2, "max": 2.44 },
+    "wordsPerPage": { "min": 1, "typical": [2, 6] },
+    "pagesBackToBack": true, "exitAnimation": "none"
+  },
+  "emphasis": {
+    "rate": 0.85, "form": "inline size 2x, same font/color",
+    "shapes": ["inline big word", "big closing line", "both"],
+    "wordKinds": ["content nouns/verbs", "punch words", "brand names", "enders"]
+  },
+  "aux": {
+    "icons": { "rate": 0.3, "y": [2700, 2800], "scale": [71, 100], "placement": "below text block, on-topic pages" },
+    "ender": "single whole-big line (e.g. 'thats it')"
+  }
+}
+
+
+WORD-LEVEL TRANSCRIPT (spoken words with start/end seconds):
+[{"w":"நீங்க","s":0.02,"e":0.16},{"w":"இப்ப","s":0.18,"e":0.32},{"w":"ஏ.ஐ.ல்ல","s":0.44,"e":0.76},{"w":"ஒரு","s":0.8,"e":0.88},{"w":"ப்ராடக்ட்டை","s":0.98,"e":1.36},{"w":"பில்ட்","s":1.38,"e":1.52},{"w":"பண்றீங்க","s":1.58,"e":1.92},{"w":"அப்படின்னா,","s":1.94,"e":2.34},{"w":"இந்த","s":2.42,"e":2.66},{"w":"யூனிவர்சிட்டி","s":2.68,"e":3.16},{"w":"உங்களுக்கு","s":3.18,"e":3.54},{"w":"ஒண்ணுல","s":3.6,"e":3.88},{"w":"இருந்து","s":3.9,"e":4.1},{"w":"ரெண்டு","s":4.16,"e":4.36},{"w":"கோடி","s":4.44,"e":4.58},{"w":"ரூபாய்","s":4.66,"e":4.82},{"w":"வரைக்கும்ன்னு","s":4.86,"e":5.18},{"w":"தர்றாங்க","s":5.2,"e":5.54},{"w":"அண்ட்","s":5.6,"e":5.76},{"w":"அதுக்கு","s":5.84,"e":6.16},{"w":"நீங்க","s":6.28,"e":6.44},{"w":"இந்த","s":6.48,"e":6.66},{"w":"ரெண்டு","s":6.7,"e":6.9},{"w":"விஷயத்தை","s":6.96,"e":7.28},{"w":"பண்ணனா","s":7.32,"e":7.62},{"w":"போதும்.","s":7.66,"e":7.98},{"w":"ஸோ","s":8.04,"e":8.1},{"w":"இதுல","s":8.12,"e":8.34},{"w":"ஃபர்ஸ்ட்","s":8.38,"e":8.62},{"w":"ஒன்னு","s":8.66,"e":8.78},{"w":"வந்து","s":8.8,"e":8.96},{"w":"உங்க","s":8.98,"e":9.14},{"w":"கோடை","s":9.2,"e":9.54},{"w":"ஓப்பன்","s":9.64,"e":9.86},{"w":"சோர்ஸா","s":9.9,"e":10.14},{"w":"வைக்கணும்.","s":10.18,"e":10.52},{"w":"நீங்க","s":10.56,"e":10.68},{"w":"எவ்வளவு","s":10.7,"e":10.92},{"w":"பெரிய","s":10.94,"e":11.14},{"w":"ப்ராடக்ட்","s":11.18,"e":11.5},{"w":"பண்ணீங்கனாலும்","s":11.54,"e":12.08},{"w":"அதை","s":12.1,"e":12.22},{"w":"நீங்க","s":12.28,"e":12.36},{"w":"மானிடைஸ்","s":12.5,"e":12.98},{"w":"பண்ணிக்கலாம்.","s":13.04,"e":13.54},{"w":"ஆனா","s":13.56,"e":13.56},{"w":"அதுக்கான","s":13.58,"e":13.86},{"w":"கோட்","s":14.06,"e":14.28},{"w":"பேஸ்","s":14.34,"e":14.54},{"w":"வந்து","s":14.58,"e":14.9},{"w":"எல்லாத்துக்கும்","s":14.94,"e":15.3},{"w":"பப்ளிகா,","s":15.34,"e":15.74},{"w":"ஆகஸெஸபிளா","s":15.84,"e":16.3},{"w":"இருக்கணும்.","s":16.32,"e":16.64},{"w":"அது","s":16.66,"e":16.96},{"w":"யாரு","s":17,"e":17.24},{"w":"வேணும்னா","s":17.28,"e":17.46},{"w":"எடுத்து","s":17.58,"e":17.84},{"w":"அதுக்கு","s":17.86,"e":18.12},{"w":"ஆன்","s":18.14,"e":18.3},{"w":"டாப்","s":18.34,"e":18.54},{"w":"ஆஃப்","s":18.56,"e":18.68},{"w":"என்ன","s":18.76,"e":18.92},{"w":"வேணும்னாலும்","s":18.96,"e":19.16},{"w":"பில்ட்","s":19.2,"e":19.36},{"w":"பண்ணிக்கலாம்.","s":19.44,"e":19.76},{"w":"அண்ட்","s":19.8,"e":19.96},{"w":"செகண்ட்","s":20.02,"e":20.32},{"w":"ஒன்னு","s":20.36,"e":20.48},{"w":"வந்து,","s":20.52,"e":20.68},{"w":"நீங்க","s":20.74,"e":20.88},{"w":"ஏதோ","s":20.9,"e":21.06},{"w":"டீப்","s":21.18,"e":21.4},{"w":"டெக்ல","s":21.44,"e":21.68},{"w":"ஒர்க்","s":21.7,"e":21.88},{"w":"பண்ணிட்டு","s":21.92,"e":22.2},{"w":"இருக்கணும்.","s":22.2,"e":22.5},{"w":"ஸோ","s":22.54,"e":22.58},{"w":"இந்த","s":22.6,"e":22.78},{"w":"ஜிபிடி","s":22.84,"e":23.14},{"w":"ரேப்பர்,","s":23.2,"e":23.5},{"w":"க்ளவுட்","s":23.56,"e":23.82},{"w":"ரேப்பர்","s":23.86,"e":24.12},{"w":"மாதிரி","s":24.16,"e":24.32},{"w":"எதுவும்","s":24.38,"e":24.64},{"w":"இல்லாம,","s":24.64,"e":25.08},{"w":"நீங்க","s":25.12,"e":25.32},{"w":"ஆக்சுவலா","s":25.46,"e":25.94},{"w":"டீப்","s":26,"e":26.24},{"w":"டெக்ல","s":26.28,"e":26.7},{"w":"ஏதோ","s":26.84,"e":26.96},{"w":"ஒன்னு","s":27,"e":27.14},{"w":"பண்ணிட்டு","s":27.2,"e":27.56},{"w":"இருக்கீங்க.","s":27.58,"e":27.86},{"w":"உதாஹரணம்","s":28.66,"e":28.82},{"w":"ஒரு","s":28.84,"e":28.9},{"w":"ப்ரீ","s":28.92,"e":29.1},{"w":"ட்ரெயினிங்","s":29.14,"e":29.44},{"w":"காஸ்ட்","s":29.5,"e":29.7},{"w":"இல்ல","s":29.74,"e":29.9},{"w":"போஸ்ட்","s":30,"e":30.24},{"w":"ட்ரெயினிங்","s":30.28,"e":30.6},{"w":"காஸ்டை","s":30.64,"e":30.86},{"w":"கம்மி","s":30.96,"e":31.12},{"w":"ப�","s":31.18,"e":50.62}]
+
+VIDEO: {"path":"/Users/mugilansakthivel/Documents/2026 content creation/100 day challenge/Video 27/video 27 raw.mov","srcWidth":1080,"srcHeight":1920,"width":2160,"height":3840,"fps":24,"duration":50.667}
+
+FORMAT EXAMPLE (an approved pages file for this template — match its exact JSON shape, but compose fresh pages for THIS transcript):
+{
+  "video": {
+    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
+    "srcWidth": 2160,
+    "srcHeight": 3840,
+    "width": 2160,
+    "height": 3840,
+    "fps": 24,
+    "duration": 27.904
+  },
+  "aep": "/Users/mugilansakthivel/Downloads/Akarshana testimonial 02.aep",
+  "srcComp": "subtitles - akarshana",
+  "masterTextLayer": "I am happy                     to join KALVIUM",
+  "textY": 2228,
+  "bigSize": 200,
+  "bigFont": "Figtree-SemiBold",
+  "pages": [
+    {
+      "in": 0.1,
+      "out": 1.94,
+      "text": "I tried to start\n  *content creation*",
+      "icon": "30 Coding"
+    },
+    {
+      "in": 1.94,
+      "out": 2.56,
+      "text": "*three times*"
+    },
+    {
+      "in": 2.56,
+      "out": 4.12,
+      "text": "and this is my\n  *fourth time*"
+    },
+    {
+      "in": 4.12,
+      "out": 5.56,
+      "text": "every time\n  I *quit*"
+    },
+    {
+      "in": 5.56,
+      "out": 6.52,
+      "text": "because of\n  *failure*",
+      "icon": "13 Perseverance"
+    },
+    {
+      "in": 6.52,
+      "out": 7.88,
+      "text": "what if someone\n  *judges me?*"
+    },
+    {
+      "in": 7.88,
+      "out": 9.84,
+      "text": "I think\n  everyone is\n*WATCHING ME*"
+    },
+    {
+      "in": 9.84,
+      "out": 11.9,
+      "text": "but this time\n  I'm going to be\n*CONSISTENT*"
+    },
+    {
+      "in": 11.9,
+      "out": 13.72,
+      "text": "I'm not going to\n  *care about anyone*"
+    },
+    {
+      "in": 13.72,
+      "out": 14.62,
+      "text": "I'm going to\n  *post*"
+    },
+    {
+      "in": 14.62,
+      "out": 16.34,
+      "text": "what I'm\n  *learning*"
+    },
+    {
+      "in": 16.34,
+      "out": 18.4,
+      "text": "what I'm\n  *going through*"
+    },
+    {
+      "in": 18.4,
+      "out": 19.22,
+      "text": "and *everything*"
+    },
+    {
+      "in": 19.22,
+      "out": 21.38,
+      "text": "so if you're a\n  *student* or\n*professional*"
+    },
+    {
+      "in": 21.38,
+      "out": 22.82,
+      "text": "if you want\n  to learn *AI*",
+      "icon": "30 Coding"
+    },
+    {
+      "in": 22.82,
+      "out": 24.14,
+      "text": "do *follow*\n  because"
+    },
+    {
+      "in": 24.14,
+      "out": 25.32,
+      "text": "that's where my\n  *expertise* is"
+    },
+    {
+      "in": 25.32,
+      "out": 26.6,
+      "text": "and let's see\n  where it *goes*",
+      "icon": "39 Happy"
+    },
+    {
+      "in": 26.6,
+      "out": 27.904,
+      "text": "*SEE YOU*"
+    }
+  ]
+}
+
+Rules:
+- Page durations and words-per-page must follow the profile's rhythm distribution.
+- Pages are back-to-back: each page's "in" = previous page's "out"; first page starts at first word; last page ends at video duration.
+- Emphasis: follow the profile's rate and shapes. Use *asterisks* around emphasized text (akarshana format) or the per-word flags (ephaphra format), matching the example's mechanism.
+- Line breaks and indent spaces follow the staggered style shown in the example.
+- Keep the "video" block updated with the VIDEO values above. Keep "aep"/"srcComp"/master fields exactly as in the example.
+- If the profile lists icons and the template supports them, place 2-4 on topically matching pages using icon names from the example.
+- Translate to English if the transcript is another language, keeping caption-style punchy phrasing.
+
+Output ONLY the JSON document. No markdown fences, no commentary.

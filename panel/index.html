@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Caption Engine</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "SF Pro Text", sans-serif; background: #1e1e1e; color: #e8e8e8;
+         margin: 0; padding: 14px; font-size: 12px; }
+  h1 { font-size: 14px; margin: 0 0 12px; font-weight: 600; letter-spacing: .2px; }
+  label { display: block; margin: 10px 0 4px; color: #9a9a9a; font-size: 11px; }
+  select, input[type=text] { width: 100%; background: #2a2a2a; color: #eee; border: 1px solid #3d3d3d;
+         border-radius: 6px; padding: 7px 9px; font-size: 12px; }
+  .row { display: flex; gap: 8px; }
+  .row > * { flex: 1; }
+  button { width: 100%; margin-top: 14px; background: #4f7dff; color: #fff; border: 0; border-radius: 7px;
+           padding: 10px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  button:disabled { background: #3a3a3a; color: #777; }
+  button.secondary { background: #2f2f2f; color: #ddd; font-weight: 500; margin-top: 8px; }
+  #log { margin-top: 14px; background: #161616; border: 1px solid #2c2c2c; border-radius: 6px; padding: 8px;
+         height: 190px; overflow-y: auto; font-family: "SF Mono", Menlo, monospace; font-size: 10.5px;
+         line-height: 1.5; white-space: pre-wrap; color: #b6e3b6; }
+  .pill { display: inline-block; background: #2a2a2a; border-radius: 10px; padding: 2px 8px; margin: 2px 3px 0 0;
+          font-size: 10px; color: #aaa; }
+</style>
+</head>
+<body>
+  <h1>🎬 Caption Engine</h1>
+
+  <label>Video file</label>
+  <div class="row">
+    <input type="text" id="videoPath" placeholder="/path/to/video.mp4">
+    <button class="secondary" style="flex:0 0 70px;margin:0" id="browse">Browse</button>
+  </div>
+
+  <label>Style template</label>
+  <select id="style"></select>
+  <div id="styleInfo"></div>
+
+  <label>Spoken language</label>
+  <select id="lang">
+    <option value="">Auto-detect</option>
+    <option value="ta">Tamil</option>
+    <option value="en">English</option>
+    <option value="hi">Hindi</option>
+    <option value="ml">Malayalam</option>
+  </select>
+
+  <button id="goSelected" style="background:#2fa35a">🎯 Caption the SELECTED layer (live, in this project)</button>
+  <button id="go" class="secondary">Generate from video file (separate comp)</button>
+  <button id="render" class="secondary" disabled>Render MP4</button>
+
+  <hr style="border:0;border-top:1px solid #2c2c2c;margin:16px 0 4px">
+  <label style="color:#c9a86a">Learn a NEW style (AI creates + self-verifies the template)</label>
+  <div class="row">
+    <input type="text" id="learnAep" placeholder="/path/to/style.aep">
+    <button class="secondary" style="flex:0 0 70px;margin:0" id="browseAep">Browse</button>
+  </div>
+  <div class="row" style="margin-top:6px">
+    <input type="text" id="learnComp" placeholder="caption comp name">
+    <input type="text" id="learnName" placeholder="template name">
+  </div>
+  <button id="learn" class="secondary">Learn Style</button>
+
+  <div id="log">ready.</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const logEl = $("log");
+function log(m) { logEl.textContent += "\n" + m; logEl.scrollTop = logEl.scrollHeight; }
+window.onerror = (msg, src, line) => { log("!! JS error: " + msg + " (line " + line + ")"); };
+
+// CEP exposes Node either as global require (mixed context) or via cep_node
+const nodeRequire =
+  (typeof window.cep_node !== "undefined" && window.cep_node.require) ? window.cep_node.require :
+  (typeof require !== "undefined" ? require : null);
+if (!nodeRequire) { log("!! Node runtime not available in this panel — check manifest CEFCommandLine"); throw new Error("no node"); }
+const cp = nodeRequire("child_process");
+const fs = nodeRequire("fs");
+const path = nodeRequire("path");
+
+// panel lives at caption-engine/panel; agent at caption-engine/agent.
+// The extension is a SYMLINK into Adobe's folder — resolve the real path first.
+const PANEL = fs.realpathSync(
+  decodeURIComponent(window.location.pathname.replace(/^\/(?=[A-Za-z]:)/, "")).replace(/\/index\.html$/, ""));
+const AGENT = path.resolve(PANEL, "../agent");
+const NODE = "/opt/homebrew/bin/node";
+
+// populate styles from the agent registry
+const registry = JSON.parse(fs.readFileSync(path.join(AGENT, "templates.json"), "utf8"));
+for (const name of Object.keys(registry)) {
+  const o = document.createElement("option");
+  o.value = o.textContent = name;
+  $("style").appendChild(o);
+}
+function showStyleInfo() {
+  const t = registry[$("style").value] || {};
+  $("styleInfo").innerHTML =
+    `<span class="pill">${t.compWidth || "?"}x${t.compHeight || "?"}</span>` +
+    (t.profile ? `<span class="pill">profile ✓</span>` : `<span class="pill">no profile</span>`) +
+    (t.icons ? `<span class="pill">${t.icons.length} icons</span>` : "");
+}
+$("style").onchange = showStyleInfo; showStyleInfo();
+
+$("browse").onclick = () => {
+  try {
+    const r = window.cep.fs.showOpenDialog(false, false, "Pick a video", "", ["mp4", "mov", "m4v"]);
+    if (r && r.data && r.data[0]) $("videoPath").value = r.data[0];
+    else if (r && r.err && r.err !== 0) log("!! file dialog error code " + r.err);
+  } catch (e) { log("!! browse failed: " + e.message + " — paste the file path manually instead"); }
+};
+
+let lastRun = null;
+$("go").onclick = () => {
+  // accept plain paths, file:// URLs, and %20-encoded paths
+  let video = $("videoPath").value.trim().replace(/^file:\/\//, "");
+  try { video = decodeURIComponent(video); } catch (e) {}
+  if (!video || !fs.existsSync(video)) return log("!! pick a valid video file first (got: " + video + ")");
+  $("videoPath").value = video;
+  $("go").disabled = true; $("render").disabled = true;
+  logEl.textContent = "starting...";
+  const args = [path.join(AGENT, "caption.mjs"), "run", video, "--style", $("style").value, "--no-render"];
+  if ($("lang").value) args.push("--lang", $("lang").value);
+  const child = cp.spawn(NODE, args, { cwd: AGENT });
+  child.stdout.on("data", (d) => {
+    const s = d.toString();
+    log(s.trimEnd());
+    const m = s.match(/artifacts -> (\S+)/);
+    if (m) lastRun = m[1];
+  });
+  child.stderr.on("data", (d) => log("!! " + d.toString().trimEnd()));
+  child.on("close", (code) => {
+    $("go").disabled = false;
+    if (code === 0) {
+      log("\n✓ captions are in your open AE project (comp updated). Tweak freely.");
+      $("render").disabled = false;
+    } else log("\n✗ failed (exit " + code + ")");
+  });
+};
+
+// ---- caption the selected layer, live in the open project ----
+function evalJSX(script, cb) { window.__adobe_cep__.evalScript(script, cb); }
+$("goSelected").onclick = () => {
+  const q = "(function(){try{var c=app.project.activeItem;" +
+    "if(!c||!(c instanceof CompItem))return 'ERR:open a composition first';" +
+    "var s=c.selectedLayers;if(s.length<1)return 'ERR:select your video layer in the timeline';" +
+    "var ly=s[0];var src=(ly.source&&ly.source.mainSource&&ly.source.mainSource.file)?ly.source.mainSource.file.fsName:'';" +
+    "if(!src)return 'ERR:selected layer has no source video file';" +
+    "return c.name+'||'+ly.index+'||'+ly.startTime+'||'+src;}catch(e){return 'ERR:'+e.toString();}})()";
+  evalJSX(q, (res) => {
+    if (!res || res.indexOf("ERR:") === 0) return log("!! " + (res || "no response from AE"));
+    const [compName, layerIndex, startTime, src] = res.split("||");
+    if (!fs.existsSync(src)) return log("!! source file not found: " + src);
+    const style = registry[$("style").value];
+    if (!style || !style.aiTemplate) return log("!! live in-place mode needs an AI-verified style (pick one ending in _ai)");
+    $("goSelected").disabled = true; $("go").disabled = true;
+    logEl.textContent = 'captioning "' + compName + '" layer ' + layerIndex + ' live...';
+    const args2 = [path.join(AGENT, "caption.mjs"), "run", src, "--style", $("style").value,
+      "--inplace", "--target-comp", compName, "--target-layer", layerIndex, "--layer-start", startTime];
+    if ($("lang").value) args2.push("--lang", $("lang").value);
+    const child = cp.spawn(NODE, args2, { cwd: AGENT });
+    child.stdout.on("data", (d) => log(d.toString().trimEnd()));
+    child.stderr.on("data", (d) => log("!! " + d.toString().trimEnd()));
+    child.on("close", (code) => {
+      $("goSelected").disabled = false; $("go").disabled = false;
+      log(code === 0 ? "\n✓ done — scrub your comp: layer CAPTIONS is live above your video. Edit any word inside it." : "\n✗ failed (exit " + code + ")");
+    });
+  });
+};
+
+function refreshStyles() {
+  const reg = JSON.parse(fs.readFileSync(path.join(AGENT, "templates.json"), "utf8"));
+  $("style").innerHTML = "";
+  for (const n of Object.keys(reg)) {
+    const o = document.createElement("option");
+    o.value = o.textContent = n;
+    $("style").appendChild(o);
+  }
+  Object.assign(registry, reg);
+  showStyleInfo();
+}
+
+$("browseAep").onclick = () => {
+  try {
+    const r = window.cep.fs.showOpenDialog(false, false, "Pick a style AEP", "", ["aep"]);
+    if (r && r.data && r.data[0]) $("learnAep").value = r.data[0];
+  } catch (e) { log("!! browse failed: " + e.message); }
+};
+
+$("learn").onclick = () => {
+  let aep = $("learnAep").value.trim().replace(/^file:\/\//, "");
+  try { aep = decodeURIComponent(aep); } catch (e) {}
+  const comp = $("learnComp").value.trim();
+  const tname = $("learnName").value.trim().replace(/[^a-zA-Z0-9_-]/g, "_");
+  if (!aep || !fs.existsSync(aep)) return log("!! pick a valid .aep file");
+  if (!comp || !tname) return log("!! enter the caption comp name and a template name");
+  $("learn").disabled = true; $("go").disabled = true;
+  logEl.textContent = "learning style '" + tname + "' — the AI will scan, write the template, and verify it against the original (takes ~5-10 min, AE will open/close projects)...";
+  const child = cp.spawn(NODE, [path.resolve(AGENT, "../engine/create_template.mjs"), aep, "--comp", comp, "--name", tname], { cwd: AGENT });
+  child.stdout.on("data", (d) => log(d.toString().trimEnd()));
+  child.stderr.on("data", (d) => log("!! " + d.toString().trimEnd()));
+  child.on("close", (code) => {
+    $("learn").disabled = false; $("go").disabled = false;
+    if (code === 0) { refreshStyles(); log("\n✓ style learned, verified, and added to the dropdown."); }
+    else log("\n✗ learning failed — see log above (the verification gate refused to ship an unproven template).");
+  });
+};
+
+$("render").onclick = () => {
+  if (!lastRun) return;
+  $("render").disabled = true;
+  log("rendering via aerender ...");
+  const t = registry[$("style").value];
+  const outMp4 = path.join(lastRun, "output.mp4");
+  const aep = path.resolve(AGENT, t.outAep);
+  const child = cp.spawn("/Applications/Adobe After Effects 2026/aerender",
+    ["-project", aep, "-comp", t.mainComp, "-OMtemplate", "H.264 - Match Render Settings - 15 Mbps", "-output", outMp4]);
+  child.on("close", (code) => {
+    $("render").disabled = false;
+    log(code === 0 ? "✓ rendered: " + outMp4 : "✗ render failed");
+    if (code === 0) cp.spawn("open", ["-R", outMp4]);
+  });
+};
+</script>
+</body>
+</html>

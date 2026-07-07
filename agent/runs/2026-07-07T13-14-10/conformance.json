@@ -1,0 +1,7 @@
+{
+  "violations": [
+    "page 11: cluster total is 4 words, below the composition profile's usual 5-12 words per page range.",
+    "page 14: single-line, 2-word cluster; the profile expects mostly 2-3 visible rows and standalone rows only for punch items such as times, numeric values, or a single emphasized concept. \"See you\" is not a supported standalone punch item."
+  ],
+  "pass": false
+}

@@ -1,0 +1,170 @@
+{
+  "comp": {
+    "name": "Viral 2026 Short Linked Comp 01",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration": 35.43
+  },
+  "pages": [
+    {
+      "id": 1,
+      "in": 4.1,
+      "out": 9.433,
+      "entrance": {
+        "type": "stagger-cut",
+        "offsets": [0, 0.2, 0.767]
+      },
+      "elements": [
+        {
+          "role": "number",
+          "sourceName": "1",
+          "text": "1",
+          "in": 4.1,
+          "out": 9.433,
+          "offset": 0,
+          "position": [540, 629, 0],
+          "scale": [185, 185, 100],
+          "opacity": 100,
+          "blend": 5216,
+          "motionBlur": true,
+          "fit": false
+        },
+        {
+          "role": "main_center",
+          "sourceName": "Video Editing 2",
+          "text": "Video Editing",
+          "in": 4.3,
+          "out": 9.433,
+          "offset": 0.2,
+          "position": [540, 606, 0],
+          "scale": [50, 50, 100],
+          "opacity": 100,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        },
+        {
+          "role": "sub_center",
+          "sourceName": "is a game of",
+          "text": "is a game of",
+          "in": 4.867,
+          "out": 9.433,
+          "offset": 0.767,
+          "position": [540, 647.287, 0],
+          "scale": [50, 50, 100],
+          "opacity": 100,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "in": 13.333,
+      "out": 19.2,
+      "entrance": {
+        "type": "stagger-cut",
+        "offsets": [0, 3.067, 3.634]
+      },
+      "elements": [
+        {
+          "role": "lower_number",
+          "sourceName": "2",
+          "text": "2",
+          "in": 13.333,
+          "out": 19.2,
+          "offset": 0,
+          "position": [540, 1544.09, 0],
+          "scale": [185, 185, 100],
+          "opacity": 100,
+          "blend": 5216,
+          "motionBlur": true,
+          "fit": false
+        },
+        {
+          "role": "lower_main",
+          "sourceName": "Break down Editing",
+          "text": "Break down Editing",
+          "in": 16.4,
+          "out": 19.2,
+          "offset": 3.067,
+          "position": [540, 1444, 0],
+          "scale": [40, 40, 100],
+          "opacity": 100,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        },
+        {
+          "role": "lower_sub",
+          "sourceName": "Into the phases that it is",
+          "text": "Into the phases that it is",
+          "in": 16.967,
+          "out": 19.2,
+          "offset": 3.634,
+          "position": [540, 1485.287, 0],
+          "scale": [50, 50, 100],
+          "opacity": 40,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "in": 24.467,
+      "out": 28.367,
+      "entrance": {
+        "type": "stagger-cut",
+        "offsets": [0, 1.633, 2.5]
+      },
+      "elements": [
+        {
+          "role": "left_regular",
+          "sourceName": "Always be willing",
+          "text": "Always be willing",
+          "in": 24.467,
+          "out": 28.367,
+          "offset": 0,
+          "position": [126.443, 746.443, 0],
+          "scale": [35, 35, 100],
+          "opacity": 100,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        },
+        {
+          "role": "left_semibold",
+          "sourceName": "To learn from other",
+          "text": "To learn from other",
+          "in": 26.1,
+          "out": 28.367,
+          "offset": 1.633,
+          "position": [126.443, 817.473, 0],
+          "scale": [40, 40, 100],
+          "opacity": 100,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        },
+        {
+          "role": "orange_word",
+          "sourceName": "Editors",
+          "text": "Editors",
+          "in": 26.967,
+          "out": 28.367,
+          "offset": 2.5,
+          "position": [474.047, 985.054, 0],
+          "scale": [40, 40, 100],
+          "opacity": 100,
+          "blend": 5212,
+          "motionBlur": true,
+          "fit": false
+        }
+      ]
+    }
+  ]
+}

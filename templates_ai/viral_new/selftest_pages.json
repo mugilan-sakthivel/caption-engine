@@ -1,0 +1,165 @@
+{
+  "schema": "caption-template-v1",
+  "pages": [
+    {
+      "id": "first_10s_caption_reconstruction",
+      "in": 0,
+      "out": 10.267,
+      "elements": [
+        {
+          "stackIndex": 2,
+          "masterName": "30,000ft",
+          "text": "30,000ft",
+          "in": 0.167,
+          "out": 2.6,
+          "position": [555.865, 1137.327, 0],
+          "scale": [266, 266, 100]
+        },
+        {
+          "stackIndex": 3,
+          "masterName": "view on",
+          "text": "view on",
+          "in": 0.867,
+          "out": 2.6,
+          "position": [533.696, 1229.033, 0],
+          "scale": [101, 101, 100]
+        },
+        {
+          "stackIndex": 4,
+          "masterName": "What’s the",
+          "text": "What’s the",
+          "in": 0,
+          "out": 2.6,
+          "position": [497.098, 1048.412, 0],
+          "scale": [109, 109, 100]
+        },
+        {
+          "stackIndex": 7,
+          "masterName": "Perfect Sleep",
+          "text": "Perfect Sleep",
+          "in": 1.833,
+          "out": 2.9,
+          "position": [95.763, 782.504, 0],
+          "scale": [155, 155, 100]
+        },
+        {
+          "stackIndex": 8,
+          "masterName": "How to get",
+          "text": "How to get",
+          "in": 1.6,
+          "out": 2.9,
+          "position": [52.46, 719.133, 0],
+          "scale": [105.9, 105.9, 100]
+        },
+        {
+          "stackIndex": 11,
+          "masterName": "Resting Heart Rate",
+          "text": "Resting Heart Rate",
+          "in": 3.033,
+          "out": 5.167,
+          "position": [373.865, 1262.227, 0],
+          "scale": [169, 169, 100]
+        },
+        {
+          "stackIndex": 12,
+          "masterName": "Before Bed",
+          "text": "Before Bed",
+          "in": 4.233,
+          "out": 5.167,
+          "position": [542.569, 1324, 0],
+          "scale": [87.9, 87.9, 100]
+        },
+        {
+          "stackIndex": 13,
+          "masterName": "Lower Your",
+          "text": "Lower Your",
+          "in": 2.9,
+          "out": 5.167,
+          "position": [542.569, 1218, 0],
+          "scale": [109, 109, 100]
+        },
+        {
+          "stackIndex": 14,
+          "masterName": "Health and wellness expert",
+          "text": "Health and wellness expert",
+          "in": 2.9,
+          "out": 5.167,
+          "position": [300.869, 1815.7, 0],
+          "scale": [62.6, 62.6, 100]
+        },
+        {
+          "stackIndex": 15,
+          "masterName": "Bryan Johnson",
+          "text": "Bryan Johnson",
+          "in": 2.9,
+          "out": 5.167,
+          "position": [253.569, 1777, 0],
+          "scale": [82.1, 82.1, 100]
+        },
+        {
+          "stackIndex": 24,
+          "masterName": "You can track on adaily basis",
+          "text": "You can track on a\u0003daily basis",
+          "in": 7.433,
+          "out": 9.067,
+          "position": [74.326, 1061.2, 0],
+          "scale": [54, 54, 100]
+        },
+        {
+          "stackIndex": 25,
+          "masterName": "Biomarker",
+          "text": "Biomarker",
+          "in": 5.767,
+          "out": 9.067,
+          "position": [240.136, 933.157, 0],
+          "scale": [179.3, 179.3, 100]
+        },
+        {
+          "stackIndex": 26,
+          "masterName": "Highest Value",
+          "text": "Highest Value",
+          "in": 5.433,
+          "out": 9.067,
+          "position": [224.518, 850.407, 0],
+          "scale": [162.3, 162.3, 100]
+        },
+        {
+          "stackIndex": 27,
+          "masterName": "It’s the",
+          "text": "It’s the",
+          "in": 5.233,
+          "out": 9.067,
+          "position": [142.245, 750.297, 0],
+          "scale": [85.6, 85.6, 100]
+        },
+        {
+          "stackIndex": 31,
+          "masterName": "is really important",
+          "text": "is really important",
+          "in": 9.3,
+          "out": 10.267,
+          "position": [542.569, 1338, 0],
+          "scale": [60, 60, 100]
+        },
+        {
+          "stackIndex": 32,
+          "masterName": "FOOD",
+          "text": "FOOD",
+          "in": 9.233,
+          "out": 10.267,
+          "position": [542.143, 1284.938, 0],
+          "scale": [169, 169, 100]
+        },
+        {
+          "stackIndex": 33,
+          "masterName": "Timing of",
+          "text": "Timing of",
+          "in": 9.067,
+          "out": 10.267,
+          "position": [542.569, 1218, 0],
+          "scale": [109, 109, 100]
+        }
+      ]
+    }
+  ]
+}

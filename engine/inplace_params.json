@@ -1,0 +1,14 @@
+{
+  "templateAep": "/Users/mugilansakthivel/Downloads/Akarshana testimonial 02.aep",
+  "srcComp": "subtitles - akarshana",
+  "capsComp": "CE_CAPTIONS",
+  "w": 2160,
+  "h": 3840,
+  "fps": 24,
+  "dur": 27.904,
+  "targetComp": "MyEdit",
+  "targetLayerIndex": 1,
+  "layerStart": 0,
+  "prepLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-07T10-39-41/prep.log",
+  "nestLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-07T10-39-41/nest.log"
+}

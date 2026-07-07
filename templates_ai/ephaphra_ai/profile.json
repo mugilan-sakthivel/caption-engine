@@ -1,0 +1,191 @@
+{
+  "identity": {
+    "comp": {
+      "name": "TEXT GLOW + INVERT + ANIMATION",
+      "width": 1080,
+      "height": 1920,
+      "fps": 25,
+      "duration": 82.4,
+      "motionBlur": true,
+      "background": [0, 0, 0]
+    },
+    "font": "SFProDisplay-Heavy",
+    "tracking": -50,
+    "justification": 7415,
+    "baseSmall": {
+      "fontSize": 107,
+      "leading": 82,
+      "fillWhite": [1, 1, 1],
+      "fillYellow": [1, 0.639, 0.18]
+    },
+    "emphasisBig": {
+      "fontSize": 171,
+      "leading": 82,
+      "fill": [1, 1, 1],
+      "sizeRatioToBase": 1.5981308411
+    },
+    "effectsPresent": {
+      "dropShadowBlack": {
+        "opacity": 57.5,
+        "direction": 135,
+        "distance": 5,
+        "softness": 0
+      },
+      "dropShadowGlow": {
+        "opacity": 255,
+        "direction": 135,
+        "distance": 5,
+        "softness": 388,
+        "colorWhite": [1, 1, 1, 1],
+        "colorYellow": [1, 0.643, 0.192, 1]
+      }
+    },
+    "blendModes": {
+      "whiteSmall": 5233,
+      "whiteBig": 5233,
+      "yellowSmall": 5212
+    }
+  },
+  "motion": {
+    "entranceMechanism": "transform-keys",
+    "positionAnimation": {
+      "fromOffset": [0, 112, 0],
+      "toOffset": [0, 0, 0],
+      "durationSeconds": 0.76,
+      "rule": "entranceDuration = 0.76s fixed in observed sample; initial position is final position plus +112px Y"
+    },
+    "opacityAnimation": {
+      "from": 0,
+      "to": 100,
+      "durationSeconds": 0.76,
+      "rule": "opacity fade matches transform entrance duration"
+    },
+    "easing": {
+      "key1": {
+        "inInfluence": 33,
+        "outInfluence": 33
+      },
+      "key2": {
+        "inInfluence": 100,
+        "outInfluence": 33
+      }
+    },
+    "wordStaggerObserved": [0, 0.68, 1.04, 1.52],
+    "perWordVisibleDurationObserved": 3.96,
+    "motionBlur": true
+  },
+  "layout": {
+    "type": "word-layer stacked lockup",
+    "alignment": "centered per row around x=265 in the source composition, not comp center",
+    "anchorCoordinates": {
+      "lockupCenterX": 265,
+      "commonAnimatedPositionFinal": [265, 1080, 0],
+      "commonAnimatedPositionStart": [265, 1192, 0]
+    },
+    "rowsObserved": [
+      {
+        "row": 1,
+        "content": "small white word",
+        "sourceLayer": "indha ",
+        "anchorPoint": [0, 0, 0],
+        "effectiveY": 1080
+      },
+      {
+        "row": 2,
+        "content": "single big white emphasis word",
+        "sourceLayer": "video",
+        "anchorPoint": [-240, -120, 0],
+        "effectiveY": 1200
+      },
+      {
+        "row": 3,
+        "content": "small yellow continuation words",
+        "sourceLayers": ["namma", "enna ?"],
+        "anchorPoints": [[-230, -209, 0], [-592, -209, 0]],
+        "effectiveY": 1289
+      }
+    ],
+    "lineSpacing": {
+      "row1ToRow2EffectiveY": 120,
+      "row2ToRow3EffectiveY": 89
+    },
+    "maxWidth": {
+      "defensiveVideoModeUsableWidth": 900,
+      "selftestUsesScannedAnchors": true
+    },
+    "indentPattern": "No left paragraph indent; visual row placement is produced by individual word layers with adjusted anchor points. In generated video mode, rows are measured and centered around the style lockup x."
+  },
+  "rhythm": {
+    "pageDurationStats": {
+      "observedCaptionBuildDuration": 5.48,
+      "individualLayerDuration": 3.96,
+      "pageIn": 0,
+      "pageOut": 5.48,
+      "sampleSizePages": 1
+    },
+    "wordsPerPage": {
+      "observed": 4,
+      "range": [4, 4],
+      "confidence": "low; only one lockup/page is present in the scan"
+    },
+    "layersPerPage": {
+      "observed": 4,
+      "rule": "one text layer per word or short terminal token group"
+    },
+    "backToBack": "unknown from sample; only one caption page scanned"
+  },
+  "emphasis": {
+    "mechanism": "separate word layer with larger font size and white glow; no inline mixed runs inside a single layer",
+    "magnitudeRatio": 1.5981308411,
+    "rate": {
+      "observedCountPerPage": 1,
+      "observedFractionOfWords": 0.25,
+      "confidence": "low"
+    },
+    "shape": "single standalone big word on row 2",
+    "kindsOfWords": "semantic subject/punch word; observed emphasized word is 'video'",
+    "color": "emphasis remains white; yellow is used for the final small continuation row, not for the big emphasis"
+  },
+  "aux": {
+    "icons": [],
+    "notes": "Self-test excludes non-caption footage/aux layers. Source comp contains background/video footage but caption recreation uses text layers only."
+  },
+  "composition": {
+    "confidence": "low-confidence-conservative: the scan contains one caption lockup made from four text layers, so rules are derived from that page only and should not be generalized beyond this template.",
+    "pages": {
+      "wordsPerPageRange": [3, 5],
+      "preferredWordsPerPage": 4,
+      "pageDurationRangeSeconds": [5.0, 5.6],
+      "preferredPageDurationSeconds": 5.48,
+      "backToBackOrGapped": "unknown; do not infer back-to-back paging from this scan"
+    },
+    "lines": {
+      "linesPerPageDistribution": {
+        "3": 1
+      },
+      "wordsPerLineDistributionObserved": [1, 1, 2],
+      "lineGrammar": "Three-row lockup: row 1 has a small white setup word, row 2 has exactly one standalone big white emphasis word, row 3 has the remaining small yellow continuation words grouped on one line.",
+      "standaloneRule": "Only the big emphasis word is deliberately standalone. A small setup word may be alone only as row 1. Do not create lone filler words on the yellow continuation row unless forced by fit/wrap in defensive video mode."
+    },
+    "emphasis": {
+      "rate": "one emphasized word per page",
+      "countPerPage": 1,
+      "positionInLockup": "row 2, centered between the setup row and yellow continuation row",
+      "kindsOfWords": "main noun/object/punch word"
+    },
+    "textPolicy": {
+      "casing": "lowercase Latin transliteration as observed",
+      "punctuation": "question mark observed as part of the final terminal token group ('enna ?'); no periods or commas observed",
+      "spacing": "terminal question mark is separated by a space in the source text",
+      "translationsAndAbbreviations": "none observed; preserve supplied transliterated wording"
+    },
+    "never": [
+      "Never use inline mixed-size runs inside one text layer for this style.",
+      "Never create more than one big emphasized word per page in the conservative grammar.",
+      "Never color the big emphasized word yellow; it stays white.",
+      "Never place the lockup at comp center by default in self-test; the observed lockup is centered around x=265.",
+      "Never remove the glow/drop-shadow effects or blend modes from copied layers.",
+      "Never build caption text layers from scratch; copy source layers."
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "template": "subtitles - akarshana",
+  "width": 2160,
+  "height": 3840,
+  "fps": 25,
+  "pages": [
+    {
+      "id": 1,
+      "sourceLayer": "I am happy                     to join KALVIUM",
+      "in": 0.0,
+      "out": 1.4,
+      "start": 0.0,
+      "revealStart": 0.0,
+      "revealEnd": 1.08,
+      "position": [662.6, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "I am ", "size": 100, "leading": 108 },
+        { "text": "happy\n", "size": 200, "leading": 108 },
+        { "text": "                    ", "size": 100, "leading": 108 },
+        { "text": "to join\n", "size": 100, "leading": 126 },
+        { "text": "KALVIUM", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 2,
+      "sourceLayer": "the only thing is                             I have to  push myself",
+      "in": 1.4,
+      "out": 3.32,
+      "start": 1.4,
+      "revealStart": 1.4,
+      "revealEnd": 2.48,
+      "position": [550.28, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "the only thing is", "size": 100, "leading": 108 },
+        { "text": "\n", "size": 200, "leading": 108 },
+        { "text": "                            ", "size": 100, "leading": 108 },
+        { "text": "I have to \n", "size": 100, "leading": 126 },
+        { "text": "push myself", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 3,
+      "sourceLayer": "I have to  explore          even more better in tech field",
+      "in": 3.32,
+      "out": 5.52,
+      "start": 3.32,
+      "revealStart": 3.32,
+      "revealEnd": 4.88,
+      "position": [543.423, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "I have to  ", "size": 100, "leading": 108 },
+        { "text": "explore\n", "size": 200, "leading": 108 },
+        { "text": "         ", "size": 100, "leading": 108 },
+        { "text": "even more better in\n", "size": 100, "leading": 126 },
+        { "text": "tech field", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 4,
+      "sourceLayer": "thats what I have to do  ",
+      "in": 5.6,
+      "out": 6.88,
+      "start": 5.6,
+      "revealStart": 5.6,
+      "revealEnd": 6.76,
+      "position": [575.23, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "thats what I have to do ", "size": 100, "leading": 108 }
+      ]
+    },
+    {
+      "id": 5,
+      "sourceLayer": "In other colleges ",
+      "in": 6.88,
+      "out": 8.16,
+      "start": 6.88,
+      "revealStart": 6.88,
+      "revealEnd": 8.04,
+      "position": [595.56, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "In ", "size": 100, "leading": 108 },
+        { "text": "other", "size": 200, "leading": 108 },
+        { "text": " colleges ", "size": 100, "leading": 108 }
+      ]
+    },
+    {
+      "id": 6,
+      "sourceLayer": "they go for             IV",
+      "in": 8.16,
+      "out": 9.44,
+      "start": 8.16,
+      "revealStart": 8.16,
+      "revealEnd": 9.32,
+      "position": [834.84, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 183,
+      "runs": [
+        { "text": "they go for\n            ", "size": 100, "leading": 183 },
+        { "text": "IV", "size": 200, "leading": 183 }
+      ]
+    },
+    {
+      "id": 7,
+      "sourceLayer": "they go for       trips",
+      "in": 9.4,
+      "out": 10.68,
+      "start": 9.4,
+      "revealStart": 9.4,
+      "revealEnd": 10.56,
+      "position": [834.84, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 183,
+      "runs": [
+        { "text": "they go for\n      ", "size": 100, "leading": 183 },
+        { "text": "trips", "size": 200, "leading": 183 }
+      ]
+    },
+    {
+      "id": 8,
+      "sourceLayer": "those kinds of visit                is not available KALVIUM",
+      "in": 10.68,
+      "out": 13.12,
+      "start": 10.68,
+      "revealStart": 10.68,
+      "revealEnd": 12.32,
+      "position": [577.445, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "those kinds of ", "size": 100, "leading": 108 },
+        { "text": "visit\n", "size": 200, "leading": 108 },
+        { "text": "               ", "size": 100, "leading": 108 },
+        { "text": "is not available\n", "size": 100, "leading": 126 },
+        { "text": "KALVIUM", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 9,
+      "sourceLayer": "only trip    which we consider is hackathon",
+      "in": 13.08,
+      "out": 15.28,
+      "start": 13.08,
+      "revealStart": 13.08,
+      "revealEnd": 14.72,
+      "position": [586.255, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "only ", "size": 100, "leading": 108 },
+        { "text": "trip\n", "size": 200, "leading": 108 },
+        { "text": "   ", "size": 100, "leading": 108 },
+        { "text": "which we consider is\n", "size": 100, "leading": 126 },
+        { "text": "hackathon", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 10,
+      "sourceLayer": "In name of  hackathon      we go for a trip",
+      "in": 15.24,
+      "out": 17.0,
+      "start": 15.24,
+      "revealStart": 15.24,
+      "revealEnd": 16.88,
+      "position": [603.805, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "In name of\n ", "size": 100, "leading": 108 },
+        { "text": "hackathon\n", "size": 200, "leading": 176 },
+        { "text": "     ", "size": 100, "leading": 108 },
+        { "text": "we go for a ", "size": 100, "leading": 126 },
+        { "text": "trip", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 11,
+      "sourceLayer": "but what we do",
+      "in": 16.92,
+      "out": 17.84,
+      "start": 16.92,
+      "revealStart": 16.92,
+      "revealEnd": 17.52,
+      "position": [562.69, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "b", "size": 100, "leading": 108 },
+        { "text": "ut\n", "size": 100, "leading": 158 },
+        { "text": "what we do", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 12,
+      "sourceLayer": "even  over there",
+      "in": 17.84,
+      "out": 18.76,
+      "start": 17.84,
+      "revealStart": 17.84,
+      "revealEnd": 18.44,
+      "position": [629.02, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "even \n", "size": 100, "leading": 108 },
+        { "text": "over there", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 13,
+      "sourceLayer": "we will do our      project",
+      "in": 18.72,
+      "out": 19.92,
+      "start": 18.72,
+      "revealStart": 18.72,
+      "revealEnd": 19.32,
+      "position": [694.57, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "we will do our  \n", "size": 100, "leading": 108 },
+        { "text": "   project", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 14,
+      "sourceLayer": "we have to      deploy",
+      "in": 19.92,
+      "out": 20.8,
+      "start": 19.92,
+      "revealStart": 19.92,
+      "revealEnd": 20.52,
+      "position": [694.57, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "we have to  \n", "size": 100, "leading": 108 },
+        { "text": "   deploy", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 15,
+      "sourceLayer": "we have to      complete it",
+      "in": 20.8,
+      "out": 21.68,
+      "start": 20.8,
+      "revealStart": 20.8,
+      "revealEnd": 21.4,
+      "position": [596.07, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "we have to  \n", "size": 100, "leading": 108 },
+        { "text": "   complete it", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 16,
+      "sourceLayer": "apart from that  ",
+      "in": 21.68,
+      "out": 22.76,
+      "start": 21.68,
+      "revealStart": 21.68,
+      "revealEnd": 22.44,
+      "position": [742.16, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "apart from that ", "size": 100, "leading": 108 }
+      ]
+    },
+    {
+      "id": 17,
+      "sourceLayer": "we just     travel ",
+      "in": 22.72,
+      "out": 23.4,
+      "start": 22.72,
+      "revealStart": 22.72,
+      "revealEnd": 23.2,
+      "position": [766.07, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 173,
+      "runs": [
+        { "text": "we just \n", "size": 100, "leading": 173 },
+        { "text": "   travel", "size": 200, "leading": 173 },
+        { "text": " ", "size": 200, "leading": 108 }
+      ]
+    },
+    {
+      "id": 18,
+      "sourceLayer": "we just  roam around",
+      "in": 23.4,
+      "out": 24.52,
+      "start": 23.48,
+      "revealStart": 23.48,
+      "revealEnd": 24.24,
+      "position": [527.18, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 173,
+      "runs": [
+        { "text": "we just \n", "size": 100, "leading": 173 },
+        { "text": "roam around", "size": 200, "leading": 173 }
+      ]
+    },
+    {
+      "id": 19,
+      "sourceLayer": "then we just   sleep",
+      "in": 24.52,
+      "out": 25.64,
+      "start": 24.6,
+      "revealStart": 24.6,
+      "revealEnd": 25.36,
+      "position": [801.8, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 173,
+      "runs": [
+        { "text": "then we just\n", "size": 100, "leading": 173 },
+        { "text": "  sleep", "size": 200, "leading": 173 }
+      ]
+    },
+    {
+      "id": 20,
+      "sourceLayer": "thats it",
+      "in": 25.64,
+      "out": 25.96,
+      "start": 25.64,
+      "revealStart": 25.64,
+      "revealEnd": 25.92,
+      "position": [771.93, 2228, 0],
+      "baseSize": 200,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "thats it", "size": 200, "leading": 108 }
+      ]
+    }
+  ]
+}

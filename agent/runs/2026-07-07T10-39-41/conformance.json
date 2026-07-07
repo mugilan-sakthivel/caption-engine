@@ -1,0 +1,9 @@
+{
+  "violations": [
+    "page 8: three-line page is not staggered on every continuation line; the final line \"consistent\" has no manual leading spaces, violating the mandatory staggered indentation rule",
+    "page 9: three-line page is not staggered on every continuation line; the final line \"anyone\" has no manual leading spaces, violating the mandatory staggered indentation rule",
+    "page 16: three-line page is not staggered on every continuation line; the final line \"AI\" has no manual leading spaces, violating the mandatory staggered indentation rule",
+    "page 18: emphasized word \"expertise\" is followed by non-emphasized trailing text \"is\"; emphasis should land on the final punch word or phrase"
+  ],
+  "pass": false
+}

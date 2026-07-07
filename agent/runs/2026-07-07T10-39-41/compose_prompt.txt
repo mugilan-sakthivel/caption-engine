@@ -1,0 +1,668 @@
+You are the caption composer for a template-driven caption engine.
+
+TEMPLATE PROFILE (the grammar you MUST obey — rhythm, emphasis rate/shapes, layout):
+{
+ "identity": {
+  "templateName": "subtitles - akarshana",
+  "comp": {
+   "width": 2160,
+   "height": 3840,
+   "fps": 25,
+   "duration": 25.96,
+   "motionBlur": false,
+   "background": [
+    0,
+    0,
+    0
+   ]
+  },
+  "font": "Figtree-SemiBold",
+  "baseSize": 100,
+  "emphasisSize": 200,
+  "baseFill": [
+   1,
+   1,
+   1
+  ],
+  "emphasisFill": [
+   1,
+   1,
+   1
+  ],
+  "justification": 7413,
+  "tracking": 0,
+  "leading": {
+   "singleLineBase": 108,
+   "twoLineBigDefault": 158,
+   "twoLineTall": 173,
+   "twoLineTrip": 183,
+   "threeLinePattern": [
+    108,
+    126,
+    176
+   ],
+   "notes": "Leading is per-character. Base lines use 108; continuation lines often 126; terminal big lines usually 176; compact two-line pages use 158; travel/sleep pages use 173/183."
+  },
+  "effectsPresent": {
+   "textGlow": true,
+   "glow": {
+    "threshold": 153,
+    "radius": 17,
+    "intensity": 1,
+    "compositeOriginal": 2,
+    "operation": 3,
+    "colorA": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "colorB": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "textAnimator": "Blur In By Word Animator copied from master: word-based range selector, Offset -50 to 100, Opacity 0, Blur [184,277]"
+  },
+  "blendModes": {
+   "captionText": 5212,
+   "auxIcons": 5212
+  },
+  "copyPolicy": "Never create new text layers; copy the requested master layer when provided. If harness omits masterLayer, use the first text layer in the source comp that contains the copied blur/glow grammar."
+ },
+ "motion": {
+  "mechanism": "animator-sweep",
+  "animatorName": "Blur In By Word Animator",
+  "rangeSelector": {
+   "basedOn": "words",
+   "start": 0,
+   "end": 50,
+   "offsetFrom": -50,
+   "offsetTo": 100,
+   "shape": 2,
+   "smoothness": 100
+  },
+  "properties": {
+   "opacity": 0,
+   "blur": [
+    184,
+    277
+   ]
+  },
+  "ease": {
+   "offsetKey1": {
+    "inInfluence": 17,
+    "outInfluence": 17
+   },
+   "offsetKey2": {
+    "inInfluence": 17,
+    "outInfluence": 17
+   }
+  },
+  "sweepDurationRule": "Use explicit revealStart/revealEnd when present. For new content: sweep = clamp(pageDuration*0.78, 0.48, 1.64); dense 3-line pages use about 1.56-1.64s; very short final cards can use 0.28s.",
+  "startLaw": "Reveal normally starts at layer inPoint; a few source pages have layer start/reveal 0.08s after inPoint, preserve explicit timing."
+ },
+ "layout": {
+  "alignment": "centered text lockup",
+  "anchorCoordinates": {
+   "baselineY": 2228,
+   "centerX": 1080
+  },
+  "positioning": "Layer position is the left/anchor position that yields a centered block. In selftest preserve scanned positions exactly.",
+  "observedXRange": [
+   527.18,
+   834.84
+  ],
+  "observedY": 2228,
+  "blockCenterX": "Usually 1080/1084 with organic offsets from about -14px to +86px.",
+  "maxObservedWidth": 1137,
+  "usableWidthForVideo": 1500,
+  "lineSpacing": "Per-character leading from runs, not guessed paragraph spacing.",
+  "indentPattern": "Manual spaces indent continuation and punch lines; spaces are part of the design and must not be normalized."
+ },
+ "rhythm": {
+  "pageCountTextOnly": 20,
+  "pageDurationStats": {
+   "min": 0.32,
+   "max": 2.44,
+   "typical": "0.88-1.40s, dense pages 1.76-2.44s"
+  },
+  "wordsPerPage": {
+   "min": 2,
+   "max": 10,
+   "typical": "3-6"
+  },
+  "continuity": "Mostly back-to-back; occasional 0.04-0.08s overlaps."
+ },
+ "emphasis": {
+  "mechanism": "inline size-only",
+  "colorChange": false,
+  "baseSize": 100,
+  "emphasisSize": 200,
+  "magnitudeRatio": 2.0,
+  "rate": "0-2 emphasized semantic units per page; most pages have one.",
+  "shapes": [
+   "inline single big word",
+   "big second-line punch",
+   "big final third-line phrase",
+   "dense page with first-line and final-line emphasis"
+  ],
+  "whatKindsOfWords": "Semantic punch nouns/actions/brands: happy, KALVIUM, push myself, explore, tech field, other, IV, trips, visit, trip, hackathon, project, deploy, complete it, travel, roam around, sleep.",
+  "emphasisSemantics": {
+   "emphasized": [
+    "happy",
+    "KALVIUM",
+    "push myself",
+    "explore",
+    "tech field",
+    "other",
+    "IV",
+    "trips",
+    "visit",
+    "KALVIUM",
+    "trip",
+    "hackathon",
+    "hackathon",
+    "trip",
+    "what we do",
+    "over there",
+    "project",
+    "deploy",
+    "complete it",
+    "travel",
+    "roam around",
+    "sleep",
+    "thats it"
+   ],
+   "nonEmphasized": [
+    "I am",
+    "to join",
+    "the only thing is",
+    "I have to",
+    "even more better in",
+    "thats what I have to do",
+    "In",
+    "colleges",
+    "they go for",
+    "those kinds of",
+    "is not available",
+    "only",
+    "which we consider is",
+    "In name of",
+    "we go for a",
+    "but",
+    "even",
+    "we will do our",
+    "we have to",
+    "apart from that",
+    "we just",
+    "then we just"
+   ]
+  }
+ },
+ "aux": {
+  "icons": {
+   "selftestPolicy": "Verifier self-test excludes aux/icon layers; captions only.",
+   "observedNames": [
+    "39 Happy",
+    "13 Perseverance",
+    "30 Coding",
+    "2 Perseverance",
+    "03 CP_Backend",
+    "28 map",
+    "42 Sleep"
+   ],
+   "placement": "Below captions near x=1080, y=2701-2801; Happy at 71.2% scale, most others 100%.",
+   "rate": "Topic icons accompany sections."
+  }
+ },
+ "composition": {
+  "pages": {
+   "wordsPerPageRange": "2-10",
+   "pageDurationRange": "0.32-2.44s",
+   "backToBackOrGapped": "Mostly back-to-back with tiny overlaps/gaps only."
+  },
+  "lines": {
+   "linesPerPageDistribution": "1-line simple connector pages; 2-line setup+punch pages; 3-line dense idea pages.",
+   "wordsPerLineDistribution": "1-line: 2-6 words. 2-line: setup 1-4 words, punch 1-3 words. 3-line: line 1 often ends in an emphasized word, middle line is indented continuation, final line is emphasized punch.",
+   "standaloneRule": "Standalone lines are allowed only for meaningful punch/setup units; never isolate a filler word just to wrap."
+  },
+  "emphasis": {
+   "rate": "Most pages have one emphasized unit; dense pages can have two; plain connective pages have none.",
+   "position": "Usually final word/phrase of the lockup, often bottom line.",
+   "kinds": "Actions, nouns, brands, contrast anchors."
+  },
+  "textPolicy": {
+   "casing": "Mostly lowercase English paraphrase; KALVIUM and IV uppercase; 'I' and 'In' capitalized when used.",
+   "punctuationObserved": "No periods, commas, question marks, or quotes in captions.",
+   "translationStyle": "Conversational English paraphrase of Tamil speech."
+  },
+  "never": [
+   "Never use color emphasis.",
+   "Never use stroke/outline.",
+   "Never create fresh text layers.",
+   "Never exceed 200px emphasis in observed grammar.",
+   "Never place captions outside y=2228 lower-middle lockup.",
+   "Never normalize manual spaces in self-test.",
+   "Never use punctuation not observed."
+  ],
+  "confidence": "High for typography/motion/emphasis from 20 pages; moderate for extrapolated wrapping.",
+  "editorAmendments": [
+   {
+    "date": "2026-07-07",
+    "source": "editor review",
+    "rule": "LEADING IS CONDITIONAL ON LINE CONTENT: a page with NO enlarged (200px) run uses the base leading (108) on EVERY line \u2014 tight, connected lines. The bumped leadings (126 after a big line, 176 on the big line itself) exist ONLY to clear enlarged text. A small-only page with wide gaps between lines is a violation ('I tried to start / content creation' must sit tight)."
+   },
+   {
+    "date": "2026-07-07",
+    "source": "editor review",
+    "rule": "ACRONYMS/INITIALISMS ARE ALWAYS UPPERCASE regardless of the lowercase-conversational casing policy: AI (artificial intelligence), CEO, IIT, USA etc. An emphasized big word 'ai' must read 'AI'."
+   },
+   {
+    "date": "2026-07-07",
+    "source": "editor review",
+    "rule": "STAGGERED INDENTATION IS MANDATORY on every multi-line page: each subsequent line is offset with manual leading spaces (stair-step, like the original's 'the only thing is / >I have to / push myself'). Flush-left stacked lines are a violation. Also: a 2-word page is ALWAYS one line ('three times'), never split."
+   }
+  ]
+ },
+ "speechCoupling": {
+  "leadLagLaw": "English captions are semantic paraphrases of Tamil; align to phrase/topic beats rather than exact word timings.",
+  "revealEndWithSpeech": "Reveals finish before page out, leaving visible hold time.",
+  "pageBreaks": "Breaks follow semantic phrase changes more than ASR pauses.",
+  "holdAfterSpeech": "Uncertain due collapsed ASR timestamps; hold after reveal ranges roughly 0.12-0.84s.",
+  "confidence": "Conservative because transcript has many zero-length word timings."
+ },
+ "sequencePatterns": {
+  "opener": "Happy/join/KALVIUM opener.",
+  "middle": "Self-improvement, tech exploration, then comparison with other colleges.",
+  "contrast": "Other-college trip pages lead into KALVIUM not-available/only-hackathon contrast.",
+  "ending": "Project/deploy/complete, travel/roam/sleep, final 'thats it'.",
+  "melody": "Dense 3-line ideas alternate with lighter punch pages."
+ },
+ "organicJitter": {
+  "blockCenters": "Mostly centered with small hand-set deviations.",
+  "indentSpaces": "Irregular manual indentation is deliberate.",
+  "transitionOverlaps": "0.04-0.08s overlaps occur and should be preserved when supplied."
+ },
+ "extrapolation": {
+  "longWords": "Unobserved: shrink conservatively by measured width, never overflow.",
+  "crowdedPages": "If more than 10 words, warn and wrap/shrink safely.",
+  "otherLanguages": "Unobserved in rendered text; keep same font hierarchy and measure."
+ }
+}
+
+WORD-LEVEL TRANSCRIPT (spoken words with start/end seconds):
+[{"w":"I","s":0.1,"e":0.18},{"w":"tried","s":0.34,"e":0.64},{"w":"to","s":0.68,"e":0.76},{"w":"start","s":0.86,"e":1.04},{"w":"content","s":1.14,"e":1.44},{"w":"creation","s":1.5,"e":1.94},{"w":"three","s":2,"e":2.18},{"w":"times,","s":2.28,"e":2.56},{"w":"and","s":2.78,"e":2.92},{"w":"this","s":2.94,"e":3.06},{"w":"is","s":3.12,"e":3.2},{"w":"my","s":3.28,"e":3.36},{"w":"fourth","s":3.54,"e":3.8},{"w":"time.","s":3.9,"e":4.12},{"w":"Every","s":4.48,"e":4.62},{"w":"time","s":4.7,"e":4.86},{"w":"I","s":4.96,"e":5},{"w":"quit","s":5.36,"e":5.56},{"w":"because","s":5.62,"e":5.86},{"w":"of","s":5.9,"e":6.02},{"w":"failure,","s":6.12,"e":6.52},{"w":"what","s":6.66,"e":6.82},{"w":"if","s":6.84,"e":6.96},{"w":"someone","s":7.02,"e":7.4},{"w":"judge","s":7.46,"e":7.68},{"w":"me?","s":7.78,"e":7.88},{"w":"I","s":8.1,"e":8.2},{"w":"think","s":8.26,"e":8.44},{"w":"like","s":8.52,"e":8.66},{"w":"everyone","s":8.74,"e":9.06},{"w":"is","s":9.12,"e":9.2},{"w":"watching","s":9.26,"e":9.6},{"w":"me.","s":9.68,"e":9.84},{"w":"But","s":9.92,"e":10.06},{"w":"this","s":10.12,"e":10.26},{"w":"time","s":10.34,"e":10.68},{"w":"I'm","s":10.76,"e":10.9},{"w":"going","s":10.92,"e":11.08},{"w":"to","s":11.1,"e":11.18},{"w":"be","s":11.2,"e":11.3},{"w":"consistent.","s":11.34,"e":11.9},{"w":"I'm","s":11.96,"e":12.08},{"w":"not","s":12.1,"e":12.3},{"w":"going","s":12.32,"e":12.54},{"w":"to","s":12.58,"e":12.68},{"w":"care","s":12.74,"e":12.92},{"w":"about","s":13,"e":13.28},{"w":"anyone.","s":13.36,"e":13.72},{"w":"I'm","s":13.76,"e":13.92},{"w":"going","s":13.92,"e":14.12},{"w":"to","s":14.16,"e":14.2},{"w":"post","s":14.34,"e":14.62},{"w":"what","s":14.72,"e":14.84},{"w":"are","s":14.9,"e":14.98},{"w":"the","s":15.02,"e":15.16},{"w":"things","s":15.2,"e":15.42},{"w":"that","s":15.44,"e":15.56},{"w":"I","s":15.8,"e":15.82},{"w":"am","s":15.86,"e":15.96},{"w":"learning,","s":16.06,"e":16.34},{"w":"what","s":16.52,"e":16.64},{"w":"are","s":16.66,"e":16.76},{"w":"the","s":16.8,"e":16.88},{"w":"things","s":16.92,"e":17.12},{"w":"that","s":17.18,"e":17.32},{"w":"I","s":17.46,"e":17.48},{"w":"am","s":17.52,"e":17.66},{"w":"going","s":17.74,"e":17.96},{"w":"through","s":18.08,"e":18.4},{"w":"and","s":18.48,"e":18.68},{"w":"everything.","s":18.8,"e":19.22},{"w":"So","s":19.28,"e":19.5},{"w":"if","s":19.58,"e":19.66},{"w":"you","s":19.7,"e":19.74},{"w":"are","s":19.76,"e":19.82},{"w":"a","s":19.84,"e":19.88},{"w":"student","s":19.98,"e":20.32},{"w":"or","s":20.36,"e":20.44},{"w":"working","s":20.54,"e":20.84},{"w":"professional,","s":20.9,"e":21.38},{"w":"if","s":21.6,"e":21.68},{"w":"you","s":21.72,"e":21.78},{"w":"want","s":21.82,"e":21.96},{"w":"to","s":21.98,"e":22.08},{"w":"learn","s":22.12,"e":22.28},{"w":"about","s":22.34,"e":22.5},{"w":"AI,","s":22.6,"e":22.82},{"w":"do","s":23.24,"e":23.32},{"w":"follow,","s":23.44,"e":23.7},{"w":"because","s":23.86,"e":24.14},{"w":"that's","s":24.18,"e":24.36},{"w":"where","s":24.38,"e":24.54},{"w":"my","s":24.58,"e":24.66},{"w":"expertise","s":24.76,"e":25.14},{"w":"is,","s":25.16,"e":25.3},{"w":"and","s":25.38,"e":25.56},{"w":"let's","s":25.68,"e":25.84},{"w":"see","s":25.86,"e":25.96},{"w":"where","s":26,"e":26.14},{"w":"it","s":26.18,"e":26.26},{"w":"goes.","s":26.34,"e":26.6},{"w":"See","s":26.94,"e":27.04},{"w":"you.","s":27.08,"e":27.26}]
+
+VIDEO: {"path":"/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4","srcWidth":2160,"srcHeight":3840,"width":2160,"height":3840,"fps":24,"duration":27.904}
+
+FORMAT EXAMPLE (an approved pages file for this template — match its exact JSON shape, but compose fresh pages for THIS transcript):
+{
+  "template": "subtitles - akarshana",
+  "width": 2160,
+  "height": 3840,
+  "fps": 25,
+  "pages": [
+    {
+      "id": 1,
+      "sourceLayer": "I am happy                     to join KALVIUM",
+      "in": 0.0,
+      "out": 1.4,
+      "start": 0.0,
+      "revealStart": 0.0,
+      "revealEnd": 1.08,
+      "position": [662.6, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "I am ", "size": 100, "leading": 108 },
+        { "text": "happy\n", "size": 200, "leading": 108 },
+        { "text": "                    ", "size": 100, "leading": 108 },
+        { "text": "to join\n", "size": 100, "leading": 126 },
+        { "text": "KALVIUM", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 2,
+      "sourceLayer": "the only thing is                             I have to  push myself",
+      "in": 1.4,
+      "out": 3.32,
+      "start": 1.4,
+      "revealStart": 1.4,
+      "revealEnd": 2.48,
+      "position": [550.28, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "the only thing is", "size": 100, "leading": 108 },
+        { "text": "\n", "size": 200, "leading": 108 },
+        { "text": "                            ", "size": 100, "leading": 108 },
+        { "text": "I have to \n", "size": 100, "leading": 126 },
+        { "text": "push myself", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 3,
+      "sourceLayer": "I have to  explore          even more better in tech field",
+      "in": 3.32,
+      "out": 5.52,
+      "start": 3.32,
+      "revealStart": 3.32,
+      "revealEnd": 4.88,
+      "position": [543.423, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "I have to  ", "size": 100, "leading": 108 },
+        { "text": "explore\n", "size": 200, "leading": 108 },
+        { "text": "         ", "size": 100, "leading": 108 },
+        { "text": "even more better in\n", "size": 100, "leading": 126 },
+        { "text": "tech field", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 4,
+      "sourceLayer": "thats what I have to do  ",
+      "in": 5.6,
+      "out": 6.88,
+      "start": 5.6,
+      "revealStart": 5.6,
+      "revealEnd": 6.76,
+      "position": [575.23, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "thats what I have to do ", "size": 100, "leading": 108 }
+      ]
+    },
+    {
+      "id": 5,
+      "sourceLayer": "In other colleges ",
+      "in": 6.88,
+      "out": 8.16,
+      "start": 6.88,
+      "revealStart": 6.88,
+      "revealEnd": 8.04,
+      "position": [595.56, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "In ", "size": 100, "leading": 108 },
+        { "text": "other", "size": 200, "leading": 108 },
+        { "text": " colleges ", "size": 100, "leading": 108 }
+      ]
+    },
+    {
+      "id": 6,
+      "sourceLayer": "they go for             IV",
+      "in": 8.16,
+      "out": 9.44,
+      "start": 8.16,
+      "revealStart": 8.16,
+      "revealEnd": 9.32,
+      "position": [834.84, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 183,
+      "runs": [
+        { "text": "they go for\n            ", "size": 100, "leading": 183 },
+        { "text": "IV", "size": 200, "leading": 183 }
+      ]
+    },
+    {
+      "id": 7,
+      "sourceLayer": "they go for       trips",
+      "in": 9.4,
+      "out": 10.68,
+      "start": 9.4,
+      "revealStart": 9.4,
+      "revealEnd": 10.56,
+      "position": [834.84, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 183,
+      "runs": [
+        { "text": "they go for\n      ", "size": 100, "leading": 183 },
+        { "text": "trips", "size": 200, "leading": 183 }
+      ]
+    },
+    {
+      "id": 8,
+      "sourceLayer": "those kinds of visit                is not available KALVIUM",
+      "in": 10.68,
+      "out": 13.12,
+      "start": 10.68,
+      "revealStart": 10.68,
+      "revealEnd": 12.32,
+      "position": [577.445, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "those kinds of ", "size": 100, "leading": 108 },
+        { "text": "visit\n", "size": 200, "leading": 108 },
+        { "text": "               ", "size": 100, "leading": 108 },
+        { "text": "is not available\n", "size": 100, "leading": 126 },
+        { "text": "KALVIUM", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 9,
+      "sourceLayer": "only trip    which we consider is hackathon",
+      "in": 13.08,
+      "out": 15.28,
+      "start": 13.08,
+      "revealStart": 13.08,
+      "revealEnd": 14.72,
+      "position": [586.255, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "only ", "size": 100, "leading": 108 },
+        { "text": "trip\n", "size": 200, "leading": 108 },
+        { "text": "   ", "size": 100, "leading": 108 },
+        { "text": "which we consider is\n", "size": 100, "leading": 126 },
+        { "text": "hackathon", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 10,
+      "sourceLayer": "In name of  hackathon      we go for a trip",
+      "in": 15.24,
+      "out": 17.0,
+      "start": 15.24,
+      "revealStart": 15.24,
+      "revealEnd": 16.88,
+      "position": [603.805, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "In name of\n ", "size": 100, "leading": 108 },
+        { "text": "hackathon\n", "size": 200, "leading": 176 },
+        { "text": "     ", "size": 100, "leading": 108 },
+        { "text": "we go for a ", "size": 100, "leading": 126 },
+        { "text": "trip", "size": 200, "leading": 176 }
+      ]
+    },
+    {
+      "id": 11,
+      "sourceLayer": "but what we do",
+      "in": 16.92,
+      "out": 17.84,
+      "start": 16.92,
+      "revealStart": 16.92,
+      "revealEnd": 17.52,
+      "position": [562.69, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "b", "size": 100, "leading": 108 },
+        { "text": "ut\n", "size": 100, "leading": 158 },
+        { "text": "what we do", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 12,
+      "sourceLayer": "even  over there",
+      "in": 17.84,
+      "out": 18.76,
+      "start": 17.84,
+      "revealStart": 17.84,
+      "revealEnd": 18.44,
+      "position": [629.02, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "even \n", "size": 100, "leading": 108 },
+        { "text": "over there", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 13,
+      "sourceLayer": "we will do our      project",
+      "in": 18.72,
+      "out": 19.92,
+      "start": 18.72,
+      "revealStart": 18.72,
+      "revealEnd": 19.32,
+      "position": [694.57, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "we will do our  \n", "size": 100, "leading": 108 },
+        { "text": "   project", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 14,
+      "sourceLayer": "we have to      deploy",
+      "in": 19.92,
+      "out": 20.8,
+      "start": 19.92,
+      "revealStart": 19.92,
+      "revealEnd": 20.52,
+      "position": [694.57, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "we have to  \n", "size": 100, "leading": 108 },
+        { "text": "   deploy", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 15,
+      "sourceLayer": "we have to      complete it",
+      "in": 20.8,
+      "out": 21.68,
+      "start": 20.8,
+      "revealStart": 20.8,
+      "revealEnd": 21.4,
+      "position": [596.07, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "we have to  \n", "size": 100, "leading": 108 },
+        { "text": "   complete it", "size": 200, "leading": 158 }
+      ]
+    },
+    {
+      "id": 16,
+      "sourceLayer": "apart from that  ",
+      "in": 21.68,
+      "out": 22.76,
+      "start": 21.68,
+      "revealStart": 21.68,
+      "revealEnd": 22.44,
+      "position": [742.16, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "apart from that ", "size": 100, "leading": 108 }
+      ]
+    },
+    {
+      "id": 17,
+      "sourceLayer": "we just     travel ",
+      "in": 22.72,
+      "out": 23.4,
+      "start": 22.72,
+      "revealStart": 22.72,
+      "revealEnd": 23.2,
+      "position": [766.07, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 173,
+      "runs": [
+        { "text": "we just \n", "size": 100, "leading": 173 },
+        { "text": "   travel", "size": 200, "leading": 173 },
+        { "text": " ", "size": 200, "leading": 108 }
+      ]
+    },
+    {
+      "id": 18,
+      "sourceLayer": "we just  roam around",
+      "in": 23.4,
+      "out": 24.52,
+      "start": 23.48,
+      "revealStart": 23.48,
+      "revealEnd": 24.24,
+      "position": [527.18, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 173,
+      "runs": [
+        { "text": "we just \n", "size": 100, "leading": 173 },
+        { "text": "roam around", "size": 200, "leading": 173 }
+      ]
+    },
+    {
+      "id": 19,
+      "sourceLayer": "then we just   sleep",
+      "in": 24.52,
+      "out": 25.64,
+      "start": 24.6,
+      "revealStart": 24.6,
+      "revealEnd": 25.36,
+      "position": [801.8, 2228, 0],
+      "baseSize": 100,
+      "baseLeading": 173,
+      "runs": [
+        { "text": "then we just\n", "size": 100, "leading": 173 },
+        { "text": "  sleep", "size": 200, "leading": 173 }
+      ]
+    },
+    {
+      "id": 20,
+      "sourceLayer": "thats it",
+      "in": 25.64,
+      "out": 25.96,
+      "start": 25.64,
+      "revealStart": 25.64,
+      "revealEnd": 25.92,
+      "position": [771.93, 2228, 0],
+      "baseSize": 200,
+      "baseLeading": 108,
+      "runs": [
+        { "text": "thats it", "size": 200, "leading": 108 }
+      ]
+    }
+  ]
+}
+
+Rules (universal mechanics only — the STYLE's law lives in the profile):
+- THE PROFILE'S "composition" SECTION IS HARD LAW. Words-per-page, lines-per-page,
+  words-per-line, standalone-word rule, emphasis rate/count/position, casing and
+  punctuation policy, page rhythm, and every item in its "never" list — obey them
+  exactly. They differ per style; do not import habits from any other style. If
+  the profile marks a rule low-confidence, act conservatively within it.
+- PHRASE BOUNDARIES ARE PAGE BOUNDARIES: a page must never contain the end of one
+  sentence/clause and the beginning of the next. Break pages at punctuation and at
+  word gaps > 0.3s in the transcript timestamps, splitting long phrases at natural
+  sub-phrases.
+- The format example may show only one page — that is a FORMAT sample, not a
+  rhythm sample; page rhythm comes from the profile.
+- Pages are back-to-back: each page's "in" = previous page's "out"; first page starts at first word; last page ends at video duration.
+- Emphasis: follow the profile's rate and shapes. Use *asterisks* around emphasized text (akarshana format) or the per-word flags (ephaphra format), matching the example's mechanism.
+- Line breaks and indent spaces follow the staggered style shown in the example.
+- Keep the "video" block updated with the VIDEO values above. Keep "aep"/"srcComp"/master fields exactly as in the example.
+- If the profile lists icons and the template supports them, place 2-4 on topically matching pages using icon names from the example.
+- Translate to English if the transcript is another language, keeping caption-style punchy phrasing.
+
+Output ONLY the JSON document. No markdown fences, no commentary.

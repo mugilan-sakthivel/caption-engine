@@ -1,0 +1,619 @@
+{
+  "template": "subtitles - akarshana",
+  "width": 2160,
+  "height": 3840,
+  "fps": 25,
+  "video": {
+    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
+    "srcWidth": 2160,
+    "srcHeight": 3840,
+    "width": 2160,
+    "height": 3840,
+    "fps": 24,
+    "duration": 27.904
+  },
+  "pages": [
+    {
+      "id": 1,
+      "sourceLayer": "I tried to start content creation",
+      "in": 0.1,
+      "out": 1.94,
+      "start": 0.1,
+      "revealStart": 0.1,
+      "revealEnd": 1.54,
+      "position": [
+        604,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "I tried to start\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "content creation",
+          "size": 100,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "sourceLayer": "three      times",
+      "in": 1.94,
+      "out": 2.78,
+      "start": 1.94,
+      "revealStart": 1.94,
+      "revealEnd": 2.6,
+      "position": [
+        760,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "three\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "times",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "sourceLayer": "this is my     fourth time",
+      "in": 2.78,
+      "out": 4.48,
+      "start": 2.78,
+      "revealStart": 2.78,
+      "revealEnd": 4.11,
+      "position": [
+        630,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "this is my\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "    ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "fourth time",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "sourceLayer": "every time",
+      "in": 4.48,
+      "out": 5.36,
+      "start": 4.48,
+      "revealStart": 4.48,
+      "revealEnd": 5.17,
+      "position": [
+        742,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "every time",
+          "size": 100,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "sourceLayer": "I quit because of       failure",
+      "in": 5.36,
+      "out": 6.66,
+      "start": 5.36,
+      "revealStart": 5.36,
+      "revealEnd": 6.37,
+      "position": [
+        630,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "I quit because of\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "      ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "failure",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sourceLayer": "what if they      judge me",
+      "in": 6.66,
+      "out": 8.1,
+      "start": 6.66,
+      "revealStart": 6.66,
+      "revealEnd": 7.78,
+      "position": [
+        610,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "what if they\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "judge me",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sourceLayer": "everyone is      watching me",
+      "in": 8.1,
+      "out": 9.92,
+      "start": 8.1,
+      "revealStart": 8.1,
+      "revealEnd": 9.52,
+      "position": [
+        570,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "everyone is\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "watching me",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "sourceLayer": "but this time       I will be consistent",
+      "in": 9.92,
+      "out": 11.96,
+      "start": 9.92,
+      "revealStart": 9.92,
+      "revealEnd": 11.51,
+      "position": [
+        600,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "but this time\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "      ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "I will be\n",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "consistent",
+          "size": 200,
+          "leading": 176
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "sourceLayer": "I will not care      about anyone",
+      "in": 11.96,
+      "out": 13.76,
+      "start": 11.96,
+      "revealStart": 11.96,
+      "revealEnd": 13.36,
+      "position": [
+        610,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "I will not care\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "about anyone",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "sourceLayer": "I am going to      post",
+      "in": 13.76,
+      "out": 15.2,
+      "start": 13.76,
+      "revealStart": 13.76,
+      "revealEnd": 14.88,
+      "position": [
+        716,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "I am going to\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "post",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "sourceLayer": "what I am      learning",
+      "in": 15.2,
+      "out": 16.52,
+      "start": 15.2,
+      "revealStart": 15.2,
+      "revealEnd": 16.23,
+      "position": [
+        690,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "what I am\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "learning",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sourceLayer": "what I am      going through",
+      "in": 16.52,
+      "out": 18.48,
+      "start": 16.52,
+      "revealStart": 16.52,
+      "revealEnd": 18.05,
+      "position": [
+        580,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "what I am\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "going through",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sourceLayer": "and everything",
+      "in": 18.48,
+      "out": 19.28,
+      "start": 18.48,
+      "revealStart": 18.48,
+      "revealEnd": 19.1,
+      "position": [
+        650,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "and ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "everything",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sourceLayer": "if you are a      student",
+      "in": 19.28,
+      "out": 20.54,
+      "start": 19.28,
+      "revealStart": 19.28,
+      "revealEnd": 20.26,
+      "position": [
+        660,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "if you are a\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "student",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "sourceLayer": "or working      professional",
+      "in": 20.54,
+      "out": 21.6,
+      "start": 20.54,
+      "revealStart": 20.54,
+      "revealEnd": 21.37,
+      "position": [
+        560,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "or working\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "professional",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sourceLayer": "if you want to       learn about AI",
+      "in": 21.6,
+      "out": 23.24,
+      "start": 21.6,
+      "revealStart": 21.6,
+      "revealEnd": 22.88,
+      "position": [
+        620,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "if you want to\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "      ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "learn about\n",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "AI",
+          "size": 200,
+          "leading": 176
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sourceLayer": "do follow",
+      "in": 23.24,
+      "out": 23.86,
+      "start": 23.24,
+      "revealStart": 23.24,
+      "revealEnd": 23.72,
+      "position": [
+        760,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "do ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "follow",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sourceLayer": "thats where my      expertise is",
+      "in": 23.86,
+      "out": 25.38,
+      "start": 23.86,
+      "revealStart": 23.86,
+      "revealEnd": 25.05,
+      "position": [
+        575,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "thats where my\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "     ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "expertise is",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sourceLayer": "lets see",
+      "in": 25.38,
+      "out": 25.96,
+      "start": 25.38,
+      "revealStart": 25.38,
+      "revealEnd": 25.84,
+      "position": [
+        750,
+        2228,
+        0
+      ],
+      "baseSize": 200,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "lets see",
+          "size": 200,
+          "leading": 108
+        }
+      ]
+    }
+  ]
+}

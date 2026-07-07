@@ -1,0 +1,27 @@
+{
+  "name": "akarshana_ai",
+  "comp": "subtitles - akarshana",
+  "iterations": [
+    {
+      "iter": 1,
+      "result": "assembler-error",
+      "log": ""
+    },
+    {
+      "iter": 2,
+      "result": "assembler-error",
+      "log": "ERROR: Error: missing field: masterLayer"
+    },
+    {
+      "iter": 3,
+      "result": "compared",
+      "meanSSIM": 0.991711,
+      "worstFrame": {
+        "time": "3.76",
+        "ssim": 0.935456
+      }
+    }
+  ],
+  "finalSSIM": 0.991711,
+  "passed": true
+}

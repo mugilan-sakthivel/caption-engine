@@ -1,0 +1,717 @@
+{
+  "schema": "caption-template-v1",
+  "video": {
+    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
+    "srcWidth": 2160,
+    "srcHeight": 3840,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "duration": 27.904
+  },
+  "pages": [
+    {
+      "id": "caption_01",
+      "in": 0.1,
+      "out": 2.78,
+      "elements": [
+        {
+          "stackIndex": 1,
+          "masterName": "What’s the",
+          "text": "I tried to start",
+          "in": 0.1,
+          "out": 2.78,
+          "position": [
+            542.569,
+            1048.412,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 2,
+          "masterName": "Perfect Sleep",
+          "text": "content creation",
+          "in": 1.14,
+          "out": 2.78,
+          "position": [
+            540.2,
+            1137.327,
+            0
+          ],
+          "scale": [
+            155,
+            155,
+            100
+          ]
+        },
+        {
+          "stackIndex": 3,
+          "masterName": "view on",
+          "text": "three times",
+          "in": 2,
+          "out": 2.78,
+          "position": [
+            533.696,
+            1229.033,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_02",
+      "in": 2.78,
+      "out": 4.48,
+      "elements": [
+        {
+          "stackIndex": 4,
+          "masterName": "Lower Your",
+          "text": "and this is my",
+          "in": 2.78,
+          "out": 4.48,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 5,
+          "masterName": "30,000ft",
+          "text": "fourth time",
+          "in": 3.54,
+          "out": 4.48,
+          "position": [
+            548.4,
+            1308,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_03",
+      "in": 4.48,
+      "out": 6.66,
+      "elements": [
+        {
+          "stackIndex": 6,
+          "masterName": "Lower Your",
+          "text": "Every time I'll quit",
+          "in": 4.48,
+          "out": 6.66,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 7,
+          "masterName": "Before Bed",
+          "text": "because of",
+          "in": 5.62,
+          "out": 6.66,
+          "position": [
+            542.569,
+            1284.938,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        },
+        {
+          "stackIndex": 8,
+          "masterName": "Biomarker",
+          "text": "failure",
+          "in": 6.12,
+          "out": 6.66,
+          "position": [
+            542.143,
+            1372,
+            0
+          ],
+          "scale": [
+            206.8,
+            206.8,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_04",
+      "in": 6.66,
+      "out": 8.1,
+      "elements": [
+        {
+          "stackIndex": 9,
+          "masterName": "What’s the",
+          "text": "what if someone",
+          "in": 6.66,
+          "out": 8.1,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 10,
+          "masterName": "Perfect Sleep",
+          "text": "judge me",
+          "in": 7.46,
+          "out": 8.1,
+          "position": [
+            542.143,
+            1308,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_05",
+      "in": 8.1,
+      "out": 10.12,
+      "elements": [
+        {
+          "stackIndex": 11,
+          "masterName": "It’s the",
+          "text": "I think like",
+          "in": 8.1,
+          "out": 10.12,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 12,
+          "masterName": "Before Bed",
+          "text": "everyone is",
+          "in": 8.74,
+          "out": 10.12,
+          "position": [
+            542.569,
+            1284.938,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        },
+        {
+          "stackIndex": 13,
+          "masterName": "FOOD",
+          "text": "watching me",
+          "in": 9.26,
+          "out": 10.12,
+          "position": [
+            542.143,
+            1372,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_06",
+      "in": 10.12,
+      "out": 11.96,
+      "elements": [
+        {
+          "stackIndex": 14,
+          "masterName": "Lower Your",
+          "text": "but this time",
+          "in": 10.12,
+          "out": 11.96,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 15,
+          "masterName": "Before Bed",
+          "text": "I'm going to be",
+          "in": 10.76,
+          "out": 11.96,
+          "position": [
+            542.569,
+            1284.938,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        },
+        {
+          "stackIndex": 16,
+          "masterName": "Resting Heart Rate",
+          "text": "consistent",
+          "in": 11.34,
+          "out": 11.96,
+          "position": [
+            542.143,
+            1372,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_07",
+      "in": 11.96,
+      "out": 13.76,
+      "elements": [
+        {
+          "stackIndex": 17,
+          "masterName": "Lower Your",
+          "text": "I'm not going to",
+          "in": 11.96,
+          "out": 13.76,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 18,
+          "masterName": "FOOD",
+          "text": "care",
+          "in": 12.74,
+          "out": 13.76,
+          "position": [
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            206.8,
+            206.8,
+            100
+          ]
+        },
+        {
+          "stackIndex": 19,
+          "masterName": "is really important",
+          "text": "about anyone",
+          "in": 13,
+          "out": 13.76,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_08",
+      "in": 13.76,
+      "out": 16.52,
+      "elements": [
+        {
+          "stackIndex": 20,
+          "masterName": "How to get",
+          "text": "I'm going to",
+          "in": 13.76,
+          "out": 16.52,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 21,
+          "masterName": "FOOD",
+          "text": "post",
+          "in": 14.34,
+          "out": 16.52,
+          "position": [
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            206.8,
+            206.8,
+            100
+          ]
+        },
+        {
+          "stackIndex": 22,
+          "masterName": "is really important",
+          "text": "what I'm learning",
+          "in": 14.72,
+          "out": 16.52,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_09",
+      "in": 16.52,
+      "out": 19.28,
+      "elements": [
+        {
+          "stackIndex": 23,
+          "masterName": "What’s the",
+          "text": "what I'm",
+          "in": 16.52,
+          "out": 19.28,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 24,
+          "masterName": "Perfect Sleep",
+          "text": "going through",
+          "in": 17.74,
+          "out": 19.28,
+          "position": [
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 25,
+          "masterName": "view on",
+          "text": "and everything",
+          "in": 18.48,
+          "out": 19.28,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_10",
+      "in": 19.28,
+      "out": 21.6,
+      "elements": [
+        {
+          "stackIndex": 26,
+          "masterName": "It’s the",
+          "text": "So if you're a",
+          "in": 19.28,
+          "out": 21.6,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 27,
+          "masterName": "Biomarker",
+          "text": "student",
+          "in": 19.98,
+          "out": 21.6,
+          "position": [
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 28,
+          "masterName": "is really important",
+          "text": "or working professional",
+          "in": 20.36,
+          "out": 21.6,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_11",
+      "in": 21.6,
+      "out": 23.24,
+      "elements": [
+        {
+          "stackIndex": 29,
+          "masterName": "Lower Your",
+          "text": "if you want to",
+          "in": 21.6,
+          "out": 23.24,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 30,
+          "masterName": "Before Bed",
+          "text": "learn about",
+          "in": 22.12,
+          "out": 23.24,
+          "position": [
+            542.569,
+            1284.938,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        },
+        {
+          "stackIndex": 31,
+          "masterName": "30,000ft",
+          "text": "AI",
+          "in": 22.6,
+          "out": 23.24,
+          "position": [
+            542.143,
+            1372,
+            0
+          ],
+          "scale": [
+            266,
+            266,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_12",
+      "in": 23.24,
+      "out": 25.68,
+      "elements": [
+        {
+          "stackIndex": 32,
+          "masterName": "How to get",
+          "text": "do follow because",
+          "in": 23.24,
+          "out": 25.68,
+          "position": [
+            542.569,
+            1218,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        },
+        {
+          "stackIndex": 33,
+          "masterName": "Resting Heart Rate",
+          "text": "expertise",
+          "in": 24.76,
+          "out": 25.68,
+          "position": [
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 34,
+          "masterName": "is really important",
+          "text": "is AI",
+          "in": 25.16,
+          "out": 25.68,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_13",
+      "in": 25.68,
+      "out": 27.904,
+      "elements": [
+        {
+          "stackIndex": 35,
+          "masterName": "Perfect Sleep",
+          "text": "let's see",
+          "in": 25.68,
+          "out": 27.904,
+          "position": [
+            542.143,
+            1218,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 36,
+          "masterName": "view on",
+          "text": "where it goes",
+          "in": 26,
+          "out": 27.904,
+          "position": [
+            542.569,
+            1308,
+            0
+          ],
+          "scale": [
+            101,
+            101,
+            100
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mode": "inplace",
+  "pagesPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/akarshana_ai/video_pages.json",
+  "srcComp": "subtitles - akarshana",
+  "masterLayer": null,
+  "outComp": "CE_CAPTIONS",
+  "video": {
+    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
+    "srcWidth": 2160,
+    "srcHeight": 3840,
+    "width": 2160,
+    "height": 3840,
+    "fps": 24,
+    "duration": 27.904
+  },
+  "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/akarshana_ai/assembler_video.log",
+  "saveAs": null
+}

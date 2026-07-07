@@ -1,0 +1,17 @@
+{
+  "name": "ephaphra_ai",
+  "comp": "TEXT GLOW + INVERT + ANIMATION",
+  "iterations": [
+    {
+      "iter": 1,
+      "result": "compared",
+      "meanSSIM": 0.999118,
+      "worstFrame": {
+        "time": "0.88",
+        "ssim": 0.990373
+      }
+    }
+  ],
+  "finalSSIM": 0.999118,
+  "passed": true
+}

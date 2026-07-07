@@ -1,0 +1,198 @@
+// Caption Engine primitives (ExtendScript / ES3). Battle-tested AE helpers that
+// generated assemblers compose. Namespace: CE.
+// Hard-won facts encoded here:
+//  - copyToComp does NOT reliably insert at index 1 -> find copies by source name
+//  - spatial props (Position) take ONE KeyframeEase; others need one per dimension
+//  - ExtendScript File.write uses \r; logs are read with tr '\r' '\n'
+//  - unsaved-changes modals kill all scripting -> close DO_NOT_SAVE before open
+
+var CE = {};
+
+CE._log = [];
+CE.log = function (m) { CE._log.push(m); };
+CE.flush = function (logPath) {
+    try { var f = new File(logPath); f.open("w"); f.write(CE._log.join("\n")); f.close(); } catch (e) {}
+};
+
+CE.readJSON = function (p) {
+    var f = new File(p);
+    f.open("r");
+    var d = eval("(" + f.read() + ")"); // trusted local files only
+    f.close();
+    return d;
+};
+
+CE.findComp = function (name) {
+    for (var i = 1; i <= app.project.numItems; i++) {
+        var it = app.project.item(i);
+        if (it instanceof CompItem && it.name === name) return it;
+    }
+    return null;
+};
+
+CE.findLayer = function (comp, name) {
+    for (var j = 1; j <= comp.numLayers; j++) if (comp.layer(j).name === name) return comp.layer(j);
+    return null;
+};
+
+// Copy src layer into destComp, return the copy (located by source name), rename it.
+CE.copyLayerTo = function (srcLayer, destComp, newName) {
+    srcLayer.copyToComp(destComp);
+    var nl = CE.findLayer(destComp, srcLayer.name);
+    if (!nl) throw new Error("copy not found: " + srcLayer.name);
+    if (newName) nl.name = newName;
+    return nl;
+};
+
+// Shift a layer so its content starts at tIn; trim to tOut. Keyframes ride along.
+CE.retime = function (layer, tIn, tOut) {
+    layer.startTime = layer.startTime + (tIn - layer.inPoint);
+    layer.inPoint = tIn;
+    layer.outPoint = tOut;
+};
+
+CE.clearKeys = function (prop) { while (prop.numKeys > 0) prop.removeKey(1); };
+
+// Ease that adapts to property type: spatial -> 1 KeyframeEase, else per-dimension.
+CE.setEase = function (prop, keyIndex, inInfluence, outInfluence) {
+    var spatial = (prop.propertyValueType === PropertyValueType.TwoD_SPATIAL ||
+                   prop.propertyValueType === PropertyValueType.ThreeD_SPATIAL);
+    var n = spatial ? 1 : (prop.value instanceof Array ? prop.value.length : 1);
+    var ie = [], oe = [];
+    for (var d = 0; d < n; d++) {
+        ie.push(new KeyframeEase(0, Math.max(0.1, inInfluence)));
+        oe.push(new KeyframeEase(0, Math.max(0.1, outInfluence)));
+    }
+    prop.setTemporalEaseAtKey(keyIndex, ie, oe);
+};
+
+// Set text + base style + optional per-character ranges (AE 24.3+ characterRange).
+// opts: { fontSize, font, fillColor, leading, justification, ranges: [{start,end,fontSize,font,fillColor}] }
+CE.setText = function (layer, text, opts) {
+    opts = opts || {};
+    var st = layer.property("ADBE Text Properties").property("ADBE Text Document");
+    var td = st.value;
+    td.text = text;
+    if (opts.fontSize) td.fontSize = opts.fontSize;
+    if (opts.font) td.font = opts.font;
+    if (opts.fillColor) td.fillColor = opts.fillColor;
+    if (opts.leading) { td.leading = opts.leading; }
+    if (opts.justification) td.justification = opts.justification;
+    st.setValue(td);
+    if (opts.ranges && opts.ranges.length) {
+        td = st.value;
+        for (var r = 0; r < opts.ranges.length; r++) {
+            var rg = opts.ranges[r];
+            try {
+                var cr = td.characterRange(rg.start, rg.end);
+                if (rg.fontSize) cr.fontSize = rg.fontSize;
+                if (rg.font) cr.font = rg.font;
+                if (rg.fillColor) cr.fillColor = rg.fillColor;
+                if (rg.leading) { try { cr.autoLeading = false; } catch (eAL) {} cr.leading = rg.leading; }
+            } catch (e) { CE.log("WARN characterRange: " + e.toString()); }
+        }
+        st.setValue(td);
+    }
+    return st;
+};
+
+// Parse *emphasis* markers -> { clean, ranges:[{start,end}] }
+CE.parseMarkers = function (raw) {
+    var clean = "", ranges = [], open = -1;
+    for (var c = 0; c < raw.length; c++) {
+        var ch = raw.charAt(c);
+        if (ch === "*") {
+            if (open < 0) open = clean.length;
+            else { ranges.push({ start: open, end: clean.length }); open = -1; }
+        } else clean += ch;
+    }
+    return { clean: clean, ranges: ranges };
+};
+
+CE.measure = function (layer, t) { return layer.sourceRectAtTime(t, false); };
+
+// Horizontally center a layer's text block at (compW/2, y).
+CE.centerBlock = function (layer, compW, y, measureT) {
+    var r = CE.measure(layer, measureT);
+    layer.property("ADBE Transform Group").property("ADBE Position")
+        .setValue([(compW - r.width) / 2 - r.left, y, 0]);
+    return r;
+};
+
+// Place a row of word-layers left-to-right from x; returns end x. yBaseline per layer.
+CE.flowRow = function (layers, times, xStart, yBaseline, gap) {
+    var x = xStart;
+    for (var i = 0; i < layers.length; i++) {
+        var r = CE.measure(layers[i], times[i] + 0.05);
+        var pos = layers[i].property("ADBE Transform Group").property("ADBE Position");
+        // preserve any keyframed animation offsets by setting the FINAL value context first
+        pos.setValue([x - r.left, yBaseline, 0]);
+        x += r.width + gap;
+    }
+    return x;
+};
+
+// Shrink a set of text layers uniformly until total width fits maxW. Returns sizes.
+CE.fitRow = function (layers, times, sizes, maxW, gap) {
+    for (var pass = 0; pass < 3; pass++) {
+        var total = 0, widths = [];
+        for (var i = 0; i < layers.length; i++) {
+            var r = CE.measure(layers[i], times[i] + 0.05);
+            widths.push(r.width);
+            total += r.width;
+        }
+        total += gap * (layers.length - 1);
+        if (total <= maxW) return { widths: widths, total: total, sizes: sizes };
+        var f = maxW / total;
+        for (var k = 0; k < layers.length; k++) {
+            sizes[k] = Math.floor(sizes[k] * f);
+            var st = layers[k].property("ADBE Text Properties").property("ADBE Text Document");
+            var td = st.value;
+            td.fontSize = sizes[k];
+            st.setValue(td);
+        }
+    }
+    return null;
+};
+
+CE.importFootage = function (p) {
+    // reuse if already imported
+    for (var i = 1; i <= app.project.numItems; i++) {
+        var it = app.project.item(i);
+        if (it instanceof FootageItem && it.mainSource && it.mainSource.file && it.mainSource.file.fsName === p) return it;
+    }
+    return app.project.importFile(new ImportOptions(new File(p)));
+};
+
+CE.newComp = function (name, w, h, fps, dur) {
+    // replace an existing comp of the same name
+    for (var d = app.project.numItems; d >= 1; d--) {
+        var it = app.project.item(d);
+        if (it instanceof CompItem && it.name === name) it.remove();
+    }
+    return app.project.items.addComp(name, w, h, 1, dur, fps);
+};
+
+// Add video scaled to fill comp width.
+CE.addVideo = function (comp, footage, srcWidth) {
+    var vid = comp.layers.add(footage);
+    var s = 100 * comp.width / (srcWidth || comp.width);
+    vid.property("ADBE Transform Group").property("ADBE Scale").setValue([s, s]);
+    vid.property("ADBE Transform Group").property("ADBE Position").setValue([comp.width / 2, comp.height / 2]);
+    return vid;
+};
+
+CE.addSolid = function (comp, color, name) {
+    return comp.layers.addSolid(color, name || "BG", comp.width, comp.height, 1, comp.duration);
+};
+
+CE.blendModes = { normal: 5212 };
+CE.setBlend = function (layer, mode) { layer.blendingMode = mode; };
+
+// Set a color param on the Nth effect of a layer (1-based), by param matchName.
+CE.setEffectColor = function (layer, fxIndex, paramMatch, rgba) {
+    try { layer.property("ADBE Effect Parade").property(fxIndex).property(paramMatch).setValue(rgba); }
+    catch (e) { CE.log("WARN setEffectColor: " + e.toString()); }
+};
+
+CE.saveAs = function (p) { app.project.save(new File(p)); };
