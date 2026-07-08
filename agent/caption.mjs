@@ -94,6 +94,15 @@ try {
   log("luma", `caption-zone scene luminance measured (${sceneLuma.split(" ").length} samples)`);
 } catch (eL) { log("luma", "luminance measurement failed — composing without it"); }
 
+// ---------- 1c. scene cuts ----------
+// Editors align caption pages with shot changes. Measured, fed to the composer.
+let sceneCuts = "";
+try {
+  const cutsRaw = sh(`ffmpeg -v error -i "${videoPath}" -vf "select='gt(scene,0.3)',metadata=print:key=lavfi.scene_score:file=-" -f null - 2>/dev/null`);
+  sceneCuts = [...cutsRaw.matchAll(/pts_time:([\d.]+)/g)].map((m) => Math.round(parseFloat(m[1]) * 100) / 100).join(", ");
+  log("cuts", `scene cuts at: ${sceneCuts || "(none)"}`);
+} catch (eC) { log("cuts", "cut detection failed — composing without it"); }
+
 let pagesOut;
 if (fromPages) {
   log("compose", "using existing pages file (--from-pages)");
@@ -139,6 +148,14 @@ VIDEO: ${JSON.stringify(video)}
 
 SCENE LUMINANCE IN THE CAPTION ZONE (measured, 0=black 255=white, per second):
 ${sceneLuma || "(unavailable)"}
+
+SCENE CUTS (measured shot changes, seconds): ${sceneCuts || "(none detected)"}
+
+SCENE-CUT LAW: captions follow the VOICE — a page persists over a B-roll cut while
+its words are still being spoken (that is this genre's normal voice-over captioning).
+But if a page's last word ENDS before a cut that falls inside its window, end the
+page at that cut instead of letting it hang silently over the new shot. Prefer
+starting a page exactly on a cut when the first word starts within 0.3s of one.
 
 SCENE-CONTRAST LAW (hard, overrides variant habits but never invents colors outside
 the profile): if the profile has more than one text color variant, pick each page's

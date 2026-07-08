@@ -106,11 +106,57 @@
         var prop = findRevealProp(lyr);
         if (!prop) { CE.log("WARN no keyed reveal animator on " + lyr.name + " — master sweep kept"); return; }
         var endValue = (typeof e.reveal.endValue === "number") ? e.reveal.endValue : prop.keyValue(prop.numKeys);
+        // transplant the master's exact velocity curve — the editor's "fast
+        // first, slow last" lives in these ease values, not in the key times
+        var n = prop.numKeys;
+        var e1i = prop.keyInTemporalEase(1), e1o = prop.keyOutTemporalEase(1);
+        var e2i = prop.keyInTemporalEase(n), e2o = prop.keyOutTemporalEase(n);
         CE.clearKeys(prop);
         var k1 = prop.addKey(e.reveal.start); prop.setValueAtKey(k1, 0);
         var k2 = prop.addKey(e.reveal.end);   prop.setValueAtKey(k2, endValue);
-        CE.setEase(prop, k1, 17, 17);
-        CE.setEase(prop, k2, 17, 17);
+        try {
+            prop.setTemporalEaseAtKey(k1, e1i, e1o);
+            prop.setTemporalEaseAtKey(k2, e2i, e2o);
+        } catch (eEase) { CE.setEase(prop, k1, 17, 17); CE.setEase(prop, k2, 17, 17); }
+    }
+
+    // Exit keyframes (effect Transform fades/drops) are hand-placed relative to
+    // the MASTER page's end. After retime they sit at fixed offsets from layer
+    // START, so on a longer page the exit fires mid-page. Re-anchor them to the
+    // element's own out. Only when the page is LONGER (delta > 0): on shorter
+    // pages the exit trims off and the style hard-cuts, matching the source.
+    function anchorExitKeys(lyr, srcLayer, e) {
+        var masterSpan = srcLayer.outPoint - srcLayer.inPoint;
+        var delta = (e.out - e["in"]) - masterSpan;
+        if (delta <= 0.01) return;
+        var fx = lyr.property("ADBE Effect Parade");
+        if (!fx) return;
+        var cutoff = e["in"] + masterSpan * 0.5;
+        for (var i = 1; i <= fx.numProperties; i++) {
+            var ef = fx.property(i);
+            if (!ef) continue;
+            for (var j = 1; j <= ef.numProperties; j++) {
+                var pr = ef.property(j);
+                if (!pr || pr.propertyType !== PropertyType.PROPERTY || pr.numKeys < 1) continue;
+                var moved = [];
+                for (var k = pr.numKeys; k >= 1; k--) {
+                    if (pr.keyTime(k) <= cutoff) continue;
+                    moved.unshift({
+                        t: pr.keyTime(k) + delta,
+                        v: pr.keyValue(k),
+                        ei: pr.keyInTemporalEase(k),
+                        eo: pr.keyOutTemporalEase(k)
+                    });
+                    pr.removeKey(k);
+                }
+                for (var m = 0; m < moved.length; m++) {
+                    var nk = pr.addKey(moved[m].t);
+                    pr.setValueAtKey(nk, moved[m].v);
+                    try { pr.setTemporalEaseAtKey(nk, moved[m].ei, moved[m].eo); } catch (eE2) {}
+                }
+                if (moved.length) CE.log("exit re-anchored: " + lyr.name + " / " + ef.name + "." + pr.name + " +" + Math.round(delta * 100) / 100 + "s");
+            }
+        }
     }
 
     function boundsFor(layer, t) {
@@ -137,7 +183,7 @@
             var b = boundsFor(li, t);
             if (b.left < 0 || b.right > comp.width || b.top < 0 || b.bottom > comp.height) {
                 CE.log("WARN bounds: " + li.name + " [" + Math.round(b.left) + "," + Math.round(b.top) + "," + Math.round(b.right) + "," + Math.round(b.bottom) + "]");
-                if (mode === "video") {
+                if (mode === "video" || mode === "inplace") {
                     var maxW = comp.width - 160;
                     if (b.width > maxW) {
                         var f = maxW / b.width;
@@ -146,6 +192,21 @@
                         sc.setValue([sv[0] * f, sv[1] * f, sv[2]]);
                         CE.log("WARN shrink applied to " + li.name);
                     }
+                    // shift back into frame: fitting text must never hang off an edge
+                    try {
+                        var b2 = boundsFor(li, t);
+                        var mgn = 40, dx = 0, dy = 0;
+                        if (b2.right > comp.width - mgn) dx = (comp.width - mgn) - b2.right;
+                        if (b2.left + dx < mgn) dx = mgn - b2.left;
+                        if (b2.bottom > comp.height - mgn) dy = (comp.height - mgn) - b2.bottom;
+                        if (b2.top + dy < mgn) dy = mgn - b2.top;
+                        if (dx !== 0 || dy !== 0) {
+                            var posP = li.property("ADBE Transform Group").property("ADBE Position");
+                            var pv = posP.value;
+                            posP.setValue([pv[0] + dx, pv[1] + dy, pv[2]]);
+                            CE.log("WARN shifted into frame: " + li.name + " dx=" + Math.round(dx) + " dy=" + Math.round(dy));
+                        }
+                    } catch (eShift) { CE.log("WARN shift-into-frame failed on " + li.name); }
                 }
             }
             for (var j = i + 1; j < layers.length; j++) {
@@ -176,6 +237,7 @@
             CE.retime(lyr, e["in"], e.out);
             applyText(lyr, e.text, e);
             applyReveal(lyr, e);
+            anchorExitKeys(lyr, srcLayer, e);
 
             var pos = lyr.property("ADBE Transform Group").property("ADBE Position");
             pos.setValue(arr3(e.position, 0));
