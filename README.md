@@ -145,13 +145,58 @@ node caption.mjs run /path/to/raw.mp4 --style my_style
 # → runs/<timestamp>/output.mp4  and  the editable .aep
 ```
 
-Or install the CEP panel and drive it from inside After Effects: **Learn Style**, **caption the selected layer live**, **generate from a file**, **render**.
+Or install the CEP panel and drive it from inside After Effects: **Learn Style**, **caption THIS COMP as edited**, **generate from a file**, **render**, **RAW CUT this comp**.
+
+**Caption an edited comp (comp mode)**
+
+```bash
+cd agent
+node caption.mjs run --from-comp "Comp 1" --style my_style
+```
+
+Comp mode captions the composition *as edited*: the harness renders the comp's own
+audio through the open project's render queue (audio-only output module — seconds, no
+frames drawn, no save needed) and measures picture signals (caption-zone luminance,
+shot changes) from the source files via the comp's layer map, remapped into comp time.
+Captions land at the top of the same comp. Transcribing the raw source file instead of
+the edit — retakes, wrong clock — is a class of bug this mode removes entirely.
+
+---
+
+## Raw Cut
+
+The second engine in this repo (`rawcut/`): point it at a comp full of raw talking-head
+clips and get back **"RAW CUT - \<comp\>"** — story-ordered, retakes gone, dead air gone,
+joined at a measured editor's tightness, with a labeled marker at every cut. One button
+in the panel (**✂️ RAW CUT this comp**) or:
+
+```bash
+rawcut/venv/bin/python3 rawcut/run.py "Comp 2"
+# scan → transcribe → gpt-5.5 story pass → cut engine → verified build (~3-6¢)
+```
+
+The pipeline: Silero VAD speech maps (never dB thresholds, never transcript times),
+word-gap flow cuts, energy-envelope drag trimming, fragment/exact/semantic retake
+removal (the semantic pass is a gpt-5.5 call that catches *paraphrased* superseded
+takes), then a self-correcting verify loop that assembles the cut audio and interrogates
+the result until a pass finds nothing. The editor's cutting profile is *measured from
+their finished videos*, not asked for.
+
+Setup: `python3 -m venv rawcut/venv && rawcut/venv/bin/pip install numpy silero-vad
+onnxruntime torch torchaudio`.
+
+The full doctrine — every rule, the failure that created it, the verification laws
+(including why ASR hallucinates on tight cuts and what to trust instead) — lives in
+**`rawcut/RAWCUT_GUIDE.md`**. The equivalent for style learning is
+**`engine/TEMPLATE_GUIDE.md`**. And **`ARCHITECTURE.md`** tells the whole story: how
+the architecture evolved, every mistake that forced a pivot, and the meta-learnings
+shared by both engines.
 
 ---
 
 ## Status
 
-**Working lab / advanced prototype.** The full loop runs end to end and is dogfooded on real client styles — style learning, self-verification, captioning, in-place editing, the conformance gate with auto-repair, cost metering, and the CEP panel all work today. It is not yet a packaged product, and it currently supports raw text-layer caption comps (precomposed captions are on the roadmap).
+**Working lab / advanced prototype.** The full loop runs end to end and is dogfooded on real client styles — style learning, self-verification, captioning (file mode and comp mode), the raw-cut engine, the conformance gate with auto-repair, cost metering, and the CEP panel all work today. It is not yet a packaged product, and it currently supports raw text-layer caption comps (precomposed captions are on the roadmap).
 
 **Roadmap** (from `PLAN.md`, briefly):
 
