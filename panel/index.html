@@ -47,7 +47,8 @@
     <option value="ml">Malayalam</option>
   </select>
 
-  <button id="goSelected" style="background:#2fa35a">🎯 Caption the SELECTED layer (live, in this project)</button>
+  <button id="goSelected" style="background:#2fa35a">🎯 Caption THIS COMP as edited (live, in this project)</button>
+  <button id="rawcut" style="background:#8a4fd8">✂️ RAW CUT this comp (story + retakes + flow, auto)</button>
   <button id="go" class="secondary">Generate from video file (separate comp)</button>
   <button id="render" class="secondary" disabled>Render MP4</button>
 
@@ -85,6 +86,7 @@ const path = nodeRequire("path");
 const PANEL = fs.realpathSync(
   decodeURIComponent(window.location.pathname.replace(/^\/(?=[A-Za-z]:)/, "")).replace(/\/index\.html$/, ""));
 const AGENT = path.resolve(PANEL, "../agent");
+const RAWCUT = path.resolve(PANEL, "../rawcut");
 const NODE = "/opt/homebrew/bin/node";
 
 // populate styles from the agent registry
@@ -141,23 +143,41 @@ $("go").onclick = () => {
 
 // ---- caption the selected layer, live in the open project ----
 function evalJSX(script, cb) { window.__adobe_cep__.evalScript(script, cb); }
-$("goSelected").onclick = () => {
+// ---- raw cut: story order + retakes + flow, built as "RAW CUT - <comp>" ----
+$("rawcut").onclick = () => {
   const q = "(function(){try{var c=app.project.activeItem;" +
-    "if(!c||!(c instanceof CompItem))return 'ERR:open a composition first';" +
-    "var s=c.selectedLayers;if(s.length<1)return 'ERR:select your video layer in the timeline';" +
-    "var ly=s[0];var src=(ly.source&&ly.source.mainSource&&ly.source.mainSource.file)?ly.source.mainSource.file.fsName:'';" +
-    "if(!src)return 'ERR:selected layer has no source video file';" +
-    "return c.name+'||'+ly.index+'||'+ly.startTime+'||'+src;}catch(e){return 'ERR:'+e.toString();}})()";
+    "if(!c||!(c instanceof CompItem))return 'ERR:click the comp with your raw clips first';" +
+    "return c.name;}catch(e){return 'ERR:'+e.toString();}})()";
   evalJSX(q, (res) => {
     if (!res || res.indexOf("ERR:") === 0) return log("!! " + (res || "no response from AE"));
-    const [compName, layerIndex, startTime, src] = res.split("||");
-    if (!fs.existsSync(src)) return log("!! source file not found: " + src);
+    const compName = res;
+    $("rawcut").disabled = true;
+    logEl.textContent = 'raw cutting "' + compName + '" — scan, transcribe, story pass, cut engine, build (a few minutes)...';
+    const child = cp.spawn(path.join(RAWCUT, "venv/bin/python3"),
+      [path.join(RAWCUT, "run.py"), compName], { cwd: RAWCUT });
+    child.stdout.on("data", (d) => log(d.toString().trimEnd()));
+    child.stderr.on("data", (d) => log("!! " + d.toString().trimEnd()));
+    child.on("close", (code) => {
+      $("rawcut").disabled = false;
+      log(code === 0 ? "\n✓ RAW CUT comp is in your project — markers explain every cut." : "\n✗ failed (exit " + code + ")");
+    });
+  });
+};
+
+$("goSelected").onclick = () => {
+  // comp mode: caption the ACTIVE COMP as edited — the harness renders the comp
+  // itself (cuts, retimes, scaling, edited audio) and captions that, in comp time.
+  const q = "(function(){try{var c=app.project.activeItem;" +
+    "if(!c||!(c instanceof CompItem))return 'ERR:click your composition first (Project panel or timeline)';" +
+    "return c.name;}catch(e){return 'ERR:'+e.toString();}})()";
+  evalJSX(q, (res) => {
+    if (!res || res.indexOf("ERR:") === 0) return log("!! " + (res || "no response from AE"));
+    const compName = res;
     const style = registry[$("style").value];
     if (!style || !style.aiTemplate) return log("!! live in-place mode needs an AI-verified style (pick one ending in _ai)");
     $("goSelected").disabled = true; $("go").disabled = true;
-    logEl.textContent = 'captioning "' + compName + '" layer ' + layerIndex + ' live...';
-    const args2 = [path.join(AGENT, "caption.mjs"), "run", src, "--style", $("style").value,
-      "--inplace", "--target-comp", compName, "--target-layer", layerIndex, "--layer-start", startTime];
+    logEl.textContent = 'captioning comp "' + compName + '" as edited (rendering preview first — this takes a minute)...';
+    const args2 = [path.join(AGENT, "caption.mjs"), "run", "--from-comp", compName, "--style", $("style").value];
     if ($("lang").value) args2.push("--lang", $("lang").value);
     const child = cp.spawn(NODE, args2, { cwd: AGENT });
     child.stdout.on("data", (d) => log(d.toString().trimEnd()));

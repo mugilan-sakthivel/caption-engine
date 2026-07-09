@@ -32,20 +32,25 @@ function sh(cmd, opts = {}) { return execSync(cmd, { encoding: "utf8", stdio: ["
 
 // ---------- args ----------
 const args = process.argv.slice(2);
-if (args[0] !== "run" || !args[1]) die("usage: node caption.mjs run <video> --style <name> [--lang en] [--from-pages] [--composer gpt|claude]");
-const videoPath = path.resolve(args[1]);
+if (args[0] !== "run" || !args[1]) die("usage: node caption.mjs run <video>|--from-comp <comp> --style <name> [--lang en] [--from-pages] [--composer gpt|claude]");
+// --from-comp: caption the OPEN project's comp AS EDITED — render the comp itself
+// (picture + edited audio, comp time) and run the pipeline on that render, so cuts,
+// retimed segments, and scaling are what the viewer actually sees.
+const fromComp = args.includes("--from-comp") ? args[args.indexOf("--from-comp") + 1] : null;
+let videoPath = fromComp ? null : path.resolve(args[1]);
+let compInfo = null; // set by the --from-comp export (comp facts + video segment map)
 const styleName = args[args.indexOf("--style") + 1];
 const lang = args.includes("--lang") ? args[args.indexOf("--lang") + 1] : null;
 const fromPages = args.includes("--from-pages");
 const composer = args.includes("--composer") ? args[args.indexOf("--composer") + 1] : "gpt";
 const noRender = args.includes("--no-render");
 // --inplace: build captions into the OPEN AE project's comp (no video import, no render, no save)
-const inplace = args.includes("--inplace");
-const targetComp = args.includes("--target-comp") ? args[args.indexOf("--target-comp") + 1] : null;
-const targetLayerIndex = args.includes("--target-layer") ? parseInt(args[args.indexOf("--target-layer") + 1]) : 0;
+const inplace = args.includes("--inplace") || !!fromComp;
+let targetComp = args.includes("--target-comp") ? args[args.indexOf("--target-comp") + 1] : (fromComp || null);
+const targetLayerIndex = args.includes("--target-layer") ? parseInt(args[args.indexOf("--target-layer") + 1]) : 1;
 const layerStart = args.includes("--layer-start") ? parseFloat(args[args.indexOf("--layer-start") + 1]) : 0;
 if (inplace && !targetComp) die("--inplace requires --target-comp");
-if (!fs.existsSync(videoPath)) die("video not found: " + videoPath);
+if (!fromComp && !fs.existsSync(videoPath)) die("video not found: " + videoPath);
 
 const registry = JSON.parse(fs.readFileSync(path.join(HERE, "templates.json"), "utf8"));
 const tpl = registry[styleName];
@@ -56,50 +61,91 @@ const runDir = path.join(HERE, "runs", new Date().toISOString().replace(/[:.]/g,
 fs.mkdirSync(runDir, { recursive: true });
 log("run", `artifacts -> ${runDir}`);
 
+// ---------- 0b. --from-comp: render the edited comp to a preview ----------
+if (fromComp) {
+  const ENGINE0 = path.resolve(HERE, "../engine");
+  const xpOut = path.join(runDir, "comp_info.json");
+  const xpLog = path.join(runDir, "comp_export.log");
+  fs.writeFileSync(path.join(ENGINE0, "comp_export_params.json"),
+    JSON.stringify({ compName: fromComp, previewBase: path.join(runDir, "comp_preview"), outJson: xpOut, logPath: xpLog }, null, 2));
+  log("comp", `rendering "${fromComp}" inside your open AE (render queue) — the preview carries the comp's own edited picture + audio ...`);
+  sh(`osascript -e 'with timeout of 600 seconds' -e 'tell application "${AE_APP}" to DoScriptFile "${path.join(ENGINE0, "comp_export.jsx")}"' -e 'end timeout'`);
+  const xl = fs.existsSync(xpLog) ? fs.readFileSync(xpLog, "utf8").replace(/\r/g, "\n") : "no export log";
+  if (!/\bOK\b/.test(xl)) die("comp export failed: " + xl.trim());
+  compInfo = JSON.parse(fs.readFileSync(xpOut, "utf8"));
+  targetComp = compInfo.comp;
+  videoPath = compInfo.preview;
+  log("comp", `edited audio exported + ${compInfo.segments.length} video segment(s) mapped — no video render needed`);
+}
+
 // ---------- 1. probe ----------
 const probe = JSON.parse(sh(`ffprobe -v error -print_format json -show_format -show_streams "${videoPath}"`));
 const vstream = probe.streams.find((s) => s.codec_type === "video");
 // comp dims are template-native (text sizes/positions live in that space);
 // the source video is scaled to fit by the assembler (V.width / V.srcWidth)
+// --from-comp previews are audio-only: picture facts come from the comp itself.
 const video = {
   path: videoPath,
-  srcWidth: vstream.width, srcHeight: vstream.height,
-  width: tpl.compWidth || vstream.width, height: tpl.compHeight || vstream.height,
-  fps: Math.round(eval(vstream.r_frame_rate) * 100) / 100,
+  srcWidth: compInfo ? compInfo.w : vstream.width, srcHeight: compInfo ? compInfo.h : vstream.height,
+  width: tpl.compWidth || (compInfo ? compInfo.w : vstream.width), height: tpl.compHeight || (compInfo ? compInfo.h : vstream.height),
+  fps: compInfo ? Math.round(compInfo.fps * 100) / 100 : Math.round(eval(vstream.r_frame_rate) * 100) / 100,
   duration: Math.round(parseFloat(probe.format.duration) * 1000) / 1000,
 };
-log("probe", `${video.srcWidth}x${video.srcHeight} @${video.fps} ${video.duration}s`);
+log("probe", `${video.srcWidth}x${video.srcHeight} @${video.fps} ${video.duration}s${compInfo ? " (comp facts + edited audio)" : ""}`);
 
 // ---------- 1b. scene luminance in the caption zone ----------
 // Styles with light/dark color variants must pick by contrast against the actual
 // scene. Measured per second in the band where captions live (center, y 50-88%).
 // 0 = black, 255 = white. Measured facts are the harness's job, never the model's.
-function lumaTimeline(vp) {
-  const raw = sh(`ffmpeg -v error -i "${vp}" -vf "crop=iw*0.8:ih*0.38:iw*0.1:ih*0.5,fps=2,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-" -f null - 2>/dev/null`);
+// Measured over segments: each {file, ss (source seek), dur, offset (comp time)}.
+// Plain video = one segment covering the whole file. --from-comp = the comp's own
+// video layers, measured straight from their SOURCE files — no video render.
+function measureSegments() {
+  if (!compInfo) return [{ file: videoPath, ss: 0, dur: video.duration, offset: 0 }];
+  const end = Math.min(compInfo.workStart + compInfo.workDur, compInfo.dur);
+  return compInfo.segments
+    .map((s) => {
+      const a = Math.max(s.in, compInfo.workStart), b = Math.min(s.out, end);
+      return { file: s.file, ss: a - s.start, dur: b - a, offset: a };
+    })
+    .filter((s) => s.dur > 0.1 && fs.existsSync(s.file));
+}
+function lumaTimeline(segs) {
   const perSec = {};
-  let t = 0;
-  for (const line of raw.split("\n")) {
-    const mt = line.match(/pts_time:([\d.]+)/);
-    if (mt) { t = parseFloat(mt[1]); continue; }
-    const mv = line.match(/YAVG=([\d.]+)/);
-    if (mv) (perSec[Math.floor(t)] ||= []).push(parseFloat(mv[1]));
+  for (const g of segs) {
+    const raw = sh(`ffmpeg -v error -ss ${g.ss.toFixed(3)} -t ${g.dur.toFixed(3)} -i "${g.file}" -vf "crop=iw*0.8:ih*0.38:iw*0.1:ih*0.5,fps=2,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-" -f null - 2>/dev/null`);
+    let t = 0;
+    for (const line of raw.split("\n")) {
+      const mt = line.match(/pts_time:([\d.]+)/);
+      if (mt) { t = parseFloat(mt[1]); continue; }
+      const mv = line.match(/YAVG=([\d.]+)/);
+      if (mv) (perSec[Math.floor(t + g.offset)] ||= []).push(parseFloat(mv[1]));
+    }
   }
   return Object.keys(perSec).map(Number).sort((a, b) => a - b)
     .map((s) => `${s}s:${Math.round(perSec[s].reduce((a, b) => a + b, 0) / perSec[s].length)}`)
     .join(" ");
 }
+const SEGS = measureSegments();
 let sceneLuma = "";
 try {
-  sceneLuma = lumaTimeline(videoPath);
-  log("luma", `caption-zone scene luminance measured (${sceneLuma.split(" ").length} samples)`);
+  sceneLuma = lumaTimeline(SEGS);
+  log("luma", `caption-zone scene luminance measured (${sceneLuma.split(" ").length} samples, ${SEGS.length} segment(s))`);
 } catch (eL) { log("luma", "luminance measurement failed — composing without it"); }
 
 // ---------- 1c. scene cuts ----------
 // Editors align caption pages with shot changes. Measured, fed to the composer.
+// In comp mode every segment seam IS a cut (the editor's own edit points), plus
+// any shot changes inside a segment's source footage.
 let sceneCuts = "";
 try {
-  const cutsRaw = sh(`ffmpeg -v error -i "${videoPath}" -vf "select='gt(scene,0.3)',metadata=print:key=lavfi.scene_score:file=-" -f null - 2>/dev/null`);
-  sceneCuts = [...cutsRaw.matchAll(/pts_time:([\d.]+)/g)].map((m) => Math.round(parseFloat(m[1]) * 100) / 100).join(", ");
+  const cuts = new Set();
+  if (compInfo) for (const g of SEGS) { if (g.offset > 0.05) cuts.add(Math.round(g.offset * 100) / 100); }
+  for (const g of SEGS) {
+    const raw = sh(`ffmpeg -v error -ss ${g.ss.toFixed(3)} -t ${g.dur.toFixed(3)} -i "${g.file}" -vf "select='gt(scene,0.3)',metadata=print:key=lavfi.scene_score:file=-" -f null - 2>/dev/null`);
+    for (const m of raw.matchAll(/pts_time:([\d.]+)/g)) cuts.add(Math.round((parseFloat(m[1]) + g.offset) * 100) / 100);
+  }
+  sceneCuts = [...cuts].sort((a, b) => a - b).join(", ");
   log("cuts", `scene cuts at: ${sceneCuts || "(none)"}`);
 } catch (eC) { log("cuts", "cut detection failed — composing without it"); }
 

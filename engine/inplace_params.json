@@ -1,14 +1,14 @@
 {
-  "templateAep": "/Users/mugilansakthivel/Downloads/Akarshana testimonial 02.aep",
-  "srcComp": "subtitles - akarshana",
+  "templateAep": "/Users/mugilansakthivel/Downloads/Newest Viral Editing Style.aep",
+  "srcComp": "NEWEST viral editing style Linked Comp 01",
   "capsComp": "CE_CAPTIONS",
-  "w": 2160,
-  "h": 3840,
-  "fps": 24,
-  "dur": 27.904,
-  "targetComp": "MyEdit",
+  "w": 1080,
+  "h": 1920,
+  "fps": 29.97,
+  "dur": 119.987,
+  "targetComp": "Comp 1",
   "targetLayerIndex": 1,
   "layerStart": 0,
-  "prepLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-07T10-39-41/prep.log",
-  "nestLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-07T10-39-41/nest.log"
+  "prepLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-09T03-34-14/prep.log",
+  "nestLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-09T03-34-14/nest.log"
 }

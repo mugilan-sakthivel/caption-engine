@@ -20,3 +20,13 @@ out/
 *.m4a
 renders/
 output/
+*.aif
+*.mp3
+agent/runs/
+rawcut/audio/
+engine/*.log
+engine/rawcut_scan.json
+engine/rawcut_cuts.json
+engine/*_params.json
+engine/inplace_params.json
+rawcut/projects/*/semantic_drops.json

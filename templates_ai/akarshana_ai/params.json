@@ -5,13 +5,13 @@
   "masterLayer": null,
   "outComp": "CE_CAPTIONS",
   "video": {
-    "path": "/Users/mugilansakthivel/Documents/2026 content creation/Intro 2026.mp4",
-    "srcWidth": 2160,
-    "srcHeight": 3840,
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-08T14-12-19/comp_preview.mp4",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
     "width": 2160,
     "height": 3840,
-    "fps": 24,
-    "duration": 27.904
+    "fps": 29.97,
+    "duration": 41.375
   },
   "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/akarshana_ai/assembler_video.log",
   "saveAs": null

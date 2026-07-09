@@ -1,0 +1,54 @@
+{
+ "comp": "ROUGH CUT 2",
+ "cache": "semantic_drops_2.json",
+ "files": {
+  "4168": "/Users/mugilansakthivel/Downloads/IMG_4168.MOV",
+  "4172": "/Users/mugilansakthivel/Downloads/IMG_4172.MOV",
+  "4175": "/Users/mugilansakthivel/Downloads/IMG_4175.MOV",
+  "4176": "/Users/mugilansakthivel/Downloads/IMG_4176.MOV"
+ },
+ "ranges": [
+  [
+   "4168",
+   8.8,
+   20.3,
+   "HOOK: IG video tool -> photo AI; India has no access (last take)"
+  ],
+  [
+   "4172",
+   21.4,
+   30.7,
+   "ANNOUNCE: image AI from WhatsApp/IG/FB to Meta AI; some countries only"
+  ],
+  [
+   "4172",
+   37.1,
+   42.6,
+   "CAPABILITIES: real-time information search"
+  ],
+  [
+   "4172",
+   43.85,
+   60.2,
+   "CAPABILITIES: correctaana data-va code ezhuthi, accurate show"
+  ],
+  [
+   "4172",
+   65.9,
+   82.8,
+   "THINKING: thinking ability, perfect images, top-3 model"
+  ],
+  [
+   "4175",
+   8.6,
+   12.1,
+   "CTA: share to that AI-posting friend"
+  ],
+  [
+   "4176",
+   4.2,
+   17.4,
+   "CTA: comment META for the how-to"
+  ]
+ ]
+}
