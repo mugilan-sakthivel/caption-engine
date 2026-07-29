@@ -15,6 +15,9 @@ Editor profile (measured from Mugilan's finished cuts, 2026-07-09):
   at most one deliberate sentence-boundary beat per video.
 """
 import json, re, subprocess, sys, os
+
+import openai_call
+os.environ["PATH"] = os.environ.get("PATH", "") + ":/opt/homebrew/bin:/usr/local/bin"
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -112,10 +115,26 @@ def drag_trim(clip, word_start, speech_end):
     return t if speech_end - t > 0.35 else speech_end
 
 # ---- 5. semantic retake pass (gpt-5.5) --------------------------------------
+def _no_range_kills(drops):
+    """A semantic drop may trim WITHIN a story range, never erase one. The story
+    pass places deliberate repeats (hook + callback) that look like retakes to a
+    line-level detector — killing a whole planned range is above its pay grade."""
+    kept = []
+    for d in drops:
+        killed = False
+        for clip, a, b, why in RANGES:
+            if d["clip"] == clip and d["start"] <= a + 0.5 and d["end"] >= b - 0.5:
+                print(f"  semantic drop IGNORED (would erase story range {clip} [{a}-{b}] "
+                      f"'{why[:40]}'): {d.get('reason','')[:60]}")
+                killed = True
+                break
+        if not killed: kept.append(d)
+    return kept
+
 def semantic_retakes():
     cache = os.path.join(os.path.dirname(STORY_PATH), CACHE)
-    if os.path.exists(cache): return json.load(open(cache))
-    key = re.search(r"OPENAI_API_KEY=(\S+)", open(f"{HERE}/../agent/.env").read()).group(1)
+    if os.path.exists(cache): return _no_range_kills(json.load(open(cache)))
+    key = openai_call.api_key()
     lines = []
     for clip, a, b, why in RANGES:
         for w in words_of(clip):
@@ -125,18 +144,48 @@ def semantic_retakes():
               "Find SUPERSEDED TAKES: a phrase/sentence attempt that is re-said later (exactly or "
               "paraphrased, e.g. 'and idhuthan andha searching capability' superseded by 'so adhuthan "
               "indha image oda searching capability...'). Keep the LAST complete take; mark earlier "
-              "attempts for deletion. Also mark dangling incomplete fragments. Output ONLY JSON: "
+              "attempts for deletion. Also mark dangling incomplete fragments. Also mark TRAILING "
+              "WRAP-UP clauses that merely restate a point already made in the same passage "
+              "(redundant sentence tails, e.g. a closing '...romba helpful irukkum' after the tip "
+              "is fully explained) — the editor cuts these.\n"
+              "NOT a retake — never delete: deliberate rhetorical repetition (a key phrase "
+              "re-used for structure or emphasis, e.g. 'minister change...' then later "
+              "'system change...'), and first attempts that are COMPLETE sentences — a take "
+              "is only superseded when it is broken/incomplete AND the same content is "
+              "re-said complete later. When unsure, KEEP (the editor removes; you only flag "
+              "certainties — a wrongly deleted line costs far more than a kept stumble).\n"
+              "Output ONLY JSON: "
               '[{"clip":"4158","start":23.2,"end":26.6,"reason":"..."}] — spans to DELETE, '
               "conservative (only clear retakes).\n\n" + "\n".join(lines))
     body = json.dumps({"model": "gpt-5.5", "messages": [{"role": "user", "content": prompt}]})
-    r = subprocess.run(["curl", "-s", "https://api.openai.com/v1/chat/completions",
-                        "-H", f"Authorization: Bearer {key}", "-H", "Content-Type: application/json",
-                        "-d", body], capture_output=True, text=True)
-    txt = json.loads(r.stdout)["choices"][0]["message"]["content"]
-    txt = re.sub(r"^```(json)?|```$", "", txt.strip(), flags=re.M).strip()
-    drops = json.loads(txt)
-    json.dump(drops, open(cache, "w"), indent=1)
-    return drops
+    # long reasoning calls sometimes come back EMPTY (connection idle-closed);
+    # retry with backoff, and degrade to "no semantic drops" rather than dying —
+    # the deterministic VAD/flow/retake rules still produce a valid cut.
+    # Degrading to "no semantic drops" is only acceptable for a TRANSIENT
+    # failure. On a terminal one (out of credit, bad key, unknown model) the old
+    # code printed a warning and silently shipped a WORSE CUT — the user got a
+    # quietly degraded edit and a 120-char truncated reason. Terminal now stops.
+    drops = None
+    try:
+        stdout = openai_call.call(body, key=key, timeout=900, what="semantic pass")
+        txt = json.loads(stdout)["choices"][0]["message"]["content"]
+        txt = re.sub(r"^```(json)?|```$", "", txt.strip(), flags=re.M).strip()
+        drops = json.loads(txt)
+    except openai_call.OpenAIError as e:
+        raise SystemExit(
+            f"FATAL: semantic retake pass cannot run — {e}\n"
+            "Refusing to silently ship a lower-quality cut. Fix the cause above, "
+            "then rerun.")
+    except openai_call.OpenAITransient as e:
+        print(f"semantic pass unavailable ({e}) — continuing WITHOUT semantic "
+              "retake drops (deterministic rules only); rerun later to add them")
+        return []
+    except (ValueError, KeyError, IndexError) as e:
+        print(f"semantic pass returned unparseable JSON ({e}) — continuing "
+              "WITHOUT semantic retake drops; rerun later to add them")
+        return []
+    json.dump(drops, open(cache, "w"), indent=1)   # cache RAW; filter at use
+    return _no_range_kills(drops)
 
 # ---- cut construction -------------------------------------------------------
 def build(extra_drops):
@@ -190,10 +239,16 @@ def build(extra_drops):
                 so = min(so, ws[oi + 1]["s"] - 0.03)
             # 4. fragment-retake: tail word is a prefix of what follows the cut
             si, so = max(si, 0), min(so, b + 1.0)
-            if so - si < 0.15: continue
+            # sliver rules (measured from the editor's pass 2026-07-17: kept nothing
+            # under 0.54s, deleted every <0.5s fragment the flow-cutter produced)
+            if so - si < 0.50:
+                log.append(f"{clip}: dropped {so-si:.2f}s sliver @{si:.2f}"); continue
+            wtag = why if first else "(flow join)"
+            if so - si < 1.2 and len(g) <= 2:
+                wtag = "CHECK sliver: " + wtag   # editor deletes most of these — flag it
             items.append({"file": src_file(clip), "clip": clip, "src_in": round(si, 3),
                           "src_out": round(so, 3), "at": round(pos, 3),
-                          "why": why if first else "(flow join)",
+                          "why": wtag,
                           "w0": norm(w0["w"]), "wN": norm(wN["w"])})
             pos += so - si; first = False
     # fragment-retake across consecutive items
@@ -221,15 +276,35 @@ def assemble(items):
     sh(f'ffmpeg -y -v error -f concat -safe 0 -i "{HERE}/audio/_concat.txt" -c copy "{out}"')
     return out
 
+_SCRIBE_ROUNDS = 0
+_SCRIBE_ROUND_CAP = 2  # each round bills the FULL cut duration — round 1 finds
+                       # retakes, round 2 confirms zero; later rounds are VAD-only
+
 def verify(items):
+    global _SCRIBE_ROUNDS
     out = assemble(items)
-    key = re.search(r"ELEVENLABS_API_KEY=(\S+)", open(f"{HERE}/../agent/.env").read()).group(1)
-    r = subprocess.run(["curl", "-s", "-X", "POST", "https://api.elevenlabs.io/v1/speech-to-text",
-                        "-H", f"xi-api-key: {key}", "-F", "model_id=scribe_v1",
-                        "-F", f"file=@{out}", "-F", "timestamps_granularity=word"],
-                       capture_output=True, text=True)
-    d = json.loads(r.stdout)
-    open(f"{HERE}/audio/_verify.json", "w").write(r.stdout)
+    # asr.py picks the engine (Scribe-chunked -> local whisper) and coverage-checks;
+    # the old direct Scribe call here died outright when credits hit 0. Language is
+    # pinned from the source transcripts so whisper can't wander off-language on
+    # tight-cut audio.
+    sys.path.insert(0, HERE)
+    from asr import transcribe, detect_lang
+    d = {"words": [], "engine": "none"}
+    if _SCRIBE_ROUNDS >= _SCRIBE_ROUND_CAP:
+        print(f"  (verify round beyond Scribe cap {_SCRIBE_ROUND_CAP} — VAD-only)")
+    else:
+        lang = detect_lang(" ".join(w["w"] for w in words_of(CLIPS[0])[:80]))
+        try:
+            # allow_whisper=False: loading the 3GB whisper model onto Metal while AE
+            # is open has frozen the machine — verify degrades to VAD-only instead
+            d = transcribe(out, f"{HERE}/audio/_verify.json", language=lang, allow_whisper=False)
+            if d.get("engine", "").startswith("scribe"):
+                _SCRIBE_ROUNDS += 1
+        except Exception as e:
+            # transcription is one of several verify signals — losing it degrades the
+            # text checks to nothing but VAD gates still protect the cut. Never crash.
+            print(f"  verify transcription unavailable ({str(e)[:80]}) — VAD-only round")
+            d = {"words": [], "engine": "none"}
     words = [w for w in d.get("words", []) if w["type"] == "word" and w["end"] - w["start"] > 0.05]
     toks = [norm(w["text"]) for w in words]
     dups = [(i, toks[i]) for i in range(len(toks) - 1) if toks[i] and toks[i] == toks[i + 1]]
@@ -255,7 +330,34 @@ def verify(items):
                  for s, en in [(x["start"], x["end"]) for x in ts])
         if not ok:
             missing.append((round(t, 2), e["w0"]))
-    return len(toks), dups, gaps, missing
+    # ACTIONABLE retake drops (comp-time spans of the EARLIER occurrence).
+    # A phrase of >=3 tokens said twice within 20s is an immediate re-take; the
+    # editor keeps the later one. Only with a Scribe transcript — whisper's dup
+    # noise made this advisory-only for good reason.
+    retakes = []
+    if d.get("engine", "").startswith("scribe"):
+        used = set()
+        for n in (6, 5, 4, 3):
+            for i in range(len(toks) - n):
+                if not all(toks[i:i + n]) or any(k in used for k in range(i, i + n)):
+                    continue
+                for j in range(i + n, len(toks) - n + 1):
+                    # 8s window + few words between: a stumble-retake is ADJACENT.
+                    # Rhetorical echoes ("minister change... system change...") sit
+                    # 10-20s apart with full sentences between — cutting those cost
+                    # the editor ~45min of manual restore on video 34.
+                    if words[j]["start"] - words[i]["start"] > 8:
+                        break
+                    if toks[j:j + n] == toks[i:i + n]:
+                        if j - (i + n) > 8:
+                            break
+                        a, b = words[i]["start"], words[i + n - 1]["end"]
+                        if b - a <= 12:
+                            retakes.append((round(a, 2), round(b, 2),
+                                            " ".join(toks[i:i + n])[:40]))
+                            used.update(range(i, i + n))
+                        break
+    return len(toks), dups, gaps, missing, retakes
 
 def autofix(items, gaps, drops=None):
     fixed = 0
@@ -303,12 +405,31 @@ if __name__ == "__main__":
     items, dur, log = build(drops)
     print(f"\nbuild: {len(items)} segments, {dur:.1f}s")
     for L in log: print("  " + L)
-    for rnd in range(1, 6):
-        n, dups, gaps, missing = verify(items)
-        print(f"\nVERIFY {rnd}: {n} words | dups={len(dups)} | vad-gaps={len(gaps)} | clipped-onsets={len(missing)}")
+    retake_rounds = 0
+    for rnd in range(1, 7):
+        n, dups, gaps, missing, retakes = verify(items)
+        print(f"\nVERIFY {rnd}: {n} words | dups={len(dups)} | vad-gaps={len(gaps)} "
+              f"| clipped-onsets={len(missing)} | verified-retakes={len(retakes)}")
         for i, t in dups[:6]: print(f"  dup: {t}")
         for t, g in gaps[:8]: print(f"  gap {g}s @ {t}s")
         for t, w in missing[:6]: print(f"  onset clipped @ {t}s: '{w}'")
+        # remove VERIFIED retakes: map the earlier occurrence's comp span back to
+        # source time on the owning item(s), add as drops, rebuild the cut
+        if retakes and retake_rounds < 2:
+            retake_rounds += 1
+            for a, b, txt in retakes:
+                for e in items:
+                    e_end = e["at"] + (e["src_out"] - e["src_in"])
+                    ov_a, ov_b = max(a, e["at"]), min(b, e_end)
+                    if ov_b - ov_a > 0.15:
+                        cid = re.sub(r"\.[^.]+$", "", os.path.basename(e["file"]))
+                        drops.append({"clip": cid,
+                                      "start": round(e["src_in"] + (ov_a - e["at"]) - 0.03, 3),
+                                      "end": round(e["src_in"] + (ov_b - e["at"]) + 0.03, 3),
+                                      "reason": f"verified re-take: '{txt}' re-said later"})
+                        print(f"  RETAKE CUT: '{txt}' @{a}s (kept the later take)")
+            items, dur, _ = build(drops)
+            continue
         for t, w in missing:  # widen the lead so the word survives (bounded)
             for e in items:
                 if abs(e["at"] - t) < 0.1 and e.get("_widen", 0) < 3:
@@ -334,7 +455,43 @@ if __name__ == "__main__":
         if not bg: break
         items, dur, _ = autofix(items, bg, drops)
         print(f"breath-squeeze: {len(bg)} pause(s), now {dur:.1f}s")
-    doc = {"comp": COMP_NAME, "w": 1080, "h": 1920, "fps": FPS,
+    # word-integrity pass: a segment boundary must NEVER clip into a word (the
+    # "2s word with 0.8s left" hook failure). Snap boundaries outward to word
+    # edges (bounded 0.4s), and kill slivers that contain no complete word.
+    _cleaned = []
+    for e in items:
+        _cid = re.sub(r"\.[^.]+$", "", os.path.basename(e["file"]))
+        _inside = [w for w in words_of(_cid)
+                   if w["e"] > e["src_in"] + 0.02 and w["s"] < e["src_out"] - 0.02]
+        if not _inside:
+            if e["src_out"] - e["src_in"] < 0.6:
+                print(f"  sliver DROPPED: {_cid} [{e['src_in']}-{e['src_out']}] "
+                      f"(no complete word inside)")
+                continue
+            _cleaned.append(e); continue
+        if _inside[0]["s"] < e["src_in"]:
+            e["src_in"] = round(max(_inside[0]["s"] - 0.05, e["src_in"] - 0.40, 0.0), 3)
+        if _inside[-1]["e"] > e["src_out"]:
+            e["src_out"] = round(min(_inside[-1]["e"] + 0.05, e["src_out"] + 0.40), 3)
+        _cleaned.append(e)
+    if len(_cleaned) != len(items):
+        print(f"  word-integrity: {len(items) - len(_cleaned)} sliver(s) removed")
+    items = _cleaned
+    pos = 0.0
+    for e in items: e["at"] = round(pos, 3); pos += e["src_out"] - e["src_in"]
+    dur = pos
+
+    # build comp must match the SOURCE comp (4K portrait clips in a hardcoded
+    # 1080x1920 comp render 2x-zoomed); story carries the scanned dims, scan json
+    # is the fallback for stories written before this field existed.
+    _sw, _sh, _sfps = 1080, 1920, FPS
+    try:
+        _scan = json.load(open(f"{HERE}/../engine/rawcut_scan.json"))
+        _sw, _sh, _sfps = _scan["w"], _scan["h"], _scan["fps"]
+    except Exception:
+        pass
+    doc = {"comp": COMP_NAME,
+           "w": STORY.get("w", _sw), "h": STORY.get("h", _sh), "fps": STORY.get("fps", _sfps),
            "dur": round(dur + 0.5, 2),
            "items": [{k: e[k] for k in ("file", "src_in", "src_out", "at", "why")} for e in items]}
     json.dump(doc, open(f"{HERE}/../engine/rawcut_cuts.json", "w"), indent=1)
