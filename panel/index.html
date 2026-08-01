@@ -23,6 +23,11 @@
          line-height: 1.5; white-space: pre-wrap; color: #b6e3b6; }
   .pill { display: inline-block; background: #2a2a2a; border-radius: 10px; padding: 2px 8px; margin: 2px 3px 0 0;
           font-size: 10px; color: #aaa; }
+  .checks { margin-top: 6px; }
+  .chk { display: flex; align-items: flex-start; gap: 7px; margin: 0 0 5px; color: #ddd; font-size: 11.5px;
+         cursor: pointer; }
+  .chk input { margin: 1px 0 0; accent-color: #4f7dff; cursor: pointer; }
+  .chk em { color: #7d7d7d; font-style: normal; }
 </style>
 </head>
 <body>
@@ -49,8 +54,23 @@
 
   <button id="goSelected" style="background:#2fa35a">🎯 Caption THIS COMP as edited (live, in this project)</button>
   <button id="rawcut" style="background:#8a4fd8">✂️ RAW CUT this comp (story + retakes + flow, auto)</button>
+  <button id="cleanaudio" style="background:#c47a2b">🎙 Clean Audio (speech only, into this comp)</button>
   <button id="go" class="secondary">Generate from video file (separate comp)</button>
   <button id="render" class="secondary" disabled>Render MP4</button>
+
+  <hr style="border:0;border-top:1px solid #2c2c2c;margin:16px 0 4px">
+  <label style="color:#7fb2ff">Add layers to THIS comp</label>
+  <div class="checks">
+    <label class="chk"><input type="checkbox" id="lyrBg" checked>
+      <span>Black background <em>— comp-sized solid, pinned to the bottom</em></span></label>
+    <label class="chk"><input type="checkbox" id="lyrBroll">
+      <span>B-ROLL track <em>— empty guide above your video, drop clips onto it</em></span></label>
+    <label class="chk"><input type="checkbox" id="lyrAdjust">
+      <span>Adjustment layer <em>— top of the stack, for grade/effects</em></span></label>
+    <label class="chk"><input type="checkbox" id="lyrNull">
+      <span>Null control <em>— parent layers to it to move them together</em></span></label>
+  </div>
+  <button id="addLayers" style="background:#3a6ea5">➕ Add selected layers</button>
 
   <hr style="border:0;border-top:1px solid #2c2c2c;margin:16px 0 4px">
   <label style="color:#c9a86a">Learn a NEW style (AI creates + self-verifies the template)</label>
@@ -144,6 +164,25 @@ $("go").onclick = () => {
 // ---- caption the selected layer, live in the open project ----
 function evalJSX(script, cb) { window.__adobe_cep__.evalScript(script, cb); }
 // ---- raw cut: story order + retakes + flow, built as "RAW CUT - <comp>" ----
+$("cleanaudio").onclick = () => {
+  const q = "(function(){try{var c=app.project.activeItem;" +
+    "if(!c||!(c instanceof CompItem))return 'ERR:click the comp first';" +
+    "return c.name;}catch(e){return 'ERR:'+e.toString();}})()";
+  evalJSX(q, (res) => {
+    if (!res || res.indexOf("ERR:") === 0) return log("!! " + (res || "no response from AE"));
+    $("cleanaudio").disabled = true;
+    logEl.textContent = 'cleaning audio of "' + res + '" — export, speech isolation (CPU, ~1-2 min), layer back...';
+    const child = cp.spawn(path.join(RAWCUT, "venv/bin/python3"),
+      [path.join(RAWCUT, "clean_comp.py"), res], { cwd: RAWCUT });
+    child.stdout.on("data", (d) => log(d.toString().trimEnd()));
+    child.stderr.on("data", (d) => log("!! " + d.toString().trimEnd()));
+    child.on("close", (code) => {
+      $("cleanaudio").disabled = false;
+      log(code === 0 ? "\n✓ CLEAN SPEECH layer added — mute the clip audio to compare." : "\n✗ failed (exit " + code + ")");
+    });
+  });
+};
+
 $("rawcut").onclick = () => {
   const q = "(function(){try{var c=app.project.activeItem;" +
     "if(!c||!(c instanceof CompItem))return 'ERR:click the comp with your raw clips first';" +
@@ -161,6 +200,67 @@ $("rawcut").onclick = () => {
       $("rawcut").disabled = false;
       log(code === 0 ? "\n✓ RAW CUT comp is in your project — markers explain every cut." : "\n✗ failed (exit " + code + ")");
     });
+  });
+};
+
+// ---- add utility layers to the ACTIVE comp (pure ExtendScript, no round-trip) ----
+// Everything happens inside ONE undo group so a click is one ⌘Z, and every layer
+// is idempotent by name: clicking twice never stacks duplicates.
+$("addLayers").onclick = () => {
+  const want = {
+    bg: $("lyrBg").checked, broll: $("lyrBroll").checked,
+    adjust: $("lyrAdjust").checked, nul: $("lyrNull").checked,
+  };
+  if (!want.bg && !want.broll && !want.adjust && !want.nul)
+    return log("!! tick at least one layer first");
+
+  const jsx = "(function(){try{" +
+    "var c=app.project.activeItem;" +
+    "if(!c||!(c instanceof CompItem))return 'ERR:click the comp first (Project panel or timeline)';" +
+    // find-by-name so a second click updates instead of duplicating
+    "function find(n){for(var i=1;i<=c.numLayers;i++){if(c.layer(i).name===n)return c.layer(i);}return null;}" +
+    "var made=[],kept=[];" +
+    "app.beginUndoGroup('Caption Engine: add layers');" +
+    "try{" +
+      (want.bg ?
+        "var bg=find('BG BLACK');" +
+        "if(bg){kept.push('BG BLACK');}else{" +
+          // 0-1 floats, NOT 0-255: [0,0,0] is black. Comp-sized, full duration.
+          "bg=c.layers.addSolid([0,0,0],'BG BLACK',c.width,c.height,c.pixelAspect,c.duration);" +
+          "made.push('BG BLACK');}" +
+        "bg.locked=false;bg.moveToEnd();bg.startTime=0;" +
+        // lock LAST — a locked layer cannot be moved or retimed
+        "bg.locked=true;" : "") +
+      (want.broll ?
+        "if(find('B-ROLL')){kept.push('B-ROLL');}else{" +
+          // a null, not a solid: it must not paint over the video
+          "var br=c.layers.addNull(c.duration);br.name='B-ROLL';br.startTime=0;" +
+          "br.enabled=false;br.moveToBeginning();" +
+          "br.label=9;made.push('B-ROLL');}" : "") +
+      (want.adjust ?
+        "if(find('ADJUST')){kept.push('ADJUST');}else{" +
+          "var aj=c.layers.addSolid([1,1,1],'ADJUST',c.width,c.height,c.pixelAspect,c.duration);" +
+          "aj.adjustmentLayer=true;aj.startTime=0;aj.moveToBeginning();aj.label=11;" +
+          "made.push('ADJUST');}" : "") +
+      (want.nul ?
+        "if(find('CONTROL')){kept.push('CONTROL');}else{" +
+          "var nl=c.layers.addNull(c.duration);nl.name='CONTROL';nl.startTime=0;" +
+          "nl.moveToBeginning();nl.label=5;made.push('CONTROL');}" : "") +
+      "}finally{app.endUndoGroup();}" +
+    "return 'OK:'+c.name+'|'+made.join(',')+'|'+kept.join(',');" +
+    "}catch(e){try{app.endUndoGroup();}catch(_){}return 'ERR:'+e.toString();}})()";
+
+  $("addLayers").disabled = true;
+  evalJSX(jsx, (res) => {
+    $("addLayers").disabled = false;
+    if (!res || res.indexOf("ERR:") === 0) return log("!! " + (res || "no response from AE"));
+    // "OK:<comp>|<made>|<kept>" — split from the RIGHT, because a comp name is
+    // free text and may itself contain a pipe.
+    const parts = res.slice(3).split("|");
+    const kept = parts.pop(), made = parts.pop(), comp = parts.join("|");
+    if (made) log('✓ added to "' + comp + '": ' + made.split(",").join(" · "));
+    if (kept) log('· already there, left alone: ' + kept.split(",").join(" · "));
+    if (!made && !kept) log("!! nothing to do");
   });
 };
 
