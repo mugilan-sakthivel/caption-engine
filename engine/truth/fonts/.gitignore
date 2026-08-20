@@ -1,0 +1,4 @@
+# Generated static instances. Reproducible from make_static_instances.py against
+# the variable files cutline ships; a generated binary in a repo is a binary
+# nobody can diff.
+out/

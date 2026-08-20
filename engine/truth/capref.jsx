@@ -111,7 +111,13 @@ try {
     // declared once, not per iteration: ExtendScript is ES3 and hoists a
     // function declaration out of the loop body regardless
     function retype(doc, spec) {
-        doc.text = spec.text;
+        // `text` is optional: a font-only entry re-faces a layer without
+        // touching its words, which is how viral_bj's SF UI layers are moved
+        // onto a CHOSEN substitute. AE substituted an unknown face for them on
+        // the original machine too, so the reference records an accident; a
+        // named, shipped, measured substitute is strictly more honest than an
+        // accident, and it is labelled in the manifest either way.
+        if (spec.text !== undefined && spec.text !== null) doc.text = spec.text;
         if (spec.font) doc.font = spec.font;
         return doc;
     }
@@ -119,6 +125,7 @@ try {
         var spec = P.setText[ti];
         var tl = comp.layer(spec.index);
         if (!(tl instanceof TextLayer)) { note("setText: L" + spec.index + " (" + tl.name + ") is not a text layer — skipped"); continue; }
+        if ((spec.text === undefined || spec.text === null) && !spec.font) { note("setText: L" + spec.index + " asks for neither text nor font — skipped"); continue; }
         var sp = tl.property("ADBE Text Properties").property("ADBE Text Document");
         // A source text driven by an EXPRESSION cannot be retyped, and must not
         // be. attention L39 is named "30" and reads "0": a Slider Control drives
@@ -140,7 +147,7 @@ try {
             } else {
                 sp.setValue(retype(sp.value, spec));
             }
-            R.textApplied.push({ index: spec.index, name: tl.name, text: spec.text, font: spec.font || "", keys: sp.numKeys });
+            R.textApplied.push({ index: spec.index, name: tl.name, text: (spec.text === undefined || spec.text === null) ? "" : spec.text, font: spec.font || "", keys: sp.numKeys });
         } catch (eT) {
             throw new Error("setText failed on L" + spec.index + " (" + tl.name + "): " + eT.toString());
         }
@@ -148,6 +155,23 @@ try {
 
     // What AE measured for the text each layer ended up with. Sampled just
     // inside the layer's life: sourceRectAtTime outside it is not meaningful.
+    //
+    // The rect and the TextDocument are read at the SAME TIME, with
+    // valueAtTime(rt) rather than .value. `.value` is the document at the
+    // COMP's current time, which on a layer with source-text keyframes is a
+    // different string from the one the rect was measured for. R4 measured the
+    // damage on the old dump: 23 of attention's 24 layers describe a rect for
+    // one string and print another (L22 prints text="the" beside a run reading
+    // "Trying to understand"), and swiggy L12 carries the same defect
+    // invisibly — its rect says 674px for a 14-character string because the
+    // rect belongs to different text. Nothing on such a layer can be compared,
+    // and the disagreement is only visible when the two happen to differ.
+    //
+    // fontSize is dumped UNROUNDED and horizontalScale/verticalScale/tracking
+    // with it: R4 found viral_new's 32 layers uniformly 1.3% narrow with a
+    // spread of 0.4%, which is a scale rather than noise, and the old dump
+    // rounded the size and never printed the scales at all — so the dump
+    // could not distinguish the two candidates.
     R.textRects = [];
     for (var ri = 1; ri <= comp.numLayers; ri++) {
         var rl = comp.layer(ri);
@@ -155,9 +179,12 @@ try {
         try {
             var rt = Math.min(Math.max(rl.inPoint + comp.frameDuration, 0), Math.max(0, comp.duration - comp.frameDuration));
             var rr = rl.sourceRectAtTime(rt, false);
-            var rdoc = rl.property("ADBE Text Properties").property("ADBE Text Document").value;
+            var rsp = rl.property("ADBE Text Properties").property("ADBE Text Document");
+            var rdoc = rsp.valueAtTime(rt, false);
             R.textRects.push({ index: ri, name: rl.name, t: rt, left: rr.left, top: rr.top, width: rr.width, height: rr.height,
-                               text: rdoc.text, font: rdoc.font, fontSize: rdoc.fontSize });
+                               text: rdoc.text, font: rdoc.font, fontSize: rdoc.fontSize,
+                               horizontalScale: rdoc.horizontalScale, verticalScale: rdoc.verticalScale,
+                               tracking: rdoc.tracking, sourceTextKeys: rsp.numKeys });
         } catch (eR) { note("sourceRectAtTime failed on L" + ri + " (" + rl.name + "): " + eR.toString()); }
     }
 
@@ -218,7 +245,9 @@ for (var tr = 0; tr < (R.textRects || []).length; tr++) {
     var t2 = R.textRects[tr];
     if (tr) OUT.write(",");
     OUT.write('{"index":' + t2.index + ',"name":' + jstr(t2.name) + ',"t":' + t2.t + ',"left":' + t2.left + ',"top":' + t2.top +
-              ',"width":' + t2.width + ',"height":' + t2.height + ',"text":' + jstr(t2.text) + ',"font":' + jstr(t2.font) + ',"fontSize":' + t2.fontSize + "}");
+              ',"width":' + t2.width + ',"height":' + t2.height + ',"text":' + jstr(t2.text) + ',"font":' + jstr(t2.font) +
+              ',"fontSize":' + t2.fontSize + ',"horizontalScale":' + t2.horizontalScale + ',"verticalScale":' + t2.verticalScale +
+              ',"tracking":' + t2.tracking + ',"sourceTextKeys":' + t2.sourceTextKeys + "}");
 }
 OUT.write('],"notes":[');
 for (var n2 = 0; n2 < R.notes.length; n2++) { if (n2) OUT.write(","); OUT.write(jstr(R.notes[n2])); }
