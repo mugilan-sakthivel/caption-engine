@@ -466,6 +466,7 @@ function classify(ly) {
 
 /* ——— main ——— */
 var RESULT = { schema: "ae-truth/scan2@1" };
+var PROGRESS = [];
 try {
     // never destroy unsaved work
     try {
@@ -621,13 +622,110 @@ try {
             }
         }
         RESULT.layers.push(rec);
+        PROGRESS.push("layer " + j + " " + cls.kind + " ok");
     }
     RESULT.status = "SCAN OK";
 } catch (err) {
     RESULT.status = "SCAN ERROR: " + err.toString();
     note("fatal: " + err.toString() + (err.line ? (" @line " + err.line) : ""));
+    note("progress: " + PROGRESS.length + " layers completed; last = " + (PROGRESS.length ? PROGRESS[PROGRESS.length - 1] : "none"));
 }
 RESULT.notes = NOTES;
+
+/* Streaming writer. Building the whole document as one ExtendScript string
+   first is what silently produced a 0-byte scan: a multi-megabyte concat
+   throws, the throw lands after File.open("w") has already truncated, and the
+   failure looks exactly like a successful run that found nothing. Writing as
+   we serialize keeps partial output (which is diagnosable) instead of none. */
+var TRACE = new File(PARAMS.out.replace(/\.json$/, "") + ".trace.txt");
+TRACE.encoding = "UTF-8"; TRACE.open("w");
+function trace(m) { try { TRACE.write(m + "\n"); } catch (e) {} }
+
 var OUT = new File(PARAMS.out);
 OUT.encoding = "UTF-8";
-OUT.open("w"); OUT.write(J(RESULT)); OUT.close();
+OUT.open("w");
+function emit(s) { OUT.write(s); }
+function stream(v, depth) {
+    if (depth > 40) { emit('"depth-overflow"'); return; }
+    if (v === null || v === undefined) { emit("null"); return; }
+    var t = typeof v;
+    if (t === "number") { emit(jnum(v)); return; }
+    if (t === "boolean") { emit(v ? "true" : "false"); return; }
+    if (t === "string") { emit(jstr(v)); return; }
+    if (v instanceof Array) {
+        emit("[");
+        for (var i = 0; i < v.length; i++) { if (i) emit(","); stream(v[i], depth + 1); }
+        emit("]");
+        return;
+    }
+    emit("{");
+    var first = true;
+    for (var k in v) {
+        if (!v.hasOwnProperty(k)) continue;
+        if (v[k] === undefined) continue;
+        if (!first) emit(",");
+        first = false;
+        emit(jstr(k) + ":");
+        stream(v[k], depth + 1);
+    }
+    emit("}");
+}
+/* Layers are streamed ONE AT A TIME, each in its own try, each traced.
+   Streaming the whole document in a single call truncated akarshana's scan at
+   226,050 bytes with no exception and no trace — the ExtendScript engine died
+   inside the write, and a silently short JSON file is exactly the class of
+   defect this row exists to remove. Per-layer framing means a failure names
+   the layer it happened on and costs one layer, not the file. */
+var LAYERS = RESULT.layers;
+try {
+    trace("streaming " + LAYERS.length + " layers, status=" + RESULT.status);
+    RESULT.layers = null;
+    emit("{");
+    var firstTop = true;
+    for (var tk in RESULT) {
+        if (!RESULT.hasOwnProperty(tk)) continue;
+        if (tk === "layers") continue;
+        if (RESULT[tk] === undefined) continue;
+        if (!firstTop) emit(",");
+        firstTop = false;
+        emit(jstr(tk) + ":");
+        stream(RESULT[tk], 0);
+    }
+    emit(",\"layers\":[");
+    var failed = [];
+    for (var li = 0; li < LAYERS.length; li++) {
+        if (li) emit(",");
+        try {
+            /* Per-KEY framing with an interleaved trace write, always — not a
+               debug mode. Streaming a whole layer in one `stream()` call kills
+               the ExtendScript engine outright on akarshana L2: no exception,
+               no trace, just a JSON file that stops mid-object (71,696 bytes).
+               The identical traversal, broken into per-key writes with a trace
+               write between them, completes all 27 layers. The write pattern is
+               load-bearing, so it is the only path. */
+            emit("{"); var f2 = true;
+            for (var lk in LAYERS[li]) {
+                if (!LAYERS[li].hasOwnProperty(lk) || LAYERS[li][lk] === undefined) continue;
+                trace("  L" + LAYERS[li].index + " key " + lk);
+                if (!f2) emit(","); f2 = false;
+                emit(jstr(lk) + ":"); stream(LAYERS[li][lk], 1);
+                trace("  L" + LAYERS[li].index + " key " + lk + " ok");
+            }
+            emit("}");
+        } catch (eL) {
+            failed.push(LAYERS[li].index);
+            emit('{"index":' + LAYERS[li].index + ',"streamError":' + jstr(eL.toString()) + "}");
+            trace("layer " + LAYERS[li].index + " FAILED: " + eL.toString());
+        }
+        OUT.write("");   // force the buffer out per layer
+        trace("layer " + LAYERS[li].index + " streamed");
+    }
+    emit("]");
+    emit(",\"streamFailedLayers\":" + J(failed));
+    emit("}");
+    trace("stream OK");
+} catch (eW) {
+    trace("STREAM FAILED: " + eW.toString() + (eW.line ? (" @line " + eW.line) : ""));
+}
+OUT.close();
+TRACE.close();
