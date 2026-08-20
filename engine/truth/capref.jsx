@@ -12,6 +12,17 @@
 // which is what the manifest records; a render is never described by the list
 // we intended to apply, only by the state AE actually ended up in.
 //
+// R1b adds an OPTIONAL `setText` list — [{index, text, font?}] — which replaces
+// the source text of named layers before the copy is saved. That is how a
+// HELD-OUT reference is made: the template's own layers, animators, effects,
+// placement and timing, carrying words the laws were never fitted to. Absent
+// the field, this script behaves exactly as it did for R1.
+//
+// It also reports each text layer's `sourceRectAtTime`, because that rect is
+// what AE computed from the font's real metrics for whatever text it ended up
+// with — the one number in a held-out render that is an AE OUTPUT rather than
+// an input, and therefore the one a later row can be gated on.
+//
 // The original project is NEVER written to: everything is saved to `saveAs`.
 
 var P = (function () {
@@ -91,6 +102,52 @@ try {
         }
         R.layers.push({ index: j, name: ly.name, was: was, want: want, now: applied });
     }
+    // Held-out text. Applied AFTER the enable/disable plan so a layer this pass
+    // disabled is never retyped, and BEFORE the save so the copy is what gets
+    // rendered. Setting `.text` on the TextDocument keeps the layer's font,
+    // size, tracking, justification and box — everything except the words.
+    R.textApplied = [];
+    // declared once, not per iteration: ExtendScript is ES3 and hoists a
+    // function declaration out of the loop body regardless
+    function retype(doc, spec) {
+        doc.text = spec.text;
+        if (spec.font) doc.font = spec.font;
+        return doc;
+    }
+    for (var ti = 0; ti < (P.setText || []).length; ti++) {
+        var spec = P.setText[ti];
+        var tl = comp.layer(spec.index);
+        if (!(tl instanceof TextLayer)) { note("setText: L" + spec.index + " (" + tl.name + ") is not a text layer — skipped"); continue; }
+        var sp = tl.property("ADBE Text Properties").property("ADBE Text Document");
+        try {
+            if (sp.numKeys > 0) {
+                // an ANIMATED source text: every key has to carry the new words,
+                // or the layer reverts to the fitted transcript mid-render
+                for (var kk = 1; kk <= sp.numKeys; kk++) sp.setValueAtKey(kk, retype(sp.keyValue(kk), spec));
+            } else {
+                sp.setValue(retype(sp.value, spec));
+            }
+            R.textApplied.push({ index: spec.index, name: tl.name, text: spec.text, font: spec.font || "", keys: sp.numKeys });
+        } catch (eT) {
+            throw new Error("setText failed on L" + spec.index + " (" + tl.name + "): " + eT.toString());
+        }
+    }
+
+    // What AE measured for the text each layer ended up with. Sampled just
+    // inside the layer's life: sourceRectAtTime outside it is not meaningful.
+    R.textRects = [];
+    for (var ri = 1; ri <= comp.numLayers; ri++) {
+        var rl = comp.layer(ri);
+        if (!(rl instanceof TextLayer)) continue;
+        try {
+            var rt = Math.min(Math.max(rl.inPoint + comp.frameDuration, 0), Math.max(0, comp.duration - comp.frameDuration));
+            var rr = rl.sourceRectAtTime(rt, false);
+            var rdoc = rl.property("ADBE Text Properties").property("ADBE Text Document").value;
+            R.textRects.push({ index: ri, name: rl.name, t: rt, left: rr.left, top: rr.top, width: rr.width, height: rr.height,
+                               text: rdoc.text, font: rdoc.font, fontSize: rdoc.fontSize });
+        } catch (eR) { note("sourceRectAtTime failed on L" + ri + " (" + rl.name + "): " + eR.toString()); }
+    }
+
     // missing assets that a layer LEFT ENABLED in this pass actually uses
     R.missingFootage = [];
     for (var mi = 1; mi <= comp.numLayers; mi++) {
@@ -130,6 +187,19 @@ for (var q = 0; q < R.layers.length; q++) {
     if (q) OUT.write(",");
     OUT.write('{"index":' + l2.index + ',"name":' + jstr(l2.name) + ',"was":' + (l2.was ? "true" : "false") +
               ',"want":' + (l2.want ? "true" : "false") + ',"now":' + (l2.now ? "true" : "false") + "}");
+}
+OUT.write('],"textApplied":[');
+for (var ta = 0; ta < (R.textApplied || []).length; ta++) {
+    var t1 = R.textApplied[ta];
+    if (ta) OUT.write(",");
+    OUT.write('{"index":' + t1.index + ',"name":' + jstr(t1.name) + ',"text":' + jstr(t1.text) + ',"font":' + jstr(t1.font) + ',"keys":' + t1.keys + "}");
+}
+OUT.write('],"textRects":[');
+for (var tr = 0; tr < (R.textRects || []).length; tr++) {
+    var t2 = R.textRects[tr];
+    if (tr) OUT.write(",");
+    OUT.write('{"index":' + t2.index + ',"name":' + jstr(t2.name) + ',"t":' + t2.t + ',"left":' + t2.left + ',"top":' + t2.top +
+              ',"width":' + t2.width + ',"height":' + t2.height + ',"text":' + jstr(t2.text) + ',"font":' + jstr(t2.font) + ',"fontSize":' + t2.fontSize + "}");
 }
 OUT.write('],"notes":[');
 for (var n2 = 0; n2 < R.notes.length; n2++) { if (n2) OUT.write(","); OUT.write(jstr(R.notes[n2])); }
