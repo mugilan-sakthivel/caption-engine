@@ -29,6 +29,13 @@ var PARAMS = (function () {
 })();
 
 var SAMPLES_PER_SPAN = PARAMS.samplesPerSpan || 60;
+/* The window the property currently being dumped is alive in, set per layer.
+   An EXPRESSION-driven property with no keyframes is still animated — swiggy
+   carries 48 of them on caption layers (ADBE Ramp start/end = toComp(value))
+   and attention L2's Character Offset is wiggle(4,40), which the old scan
+   reported as the static value 29.28. Sampling only keyed tracks would record
+   every one of those as a constant. */
+var CUR_IN = 0, CUR_OUT = 0, CUR_FPS = 25;
 var MAX_SAMPLES = PARAMS.maxSamplesPerProp || 3000;
 var NOTES = [];
 function note(m) { NOTES.push("" + m); }
@@ -151,6 +158,33 @@ function dumpTrack(prop) {
     if (!n) {
         t.kind = "static";
         t.v = vec(safe(function () { return prop.value; }, null));
+        if (t.expressionEnabled && CUR_OUT > CUR_IN) {
+            // one sample per frame of the layer's own life, capped
+            var stepN = Math.round((CUR_OUT - CUR_IN) * CUR_FPS);
+            if (stepN < 1) stepN = 1;
+            var stride = 1;
+            if (stepN > MAX_SAMPLES) stride = Math.ceil(stepN / MAX_SAMPLES);
+            var es = [];
+            for (var f = 0; f <= stepN; f += stride) {
+                var tt2 = CUR_IN + f / CUR_FPS;
+                if (tt2 > CUR_OUT) tt2 = CUR_OUT;
+                es.push({ t: tt2, v: vec(safe((function (tv) {
+                    return function () { return prop.valueAtTime(tv, false); };
+                })(tt2), null)) });
+            }
+            t.samples = es;
+            t.expressionSampled = true;
+            // is it actually varying, or an expression that happens to be constant?
+            var varies = false;
+            for (var q2 = 1; q2 < es.length && !varies; q2++) {
+                var a2 = es[q2 - 1].v || [], b2 = es[q2].v || [];
+                for (var c2 = 0; c2 < Math.max(a2.length, b2.length); c2++) {
+                    if (Math.abs((a2[c2] || 0) - (b2[c2] || 0)) > 1e-9) { varies = true; break; }
+                }
+            }
+            t.expressionVaries = varies;
+            note("expression on unkeyed " + t.matchName + " sampled over the layer window (varies=" + varies + ")");
+        }
         return t;
     }
     t.kind = "keyed";
@@ -549,6 +583,9 @@ try {
     for (var j = 1; j <= comp.numLayers; j++) {
         var ly = comp.layer(j);
         var cls = classify(ly);
+        CUR_FPS = comp.frameRate;
+        CUR_IN = Math.max(0, Math.min(ly.inPoint, comp.duration));
+        CUR_OUT = Math.max(CUR_IN, Math.min(ly.outPoint, comp.duration));
         var rec = {
             index: j,
             name: safe(function () { return ly.name; }, ""),
