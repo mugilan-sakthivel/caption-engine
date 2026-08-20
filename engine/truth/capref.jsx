@@ -107,6 +107,7 @@ try {
     // rendered. Setting `.text` on the TextDocument keeps the layer's font,
     // size, tracking, justification and box — everything except the words.
     R.textApplied = [];
+    R.textSkipped = [];
     // declared once, not per iteration: ExtendScript is ES3 and hoists a
     // function declaration out of the loop body regardless
     function retype(doc, spec) {
@@ -119,6 +120,18 @@ try {
         var tl = comp.layer(spec.index);
         if (!(tl instanceof TextLayer)) { note("setText: L" + spec.index + " (" + tl.name + ") is not a text layer — skipped"); continue; }
         var sp = tl.property("ADBE Text Properties").property("ADBE Text Document");
+        // A source text driven by an EXPRESSION cannot be retyped, and must not
+        // be. attention L39 is named "30" and reads "0": a Slider Control drives
+        // its number through an expression, so setValue stores a string AE never
+        // renders and the layer keeps counting. It is a data readout, not a word
+        // caption, and a held-out set has nothing to say about it. Skipped and
+        // named, so the fixture states which layers were NOT held out.
+        var spExpr = "";
+        try { if (sp.expressionEnabled && sp.expression) spExpr = sp.expression; } catch (eX) {}
+        if (spExpr !== "") {
+            R.textSkipped.push({ index: spec.index, name: tl.name, why: "source text is expression-driven", expression: spExpr });
+            continue;
+        }
         try {
             if (sp.numKeys > 0) {
                 // an ANIMATED source text: every key has to carry the new words,
@@ -193,6 +206,12 @@ for (var ta = 0; ta < (R.textApplied || []).length; ta++) {
     var t1 = R.textApplied[ta];
     if (ta) OUT.write(",");
     OUT.write('{"index":' + t1.index + ',"name":' + jstr(t1.name) + ',"text":' + jstr(t1.text) + ',"font":' + jstr(t1.font) + ',"keys":' + t1.keys + "}");
+}
+OUT.write('],"textSkipped":[');
+for (var ts = 0; ts < (R.textSkipped || []).length; ts++) {
+    var t3 = R.textSkipped[ts];
+    if (ts) OUT.write(",");
+    OUT.write('{"index":' + t3.index + ',"name":' + jstr(t3.name) + ',"why":' + jstr(t3.why) + ',"expression":' + jstr(t3.expression) + "}");
 }
 OUT.write('],"textRects":[');
 for (var tr = 0; tr < (R.textRects || []).length; tr++) {
