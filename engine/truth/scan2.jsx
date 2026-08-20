@@ -608,6 +608,15 @@ try {
             trackMatteType: safe(function () { return ly.trackMatteType; }, null),
             hasTrackMatte: safe(function () { return ly.hasTrackMatte; }, null),
             isTrackMatte: safe(function () { return ly.isTrackMatte; }, null),
+            /* Is the source a moving image? The caption-only "look" pass keeps
+               the SOLIDS and STILLS a blend-mode caption samples through
+               (ephaphra L5's plate, viral_bj's Black Solid + Gradient Ramp)
+               and drops moving footage, which is the user's video and not part
+               of the template. AE reports duration 0 for a still. */
+            sourceName: safe(function () { return ly.source ? ly.source.name : null; }, null),
+            sourceDurationSec: safe(function () { return ly.source ? ly.source.duration : null; }, null),
+            sourceIsStill: safe(function () { return ly.source ? (ly.source.duration === 0) : null; }, null),
+            sourceIsSolid: safe(function () { return !!(ly.source && ly.source.mainSource && (ly.source.mainSource instanceof SolidSource)); }, false),
             parentIndex: safe(function () { return ly.parent ? ly.parent.index : null; }, null),
             parentName: safe(function () { return ly.parent ? ly.parent.name : null; }, null),
             quality: safe(function () { return ly.quality; }, null),
