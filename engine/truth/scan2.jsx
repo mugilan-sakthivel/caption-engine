@@ -275,14 +275,26 @@ function dumpAny(prop, depth) {
 }
 
 /* ——— text ——— */
-function dumpText(ly) {
+/* `at` is the time the caller also measures sourceRectAtTime at, and passing it
+   is not optional. Reading `st.value` returns the TextDocument at the COMP's
+   current time, which on a layer with source-text keyframes is a DIFFERENT
+   STRING from the one the rect was measured for. R4 measured what that costs:
+   23 of attention's 24 layers dump a run describing one string beside a
+   `text=` reading another (L22: text="the", run "Trying to understand"), and
+   swiggy L12 carries the same defect invisibly — its rect claims 674px for a
+   14-character string because the rect belongs to different text. Nothing on
+   such a layer can be compared with anything. */
+function dumpText(ly, at) {
     var tp = ly.property("ADBE Text Properties");
     var st = tp.property("ADBE Text Document");
-    var td = st.value;
+    var td = safe(function () { return st.valueAtTime(at, false); }, null) || st.value;
     var txt = safe(function () { return td.text; }, "");
     var o = {
         text: txt,
+        /* the time BOTH this document and the layer's rects were read at */
+        sampledAtSec: at,
         sourceTextKeyed: safe(function () { return st.numKeys; }, 0) > 0,
+        sourceTextKeys: safe(function () { return st.numKeys; }, 0),
         font: safe(function () { return td.font; }, null),
         fontFamily: safe(function () { return td.fontFamily; }, null),
         fontStyle: safe(function () { return td.fontStyle; }, null),
@@ -648,7 +660,10 @@ try {
             }
         }
         if (rec.isCaptionText) {
-            rec.text = safe(function () { return dumpText(ly); }, null);
+            /* the same instant the geo rects below are sampled at, so a rect
+               and the string it belongs to can never disagree again */
+            var textT = Math.min(Math.max(ly.inPoint + comp.frameDuration, 0), Math.max(0, comp.duration - comp.frameDuration));
+            rec.text = safe((function (tv) { return function () { return dumpText(ly, tv); }; })(textT), null);
             if (!rec.text) note("text dump failed on layer " + j);
             rec.animators = dumpAnimators(ly);
             // measured block geometry across the layer's life, not one sample
@@ -656,6 +671,7 @@ try {
             var gts = [];
             var lo = Math.max(ly.inPoint, 0), hi = Math.min(ly.outPoint, comp.duration);
             if (hi > lo) {
+                gts.push(textT);                                  /* pairs with rec.text, by construction */
                 gts.push(lo + Math.min(0.001, (hi - lo) / 100));
                 gts.push(lo + (hi - lo) * 0.5);
                 gts.push(hi - Math.min(0.05, (hi - lo) / 100));
