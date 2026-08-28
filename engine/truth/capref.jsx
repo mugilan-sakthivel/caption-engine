@@ -172,7 +172,29 @@ try {
     // spread of 0.4%, which is a scale rather than noise, and the old dump
     // rounded the size and never printed the scales at all — so the dump
     // could not distinguish the two candidates.
+    //
+    // AND THE ANIMATORS ARE OFF WHILE IT IS READ. `inPoint + one frame` is
+    // inside the layer's life and is also the worst instant a layer with an
+    // entrance animator has: one frame in, the animator is at full
+    // displacement and sourceRectAtTime encloses the scattered glyphs.
+    // akarshana L27 was frozen at 644 px tall for one line of 100 px type on
+    // all four of its held-out sets, and swiggy's L16/L39/L42 the same way --
+    // 13 of 404 rects describing something the static block they are compared
+    // against was never going to match. The comparison is about typography, so
+    // the animators must contribute nothing to it. Disabled here and RESTORED
+    // in the finally, because this project is about to be saved and rendered.
     R.textRects = [];
+    var disabledAnims = [];
+    try {
+    for (var di = 1; di <= comp.numLayers; di++) {
+        var dl = comp.layer(di);
+        if (!(dl instanceof TextLayer)) continue;
+        var das = dl.property("ADBE Text Properties").property("ADBE Text Animators");
+        for (var dai = 1; dai <= das.numProperties; dai++) {
+            var dap = das.property(dai);
+            if (dap.enabled) { dap.enabled = false; disabledAnims.push(dap); }
+        }
+    }
     for (var ri = 1; ri <= comp.numLayers; ri++) {
         var rl = comp.layer(ri);
         if (!(rl instanceof TextLayer)) continue;
@@ -186,6 +208,12 @@ try {
                                horizontalScale: rdoc.horizontalScale, verticalScale: rdoc.verticalScale,
                                tracking: rdoc.tracking, sourceTextKeys: rsp.numKeys });
         } catch (eR) { note("sourceRectAtTime failed on L" + ri + " (" + rl.name + "): " + eR.toString()); }
+    }
+    } finally {
+        for (var ui = 0; ui < disabledAnims.length; ui++) {
+            try { disabledAnims[ui].enabled = true; }
+            catch (eU) { throw new Error("capref: a text animator could not be re-enabled after the rect pass; this project must NOT be rendered — " + eU.toString()); }
+        }
     }
 
     // missing assets that a layer LEFT ENABLED in this pass actually uses
