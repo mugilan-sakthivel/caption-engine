@@ -91,6 +91,7 @@ def call_does_not_retry_terminal():
 
     real = oc.subprocess.run
     oc.subprocess.run = fake
+    oc.os.environ["RAWCUT_LLM"] = "openai"      # the API-only behaviour this pins
     try:
         try:
             oc.call("{}", key="sk-test-0123456789012345678901234567890", log=lambda *_: None)
@@ -100,10 +101,51 @@ def call_does_not_retry_terminal():
             raise AssertionError("call() swallowed a terminal error")
     finally:
         oc.subprocess.run = real
+        oc.os.environ.pop("RAWCUT_LLM", None)
     assert attempts["n"] == 1, f"retried a terminal error {attempts['n']} times (must be 1)"
 
 
 check("call() makes exactly ONE request on a quota error", call_does_not_retry_terminal)
+
+print("2026-09-27: auto mode hands a terminal API error to Codex, in the API's wire format")
+
+
+def auto_falls_to_codex():
+    attempts = {"n": 0, "codex": 0}
+
+    class FakeRun:
+        def __init__(self, stdout):
+            self.stdout, self.returncode = stdout, 0
+
+    def fake(*a, **k):
+        attempts["n"] += 1
+        return FakeRun(QUOTA)
+
+    def fake_codex(prompt, **k):
+        attempts["codex"] += 1
+        assert "hello" in prompt, "the user message must reach Codex"
+        return '{"ranges": []}'
+
+    real_run, real_codex = oc.subprocess.run, oc.codex_complete
+    oc.subprocess.run, oc.codex_complete = fake, fake_codex
+    oc.os.environ["RAWCUT_LLM"] = "auto"
+    try:
+        body = json.dumps({"messages": [{"role": "user", "content": "hello"}]})
+        plain = oc.call(body, key="sk-test-0123456789012345678901234567890", log=lambda *_: None)
+        assert json.loads(plain)["choices"][0]["message"]["content"] == '{"ranges": []}', plain
+        streamed = oc.call(body, key="sk-test-0123456789012345678901234567890", stream=True, log=lambda *_: None)
+        frame = json.loads(streamed.splitlines()[0][6:])
+        assert frame["choices"][0]["delta"]["content"] == '{"ranges": []}', streamed
+        assert "data: [DONE]" in streamed
+    finally:
+        oc.subprocess.run, oc.codex_complete = real_run, real_codex
+        oc.os.environ.pop("RAWCUT_LLM", None)
+    assert attempts["n"] == 2 and attempts["codex"] == 2, attempts
+
+
+check("auto: one API request, then Codex answers (plain + stream)", auto_falls_to_codex)
+check("billing_not_active is TERMINAL", lambda: raises(oc.OpenAIError, json.dumps(
+    {"error": {"message": "Your account is not active", "code": "billing_not_active"}})))
 
 print(f"\n{'FAILED: ' + ', '.join(fails) if fails else 'all pinned behaviours hold'}")
 sys.exit(1 if fails else 0)

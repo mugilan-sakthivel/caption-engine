@@ -63,31 +63,30 @@ def _utterances(cid, audio_dir):
 
 
 def _call(prompt):
+    # through the one shared caller (retry policy + the Codex backend when the
+    # OpenAI key is out of credit), instead of a private curl
+    import openai_call
     body = json.dumps({"model": "gpt-5.5", "stream": True,
                        "messages": [{"role": "user", "content": prompt}]})
-    for _ in range(3):
-        r = subprocess.run(["curl", "-sN", "--max-time", "600",
-                            "https://api.openai.com/v1/chat/completions",
-                            "-H", f"Authorization: Bearer {_openai_key()}",
-                            "-H", "Content-Type: application/json", "-d", body],
-                           capture_output=True, text=True)
-        parts = []
-        for line in r.stdout.splitlines():
-            if not line.startswith("data: "):
-                continue
-            p = line[6:].strip()
-            if p == "[DONE]":
-                break
-            try:
-                j = json.loads(p)
-                ch = j.get("choices") or []
-                if ch and ch[0].get("delta", {}).get("content"):
-                    parts.append(ch[0]["delta"]["content"])
-            except ValueError:
-                continue
-        if parts:
-            return "".join(parts)
-    return None
+    try:
+        stdout = openai_call.call(body, key=_openai_key(), timeout=600, stream=True, what="segment")
+    except (openai_call.OpenAIError, openai_call.OpenAITransient):
+        return None
+    parts = []
+    for line in stdout.splitlines():
+        if not line.startswith("data: "):
+            continue
+        p = line[6:].strip()
+        if p == "[DONE]":
+            break
+        try:
+            j = json.loads(p)
+            ch = j.get("choices") or []
+            if ch and ch[0].get("delta", {}).get("content"):
+                parts.append(ch[0]["delta"]["content"])
+        except ValueError:
+            continue
+    return "".join(parts) if parts else None
 
 
 def _segment_one(cid, audio_dir, clip_dur):
