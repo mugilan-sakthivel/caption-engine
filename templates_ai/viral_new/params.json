@@ -1,17 +1,17 @@
 {
   "mode": "inplace",
   "pagesPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/viral_new/video_pages.json",
-  "srcComp": "NEWEST viral editing style Linked Comp 01",
+  "srcComp": "CE_TEMPLATE_NEWEST viral editing style Linked Comp 01",
   "masterLayer": null,
   "outComp": "CE_CAPTIONS",
   "video": {
-    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-09T03-34-14/comp_preview.aif",
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-09-13T10-37-40/comp_preview.aif",
     "srcWidth": 1080,
     "srcHeight": 1920,
     "width": 1080,
     "height": 1920,
     "fps": 29.97,
-    "duration": 119.987
+    "duration": 87.254
   },
   "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/viral_new/assembler_video.log",
   "saveAs": null

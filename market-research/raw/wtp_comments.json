@@ -1,0 +1,3452 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1r8ro27",
+                      "createdAt": "2026-02-19T06:18:18.204000+0000",
+                      "postTitle": "What B Roll Tools Do You Use?",
+                      "url": "https://www.reddit.com/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+                      "content": {
+                        "markdown": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.  \n\nI think I’ve outgrown it and I find the cost excessive.  I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.  \n\nWhat are your preferences out there and why.\n\nTIA",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.\\u00a0\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I think I\\u2019ve outgrown it and I find the cost excessive.\\u00a0\\u00a0I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.\\u00a0\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What are your preferences out there and why.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"TIA\"}],\"e\":\"par\"}]}",
+                        "html": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.  \nI think I’ve outgrown it and I find the cost excessive.  I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.  \nWhat are your preferences out there and why.\nTIA",
+                        "preview": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April. I think I’ve outgrown it and I find the cost excessive. I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitab"
+                      },
+                      "domain": "self.aitubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 9,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECHNICAL QUESTION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECHNICAL QUESTION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "8233c42c-4dec-11f0-9528-7257b961fe9b",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_172qyro0mi",
+                        "name": "RetireWithoutBorders",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_fvqovz/styles/profileIcon_s0y1imhjvg4h1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=3f108809afb36641940bd9043d90dc83c518ec26",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_fvqovz/styles/profileIcon_s0y1imhjvg4h1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b5d7307dea0e222dbecc24a549ed7ced2abc74e1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "prefixedName": "r/aitubers",
+                        "isQuarantined": false,
+                        "title": "AITubers - The Premiere AI Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 25821,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_8lopsj/styles/communityIcon_8uxr26izi28f1.png?width=64&frame=1&auto=webp&s=8b5badb1241b3d1fc2fbe3c9d56a341c36997bde",
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_8lopsj/styles/bannerBackgroundImage_6tjdm7bz728f1.png?frame=1&auto=webp&s=cd997f65e17a370a1ebf2a1f84eb440d6c0c13ef"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+                        "expiresAt": "2026-07-21T09:48:16.406323+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1r8ro27",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_fvqovz",
+                        "name": "u_RetireWithoutBorders",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1r8ro27",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1r8ro27",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "What B Roll Tools Do You Use?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_8lopsj",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "aitubers"
+                        },
+                        "profile": {
+                          "id": "t2_172qyro0mi",
+                          "name": "RetireWithoutBorders"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1q0o6de",
+                      "createdAt": "2025-12-31T21:42:03.207000+0000",
+                      "editedAt": "2026-01-01T00:20:29.053000+0000",
+                      "postTitle": "I made an automatic B-Roll footage Generator!",
+                      "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "content": {
+                        "markdown": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\n\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\n\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\n\n[https://github.com/eshaan-mehta/B-Roller](https://github.com/eshaan-mehta/B-Roller)\n\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: [https://clipabit.streamlit.app](https://clipabit.streamlit.app)\n\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\n\n![video](szq4zp15smag1)\n\n",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Here's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://github.com/eshaan-mehta/B-Roller\",\"u\":\"https://github.com/eshaan-mehta/B-Roller\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"BTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: \"},{\"e\":\"link\",\"t\":\"https://clipabit.streamlit.app\",\"u\":\"https://clipabit.streamlit.app\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\"}],\"e\":\"par\"},{\"e\":\"video\",\"id\":\"szq4zp15smag1\"}]}",
+                        "html": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\nhttps://github.com/eshaan-mehta/B-Roller\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: https://clipabit.streamlit.app\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!",
+                        "richtextMedia": [
+                          {
+                            "id": "szq4zp15smag1",
+                            "mimetype": "video/quicktime",
+                            "width": 1920,
+                            "height": 1080,
+                            "dashUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201296%2CNzIyYjY2Mjg5NjE2OTY5ZDY2ZGFhZTRhYzNlMGI0ZjhhMDAzYWRhZGEwNDU5M2JlYTJiZjU2ZjRmMzMwMWRkYg%3D%3D",
+                            "hlsUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201296%2CNmMwNTIwOTMzMGI3YzUxNjAwMmFmMGY2MjljYzk0Zjg0MDliZGM2MjRkMDRhMzcyYTYxNjk5MDRmZTRkMTE2MQ%3D%3D"
+                          }
+                        ],
+                        "preview": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve) Here's how the script works: When you run the script, it opens a new window. You select clips from your medi"
+                      },
+                      "domain": "self.davinciresolve",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 118,
+                      "commentCount": 44,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback | Share Your Work",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "8468a78a-27ae-11eb-9f73-0e0481edaa81",
+                          "isEditable": false,
+                          "backgroundColor": "#DADADA"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_14400wz8zk",
+                        "name": "One-Technology-1371",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?auto=webp&s=2ccf0b888731d71fd340220aa14518ac0ed1a3e7",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?width=50&height=50&auto=webp&s=755fdd6bf2ca5656017e2f9eb9c3193143e70004",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=140&height=70&auto=webp&s=7109a2831fc0ad1934202f5362747436667c7351",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 70
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?auto=webp&s=7c5d14f6e02573d3437b1b44001366f496369a7e",
+                            "dimensions": {
+                              "width": 1200,
+                              "height": 600
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=108&auto=webp&s=d0a88faabca4932bca25d09a53b58e33414ee24b",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 54
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=216&auto=webp&s=eb0f655238ca8676bfb73f737362825b63318892",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 108
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=320&auto=webp&s=481b55e42d84648e894508ce3ba2c01fdd1cc686",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 160
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=640&auto=webp&s=8ae18cd004d253004b01bcfdad2975f32a77c8e1",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 320
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=960&auto=webp&s=cd18b9a639b614359151cbe4d1afd66b5a98a083",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 480
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=1080&auto=webp&s=f9330c452b099a82909c14128c5be6dda079375b",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 540
+                            }
+                          }
+                        }
+                      },
+                      "permalink": "/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "isSelfPost": true,
+                      "postHint": "SELF",
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222571,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                        "expiresAt": "2026-07-21T09:48:16.406345+0000"
+                      },
+                      "upvoteRatio": 0.9338235294117647,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_bwwqdh",
+                        "name": "u_One-Technology-1371",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1q0o6de",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I made an automatic B-Roll footage Generator!",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_14400wz8zk",
+                          "name": "One-Technology-1371"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uyf2w3",
+                      "createdAt": "2026-07-16T20:56:46.723000+0000",
+                      "postTitle": "I had no idea such a thing existed",
+                      "url": "https://v.redd.it/y5b01xlsnndh1",
+                      "content": {
+                        "markdown": "caveat:  not my video.  really like the device.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"caveat:  not my video.  really like the device.\"}],\"e\":\"par\"}]}",
+                        "html": "caveat:  not my video.  really like the device.",
+                        "preview": "caveat: not my video. really like the device."
+                      },
+                      "domain": "v.redd.it",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1763,
+                      "commentCount": 312,
+                      "authorInfo": {
+                        "id": "t2_4d5za",
+                        "name": "ansyhrrian",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/d46f0e89-6b05-4fe0-ba19-2dce09d2ac24-headshot.png?auto=webp&s=77efd053dd54ff6e8554969a262b64e4a715193d",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/d46f0e89-6b05-4fe0-ba19-2dce09d2ac24-headshot.png?width=50&height=50&auto=webp&s=444598400bb3cc6b1ad5eac9298f5b6f980771c7",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/d46f0e89-6b05-4fe0-ba19-2dce09d2ac24.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": true,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=fb31ba371d4bca03c5d001ca8a3c44e1e8f1e3fd",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 140
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?format=pjpg&auto=webp&s=c964cefdcb0e887d479c63ceefddfbf340af992c",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 1920
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=108&format=pjpg&auto=webp&s=b21ba3a863203389d48ccd6c2151d7cd744ab6e2",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 192
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=216&format=pjpg&auto=webp&s=82e631c0755a33c388fd6fe2783159eb6eb05cb7",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 384
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=320&format=pjpg&auto=webp&s=01b08dcb4492f2d9184ff91ea21541fbc6f73c2e",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 568
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=640&format=pjpg&auto=webp&s=db24a64fc2e91a23d776dd913aa58b7444a880cf",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 1137
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=960&format=pjpg&auto=webp&s=48dab733485279b6c089a7b0d013484f2cdc9a77",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 1706
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/bDQzdHN5bXNubmRoMfF7SpacdaEU0GEdHOG4ovterz96m351Pigx8cxOdOZ1.png?width=1080&format=pjpg&auto=webp&s=b770dedb2f745849afd71e6185cc122b7ea0e175",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 1920
+                            }
+                          }
+                        },
+                        "streaming": {
+                          "hlsUrl": "https://v.redd.it/y5b01xlsnndh1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201296%2CMGFhYjQ5NDUzNDQ4NDA5MzVjYmI3M2MxMGZlOGFkZjU3MWQwMjgyMmNlNjJiNDdjMmE1NGVmMzhjNzZiZGFhOQ%3D%3D",
+                          "dashUrl": "https://v.redd.it/y5b01xlsnndh1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201296%2CNTljNmFiZjhmYmM5M2VkYWE4NTk2Y2Q2MmNkYTQ1MTE4MzNiYzcyMGZkNzRlYjM1NWYzOWZjZWYzMGE0OGE1ZA%3D%3D",
+                          "scrubberMediaUrl": "https://v.redd.it/y5b01xlsnndh1/CMAF_96.mp4",
+                          "dimensions": {
+                            "width": 1080,
+                            "height": 1920
+                          },
+                          "duration": 29,
+                          "isGif": false
+                        },
+                        "packagedMedia": {
+                          "muxedMp4s": {
+                            "low": {
+                              "url": "https://packaged-media.redd.it/y5b01xlsnndh1/muxed-low.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=6566f1b333e6533226f78b13a8499300bcc863c1"
+                            },
+                            "medium": {
+                              "url": "https://packaged-media.redd.it/y5b01xlsnndh1/muxed-medium.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=d9dcb8d8aa4d85065d3a126cbb2ace59d15a6412"
+                            },
+                            "high": {
+                              "url": "https://packaged-media.redd.it/y5b01xlsnndh1/muxed-high.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=c0315ef91e515178e4d5b13df2667fa94c6d2268"
+                            },
+                            "highest": {
+                              "url": "https://packaged-media.redd.it/y5b01xlsnndh1/muxed.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=5a6cfe3c86cec357cd2b81c67b5e6647fe9b5cc1"
+                            },
+                            "recommended": {
+                              "url": "https://packaged-media.redd.it/y5b01xlsnndh1/muxed-medium.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=d9dcb8d8aa4d85065d3a126cbb2ace59d15a6412"
+                            }
+                          }
+                        },
+                        "typeHint": "VIDEO",
+                        "download": {
+                          "url": "https://packaged-media.redd.it/y5b01xlsnndh1/dl/m2-res_1280p.mp4?m=DASHPlaylist.mpd&v=1&e=1784624400&s=513a0cfdbb04288f447d3a842af31c1ce8beb0d7"
+                        }
+                      },
+                      "permalink": "/r/Tools/comments/1uyf2w3/i_had_no_idea_such_a_thing_existed/",
+                      "isSelfPost": false,
+                      "postHint": "HOSTED_VIDEO",
+                      "subreddit": {
+                        "id": "t5_2r8ec",
+                        "name": "Tools",
+                        "prefixedName": "r/Tools",
+                        "isQuarantined": false,
+                        "title": "Tools",
+                        "type": "PUBLIC",
+                        "subscribersCount": 991829,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2r8ec/styles/communityIcon_diynn0kr5se61.jpg?width=64&frame=1&auto=webp&s=1853a58b5d1f6f40b253ce1105b5e75ce234072d",
+                          "primaryColor": "#646D73",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2r8ec/styles/bannerBackgroundImage_12a6stau6se61.jpg?frame=1&auto=webp&format=pjpg&s=b3aa13a9b26870af9cda285223252faf47c2dbe9"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://v.redd.it/y5b01xlsnndh1",
+                        "expiresAt": "2026-07-21T09:48:16.406210+0000"
+                      },
+                      "upvoteRatio": 0.9437974683544303,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2r8ec",
+                        "name": "Tools",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uyf2w3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I had no idea such a thing existed",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r8ec",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Tools"
+                            },
+                            "profile": {
+                              "id": "t2_4d5za",
+                              "name": "ansyhrrian"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uyf2w3",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uyf2w3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I had no idea such a thing existed",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r8ec",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Tools"
+                            },
+                            "profile": {
+                              "id": "t2_4d5za",
+                              "name": "ansyhrrian"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_20t82j",
+                        "name": "u_ansyhrrian",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uyf2w3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I had no idea such a thing existed",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r8ec",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Tools"
+                            },
+                            "profile": {
+                              "id": "t2_4d5za",
+                              "name": "ansyhrrian"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uyf2w3",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uyf2w3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I had no idea such a thing existed",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r8ec",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Tools"
+                            },
+                            "profile": {
+                              "id": "t2_4d5za",
+                              "name": "ansyhrrian"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1uyf2w3",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I had no idea such a thing existed",
+                          "type": "VIDEO"
+                        },
+                        "subreddit": {
+                          "id": "t5_2r8ec",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "Tools"
+                        },
+                        "profile": {
+                          "id": "t2_4d5za",
+                          "name": "ansyhrrian"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1sb7f3j",
+                      "createdAt": "2026-04-03T08:02:33.101000+0000",
+                      "postTitle": "How are you handling AI B-roll generation for marketing videos?",
+                      "url": "https://www.reddit.com/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+                      "content": {
+                        "markdown": "Curious how everyone’s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a “three-tool stack”: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It *works*, but the constant context switching is brutal. Every switch means export → import → find the right version → hunt for the insert point… and suddenly a promo that should take 2 hours turns into a half-day project.\n\nThe biggest headache is custom B-roll. You generate a clip in Tool A, download it, drop it into the editor, realize the aspect ratio is wrong, go back, regenerate… you know the loop.\n\nWe eventually moved to a more integrated setup where B-roll generation happens inside the editor (we’re using Vizard AI, which has AI asset generation built into the editing workflow). The difference is real: when you request B-roll, it lands straight on the timeline. That’s easily 3–4 steps saved per asset. And a typical marketing edit has 15–20 inserts, so you’re not saving minutes—you’re saving hours.\n\nThat said, trade-offs are real. Standalone generators like Kling/Veo can give you more creative control and tighter quality control. If you’re doing a high-end brand film, that flexibility matters. But for standardized marketing content and social edits, an integrated workflow is faster *and* “good enough” quality-wise.\n\nHow are you all doing it? Multi-tool stack, or leaning into an all-in-one setup? Would love to hear real workflows.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[2,297,5]],\"t\":\"Curious how everyone\\u2019s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a \\u201cthree-tool stack\\u201d: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It works, but the constant context switching is brutal. Every switch means export \\u2192 import \\u2192 find the right version \\u2192 hunt for the insert point\\u2026 and suddenly a promo that should take 2 hours turns into a half-day project.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The biggest headache is custom B-roll. You generate a clip in Tool A, download it, drop it into the editor, realize the aspect ratio is wrong, go back, regenerate\\u2026 you know the loop.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"We eventually moved to a more integrated setup where B-roll generation happens inside the editor (we\\u2019re using Vizard AI, which has AI asset generation built into the editing workflow). The difference is real: when you request B-roll, it lands straight on the timeline. That\\u2019s easily 3\\u20134 steps saved per asset. And a typical marketing edit has 15\\u201320 inserts, so you\\u2019re not saving minutes\\u2014you\\u2019re saving hours.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[2,288,3]],\"t\":\"That said, trade-offs are real. Standalone generators like Kling/Veo can give you more creative control and tighter quality control. If you\\u2019re doing a high-end brand film, that flexibility matters. But for standardized marketing content and social edits, an integrated workflow is faster and \\u201cgood enough\\u201d quality-wise.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How are you all doing it? Multi-tool stack, or leaning into an all-in-one setup? Would love to hear real workflows.\"}],\"e\":\"par\"}]}",
+                        "html": "Curious how everyone’s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a “three-tool stack”: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It works, but the constant context switching is brutal. Every switch means export → import → find the right version → hunt for the insert point… and suddenly a promo that should take 2 hours turns into a half-day project.\nThe biggest headache is custom B-roll. You generate a clip in Tool A, download it, drop it into the editor, realize the aspect ratio is wrong, go back, regenerate… you know the loop.\nWe eventually moved to a more integrated setup where B-roll generation happens inside the editor (we’re using Vizard AI, which has AI asset generation built into the editing workflow). The difference is real: when you request B-roll, it lands straight on the timeline. That’s easily 3–4 steps saved per asset. And a typical marketing edit has 15–20 inserts, so you’re not saving minutes—you’re saving hours.\nThat said, trade-offs are real. Standalone generators like Kling/Veo can give you more creative control and tighter quality control. If you’re doing a high-end brand film, that flexibility matters. But for standardized marketing content and social edits, an integrated workflow is faster and “good enough” quality-wise.\nHow are you all doing it? Multi-tool stack, or leaning into an all-in-one setup? Would love to hear real workflows.",
+                        "preview": "Curious how everyone’s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a “three-tool stack”: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It wor"
+                      },
+                      "domain": "self.AskMarketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 16,
+                      "flair": {
+                        "type": "text",
+                        "text": "Question",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "709e2aea-7462-11ea-9e95-0efd4a7ae6e7",
+                          "isEditable": false,
+                          "backgroundColor": "#94E044"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_d6d1ime4",
+                        "name": "PrestigiousPear8223",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/ec3eb66e-cb30-42cc-a998-cab9273bc4e5-headshot.png?auto=webp&s=65142e48e79632b89b9e13e03803df43cb36d5f2",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/ec3eb66e-cb30-42cc-a998-cab9273bc4e5-headshot.png?width=50&height=50&auto=webp&s=c8a5828dcb3b5262acf8ad888ca295d219265a27",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/ec3eb66e-cb30-42cc-a998-cab9273bc4e5.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2vqfw",
+                        "name": "AskMarketing",
+                        "prefixedName": "r/AskMarketing",
+                        "isQuarantined": false,
+                        "title": "Ask your marketing questions here.",
+                        "type": "PUBLIC",
+                        "subscribersCount": 156952,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2vqfw/styles/communityIcon_v31urp88x5pd1.png?width=64&frame=1&auto=webp&s=bca0a3ac4973f574378f64cd099e5817ffeb0683",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2vqfw/styles/bannerBackgroundImage_eltch2uz7zte1.png?frame=1&auto=webp&s=12f04ff25dc18107ad7a142402c4e4a631cd4418"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+                        "expiresAt": "2026-07-21T09:48:16.406243+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2vqfw",
+                        "name": "AskMarketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sb7f3j",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_7kdc0z",
+                        "name": "u_PrestigiousPear8223",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sb7f3j",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1sb7f3j",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How are you handling AI B-roll generation for marketing videos?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2vqfw",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "AskMarketing"
+                        },
+                        "profile": {
+                          "id": "t2_d6d1ime4",
+                          "name": "PrestigiousPear8223"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1m0uwgu",
+                      "createdAt": "2025-07-15T21:49:24.080000+0000",
+                      "postTitle": "Where y'all getting b-rolls from?",
+                      "url": "https://www.reddit.com/r/VideoEditing/comments/1m0uwgu/where_yall_getting_brolls_from/",
+                      "content": {
+                        "markdown": "I am newbie and I am struggling to find b-rolls/stock footages. \n\nFor example I wanted a clip of a frustrated factory worker for that one clip I have tried multiple websites like pexels, pixabay, freepik,etc and I also asked perplexity, but it didn't worked well.\n\nHow can I find good quality stock footages?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I am newbie and I am struggling to find b-rolls/stock footages.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"For example I wanted a clip of a frustrated factory worker for that one clip I have tried multiple websites like pexels, pixabay, freepik,etc and I also asked perplexity, but it didn't worked well.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How can I find good quality stock footages?\"}],\"e\":\"par\"}]}",
+                        "html": "I am newbie and I am struggling to find b-rolls/stock footages. \nFor example I wanted a clip of a frustrated factory worker for that one clip I have tried multiple websites like pexels, pixabay, freepik,etc and I also asked perplexity, but it didn't worked well.\nHow can I find good quality stock footages?",
+                        "preview": "I am newbie and I am struggling to find b-rolls/stock footages. For example I wanted a clip of a frustrated factory worker for that one clip I have tried multiple websites like pexels, pixabay, freepik,etc and I also asked perplexity, but it didn't worked well. How can I find good quality stock foot"
+                      },
+                      "domain": "self.VideoEditing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 12,
+                      "commentCount": 31,
+                      "flair": {
+                        "type": "text",
+                        "text": "Footage needed",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "c0544034-6acf-11ef-a6b6-9e0c755b2331",
+                          "isEditable": false,
+                          "backgroundColor": "#24DBBD"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_xutxcwld7",
+                        "name": "FlowFit6493",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/654644b3-4c64-4fd8-89a3-965fffe5504b-headshot.png?auto=webp&s=bd5dd0cb0a29d570a7e36252e4239f7dac7f5349",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/654644b3-4c64-4fd8-89a3-965fffe5504b-headshot.png?width=50&height=50&auto=webp&s=488b50c9b295ab653709a815a2dc9fd4a81c9d49",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/654644b3-4c64-4fd8-89a3-965fffe5504b.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditing/comments/1m0uwgu/where_yall_getting_brolls_from/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "prefixedName": "r/VideoEditing",
+                        "isQuarantined": false,
+                        "title": "Video Editing (non professionals)",
+                        "type": "PUBLIC",
+                        "subscribersCount": 519935,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri0h/styles/communityIcon_fqy1rqv5p2m11.png?width=64&frame=1&auto=webp&s=25aad25d4eb116c56359980aec1f637e81fcdfdf",
+                          "primaryColor": "#373C3F",
+                          "legacyPrimaryColor": "#94E044"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditing/comments/1m0uwgu/where_yall_getting_brolls_from/",
+                        "expiresAt": "2026-07-21T09:48:16.406273+0000"
+                      },
+                      "upvoteRatio": 0.8,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1m0uwgu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where y'all getting b-rolls from?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_xutxcwld7",
+                              "name": "FlowFit6493"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1m0uwgu",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1m0uwgu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where y'all getting b-rolls from?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_xutxcwld7",
+                              "name": "FlowFit6493"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_b9fwer",
+                        "name": "u_FlowFit6493",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1m0uwgu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where y'all getting b-rolls from?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_xutxcwld7",
+                              "name": "FlowFit6493"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1m0uwgu",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1m0uwgu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where y'all getting b-rolls from?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_xutxcwld7",
+                              "name": "FlowFit6493"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1m0uwgu",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Where y'all getting b-rolls from?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri0h",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditing"
+                        },
+                        "profile": {
+                          "id": "t2_xutxcwld7",
+                          "name": "FlowFit6493"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1rg5ipx",
+                      "createdAt": "2026-02-27T12:36:37.428000+0000",
+                      "postTitle": "AI video editing/auto B-roll stuff",
+                      "url": "https://www.reddit.com/r/DigitalMarketing/comments/1rg5ipx/ai_video_editingauto_broll_stuff/",
+                      "content": {
+                        "markdown": "Hi,\n\nI've seen a few answers to this dotting around but thought I'd be a bit more specific with my request. \n\nI basically want to be able to record a video of myself speaking to camera for, say, 60 seconds on 'the top 3 most expensive trading cards ever', then have this auto generate captions but also auto generate GOOD b roll footage, or at least let me edit this stuff well.\n\nI've been using OpusClip today but I've actually found the B-roll stuff pretty bad, and the editing options for what b-roll you do put into it way more limited than, say, Canva. It's for work so price isn't a massive issue if there is something better? I tried Veed but it seemed pretty similar to Opus.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I've seen a few answers to this dotting around but thought I'd be a bit more specific with my request.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I basically want to be able to record a video of myself speaking to camera for, say, 60 seconds on 'the top 3 most expensive trading cards ever', then have this auto generate captions but also auto generate GOOD b roll footage, or at least let me edit this stuff well.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I've been using OpusClip today but I've actually found the B-roll stuff pretty bad, and the editing options for what b-roll you do put into it way more limited than, say, Canva. It's for work so price isn't a massive issue if there is something better? I tried Veed but it seemed pretty similar to Opus.\"}],\"e\":\"par\"}]}",
+                        "html": "Hi,\nI've seen a few answers to this dotting around but thought I'd be a bit more specific with my request. \nI basically want to be able to record a video of myself speaking to camera for, say, 60 seconds on 'the top 3 most expensive trading cards ever', then have this auto generate captions but also auto generate GOOD b roll footage, or at least let me edit this stuff well.\nI've been using OpusClip today but I've actually found the B-roll stuff pretty bad, and the editing options for what b-roll you do put into it way more limited than, say, Canva. It's for work so price isn't a massive issue if there is something better? I tried Veed but it seemed pretty similar to Opus.",
+                        "preview": "Hi, I've seen a few answers to this dotting around but thought I'd be a bit more specific with my request. I basically want to be able to record a video of myself speaking to camera for, say, 60 seconds on 'the top 3 most expensive trading cards ever', then have this auto generate captions but also "
+                      },
+                      "domain": "self.DigitalMarketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 4,
+                      "flair": {
+                        "type": "text",
+                        "text": "Question",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "ee611b62-2cce-11ef-88d7-62957327a056",
+                          "isEditable": false,
+                          "backgroundColor": "#94E044"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_5c1eh",
+                        "name": "MarvellousG",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/DigitalMarketing/comments/1rg5ipx/ai_video_editingauto_broll_stuff/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2s3d6",
+                        "name": "DigitalMarketing",
+                        "prefixedName": "r/DigitalMarketing",
+                        "isQuarantined": false,
+                        "title": "Digital Marketing ",
+                        "type": "PUBLIC",
+                        "subscribersCount": 438515,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2s3d6/styles/communityIcon_bn6yda8flb7d1.jpg?width=64&frame=1&auto=webp&s=0eef1987b72cc1c9cb32173cc3715016ed49b3a7",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2s3d6/styles/bannerBackgroundImage_l58ycyh28zte1.png?frame=1&auto=webp&s=a2e0b1d8fed5d7d144bbc26205187767debdbc50",
+                          "legacyPrimaryColor": "#24A0ED"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/DigitalMarketing/comments/1rg5ipx/ai_video_editingauto_broll_stuff/",
+                        "expiresAt": "2026-07-21T09:48:16.406392+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2s3d6",
+                        "name": "DigitalMarketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rg5ipx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editing/auto B-roll stuff",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s3d6",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "DigitalMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_5c1eh",
+                              "name": "MarvellousG"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rg5ipx",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rg5ipx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editing/auto B-roll stuff",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s3d6",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "DigitalMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_5c1eh",
+                              "name": "MarvellousG"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_200c48",
+                        "name": "u_MarvellousG",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rg5ipx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editing/auto B-roll stuff",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s3d6",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "DigitalMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_5c1eh",
+                              "name": "MarvellousG"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rg5ipx",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rg5ipx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editing/auto B-roll stuff",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s3d6",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "DigitalMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_5c1eh",
+                              "name": "MarvellousG"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1rg5ipx",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "AI video editing/auto B-roll stuff",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2s3d6",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "DigitalMarketing"
+                        },
+                        "profile": {
+                          "id": "t2_5c1eh",
+                          "name": "MarvellousG"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1s70k3q",
+                      "createdAt": "2026-03-29T17:02:10.597000+0000",
+                      "postTitle": "ai generated b roll is saving me so much time on client projects",
+                      "url": "https://www.reddit.com/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+                      "content": {
+                        "markdown": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\n\nwhat i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate it into something that actually looks intentional rather than like a cheap effect. has anyone else integrated this into a professional workflow or is it still mostly a hobbyist thing for this community.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"what i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate it into something that actually looks intentional rather than like a cheap effect. has anyone else integrated this into a professional workflow or is it still mostly a hobbyist thing for this community.\"}],\"e\":\"par\"}]}",
+                        "html": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\nwhat i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate it into something that actually looks intentional rather than like a cheap effect. has anyone else integrated this into a professional workflow or is it still mostly a hobbyist thing for this community.",
+                        "preview": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrati"
+                      },
+                      "domain": "self.Filmmakers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 7,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Discussion",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "0746f8ac-07b6-11e4-bcf6-12313b0e9a90",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_22xbe6456y",
+                        "name": "Specific-Monitor-283",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_g07utr/styles/profileIcon_3fe7poil94og1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=ca5c0c86536541e5d06840666c9cdea20046a85a",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_g07utr/styles/profileIcon_3fe7poil94og1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=230a803ea3f78147b07133a7452a8fe3dab84168",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2r1ip",
+                        "name": "Filmmakers",
+                        "prefixedName": "r/Filmmakers",
+                        "isQuarantined": false,
+                        "title": "Filmmakers",
+                        "type": "PUBLIC",
+                        "subscribersCount": 3064402,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "primaryColor": "#000000",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2r1ip/styles/bannerBackgroundImage_irasu8vepuh01.png?frame=1&auto=webp&s=bc09652efd074ee341ec62d674cfedfad1e02b3e",
+                          "legacyPrimaryColor": "#0DD3BB"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+                        "expiresAt": "2026-07-21T09:48:16.406240+0000"
+                      },
+                      "upvoteRatio": 0.13043478260869565,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2r1ip",
+                        "name": "Filmmakers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1s70k3q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_g07utr",
+                        "name": "u_Specific-Monitor-283",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1s70k3q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "query": "would you pay for automatic b-roll tool",
+                              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "query": "would you pay for automatic b-roll tool",
+                          "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1s70k3q",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "ai generated b roll is saving me so much time on client projects",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2r1ip",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "Filmmakers"
+                        },
+                        "profile": {
+                          "id": "t2_22xbe6456y",
+                          "name": "Specific-Monitor-283"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "所有时间",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "would you pay for automatic b-roll tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "query": "would you pay for automatic b-roll tool",
+                        "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "would you pay for automatic b-roll tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "query": "would you pay for automatic b-roll tool",
+                      "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "would you pay for automatic b-roll tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "query": "would you pay for automatic b-roll tool",
+                      "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "would you pay for automatic b-roll tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "query": "would you pay for automatic b-roll tool",
+                      "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "would you pay for automatic b-roll tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "query": "would you pay for automatic b-roll tool",
+                      "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "query": "would you pay for automatic b-roll tool",
+              "queryID": "141c3cb0-aef8-4df5-ba1a-e76fb9b7d62d"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

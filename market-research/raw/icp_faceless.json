@@ -1,0 +1,3266 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1usjdad",
+                      "createdAt": "2026-07-10T10:07:31.806000+0000",
+                      "postTitle": "hiring for a faceless channel ($600 per month)",
+                      "url": "https://www.reddit.com/r/VideoEditor_forhire/comments/1usjdad/hiring_for_a_faceless_channel_600_per_month/",
+                      "content": {
+                        "markdown": "I'm looking for a Youtube editor for long form content for a faceless tech & educational channel / tutorial style (10-15 min length)\n\n\\- Please send your portfolios (especially if you have tutorial style videos)\n\n\\- Turnaround time\n\n\\- How many long forms can you do for $600 per month",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm looking for a Youtube editor for long form content for a faceless tech \\u0026 educational channel / tutorial style (10-15 min length)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"- Please send your portfolios (especially if you have tutorial style videos)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"- Turnaround time\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"- How many long forms can you do for $600 per month\"}],\"e\":\"par\"}]}",
+                        "html": "I'm looking for a Youtube editor for long form content for a faceless tech & educational channel / tutorial style (10-15 min length)\n- Please send your portfolios (especially if you have tutorial style videos)\n- Turnaround time\n- How many long forms can you do for $600 per month",
+                        "preview": "I'm looking for a Youtube editor for long form content for a faceless tech & educational channel / tutorial style (10-15 min length) - Please send your portfolios (especially if you have tutorial style videos) - Turnaround time - How many long forms can you do for $600 per month"
+                      },
+                      "domain": "self.VideoEditor_forhire",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 28,
+                      "commentCount": 79,
+                      "flair": {
+                        "type": "text",
+                        "text": "Hiring",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "22854314-09c1-11ee-86be-8ade3c186693",
+                          "isEditable": false,
+                          "backgroundColor": "#94E044"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2i97rb71nb",
+                        "name": "Old-Design-1678"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditor_forhire/comments/1usjdad/hiring_for_a_faceless_channel_600_per_month/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_8kh1yp",
+                        "name": "VideoEditor_forhire",
+                        "prefixedName": "r/VideoEditor_forhire",
+                        "isQuarantined": false,
+                        "title": "Video Editors for hire",
+                        "type": "PUBLIC",
+                        "subscribersCount": 73779,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_8kh1yp/styles/communityIcon_50xd5jr03r5b1.png?width=64&frame=1&auto=webp&s=20128775a765d8c59a68be122f6bc3c25fc16e64",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_8kh1yp/styles/bannerBackgroundImage_wv3japkhgbab1.jpg?frame=1&auto=webp&format=pjpg&s=b01116dc2572fee8d124547e46b371930e9dd83b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditor_forhire/comments/1usjdad/hiring_for_a_faceless_channel_600_per_month/",
+                        "expiresAt": "2026-07-21T09:45:50.658256+0000"
+                      },
+                      "upvoteRatio": 0.9666666666666667,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_8kh1yp",
+                        "name": "VideoEditor_forhire",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usjdad",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "hiring for a faceless channel ($600 per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8kh1yp",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditor_forhire"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1usjdad",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usjdad",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "hiring for a faceless channel ($600 per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8kh1yp",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditor_forhire"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1usjdad",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usjdad",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "hiring for a faceless channel ($600 per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8kh1yp",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditor_forhire"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1usjdad",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "hiring for a faceless channel ($600 per month)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_8kh1yp",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditor_forhire"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1v0xm20",
+                      "createdAt": "2026-07-19T18:08:28.224000+0000",
+                      "postTitle": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+                      "url": "https://www.reddit.com/r/FindVideoEditors/comments/1v0xm20/hiring_video_editors_for_longform_faceless/",
+                      "content": {
+                        "markdown": "\\[Hiring\\] Video Editors for long-form faceless content (Beginners Only)\n\nI'm looking for a few video editors who can follow instructions, edit like the reference I will share, and deliver on time.\n\nWhat I'm looking for:\n\nGood editing and pacing that keeps viewers engaged without repeating same footage.\n\nAbility to use right captions, transitions, sound effects, and background music.\n\nStrong communication and quick submission.\n\nOpen to feedback and making revisions when needed.\n\nLooking for someone who prefers consistency and has long-term plans for growth.\n\nIf you are interested, send me:\n\n1-2 samples of your edits.\n\nYour location (country).\n\nThe editing software you use.\n\nYour preferred pricing per video.\n\nYour typical turnaround time.\n\nSend me a message with these details, and I'll get back to you if we're a good fit.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"[Hiring] Video Editors for long-form faceless content (Beginners Only)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'm looking for a few video editors who can follow instructions, edit like the reference I will share, and deliver on time.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What I'm looking for:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Good editing and pacing that keeps viewers engaged without repeating same footage.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Ability to use right captions, transitions, sound effects, and background music.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Strong communication and quick submission.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Open to feedback and making revisions when needed.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Looking for someone who prefers consistency and has long-term plans for growth.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you are interested, send me:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"1-2 samples of your edits.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Your location (country).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The editing software you use.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Your preferred pricing per video.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Your typical turnaround time.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Send me a message with these details, and I'll get back to you if we're a good fit.\"}],\"e\":\"par\"}]}",
+                        "html": "[Hiring] Video Editors for long-form faceless content (Beginners Only)\nI'm looking for a few video editors who can follow instructions, edit like the reference I will share, and deliver on time.\nWhat I'm looking for:\nGood editing and pacing that keeps viewers engaged without repeating same footage.\nAbility to use right captions, transitions, sound effects, and background music.\nStrong communication and quick submission.\nOpen to feedback and making revisions when needed.\nLooking for someone who prefers consistency and has long-term plans for growth.\nIf you are interested, send me:\n1-2 samples of your edits.\nYour location (country).\nThe editing software you use.\nYour preferred pricing per video.\nYour typical turnaround time.\nSend me a message with these details, and I'll get back to you if we're a good fit.",
+                        "preview": "[Hiring] Video Editors for long-form faceless content (Beginners Only) I'm looking for a few video editors who can follow instructions, edit like the reference I will share, and deliver on time. What I'm looking for: Good editing and pacing that keeps viewers engaged without repeating same footage. "
+                      },
+                      "domain": "self.FindVideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 7,
+                      "commentCount": 8,
+                      "flair": {
+                        "type": "text",
+                        "text": "[Paid]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "384d57d6-28d3-11ef-95da-8a0d7fdbdea4",
+                          "isEditable": false,
+                          "backgroundColor": "#0079D3"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1x0dlnm0u3",
+                        "name": "Typicalguy124",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/FindVideoEditors/comments/1v0xm20/hiring_video_editors_for_longform_faceless/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_bq7kr9",
+                        "name": "FindVideoEditors",
+                        "prefixedName": "r/FindVideoEditors",
+                        "isQuarantined": false,
+                        "title": "FindVideoEditors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 17473,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_bq7kr9/styles/communityIcon_vrzfkjjta46d1.png?width=64&frame=1&auto=webp&s=dd0db461ad3b3a199a08c9d0de677dad128837bd",
+                          "primaryColor": "#6409F6",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_bq7kr9/styles/bannerBackgroundImage_gxuvsshp846d1.png?frame=1&auto=webp&s=c169940cd81097c8cfebc5874ea1057e9f4db742"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/FindVideoEditors/comments/1v0xm20/hiring_video_editors_for_longform_faceless/",
+                        "expiresAt": "2026-07-21T09:45:50.658374+0000"
+                      },
+                      "upvoteRatio": 0.8888888888888888,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_bq7kr9",
+                        "name": "FindVideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1v0xm20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bq7kr9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FindVideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1x0dlnm0u3",
+                              "name": "Typicalguy124"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1v0xm20",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1v0xm20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bq7kr9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FindVideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1x0dlnm0u3",
+                              "name": "Typicalguy124"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_fc2h0i",
+                        "name": "u_Typicalguy124",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1v0xm20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bq7kr9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FindVideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1x0dlnm0u3",
+                              "name": "Typicalguy124"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1v0xm20",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1v0xm20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bq7kr9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FindVideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1x0dlnm0u3",
+                              "name": "Typicalguy124"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1v0xm20",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_bq7kr9",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "FindVideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_1x0dlnm0u3",
+                          "name": "Typicalguy124"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uwxn9p",
+                      "createdAt": "2026-07-15T06:24:39.622000+0000",
+                      "postTitle": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                      "url": "https://www.reddit.com/r/indianyoutubers/comments/1uwxn9p/hiring_a_video_editor_hindi_faceless_documentary/",
+                      "content": {
+                        "markdown": "I'm launching **Bina Chehre Ke** — a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production — looking for the right editor to build this from the ground up.\n\n**What I need from you:**  \n→ Long-form documentary editing (7–8 min videos)  \n→ Motion graphics, map animations, data visualizations  \n→ DaVinci Resolve 21 (preferred)  \n→ B-roll sourcing from movies, TV shows, commercials, stock platforms etc.  \n→ Hindi subtitle integration\n\n**What I give you before every edit:**  \n→ Timecoded Editor Sheet  \n→ Audio Cue Sheet (music beds, stings, SFX — all mapped)  \n→ Final VO audio\n\n**The deal:**  \n→ $35/finished minute (\\~$245–$280/video)  \n→ 1 video/month to start, grows with the channel  \n→ 7–8 day turnaround | 3 revisions  \n→ Trial before final hire where I would give you a 1 min clip to edit with directions to test your skills\n\n**Must have:** A portfolio with at least 2–3 long-form educational/documentary edits. Vlog-only portfolios won't be considered.\n\n📩 Reach out to me: [adilkhanleo1@gmail.com](mailto:adilkhanleo1@gmail.com)\n\n\\#VideoEditor #HindiYouTube #YouTubeEditor #FreelanceEditor #HindiContent #DocumentaryEditor",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,14,14]],\"t\":\"I'm launching Bina Chehre Ke \\u2014 a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business \\u0026 social issues in Hindi. Channel is currently in pre-launch production \\u2014 looking for the right editor to build this from the ground up.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,21]],\"t\":\"What I need from you:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Long-form documentary editing (7\\u20138 min videos)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Motion graphics, map animations, data visualizations\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 DaVinci Resolve 21 (preferred)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 B-roll sourcing from movies, TV shows, commercials, stock platforms etc.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Hindi subtitle integration\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,34]],\"t\":\"What I give you before every edit:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Timecoded Editor Sheet\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Audio Cue Sheet (music beds, stings, SFX \\u2014 all mapped)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Final VO audio\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9]],\"t\":\"The deal:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 $35/finished minute (~$245\\u2013$280/video)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 1 video/month to start, grows with the channel\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 7\\u20138 day turnaround | 3 revisions\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Trial before final hire where I would give you a 1 min clip to edit with directions to test your skills\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,10]],\"t\":\"Must have: A portfolio with at least 2\\u20133 long-form educational/documentary edits. Vlog-only portfolios won't be considered.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\udce9 Reach out to me: \"},{\"e\":\"link\",\"t\":\"adilkhanleo1@gmail.com\",\"u\":\"mailto:adilkhanleo1@gmail.com\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"#VideoEditor #HindiYouTube #YouTubeEditor #FreelanceEditor #HindiContent #DocumentaryEditor\"}],\"e\":\"par\"}]}",
+                        "html": "I'm launching Bina Chehre Ke — a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production — looking for the right editor to build this from the ground up.\nWhat I need from you:\n→ Long-form documentary editing (7–8 min videos)\n→ Motion graphics, map animations, data visualizations\n→ DaVinci Resolve 21 (preferred)\n→ B-roll sourcing from movies, TV shows, commercials, stock platforms etc.\n→ Hindi subtitle integration\nWhat I give you before every edit:\n→ Timecoded Editor Sheet\n→ Audio Cue Sheet (music beds, stings, SFX — all mapped)\n→ Final VO audio\nThe deal:\n→ $35/finished minute (~$245–$280/video)\n→ 1 video/month to start, grows with the channel\n→ 7–8 day turnaround | 3 revisions\n→ Trial before final hire where I would give you a 1 min clip to edit with directions to test your skills\nMust have: A portfolio with at least 2–3 long-form educational/documentary edits. Vlog-only portfolios won't be considered.\n📩 Reach out to me: adilkhanleo1@gmail.com\n#VideoEditor #HindiYouTube #YouTubeEditor #FreelanceEditor #HindiContent #DocumentaryEditor",
+                        "preview": "I'm launching Bina Chehre Ke — a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production — looking for the right editor to build this from the ground up. What I need from you: → Long-form documentary"
+                      },
+                      "domain": "self.indianyoutubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 4,
+                      "commentCount": 3,
+                      "authorInfo": {
+                        "id": "t2_apcmlt05",
+                        "name": "Fit-Report-1660",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/indianyoutubers/comments/1uwxn9p/hiring_a_video_editor_hindi_faceless_documentary/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3473m",
+                        "name": "indianyoutubers",
+                        "prefixedName": "r/indianyoutubers",
+                        "isQuarantined": false,
+                        "title": "Content creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 10567,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_3473m/styles/communityIcon_90mbvmes7s5h1.png?width=64&frame=1&auto=webp&s=ba9774a9fa24d65948ee28fe03c03dc26c4c1e5d",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3473m/styles/bannerBackgroundImage_ui0z6ucqzzbh1.png?frame=1&auto=webp&s=85c79707bcda67bd9b05f588e0248675274b75b2"
+                        },
+                        "communityStatus": {
+                          "emoji": {
+                            "name": "karma",
+                            "url": "https://emoji.redditmedia.com/dgnf69ls1guz_t5_3nqvj/karma"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/indianyoutubers/comments/1uwxn9p/hiring_a_video_editor_hindi_faceless_documentary/",
+                        "expiresAt": "2026-07-21T09:45:50.658266+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "und",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3473m",
+                        "name": "indianyoutubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uwxn9p",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3473m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "indianyoutubers"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uwxn9p",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uwxn9p",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3473m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "indianyoutubers"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_421wwo",
+                        "name": "u_Fit-Report-1660",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uwxn9p",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3473m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "indianyoutubers"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uwxn9p",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uwxn9p",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3473m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "indianyoutubers"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1uwxn9p",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3473m",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "indianyoutubers"
+                        },
+                        "profile": {
+                          "id": "t2_apcmlt05",
+                          "name": "Fit-Report-1660"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1t7uhnr",
+                      "createdAt": "2026-05-09T04:19:35.120000+0000",
+                      "postTitle": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1t7uhnr/is_it_better_to_edit_for_faceless_channels_or/",
+                      "content": {
+                        "markdown": "I’ve been working as a video editor for faceless YouTube channels for years, but I’m still earning only around $130/month.\n\nShould I start my own faceless YouTube channel instead of working for clients, or focus only on finding better video editing clients?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been working as a video editor for faceless YouTube channels for years, but I\\u2019m still earning only around $130/month.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Should I start my own faceless YouTube channel instead of working for clients, or focus only on finding better video editing clients?\"}],\"e\":\"par\"}]}",
+                        "html": "I’ve been working as a video editor for faceless YouTube channels for years, but I’m still earning only around $130/month.\nShould I start my own faceless YouTube channel instead of working for clients, or focus only on finding better video editing clients?",
+                        "preview": "I’ve been working as a video editor for faceless YouTube channels for years, but I’m still earning only around $130/month. Should I start my own faceless YouTube channel instead of working for clients, or focus only on finding better video editing clients?"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 18,
+                      "commentCount": 36,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "DISCUSSION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"DISCUSSION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "355cb0ac-4610-11e6-a543-0e2dce434799",
+                          "isEditable": false,
+                          "backgroundColor": "#595757"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2clacjh8ar",
+                        "name": "Dear-Situation9441",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_hhi1uw/styles/profileIcon_ahfomcwwuazg1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=055c56b977ab239909e30f8a82c13902dca9f1a6",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_hhi1uw/styles/profileIcon_ahfomcwwuazg1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=9d95e7f0e93ee98fb45f9885a414feba1ebf8098",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1t7uhnr/is_it_better_to_edit_for_faceless_channels_or/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707557,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1t7uhnr/is_it_better_to_edit_for_faceless_channels_or/",
+                        "expiresAt": "2026-07-21T09:45:50.658320+0000"
+                      },
+                      "upvoteRatio": 0.9090909090909091,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1t7uhnr",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2clacjh8ar",
+                              "name": "Dear-Situation9441"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1t7uhnr",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1t7uhnr",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2clacjh8ar",
+                              "name": "Dear-Situation9441"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_hhi1uw",
+                        "name": "u_Dear-Situation9441",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1t7uhnr",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2clacjh8ar",
+                              "name": "Dear-Situation9441"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1t7uhnr",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1t7uhnr",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2clacjh8ar",
+                              "name": "Dear-Situation9441"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1t7uhnr",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_2clacjh8ar",
+                          "name": "Dear-Situation9441"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uwxpca",
+                      "createdAt": "2026-07-15T06:27:44.833000+0000",
+                      "postTitle": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                      "url": "https://www.reddit.com/r/YouTubeCreators/comments/1uwxpca/hiring_a_video_editor_hindi_faceless_documentary/",
+                      "content": {
+                        "markdown": "I'm launching **Bina Chehre Ke** — a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production — looking for the right editor to build this from the ground up.\n\n**What I need from you:**  \n→ Long-form documentary editing (7–8 min videos)  \n→ Motion graphics, map animations, data visualizations  \n→ DaVinci Resolve 21 (preferred)  \n→ B-roll sourcing from movies, TV shows, commercials, stock platforms etc.  \n→ Hindi subtitle integration\n\n**What I give you before every edit:**  \n→ Timecoded Editor Sheet  \n→ Audio Cue Sheet (music beds, stings, SFX — all mapped)  \n→ Final VO audio\n\n**The deal:**  \n→ $35/finished minute (\\~$245–$280/video)  \n→ 1 video/month to start, grows with the channel  \n→ 7–8 day turnaround | 3 revisions  \n→ Trial before final hire where I would give you a 1 min clip to edit with directions to test your skills\n\n**Must have:** A portfolio with at least 2–3 long-form educational/documentary edits. Vlog-only portfolios won't be considered.\n\n📩 Reach out to me: [adilkhanleo1@gmail.com](mailto:adilkhanleo1@gmail.com)\n\n\\#VideoEditor #HindiYouTube #YouTubeEditor #FreelanceEditor #HindiContent #DocumentaryEditor",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,14,14]],\"t\":\"I'm launching Bina Chehre Ke \\u2014 a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business \\u0026 social issues in Hindi. Channel is currently in pre-launch production \\u2014 looking for the right editor to build this from the ground up.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,21]],\"t\":\"What I need from you:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Long-form documentary editing (7\\u20138 min videos)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Motion graphics, map animations, data visualizations\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 DaVinci Resolve 21 (preferred)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 B-roll sourcing from movies, TV shows, commercials, stock platforms etc.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Hindi subtitle integration\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,34]],\"t\":\"What I give you before every edit:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Timecoded Editor Sheet\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Audio Cue Sheet (music beds, stings, SFX \\u2014 all mapped)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Final VO audio\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9]],\"t\":\"The deal:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 $35/finished minute (~$245\\u2013$280/video)\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 1 video/month to start, grows with the channel\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 7\\u20138 day turnaround | 3 revisions\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"\\u2192 Trial before final hire where I would give you a 1 min clip to edit with directions to test your skills\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,10]],\"t\":\"Must have: A portfolio with at least 2\\u20133 long-form educational/documentary edits. Vlog-only portfolios won't be considered.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\udce9 Reach out to me: \"},{\"e\":\"link\",\"t\":\"adilkhanleo1@gmail.com\",\"u\":\"mailto:adilkhanleo1@gmail.com\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"#VideoEditor #HindiYouTube #YouTubeEditor #FreelanceEditor #HindiContent #DocumentaryEditor\"}],\"e\":\"par\"}]}",
+                        "html": "I'm launching Bina Chehre Ke — a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production — looking for the right editor to build this from the ground up.\nWhat I need from you:\n→ Long-form documentary editing (7–8 min videos)\n→ Motion graphics, map animations, data visualizations\n→ DaVinci Resolve 21 (preferred)\n→ B-roll sourcing from movies, TV shows, commercials, stock platforms etc.\n→ Hindi subtitle integration\nWhat I give you before every edit:\n→ Timecoded Editor Sheet\n→ Audio Cue Sheet (music beds, stings, SFX — all mapped)\n→ Final VO audio\nThe deal:\n→ $35/finished minute (~$245–$280/video)\n→ 1 video/month to start, grows with the channel\n→ 7–8 day turnaround | 3 revisions\n→ Trial before final hire where I would give you a 1 min clip to edit with directions to test your skills\nMust have: A portfolio with at least 2–3 long-form educational/documentary edits. Vlog-only portfolios won't be considered.\n📩 Reach out to me: adilkhanleo1@gmail.com\n#VideoEditor #HindiYouTube #YouTubeEditor #FreelanceEditor #HindiContent #DocumentaryEditor",
+                        "preview": "I'm launching Bina Chehre Ke — a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production — looking for the right editor to build this from the ground up. What I need from you: → Long-form documentary"
+                      },
+                      "domain": "self.YouTubeCreators",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 2,
+                      "authorInfo": {
+                        "id": "t2_apcmlt05",
+                        "name": "Fit-Report-1660",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/YouTubeCreators/comments/1uwxpca/hiring_a_video_editor_hindi_faceless_documentary/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2vpwi",
+                        "name": "YouTubeCreators",
+                        "prefixedName": "r/YouTubeCreators",
+                        "isQuarantined": false,
+                        "title": "YouTube Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 95581,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/YouTubeCreators/comments/1uwxpca/hiring_a_video_editor_hindi_faceless_documentary/",
+                        "expiresAt": "2026-07-21T09:45:50.658321+0000"
+                      },
+                      "upvoteRatio": 0.6666666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "und",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2vpwi",
+                        "name": "YouTubeCreators",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwxpca",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uwxpca",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwxpca",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_421wwo",
+                        "name": "u_Fit-Report-1660",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwxpca",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uwxpca",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwxpca",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_apcmlt05",
+                              "name": "Fit-Report-1660"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1uwxpca",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "🎬 Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2vpwi",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "YouTubeCreators"
+                        },
+                        "profile": {
+                          "id": "t2_apcmlt05",
+                          "name": "Fit-Report-1660"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1r62np3",
+                      "createdAt": "2026-02-16T06:56:03.927000+0000",
+                      "postTitle": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+                      "url": "https://www.reddit.com/r/CreatorServices/comments/1r62np3/paid_hiring_video_editor_for_faceless_tech/",
+                      "content": {
+                        "markdown": "I am looking for a reliable video editor for a Faceless Tech Channel. I am looking for a long-term partner who can turn my scripts and ideas into engaging videos.\n\nThe Job:\n\nNiche: Technology / Tech News / Explainers.\n\nWork: I will provide the idea/script (and voiceover if applicable). You will need to source relevant stock footage, screen recordings, add transitions, and text overlays.\n\nStyle: Clean, fast-paced, and engaging (similar to ColdFusion)\n\nRequirements:\n\nExperience with stock footage sourcing.\n\nAbility to add simple motion graphics/text.\n\nMust be responsive and meet deadlines.\n\nLocation: Preference for editors in Asian time zones (India/Philippines/etc.) for budget and communication alignment.\n\nBudget:\n\n$20 - $30 USD per video (depending on length and complexity).\n\nPotential for more work if the channel grows.\n\nTo Apply:\n\nPlease DM me with your portfolio. specifically linking to faceless/tech videos you have edited.\n\nBonus points already if you suggest how would you make this video better [https://youtu.be/kLf8\\_66R9Fs?si=NhmRiwFvNK4Vd8AO](https://youtu.be/kLf8_66R9Fs?si=NhmRiwFvNK4Vd8AO)",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I am looking for a reliable video editor for a Faceless Tech Channel. I am looking for a long-term partner who can turn my scripts and ideas into engaging videos.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The Job:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Niche: Technology / Tech News / Explainers.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Work: I will provide the idea/script (and voiceover if applicable). You will need to source relevant stock footage, screen recordings, add transitions, and text overlays.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Style: Clean, fast-paced, and engaging (similar to ColdFusion)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Requirements:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Experience with stock footage sourcing.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Ability to add simple motion graphics/text.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Must be responsive and meet deadlines.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Location: Preference for editors in Asian time zones (India/Philippines/etc.) for budget and communication alignment.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Budget:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"$20 - $30 USD per video (depending on length and complexity).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Potential for more work if the channel grows.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"To Apply:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Please DM me with your portfolio. specifically linking to faceless/tech videos you have edited.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Bonus points already if you suggest how would you make this video better \"},{\"e\":\"link\",\"t\":\"https://youtu.be/kLf8_66R9Fs?si=NhmRiwFvNK4Vd8AO\",\"u\":\"https://youtu.be/kLf8_66R9Fs?si=NhmRiwFvNK4Vd8AO\"}],\"e\":\"par\"}]}",
+                        "html": "I am looking for a reliable video editor for a Faceless Tech Channel. I am looking for a long-term partner who can turn my scripts and ideas into engaging videos.\nThe Job:\nNiche: Technology / Tech News / Explainers.\nWork: I will provide the idea/script (and voiceover if applicable). You will need to source relevant stock footage, screen recordings, add transitions, and text overlays.\nStyle: Clean, fast-paced, and engaging (similar to ColdFusion)\nRequirements:\nExperience with stock footage sourcing.\nAbility to add simple motion graphics/text.\nMust be responsive and meet deadlines.\nLocation: Preference for editors in Asian time zones (India/Philippines/etc.) for budget and communication alignment.\nBudget:\n$20 - $30 USD per video (depending on length and complexity).\nPotential for more work if the channel grows.\nTo Apply:\nPlease DM me with your portfolio. specifically linking to faceless/tech videos you have edited.\nBonus points already if you suggest how would you make this video better https://youtu.be/kLf8_66R9Fs?si=NhmRiwFvNK4Vd8AO",
+                        "preview": "I am looking for a reliable video editor for a Faceless Tech Channel. I am looking for a long-term partner who can turn my scripts and ideas into engaging videos. The Job: Niche: Technology / Tech News / Explainers. Work: I will provide the idea/script (and voiceover if applicable). You will need to"
+                      },
+                      "domain": "self.CreatorServices",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 6,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Looking For Paid Services",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Looking For Paid Services\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "2a884ea0-768a-11e8-8954-0e28d216006c",
+                          "isEditable": false,
+                          "backgroundColor": "#B8001F"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1qpgsk01c6",
+                        "name": "firehmre",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/18590d1f-613c-476d-91d1-21a9098bb0f5-headshot.png?auto=webp&s=b8e342604488d12bf2e6c5802f51e79b52ea1346",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/18590d1f-613c-476d-91d1-21a9098bb0f5-headshot.png?width=50&height=50&auto=webp&s=91be82c275d17c309533f64f6e22d1dba264efa1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/18590d1f-613c-476d-91d1-21a9098bb0f5.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "media": {
+                        "previewMediaId": "n2KJKI4kqmDDKavpjNuhO6HZfYQzKa699UxeJBJqIM4",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/n2KJKI4kqmDDKavpjNuhO6HZfYQzKa699UxeJBJqIM4.jpeg?auto=webp&s=0537f6e7f235bb46a9beb467b79bcf62e1429e1d",
+                            "dimensions": {
+                              "width": 480,
+                              "height": 360
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/n2KJKI4kqmDDKavpjNuhO6HZfYQzKa699UxeJBJqIM4.jpeg?width=108&auto=webp&s=b06f29b7050ef5e02e919523dc80ec23931f5098",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 81
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/n2KJKI4kqmDDKavpjNuhO6HZfYQzKa699UxeJBJqIM4.jpeg?width=216&auto=webp&s=56101c7b18ac647062dd9a8b30d41a3dcc174780",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 162
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/n2KJKI4kqmDDKavpjNuhO6HZfYQzKa699UxeJBJqIM4.jpeg?width=320&auto=webp&s=819fc1889a9981aa82d9b1fe8436c6bc364a7878",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 240
+                            }
+                          }
+                        }
+                      },
+                      "permalink": "/r/CreatorServices/comments/1r62np3/paid_hiring_video_editor_for_faceless_tech/",
+                      "isSelfPost": true,
+                      "postHint": "SELF",
+                      "subreddit": {
+                        "id": "t5_krwib",
+                        "name": "CreatorServices",
+                        "prefixedName": "r/CreatorServices",
+                        "isQuarantined": false,
+                        "title": "Creator Services",
+                        "type": "PUBLIC",
+                        "subscribersCount": 55266,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_krwib/styles/communityIcon_ay8jgn6epn511.png?width=64&frame=1&auto=webp&s=b68c6047aa6d0316447d352a7f183b879d3849b0",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/z7N7zBW4kF49-6Tl8mXS6VmZaDSv9_y_kFezlJMO_Zk.png"
+                          },
+                          "primaryColor": "#0300B0",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_krwib/styles/bannerBackgroundImage_ze4qmijcon511.png?frame=1&auto=webp&s=6aa76a411ef4a81e9f17dc184a40ebe72e6e747c",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/CreatorServices/comments/1r62np3/paid_hiring_video_editor_for_faceless_tech/",
+                        "expiresAt": "2026-07-21T09:45:50.658290+0000"
+                      },
+                      "upvoteRatio": 0.6666666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_krwib",
+                        "name": "CreatorServices",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1r62np3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            },
+                            "profile": {
+                              "id": "t2_1qpgsk01c6",
+                              "name": "firehmre"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1r62np3",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1r62np3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            },
+                            "profile": {
+                              "id": "t2_1qpgsk01c6",
+                              "name": "firehmre"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_elozmj",
+                        "name": "u_firehmre",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1r62np3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            },
+                            "profile": {
+                              "id": "t2_1qpgsk01c6",
+                              "name": "firehmre"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1r62np3",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1r62np3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            },
+                            "profile": {
+                              "id": "t2_1qpgsk01c6",
+                              "name": "firehmre"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1r62np3",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_krwib",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "CreatorServices"
+                        },
+                        "profile": {
+                          "id": "t2_1qpgsk01c6",
+                          "name": "firehmre"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1sdw4fv",
+                      "createdAt": "2026-04-06T11:25:17.777000+0000",
+                      "postTitle": "HIRING VIDEO EDITOR FOR FACELESS TUTORIAL CHANNEL",
+                      "url": "https://www.reddit.com/r/CreatorServices/comments/1sdw4fv/hiring_video_editor_for_faceless_tutorial_channel/",
+                      "content": {
+                        "markdown": "Yo, I am **looking for someone** who will do **PC optimization and some type of Windows tips and tricks videos** for me. I will provide voiceover and a \"plan\" of how the video should be, but most of the time we will just be replicating other viral videos in the same niche. **You as the editor will need to record footage and edit it**, but tbh this isn't really some crazy type of edit that you need much skill to do.\n\nThe first video that we are going to **replicate** is this one: [https://www.youtube.com/watch?v=Eu9oeHN4EL0](https://www.youtube.com/watch?v=Eu9oeHN4EL0)  \nBut just with Roblox and not Marvel Rivals.\n\nI imagined the videos to be **2–4 minutes, and the pay is $10** for that. Each additional minute is $2 if needed. I imagined promoting everything on TikTok too, but that is going to be in the future.\n\nThanks for reading, and everyone who is interested and thinks they can do it, hit me up :)",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,9,19],[1,41,63],[1,266,57]],\"t\":\"Yo, I am\\u00a0looking for someone\\u00a0who will do\\u00a0PC optimization and some type of Windows tips and tricks videos\\u00a0for me. I will provide voiceover and a \\\"plan\\\" of how the video should be, but most of the time we will just be replicating other viral videos in the same niche.\\u00a0You as the editor will need to record footage and edit it, but tbh this isn't really some crazy type of edit that you need much skill to do.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,37,9]],\"t\":\"The first video that we are going to\\u00a0replicate\\u00a0is this one:\\u00a0\"},{\"e\":\"link\",\"t\":\"https://www.youtube.com/watch?v=Eu9oeHN4EL0\",\"u\":\"https://www.youtube.com/watch?v=Eu9oeHN4EL0\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"But just with Roblox and not Marvel Rivals.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,28,31]],\"t\":\"I imagined the videos to be\\u00a02\\u20134 minutes, and the pay is $10\\u00a0for that. Each additional minute is $2 if needed. I imagined promoting everything on TikTok too, but that is going to be in the future.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Thanks for reading, and everyone who is interested and thinks they can do it, hit me up :)\"}],\"e\":\"par\"}]}",
+                        "html": "Yo, I am looking for someone who will do PC optimization and some type of Windows tips and tricks videos for me. I will provide voiceover and a \"plan\" of how the video should be, but most of the time we will just be replicating other viral videos in the same niche. You as the editor will need to record footage and edit it, but tbh this isn't really some crazy type of edit that you need much skill to do.\nThe first video that we are going to replicate is this one: https://www.youtube.com/watch?v=Eu9oeHN4EL0\nBut just with Roblox and not Marvel Rivals.\nI imagined the videos to be 2–4 minutes, and the pay is $10 for that. Each additional minute is $2 if needed. I imagined promoting everything on TikTok too, but that is going to be in the future.\nThanks for reading, and everyone who is interested and thinks they can do it, hit me up :)",
+                        "preview": "Yo, I am looking for someone who will do PC optimization and some type of Windows tips and tricks videos for me. I will provide voiceover and a \"plan\" of how the video should be, but most of the time we will just be replicating other viral videos in the same niche. You as the editor will need to rec"
+                      },
+                      "domain": "self.CreatorServices",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 1,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Offering Paid Services",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Offering Paid Services\"}]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "1cbc9f9c-768a-11e8-8b63-0e2e05bbf308",
+                          "isEditable": false,
+                          "backgroundColor": "#46D160"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_uow7dgc8",
+                        "name": "Heavy-Ladder9664"
+                      },
+                      "isThumbnailEnabled": false,
+                      "media": {
+                        "previewMediaId": "_I-TRCqBvsbSvpMKZhQvJgpzFd134bTxcD-XaAcEpOA",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/_I-TRCqBvsbSvpMKZhQvJgpzFd134bTxcD-XaAcEpOA.jpeg?auto=webp&s=f7cdce8431b2417ae5bf9769ff55297339e8b7bc",
+                            "dimensions": {
+                              "width": 480,
+                              "height": 360
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/_I-TRCqBvsbSvpMKZhQvJgpzFd134bTxcD-XaAcEpOA.jpeg?width=108&auto=webp&s=ad8a63ce8ada4c92060b5adfd59ae604c04c47e1",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 81
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/_I-TRCqBvsbSvpMKZhQvJgpzFd134bTxcD-XaAcEpOA.jpeg?width=216&auto=webp&s=14ea6c6dcf9372dc6cdc46466b7adf71bb9d6cde",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 162
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/_I-TRCqBvsbSvpMKZhQvJgpzFd134bTxcD-XaAcEpOA.jpeg?width=320&auto=webp&s=3a7fc30c8391dd0bb9803e1c50f42384bcf8f82a",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 240
+                            }
+                          }
+                        }
+                      },
+                      "permalink": "/r/CreatorServices/comments/1sdw4fv/hiring_video_editor_for_faceless_tutorial_channel/",
+                      "isSelfPost": true,
+                      "postHint": "SELF",
+                      "subreddit": {
+                        "id": "t5_krwib",
+                        "name": "CreatorServices",
+                        "prefixedName": "r/CreatorServices",
+                        "isQuarantined": false,
+                        "title": "Creator Services",
+                        "type": "PUBLIC",
+                        "subscribersCount": 55266,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_krwib/styles/communityIcon_ay8jgn6epn511.png?width=64&frame=1&auto=webp&s=b68c6047aa6d0316447d352a7f183b879d3849b0",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/z7N7zBW4kF49-6Tl8mXS6VmZaDSv9_y_kFezlJMO_Zk.png"
+                          },
+                          "primaryColor": "#0300B0",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_krwib/styles/bannerBackgroundImage_ze4qmijcon511.png?frame=1&auto=webp&s=6aa76a411ef4a81e9f17dc184a40ebe72e6e747c",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/CreatorServices/comments/1sdw4fv/hiring_video_editor_for_faceless_tutorial_channel/",
+                        "expiresAt": "2026-07-21T09:45:50.658324+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_krwib",
+                        "name": "CreatorServices",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1sdw4fv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "HIRING VIDEO EDITOR FOR FACELESS TUTORIAL CHANNEL",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sdw4fv",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1sdw4fv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "HIRING VIDEO EDITOR FOR FACELESS TUTORIAL CHANNEL",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sdw4fv",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "faceless channel video editor",
+                              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1sdw4fv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "HIRING VIDEO EDITOR FOR FACELESS TUTORIAL CHANNEL",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_krwib",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CreatorServices"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "faceless channel video editor",
+                          "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1sdw4fv",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "HIRING VIDEO EDITOR FOR FACELESS TUTORIAL CHANNEL",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_krwib",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "CreatorServices"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "faceless channel video editor",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "faceless channel video editor",
+                        "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "faceless channel video editor",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "faceless channel video editor",
+                      "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "faceless channel video editor",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "faceless channel video editor",
+                      "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "faceless channel video editor",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "faceless channel video editor",
+                      "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "faceless channel video editor",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "faceless channel video editor",
+                      "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "faceless channel video editor",
+              "queryID": "3a848584-1a22-4834-879d-2ba46a26187b"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -354,10 +354,35 @@ def verify(items):
                         a, b = words[i]["start"], words[i + n - 1]["end"]
                         if b - a <= 12:
                             retakes.append((round(a, 2), round(b, 2),
-                                            " ".join(toks[i:i + n])[:40]))
+                                            " ".join(toks[i:i + n])))
                             used.update(range(i, i + n))
                         break
     return len(toks), dups, gaps, missing, retakes
+
+_SRC_TOKS = {}
+def src_token_text(clip):
+    """Normalised token stream of a clip's ORIGINAL transcript (cached)."""
+    if clip not in _SRC_TOKS:
+        _SRC_TOKS[clip] = " ".join(norm(w["w"]) for w in words_of(clip))
+    return _SRC_TOKS[clip]
+
+def repeats_in_source(clip, phrase):
+    """True only if `phrase` genuinely occurs 2+ times in the clip's SOURCE audio.
+
+    verify() re-transcribes the ASSEMBLED cut, and dense cuts make Scribe invent
+    repeats -- the doctrine's own law ("ASR hallucinates on tightly-cut speech;
+    waveform/VAD signals are the gates"). Acting on those phantom repeats DELETES
+    unique content that was never re-said, with no receipt. The source transcript
+    is already cached, so this costs nothing and is the ground truth the
+    "verified re-take" name always implied.
+
+    Measured on video67 (2026-09-07): of 13 proposed retakes, 7 were phantom --
+    including "uh this is muhilan" (the founder's own name), "you will have the
+    entire video", "and currently im solving the problem" and "a video editor for
+    reels". The 6 genuine repeats all pass this check unchanged.
+    """
+    ph = phrase.strip()
+    return bool(ph) and src_token_text(clip).count(ph) >= 2
 
 def autofix(items, gaps, drops=None):
     fixed = 0
@@ -423,11 +448,14 @@ if __name__ == "__main__":
                     ov_a, ov_b = max(a, e["at"]), min(b, e_end)
                     if ov_b - ov_a > 0.15:
                         cid = re.sub(r"\.[^.]+$", "", os.path.basename(e["file"]))
+                        if not repeats_in_source(cid, txt):
+                            print(f"  retake SKIPPED (said once in source): '{txt[:40]}'")
+                            continue
                         drops.append({"clip": cid,
                                       "start": round(e["src_in"] + (ov_a - e["at"]) - 0.03, 3),
                                       "end": round(e["src_in"] + (ov_b - e["at"]) + 0.03, 3),
                                       "reason": f"verified re-take: '{txt}' re-said later"})
-                        print(f"  RETAKE CUT: '{txt}' @{a}s (kept the later take)")
+                        print(f"  RETAKE CUT: '{txt[:40]}' @{a}s (kept the later take)")
             items, dur, _ = build(drops)
             continue
         for t, w in missing:  # widen the lead so the word survives (bounded)

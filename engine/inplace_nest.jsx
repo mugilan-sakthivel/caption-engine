@@ -3,7 +3,7 @@
 // target comp, above the selected video layer, scaled to fit, aligned to the
 // video layer's start. Never saves. Reads engine/inplace_params.json.
 (function () {
-    var P = CE.readJSON($.fileName.replace(/inplace_nest\.jsx$/, "inplace_params.json"));
+    var P = CE.readJSON("/Users/mugilansakthivel/Developer/learning/caption-engine/engine/inplace_params.json");
     try {
         var target = CE.findComp(P.targetComp);
         var caps = CE.findComp(P.capsComp);

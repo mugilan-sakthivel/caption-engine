@@ -1,0 +1,20 @@
+[
+ {"i":0,"t0":0.1,"t1":3.8,"type":"chart","layout":"center-card","his":null,
+  "what":"Instagram / Meta AI new photo-editing AI feature interface (the reveal)",
+  "img_query":"Meta AI Instagram edit photo AI feature interface screenshot"},
+ {"i":1,"t0":8.3,"t1":12.0,"type":"chart","layout":"center-card","his":null,
+  "what":"Meta AI assistant inside WhatsApp / Instagram / Facebook chat",
+  "img_query":"Meta AI WhatsApp Instagram Facebook chat interface screenshot"},
+ {"i":2,"t0":16.8,"t1":20.5,"type":"crowd","layout":"center-card","his":null,
+  "what":"Meta AI answering a live real-time question (search ability demo)",
+  "queries":["Meta AI real time search demo","Meta AI ask question live answer demo"],"img_query":null},
+ {"i":3,"t0":21.2,"t1":25.0,"type":"chart","layout":"center-card","his":null,
+  "what":"AI giving an accurate data answer on screen (search result)",
+  "img_query":"Meta AI answer search result screenshot"},
+ {"i":4,"t0":25.9,"t1":29.5,"type":"crowd","layout":"center-card","his":null,
+  "what":"AI writing code on a screen (coding ability)",
+  "queries":["AI writing code screen demo","AI code generation screen recording"],"img_query":null},
+ {"i":5,"t0":30.2,"t1":33.6,"type":"crowd","layout":"center-card","his":null,
+  "what":"AI reasoning / thinking capabilities montage",
+  "queries":["AI reasoning thinking animation demo","artificial intelligence capabilities montage"],"img_query":null}
+]

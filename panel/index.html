@@ -7,7 +7,10 @@
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
   body { font-family: -apple-system, "SF Pro Text", sans-serif; background: #1e1e1e; color: #e8e8e8;
-         margin: 0; padding: 14px; font-size: 12px; }
+         margin: 0; padding: 14px; font-size: 12px;
+         /* the panel opens small and the content is taller than it — without
+            this the lower half of the UI is unreachable, not just unseen */
+         height: 100vh; overflow-y: auto; }
   h1 { font-size: 14px; margin: 0 0 12px; font-weight: 600; letter-spacing: .2px; }
   label { display: block; margin: 10px 0 4px; color: #9a9a9a; font-size: 11px; }
   select, input[type=text] { width: 100%; background: #2a2a2a; color: #eee; border: 1px solid #3d3d3d;
@@ -32,6 +35,20 @@
 </head>
 <body>
   <h1>🎬 Caption Engine</h1>
+  <hr style="border:0;border-top:1px solid #2c2c2c;margin:16px 0 4px">
+  <label style="color:#c07f7f">"Bad news" moment — park the playhead, select the layer</label>
+  <div class="row" style="margin-top:6px">
+    <input type="text" id="bnFadeIn" placeholder="fade in" value="14">
+    <input type="text" id="bnHold" placeholder="hold" value="45">
+    <input type="text" id="bnFadeOut" placeholder="return" value="10">
+  </div>
+  <div style="color:#7d7d7d;font-size:10px;margin-top:4px">
+    frames · starts AT the playhead · fade in / hold / return
+  </div>
+  <label class="chk" style="margin-top:8px"><input type="checkbox" id="bnEcho" checked>
+    <span>Echo the voice <em>— reverb + slap-back on the same ramp</em></span></label>
+  <button id="badNews" style="background:#8f3b3b">😨 Drain to B&amp;W + echo</button>
+
 
   <label>Video file</label>
   <div class="row">
@@ -71,6 +88,7 @@
       <span>Null control <em>— parent layers to it to move them together</em></span></label>
   </div>
   <button id="addLayers" style="background:#3a6ea5">➕ Add selected layers</button>
+
 
   <hr style="border:0;border-top:1px solid #2c2c2c;margin:16px 0 4px">
   <label style="color:#c9a86a">Learn a NEW style (AI creates + self-verifies the template)</label>
@@ -261,6 +279,32 @@ $("addLayers").onclick = () => {
     if (made) log('✓ added to "' + comp + '": ' + made.split(",").join(" · "));
     if (kept) log('· already there, left alone: ' + kept.split(",").join(" · "));
     if (!made && !kept) log("!! nothing to do");
+  });
+};
+
+// ---- "bad news" moment: colour drains, picture hardens, voice goes hollow ----
+// The whole effect lives in jsx/bad-news.jsx and is loaded with $.evalFile —
+// NOT eval() and not DoScriptFile, both of which AE blocks for panel-hosted
+// scripts. Reloading the file every click means editing the .jsx takes effect
+// without restarting AE.
+$("badNews").onclick = () => {
+  const jsxPath = path.join(__dirname, "jsx", "bad-news.jsx").replace(/\\/g, "/");
+  const opts = JSON.stringify({
+    fadeIn: parseInt($("bnFadeIn").value, 10) || 14,
+    hold: parseInt($("bnHold").value, 10) || 45,
+    fadeOut: parseInt($("bnFadeOut").value, 10) || 0,
+    echo: $("bnEcho").checked,
+  });
+  $("badNews").disabled = true;
+  evalJSX(`(function(){try{$.evalFile("${jsxPath}");return badNews(${opts});}` +
+          `catch(e){return "ERR:"+e.toString();}})()`, (res) => {
+    $("badNews").disabled = false;
+    if (!res || res.indexOf("ERR:") === 0) return log("!! " + (res || "no response from AE"));
+    const [ok, missing] = res.slice(3).split("|");
+    log("✓ applied to: " + ok);
+    if (missing) log("!! could not add: " + missing.replace("missing:", ""));
+    log("   scrub the layer — colour should drain over " +
+        ($("bnFadeIn").value || 14) + " frames");
   });
 };
 

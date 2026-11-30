@@ -1,0 +1,721 @@
+[
+ {
+  "beat": {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 6.3,
+   "layout": "center-card",
+   "hook_type": "visual",
+   "must_be_real": true,
+   "what": "PM Modi addressing the issue for the first time",
+   "feeling": "Indian Prime Minister Narendra Modi giving a public speech address",
+   "source": "search",
+   "queries": [
+    "PM Modi public address speech 2025",
+    "Narendra Modi speaking press address"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "PyS-6iARl1c",
+    "title": "LIVE: PM Modi attends NDA Mangal Milan in Delhi",
+    "start": 33.2,
+    "end": 39.75,
+    "dur": 6.55,
+    "motion": 4.415,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/Narendra_Modi_speaking_press_address/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/Narendra_Modi_speaking_press_address/cand00.jpg",
+    "query": "Narendra Modi speaking press address",
+    "desc": "This is real footage, likely from a government or political event, capturing a group of men \u2014 including Prime Minister Narendra Modi \u2014 walking through a polished, spacious lobby or entrance hall. There\u2019s significant motion: the group is walking forward, with some individuals slightly blurred from the camera\u2019s panning movement. The main subject is Prime Minister Modi, wearing a white kurta and dark vest, walking with a calm, focused expression. His face is clearly visible, along with the faces of several other men in the group, including one in a brown vest and glasses who is also clearly visible. The background shows seated attendees in a formal setting, suggesting a high-level gathering. There is no text or headline visible on screen. The lighting and environment suggest a real, live event rather than a staged movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.256,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "PyS-6iARl1c",
+    "title": "LIVE: PM Modi attends NDA Mangal Milan in Delhi",
+    "start": 74.7,
+    "end": 81.25,
+    "dur": 6.55,
+    "motion": 4.074,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/Narendra_Modi_speaking_press_address/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/Narendra_Modi_speaking_press_address/cand01.jpg",
+    "query": "Narendra Modi speaking press address",
+    "desc": "This is real footage, likely from a government or political event, capturing a group of men\u2014primarily Indian political figures, including Prime Minister Narendra Modi\u2014walking through a large, well-lit indoor space with polished marble floors. There\u2019s significant motion as the group strides forward, with the camera following them in a handheld, slightly shaky style. The main subject is the group walking together, with Modi at the center, wearing a dark vest over a white kurta. His face is clearly visible, showing a neutral or slightly smiling expression. The background shows seated attendees in a formal setting, suggesting a parliamentary or official gathering. No text or headlines appear on screen. The lighting and environment are consistent with a real-world political venue, not a movie set or static image. The motion is continuous and dynamic, with the group moving from left to right across the frame.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.233,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "PyS-6iARl1c",
+    "title": "LIVE: PM Modi attends NDA Mangal Milan in Delhi",
+    "start": 83.0,
+    "end": 89.55,
+    "dur": 6.55,
+    "motion": 4.048,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/Narendra_Modi_speaking_press_address/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/Narendra_Modi_speaking_press_address/cand02.jpg",
+    "query": "Narendra Modi speaking press address",
+    "desc": "This is a real footage clip, likely from a formal political event or ceremony. The video transitions between two scenes: first, a static shot of a large audience seated in a grand hall, with many dignitaries in traditional and formal attire; second, a dynamic shot of a group of men \u2014 including Prime Minister Narendra Modi \u2014 walking through a hallway or entrance area. Motion is prominent in the walking scene, with the group moving forward and the camera following them. In the seated scene, there\u2019s minimal movement, mostly stillness with occasional glances. Faces are clearly visible in the walking scene \u2014 Modi is central, looking forward with a neutral expression, while other men show varying expressions of focus or mild engagement. No text or headlines appear on screen. The lighting and setting suggest a real-world political event, not a movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.285,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "LJJcPcTqQaA",
+    "title": "PM Modi\u2019s speech during a public meeting in Jalandhar, Punjab",
+    "start": 24.9,
+    "end": 31.45,
+    "dur": 6.55,
+    "motion": 2.533,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/PM_Modi_public_address_speech_2025/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat00/PM_Modi_public_address_speech_2025/cand00.jpg",
+    "query": "PM Modi public address speech 2025",
+    "desc": "This is a dynamic, real-world political rally footage, likely from a live event. The main subject is a man in a green turban and dark vest standing at a purple podium with a white lotus emblem (Bharatiya Janata Party logo), gesturing with both hands as he speaks. His face is clearly visible\u2014he has a white beard, wears glasses, and appears focused and impassioned. The crowd behind him is in constant motion: hundreds of people are seated, clapping, waving, and some are filming with phones. Many wear saffron and white attire, suggesting a BJP event. There is significant motion blur and handheld camera shake, indicating a live, energetic, and unscripted moment. No text or headlines are visible on screen. The footage looks like authentic real-time video, not a movie scene or static screenshot, capturing the raw energy of a live political rally.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.298,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 1,
+   "t0": 6.3,
+   "t1": 14.7,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "NEET students who studied hard; some died",
+   "feeling": "NEET medical entrance students studying hard late night exam preparation",
+   "source": "search",
+   "queries": [
+    "NEET students studying preparation India",
+    "NEET aspirants exam hall students"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "ybPzxhX7THY",
+    "title": "NEET Retest: Student Without Passport Gets Abu Dhabi Exam Centre, NTA Corrects E",
+    "start": 52.0,
+    "end": 60.65,
+    "dur": 8.65,
+    "motion": 2.873,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_aspirants_exam_hall_students/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_aspirants_exam_hall_students/cand00.jpg",
+    "query": "NEET aspirants exam hall students",
+    "desc": "This is a dynamic, real-time news segment from India Today, featuring a live outdoor interview. The camera captures two men in motion: a reporter in a blue-and-white checkered shirt holding a microphone with the India Today logo, and an interviewee in a yellow patterned shirt and blue cap. The reporter is actively speaking and gesturing, while the interviewee, who has a beard and glasses, is speaking and gesturing with his hands. Both faces are clearly visible, with the interviewee looking directly at the reporter, suggesting an engaged conversation. The background is a residential setting with plants and walls, and the shot is slightly shaky, indicating handheld filming. The video is clearly real footage, with a prominent red \u201cEXCLUSIVE\u201d graphic overlay and a scrolling headline reading \u201cRE-NEET TEST FOR NTA\u201d and \u201cLIVE: NAGPUR YOGESH PANDEY.\u201d The scene is brightly lit, likely by daylight, and the movement is natural and fluid, consistent with a live broadcast.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.212,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "2XlpUanuNTg",
+    "title": "NEET | \u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bc7\u0baf\u0bc7 \u0ba8\u0bc0\u0b9f\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bbf\u0bb2\u0bcd \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0bb5\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc7\u0ba9\u0bcd? \u0b85\u0bb0\u0b9a\u0bc1 \u0baa\u0bb3\u0bcd\u0bb3\u0bbf \u0bae\u0bbe\u0ba3\u0bb5",
+    "start": 83.2,
+    "end": 91.85,
+    "dur": 8.65,
+    "motion": 2.371,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_aspirants_exam_hall_students/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_aspirants_exam_hall_students/cand01.jpg",
+    "query": "NEET aspirants exam hall students",
+    "desc": "This is real footage, likely from a live or recorded news report. The scene features a dynamic outdoor interview: a male reporter in a tan shirt holds a microphone with \u201cNEWS 18\u201d branding and speaks to a young man in a light green shirt who is the main subject, his face clearly visible with a serious, attentive expression. Another young man stands beside him, slightly out of focus. The reporter\u2019s hand moves slightly as he holds the mic. The background shows a white building with red trim, lush green trees, and a red-and-gray fence. The camera is steady, capturing the interview with minimal movement. Multiple \u201cNEWS 18\u201d logos are visible in the top-right corner of the screen, along with Tamil text \u201c\u0ba4\u0bae\u0bbf\u0bb4\u0bcd\u0ba8\u0bbe\u0b9f\u0bc1\u201d (Tamil Nadu), indicating the regional news outlet. The lighting is natural daylight, and the environment appears to be a public space, possibly near a government or institutional building. There is no significant motion blur or cinematic stylization \u2014 it\u2019s a straightforward, real-time news segment.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.255,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "ZagEUr6Uklw",
+    "title": "The BEST Self Study Guide for NEET UG - The Routine & The 3 Pillars | Anuj Pachh",
+    "start": 10.73,
+    "end": 19.07,
+    "dur": 8.34,
+    "motion": 2.289,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_students_studying_preparation_India/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_students_studying_preparation_India/cand00.jpg",
+    "query": "NEET students studying preparation India",
+    "desc": "This is real, unedited footage, likely a vlog or personal video. The scene is a slightly shaky, handheld shot of a young man with curly hair, wearing a white t-shirt with \u201cDREAMS WON\u2019T\u201d printed on it, sitting at a yellow desk in a bedroom or study. He\u2019s intensely focused on studying \u2014 flipping pages of a textbook, writing in a notebook, and looking at a laptop that displays a digital timer (37:29, 35:22 \u2014 suggesting a countdown or study timer). There\u2019s motion blur on the left side of the frame, indicating the camera is handheld and slightly shaky, capturing a moment of movement as the man shifts or writes. His face is partially visible, showing concentration, though not fully clear due to the angle and motion. The room is well-lit with ambient lighting and blue LED strips on the ceiling. No text or headline is visible beyond the laptop\u2019s timer display. The scene looks like a real, candid moment of a student studying \u2014 not a staged movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.269,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "ZagEUr6Uklw",
+    "title": "The BEST Self Study Guide for NEET UG - The Routine & The 3 Pillars | Anuj Pachh",
+    "start": 184.13,
+    "end": 191.1,
+    "dur": 6.97,
+    "motion": 2.023,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_students_studying_preparation_India/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat01/NEET_students_studying_preparation_India/cand01.jpg",
+    "query": "NEET students studying preparation India",
+    "desc": "This is a static, dimly lit shot of a cluttered desk with a laptop, papers, and colorful highlighters and pens. The camera remains fixed, capturing no motion or movement. The main subject is the desk environment, with a hand visible in the frame holding a pen or stylus, suggesting a study or work session. A human face is not visible. Prominent on-screen text reads: \u201cFind a good resource\u201d and \u201cFind a good resource Books / Teacher / App,\u201d suggesting a tutorial or educational video. The lighting and composition resemble real footage, likely from a vlog or educational video, not a movie scene or static screenshot \u2014 it\u2019s a dynamic, real-world setting captured with a handheld or stationary camera.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.223,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 2,
+   "t0": 14.7,
+   "t1": 25.0,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "2.5 lakh didn't attend re-exam; lost faith",
+   "feeling": "empty examination hall rows of desks NEET re-exam students absent",
+   "source": "search",
+   "queries": [
+    "NEET exam hall students writing exam",
+    "empty exam hall desks India"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "WlJtLc7aei0",
+    "title": "How to Make Any Small Space Productive for Studying | Set up a study space witho",
+    "start": 70.5,
+    "end": 79.87,
+    "dur": 9.37,
+    "motion": 4.31,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/empty_exam_hall_desks_India/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/empty_exam_hall_desks_India/cand00.jpg",
+    "query": "empty exam hall desks India",
+    "desc": "This is a static screenshot from a video clip, not a movie scene. There is no motion visible since it is a still image. The main subject is a person\u2019s hands with red nail polish and a red and white patterned ring, gently holding and adjusting a rolled-up textile item (possibly a rug or mat) that has a red and beige floral pattern. The hands are positioned over a light blue blanket or bedsheet, which is being used as a base to spread the textile. The person\u2019s face is not visible in the frame. On-screen text includes \u201cRug or Mat,\u201d \u201cYou can use Bedsheet or Blanket,\u201d and \u201cTo spread on the floor,\u201d suggesting instructional content. The image appears to be real footage, likely from a tutorial video on how to spread a rug or mat on the floor using a bedsheet or blanket.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.198,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "WlJtLc7aei0",
+    "title": "How to Make Any Small Space Productive for Studying | Set up a study space witho",
+    "start": 170.83,
+    "end": 182.97,
+    "dur": 12.14,
+    "motion": 4.301,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/empty_exam_hall_desks_India/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/empty_exam_hall_desks_India/cand01.jpg",
+    "query": "empty exam hall desks India",
+    "desc": "",
+    "desc_ok": false,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.203,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "2XlpUanuNTg",
+    "title": "NEET | \u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bc7\u0baf\u0bc7 \u0ba8\u0bc0\u0b9f\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0bb5\u0bbf\u0bb2\u0bcd \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0bb5\u0bc6\u0bb1\u0bcd\u0bb1\u0bbf \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc7\u0ba9\u0bcd? \u0b85\u0bb0\u0b9a\u0bc1 \u0baa\u0bb3\u0bcd\u0bb3\u0bbf \u0bae\u0bbe\u0ba3\u0bb5",
+    "start": 86.1,
+    "end": 96.65,
+    "dur": 10.55,
+    "motion": 3.54,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/NEET_exam_hall_students_writing_exam/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/NEET_exam_hall_students_writing_exam/cand00.jpg",
+    "query": "NEET exam hall students writing exam",
+    "desc": "Based on the video, here\u2019s a 4-sentence description of what\u2019s happening: A reporter from News 18, wearing a tan shirt, is conducting an outdoor interview with two young men on a street. The reporter holds two microphones, each branded with \u201cNEWS 18,\u201d and gestures with one while speaking to the interviewees. One of the young men, dressed in a light green shirt, is being directly addressed and appears to be responding to the reporter\u2019s questions, while the other young man stands beside him, listening. The setting appears to be in front of a white building with red fencing and lush green trees, suggesting a public or institutional location, possibly in Tamil Nadu, as indicated by the Tamil text on the screen.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.246,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "WlJtLc7aei0",
+    "title": "How to Make Any Small Space Productive for Studying | Set up a study space witho",
+    "start": 191.9,
+    "end": 200.93,
+    "dur": 9.03,
+    "motion": 2.361,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/empty_exam_hall_desks_India/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat02/empty_exam_hall_desks_India/cand02.jpg",
+    "query": "empty exam hall desks India",
+    "desc": "This is a dynamic, real-life video clip, not a static screenshot. The main subject is a pair of hands with red nail polish holding a blue pen that resembles a syringe, which is being moved and rotated to show its design. The hands are in motion, manipulating the pen against a backdrop of a white box containing miniature items like a smartphone, soda cans, and a green toy. A cartoon character with a pink top and a heart-shaped pose appears on screen, along with text overlays that read \u201cIt\u2019s a pen again\u2026\u201d and \u201cSyringe.\u201d The video includes animated sparkles and motion blur effects, suggesting fast movement or editing. No human face is clearly visible \u2014 only the hands and the cartoon character. The video appears to be a playful, creative unboxing or product review, with a humorous, artistic tone.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.159,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 3,
+   "t0": 25.0,
+   "t1": 30.9,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "peaceful protest rights vs police",
+   "feeling": "peaceful student protest holding placards India democracy",
+   "source": "curated",
+   "clip": "clipA_crowd"
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 4,
+   "t0": 30.9,
+   "t1": 42.4,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "students enter restricted area, clash, riot",
+   "feeling": "Delhi student protest clash with police barricade chaos crowd",
+   "source": "search",
+   "queries": [
+    "Delhi NEET protest police clash students",
+    "student protest police barricade Delhi 2025"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "Iq5Kk9B8v6g",
+    "title": "Delhi On High Alert As NEET Protesters And Police Clash During Chalo Sansad Camp",
+    "start": 122.52,
+    "end": 134.56,
+    "dur": 12.04,
+    "motion": 2.902,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/Delhi_NEET_protest_police_clash_students/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/Delhi_NEET_protest_police_clash_students/cand00.jpg",
+    "query": "Delhi NEET protest police clash students",
+    "desc": "The main subject of the video is a large, energetic political rally or protest, likely organized by the Indian National Congress (as indicated by the flags and the \"KYS\" signs, which are a common slogan among Congress supporters). The scene is filled with a dense crowd of people, mostly men, many of whom are wearing white shirts or holding Indian flags, suggesting a strong sense of unity and political solidarity. Key elements of the video include: - **Political Rally**: The gathering appears to be a political event, with participants waving Indian flags and holding signs with slogans like \u201cKYS\u201d (a well-known slogan of the Indian National Congress, which stands for \"Kya Kya Sambhavat\" or \"What is possible?\"). The crowd is clearly organized and politically motivated. - **Demonstrators**: The crowd is diverse in terms of age and attire, but there is a strong sense of collective action. Many are seated, while others stand, all showing enthusiasm and engagement. - **Activism**: The participants are actively participating in the event, waving flags, cheering, and raising their hands in unison, suggesting a demonstration of support for a political cause or candidate. -",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.286,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "Iq5Kk9B8v6g",
+    "title": "Delhi On High Alert As NEET Protesters And Police Clash During Chalo Sansad Camp",
+    "start": 104.92,
+    "end": 115.48,
+    "dur": 10.56,
+    "motion": 2.714,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/Delhi_NEET_protest_police_clash_students/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/Delhi_NEET_protest_police_clash_students/cand01.jpg",
+    "query": "Delhi NEET protest police clash students",
+    "desc": "Based on the video, here's a description of what's happening in three sentences: A group of police officers, wearing distinctive blue camouflage uniforms and black tactical vests, are gathered outdoors in what appears to be a training or briefing session. A senior officer in a blue uniform is actively instructing or demonstrating to a female officer, who is holding a riot shield and listening attentively. The scene is set in a public area, possibly near a festival venue, as evidenced by the \"FILM FESTIVAL\" signage in the background, with other officers in beige uniforms standing by, observing the demonstration.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.277,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "rgpSj3xlOxU",
+    "title": "CJP Protest: Aftermath Of Violent CJP Protest Clashes With Delhi Police",
+    "start": 0.0,
+    "end": 11.57,
+    "dur": 11.57,
+    "motion": 2.213,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/student_protest_police_barricade_Delhi_2/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/student_protest_police_barricade_Delhi_2/cand00.jpg",
+    "query": "student protest police barricade Delhi 2025",
+    "desc": "Based on the video, here\u2019s a description of the main subject: The main subject is a **Delhi Police bus** that has been **violently attacked**. Key details observed in the video: - **Severe Damage:** Multiple windows along the side of the bus are **shattered**. The glass is cracked and broken into jagged pieces, with some panes completely missing. - **Location:** The bus is marked with \"DELHI POLICE\" on its side, indicating it\u2019s an official vehicle. - **Context:** The damage suggests a **violent incident**, likely a **robbery or attack**. - **Setting:** The bus is parked outdoors, with trees visible in the background. - **Purpose of Video:** The video appears to be a news report or documentary, as indicated by the \"DNA\" logo in the corner (a news channel). In summary: The video depicts a **Delhi Police bus** that has suffered **extensive damage** from a violent attack, with **shattered windows** suggesting a recent and forceful incident.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.296,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "ARH4zsh90eE",
+    "title": "Delhi NEET Protest Turns Violent? | Students Clash with Police | Breaking News |",
+    "start": 178.72,
+    "end": 191.4,
+    "dur": 12.68,
+    "motion": 1.729,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/Delhi_NEET_protest_police_clash_students/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat04/Delhi_NEET_protest_police_clash_students/cand02.jpg",
+    "query": "Delhi NEET protest police clash students",
+    "desc": "Based on the visual content of the video, it appears to be a **news broadcast** from a Telugu-language television channel, specifically **U News**. Here\u2019s a breakdown of what\u2019s happening in the video: ### 1. **Structure of the Video** - The video is split into two sections: - **Left Side**: A female news anchor (in a black blazer, seated in a studio) is reporting live or delivering a pre-recorded news segment. - **Right Side**: A video feed (likely from a live camera or social media) showing an **active, chaotic scene** that appears to be a **protest or violent disturbance** at night. ### 2. **Content of the Video** - The anchor is speaking with emphasis, likely describing a breaking news event. - The live footage on the right shows: - A large crowd of people, many holding up their phones or objects. - People running, pushing, or crowding in a street. There are visible signs of **tension** or **violence**. - Some individuals are being pulled or held back by others. - The setting is **nighttime**,",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.228,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 5,
+   "t0": 42.4,
+   "t1": 50.4,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "police beating a small boy, women, lathi with nails",
+   "feeling": "police lathi charge beating student protesters India",
+   "source": "search",
+   "queries": [
+    "police lathi charge students protest India",
+    "police beating student protesters lathicharge"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "4fm10oNTIXI",
+    "title": "CJP Protest Lathicharge LIVE: Priyanka Gandhi \u0938\u0947 \u0932\u0947\u0915\u0930 Akhilesh Yadav \u092d\u0921\u093c\u0915\u0947| Dipk",
+    "start": 0.0,
+    "end": 8.25,
+    "dur": 8.25,
+    "motion": 3.381,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_beating_student_protesters_lathic/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_beating_student_protesters_lathic/cand00.jpg",
+    "query": "police beating student protesters lathicharge",
+    "desc": "This is a dynamic, real-world news footage clip, likely from a live event or press outing. The scene is in motion, with a crowd of people surrounding a central female figure \u2014 Prime Minister Narendra Modi\u2019s predecessor, Sonia Gandhi \u2014 who is walking forward, being photographed by multiple reporters holding up smartphones and cameras. Her face is clearly visible, wearing glasses and a red saree, with a neutral to slightly stern expression as she looks ahead. The motion is energetic, with people moving around her, some holding umbrellas (suggesting rain or sun), and several individuals raising their phones to capture the moment. The background is a red sandstone building, likely the Rashtrapati Bhavan, with the name \u201cDelhi\u201d (\u0926\u093f\u0932\u094d\u0932\u0940) appearing in Hindi script on the top-left corner of the frame \u2014 a common news watermark. The footage has the authentic, slightly shaky quality of a handheld news camera, not a movie scene or static screenshot. The overall impression is a live, bustling political event in Delhi.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.264,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "0RnrptaaceY",
+    "title": "CJP Protest: Huma Qureshi Backs Jantar Mantar Protest, Questions Police Lathi-Ch",
+    "start": 82.64,
+    "end": 90.88,
+    "dur": 8.24,
+    "motion": 3.147,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_beating_student_protesters_lathic/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_beating_student_protesters_lathic/cand01.jpg",
+    "query": "police beating student protesters lathicharge",
+    "desc": "This is a dynamic, handheld-style news video clip showing a large, chaotic protest in an outdoor, tree-lined area. There\u2019s significant motion throughout \u2014 the crowd is densely packed and actively waving Indian flags, raising their arms, and moving forward. Police officers in blue uniforms and helmets are visible in the foreground, seemingly attempting to control the crowd or detain protesters; they are in motion, some reaching toward the demonstrators. The main subject is the protest itself \u2014 a massive gathering of people, many of whom are wearing masks or head coverings, with some holding signs. Facial expressions are mostly obscured by helmets, masks, or the crowd density, making individual expressions indistinct. On-screen text in yellow font at the bottom reads: \u201c70 protesters detained, legal proceedings have been initiated,\u201d and the \u201cDNA\u201d logo appears in the top right corner. The footage looks like authentic, real-time news coverage \u2014 grainy, slightly shaky, and unedited \u2014 suggesting it\u2019s a live or recently filmed news segment rather than a movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.263,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "xPzi7SBwZDc",
+    "title": "Opposition MPs Wear Black in LS to Protest Lathi Charge on CJP Student Protester",
+    "start": 15.88,
+    "end": 22.76,
+    "dur": 6.88,
+    "motion": 3.02,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_lathi_charge_students_protest_Ind/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_lathi_charge_students_protest_Ind/cand00.jpg",
+    "query": "police lathi charge students protest India",
+    "desc": "This is real, shaky handheld footage of a protest outside a large government building, likely in India, judging by the architecture and Hindi/English placards. There\u2019s significant motion \u2014 the camera is handheld and jittery, with a hand in the foreground holding a phone or camera, suggesting a live or news crew recording. The main subject is a large group of people, mostly dressed in black, holding signs with slogans like \u201cSTOP NEET\u201d, \u201cPAPER LEAK\u201d, and \u201cSAVE LIVES\u201d, indicating they are protesting a political or educational issue (likely related to the NEET exam and alleged misconduct). Faces are visible, though often partially obscured by the crowd or the angle; some individuals appear to be shouting or gesturing, conveying a sense of urgency and anger. The text on screen includes \u201cProtest Over Alleged Lathi Charge\u201d (a headline) and \u201cCourtesy: Sansad TV\u201d and \u201cEXPRESS parliament\u201d logos, reinforcing the documentary/news context. The footage has a raw, unpolished feel, typical of real-time protest coverage rather than a staged movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.321,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "4fm10oNTIXI",
+    "title": "CJP Protest Lathicharge LIVE: Priyanka Gandhi \u0938\u0947 \u0932\u0947\u0915\u0930 Akhilesh Yadav \u092d\u0921\u093c\u0915\u0947| Dipk",
+    "start": 30.0,
+    "end": 38.25,
+    "dur": 8.25,
+    "motion": 2.966,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_beating_student_protesters_lathic/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat05/police_beating_student_protesters_lathic/cand02.jpg",
+    "query": "police beating student protesters lathicharge",
+    "desc": "This is a dynamic, handheld-style video clip of real footage, likely from a news broadcast, set in a bustling outdoor environment in Delhi (as indicated by the \u201c\u0926\u093f\u0932\u094d\u0932\u0940\u201d watermark). The scene is in motion, with a flurry of activity: multiple reporters and photographers are surrounding a central figure \u2014 a woman in a red sari and glasses, likely a political figure \u2014 who is being interviewed or filmed as she walks. Her face is clearly visible, showing a focused, possibly weary or serious expression as she speaks into a microphone. Behind her, a man in a white shirt is visibly gesturing and moving, possibly trying to guide or shield her. The camera is shaky and follows the movement, capturing the chaotic energy of a media scrum. In the foreground, a hand holds a smartphone recording, and microphones from news agencies (including ANI) are pointed at the woman. The background shows a white car and a garden-like setting, suggesting a public or official location. The overall feel is authentic, unscripted, and captures a moment of high media attention.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.243,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 6,
+   "t0": 50.4,
+   "t1": 57.2,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "students throwing stones at police, both wrong",
+   "feeling": "protesters throwing stones at police street clash chaos",
+   "source": "curated",
+   "clip": "clipB_console"
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 7,
+   "t0": 57.2,
+   "t1": 67.9,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "powerful people stay safe, won't respond",
+   "feeling": "Indian parliament government politicians power establishment",
+   "source": "search",
+   "queries": [
+    "Indian Parliament building politicians",
+    "Indian government leaders establishment"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "ztP_Ah6k3pE",
+    "title": "Structure Of Indian Government | Central And State | How Indian Government Works",
+    "start": 12.7,
+    "end": 23.65,
+    "dur": 10.95,
+    "motion": 1.363,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_government_leaders_establishment/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_government_leaders_establishment/cand00.jpg",
+    "query": "Indian government leaders establishment",
+    "desc": "Based on the image provided, here is a description of the video clip: The video clip appears to be an educational or informational segment about the structure of the Government of India, with a specific focus on federalism and the functioning of India\u2019s parliamentary system. The visual content illustrates the division of powers between the Central Government and the State Governments, symbolized by two hands shaking over the word \"Federalism\" and a depiction of the Constitution of India. The graphic includes a visual representation of the Indian Parliament, showing the structure of the legislative branches: the Lok Sabha (Lower House) and the Rajya Sabha (Upper House), along with the composition of the Central Government and the parliamentary system. It also includes a breakdown of the 2013 Delhi Legislative Assembly election results, showing the distribution of seats among various political parties. The video is likely part of a larger educational series or presentation on Indian governance, possibly from a YouTube video or a similar educational platform, as indicated by the text \"Link in description\" and the presence of a \"2013 DELHI VIDHAN SABHA ELECTION\" graphic. The content is designed to explain the principles of federalism in India,",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": false,
+     "_height": 360,
+     "_match": 0.301,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "motion"
+     ]
+    }
+   },
+   {
+    "video_id": "ztP_Ah6k3pE",
+    "title": "Structure Of Indian Government | Central And State | How Indian Government Works",
+    "start": 0.0,
+    "end": 10.95,
+    "dur": 10.95,
+    "motion": 1.195,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_government_leaders_establishment/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_government_leaders_establishment/cand01.jpg",
+    "query": "Indian government leaders establishment",
+    "desc": "The video is an educational animation explaining the different types of elections held in India. The main subject is to provide a clear, visual overview of the various electoral systems in the Indian political structure, focusing on the Lok Sabha, Rajya Sabha, and State Assembly elections. The video likely uses a presenter (a cartoon character) in front of the Parliament building to deliver this information, with a list of election types on screen and a voting icon to reinforce the theme. It's designed to be accessible and informative for viewers learning about Indian democracy and electoral processes.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": false,
+     "_height": 360,
+     "_match": 0.262,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "motion"
+     ]
+    }
+   },
+   {
+    "video_id": "L3CuZWuZUPs",
+    "title": "The Houses Of The Indian Parliament | Class 8 - Civics | Learn With BYJU'S",
+    "start": 21.08,
+    "end": 32.28,
+    "dur": 11.2,
+    "motion": 0.945,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_Parliament_building_politicians/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_Parliament_building_politicians/cand00.jpg",
+    "query": "Indian Parliament building politicians",
+    "desc": "Based on the image you provided, it appears to be an animated depiction of a legislative assembly or parliament chamber. The scene is filled with cartoon-style characters seated at desks arranged in a semi-circular or U-shaped configuration, which is typical for parliamentary sessions. The characters are diverse, wearing various traditional and modern attire, suggesting a representation of different communities or groups. **What is happening in the video?** Since the image is a still frame from an animated video, the video likely depicts a parliamentary session or a legislative assembly meeting. Here's a breakdown of what is likely happening: 1. **Session in Progress**: The characters are seated at desks with microphones, indicating they are either speaking, debating, or preparing to speak. Some characters are shown with speech bubbles, suggesting they are actively speaking or debating. 2. **Diverse Representation**: The characters represent a wide range of backgrounds, including different genders, ages, and ethnicities, which is common in a parliamentary setting to reflect the diversity of the population it represents. 3. **Formal Setting**: The room is formal, with desks arranged for a structured session, and there are documents on the desks, indicating the seriousness of the proceedings.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": false,
+     "_height": 360,
+     "_match": 0.229,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "motion"
+     ]
+    }
+   },
+   {
+    "video_id": "ztP_Ah6k3pE",
+    "title": "Structure Of Indian Government | Central And State | How Indian Government Works",
+    "start": 88.9,
+    "end": 99.85,
+    "dur": 10.95,
+    "motion": 0.786,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_government_leaders_establishment/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/comp1_user/beat07/Indian_government_leaders_establishment/cand02.jpg",
+    "query": "Indian government leaders establishment",
+    "desc": "Based on the image provided, here is a description of the video: The video appears to be an educational or explanatory clip on the topic of **Federalism** in the context of India\u2019s government structure. The visual is a symbolic illustration depicting two hands shaking \u2014 one labeled \"Central Government\" and the other \"State Government\" \u2014 representing a partnership or agreement between these two levels of government. The handshake is set against a backdrop of a building that symbolizes India, with the word \"INDIA\" prominently displayed and the Indian tricolor (saffron, white, green) incorporated into the design. The central theme of the video is **federalism**, as emphasized by the large red text at the bottom of the image. The illustration visually communicates the concept of cooperation, mutual understanding, and shared responsibility between the central and state governments \u2014 key tenets of a federal system. The video likely aims to explain how India\u2019s federal structure functions, emphasizing that the central government and state governments operate in tandem, with each level having defined powers and responsibilities. The phrase \"GOVERNMENT OF INDIA / CENTRAL GOVERNMENT\" at the top further reinforces that this is a discussion about the Indian",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": false,
+     "_height": 360,
+     "_match": 0.281,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "motion"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 9,
+   "t0": 74.3,
+   "t1": 80.1,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "remember why we protest, stay focused",
+   "feeling": "determined young students unity candlelight protest hope future",
+   "source": "curated",
+   "clip": "clipC_kid"
+  },
+  "candidates": []
+ }
+]

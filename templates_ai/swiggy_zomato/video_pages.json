@@ -1,0 +1,2450 @@
+{
+  "schema": "caption-elements-v1",
+  "comp": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 96.48
+  },
+  "parents": [],
+  "pages": [
+    {
+      "id": "p01_richest_man",
+      "in": 0.36,
+      "out": 1.58,
+      "elements": [
+        {
+          "id": "p01_worlds",
+          "masterName": "  When I was ",
+          "originalIndex": 42,
+          "text": "the world's",
+          "in": 0.36,
+          "out": 1.58,
+          "revealStart": 0.36,
+          "revealEnd": 0.91,
+          "animatorIndex": 1,
+          "position": [
+            362.005,
+            988.425,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p01_richest_man",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "richest man",
+          "in": 0.91,
+          "out": 1.58,
+          "revealStart": 0.91,
+          "revealEnd": 1.48,
+          "animatorIndex": 2,
+          "position": [
+            530,
+            1122.931,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02_elon_interview",
+      "in": 1.58,
+      "out": 3.3,
+      "elements": [
+        {
+          "id": "p02_elon_musk",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "Elon Musk",
+          "in": 1.58,
+          "out": 3.3,
+          "revealStart": 1.58,
+          "revealEnd": 2.13,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p02_interview",
+          "masterName": "per month",
+          "originalIndex": 40,
+          "text": "in an interview",
+          "in": 2.16,
+          "out": 3.3,
+          "revealStart": 2.16,
+          "revealEnd": 2.88,
+          "animatorIndex": 1,
+          "position": [
+            540.086,
+            1126.261,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p03_by_2036",
+      "in": 3.3,
+      "out": 4.92,
+      "elements": [
+        {
+          "id": "p03_said_by",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "said by",
+          "in": 3.3,
+          "out": 4.92,
+          "revealStart": 3.3,
+          "revealEnd": 3.85,
+          "animatorIndex": 1,
+          "position": [
+            532,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p03_2036",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "2036",
+          "in": 3.85,
+          "out": 4.92,
+          "revealStart": 3.85,
+          "revealEnd": 4.38,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p04_money_wont_matter",
+      "in": 4.92,
+      "out": 7.27,
+      "elements": [
+        {
+          "id": "p04_money",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "money",
+          "in": 4.92,
+          "out": 7.27,
+          "revealStart": 4.92,
+          "revealEnd": 5.47,
+          "animatorIndex": 1,
+          "position": [
+            549.758,
+            986.098,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p04_wont_matter",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "won't matter",
+          "in": 5.62,
+          "out": 7.27,
+          "revealStart": 5.62,
+          "revealEnd": 6.34,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p05_why_that",
+      "in": 7.27,
+      "out": 8.84,
+      "elements": [
+        {
+          "id": "p05_why_is",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "why is",
+          "in": 7.27,
+          "out": 8.84,
+          "revealStart": 7.27,
+          "revealEnd": 7.82,
+          "animatorIndex": 1,
+          "position": [
+            528,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p05_that",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "that so?",
+          "in": 7.82,
+          "out": 8.84,
+          "revealStart": 7.82,
+          "revealEnd": 8.34,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p06_every_spend",
+      "in": 8.84,
+      "out": 10.62,
+      "elements": [
+        {
+          "id": "p06_everything_we",
+          "masterName": "really do the ",
+          "originalIndex": 12,
+          "text": "everything we",
+          "in": 8.84,
+          "out": 10.62,
+          "revealStart": 8.84,
+          "revealEnd": 9.48,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p06_spend_on",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "spend on",
+          "in": 9.48,
+          "out": 10.62,
+          "revealStart": 9.48,
+          "revealEnd": 10.1,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1126,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p07_food_we_eat",
+      "in": 10.62,
+      "out": 12.14,
+      "elements": [
+        {
+          "id": "p07_our_food",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "our food",
+          "in": 10.62,
+          "out": 12.14,
+          "revealStart": 10.62,
+          "revealEnd": 11.17,
+          "animatorIndex": 1,
+          "position": [
+            541.152,
+            993.474,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p07_we_eat",
+          "masterName": "money as possible.",
+          "originalIndex": 22,
+          "text": "we eat",
+          "in": 11.17,
+          "out": 12.14,
+          "revealStart": 11.17,
+          "revealEnd": 11.79,
+          "animatorIndex": 1,
+          "position": [
+            537.459,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p08_things_cost",
+      "in": 12.14,
+      "out": 14.58,
+      "elements": [
+        {
+          "id": "p08_things_we_use",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "things we use",
+          "in": 12.14,
+          "out": 14.58,
+          "revealStart": 12.14,
+          "revealEnd": 12.92,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p08_cost_money",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "cost money",
+          "in": 12.92,
+          "out": 14.58,
+          "revealStart": 12.92,
+          "revealEnd": 13.57,
+          "animatorIndex": 1,
+          "position": [
+            543,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p09_goods_services_a",
+      "in": 14.58,
+      "out": 16.52,
+      "elements": [
+        {
+          "id": "p09_all_together",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "all together",
+          "in": 14.58,
+          "out": 16.52,
+          "revealStart": 14.58,
+          "revealEnd": 15.25,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p09_we_call_it",
+          "masterName": "per month",
+          "originalIndex": 40,
+          "text": "we call it",
+          "in": 15.25,
+          "out": 16.52,
+          "revealStart": 15.25,
+          "revealEnd": 15.92,
+          "animatorIndex": 1,
+          "position": [
+            540.086,
+            1126.261,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p09_goods_services_b",
+      "in": 16.52,
+      "out": 18.52,
+      "elements": [
+        {
+          "id": "p09_goods_services",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "goods and services",
+          "in": 16.52,
+          "out": 18.52,
+          "revealStart": 16.52,
+          "revealEnd": 17.39,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1126,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10_costs_rising",
+      "in": 18.52,
+      "out": 20.48,
+      "elements": [
+        {
+          "id": "p10_why_costs",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "why costs",
+          "in": 18.52,
+          "out": 20.48,
+          "revealStart": 18.52,
+          "revealEnd": 19.12,
+          "animatorIndex": 1,
+          "position": [
+            530,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p10_keep_rising",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "keep rising",
+          "in": 19.12,
+          "out": 20.48,
+          "revealStart": 19.12,
+          "revealEnd": 19.82,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p11_every_expense",
+      "in": 20.48,
+      "out": 22.16,
+      "elements": [
+        {
+          "id": "p11_every_expense",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "every expense",
+          "in": 20.48,
+          "out": 22.16,
+          "revealStart": 20.48,
+          "revealEnd": 21.12,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p11_has_people",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "has people",
+          "in": 21.12,
+          "out": 22.16,
+          "revealStart": 21.12,
+          "revealEnd": 21.75,
+          "animatorIndex": 1,
+          "position": [
+            538,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p12_real_humans",
+      "in": 22.16,
+      "out": 24.66,
+      "elements": [
+        {
+          "id": "p12_real_humans",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "real humans",
+          "in": 22.16,
+          "out": 24.66,
+          "revealStart": 22.16,
+          "revealEnd": 22.82,
+          "animatorIndex": 1,
+          "position": [
+            549.758,
+            986.098,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p12_behind_it",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "behind it",
+          "in": 22.9,
+          "out": 24.66,
+          "revealStart": 22.9,
+          "revealEnd": 23.55,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1126,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13_work_pay",
+      "in": 24.8,
+      "out": 27.36,
+      "elements": [
+        {
+          "id": "p13_they_work",
+          "masterName": "really do the ",
+          "originalIndex": 12,
+          "text": "they work",
+          "in": 24.8,
+          "out": 27.36,
+          "revealStart": 24.8,
+          "revealEnd": 25.42,
+          "animatorIndex": 1,
+          "position": [
+            532,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p13_we_pay",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "we pay",
+          "in": 25.9,
+          "out": 27.36,
+          "revealStart": 25.9,
+          "revealEnd": 26.52,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p14_but_2036",
+      "in": 27.36,
+      "out": 29.22,
+      "elements": [
+        {
+          "id": "p14_but_by",
+          "masterName": "  When I was ",
+          "originalIndex": 42,
+          "text": "but by",
+          "in": 27.36,
+          "out": 29.22,
+          "revealStart": 27.36,
+          "revealEnd": 27.95,
+          "animatorIndex": 1,
+          "position": [
+            362.005,
+            988.425,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p14_2036",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "2036",
+          "in": 27.95,
+          "out": 29.22,
+          "revealStart": 27.95,
+          "revealEnd": 28.55,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p15_human_jobs",
+      "in": 29.22,
+      "out": 31.5,
+      "elements": [
+        {
+          "id": "p15_human_jobs",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "human jobs",
+          "in": 29.22,
+          "out": 31.5,
+          "revealStart": 29.22,
+          "revealEnd": 29.88,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p15_shift_away",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "shift away",
+          "in": 30.22,
+          "out": 31.5,
+          "revealStart": 30.22,
+          "revealEnd": 30.85,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1126,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p16_robots_take_care",
+      "in": 31.5,
+      "out": 33.9,
+      "elements": [
+        {
+          "id": "p16_robots",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "robots",
+          "in": 31.5,
+          "out": 33.9,
+          "revealStart": 31.5,
+          "revealEnd": 32.05,
+          "animatorIndex": 2,
+          "position": [
+            530,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p16_take_care",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "take care",
+          "in": 32.05,
+          "out": 33.9,
+          "revealStart": 32.05,
+          "revealEnd": 32.72,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17_big_belief",
+      "in": 33.9,
+      "out": 35.44,
+      "elements": [
+        {
+          "id": "p17_thats_the",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "that's the",
+          "in": 33.9,
+          "out": 35.44,
+          "revealStart": 33.9,
+          "revealEnd": 34.45,
+          "animatorIndex": 1,
+          "position": [
+            528,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p17_big_belief",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "big belief",
+          "in": 34.45,
+          "out": 35.44,
+          "revealStart": 34.45,
+          "revealEnd": 35.08,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p18_money_not_important_a",
+      "in": 35.44,
+      "out": 37.02,
+      "elements": [
+        {
+          "id": "p18_if_money",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "if money",
+          "in": 35.44,
+          "out": 37.02,
+          "revealStart": 35.44,
+          "revealEnd": 36.08,
+          "animatorIndex": 1,
+          "position": [
+            549.758,
+            986.098,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p18_is_important",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "is important",
+          "in": 36.08,
+          "out": 37.02,
+          "revealStart": 36.08,
+          "revealEnd": 36.76,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p18_money_not_important_b",
+      "in": 37.02,
+      "out": 38.64,
+      "elements": [
+        {
+          "id": "p18_money_isnt",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "money isn't",
+          "in": 37.02,
+          "out": 38.64,
+          "revealStart": 37.02,
+          "revealEnd": 37.66,
+          "animatorIndex": 1,
+          "position": [
+            549.758,
+            986.098,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p18_important_now",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "important now",
+          "in": 37.66,
+          "out": 38.64,
+          "revealStart": 37.66,
+          "revealEnd": 38.34,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p19_give_charity_a",
+      "in": 38.64,
+      "out": 40.16,
+      "elements": [
+        {
+          "id": "p19_give_your_wealth",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "give your wealth",
+          "in": 38.64,
+          "out": 40.16,
+          "revealStart": 38.64,
+          "revealEnd": 39.42,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p19_away_now",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "away now",
+          "in": 39.42,
+          "out": 40.16,
+          "revealStart": 39.42,
+          "revealEnd": 40.06,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p19_give_charity_b",
+      "in": 40.16,
+      "out": 41.74,
+      "elements": [
+        {
+          "id": "p19_give_it",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "give it",
+          "in": 40.16,
+          "out": 41.74,
+          "revealStart": 40.16,
+          "revealEnd": 40.8,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p19_to_charity",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "to charity",
+          "in": 40.8,
+          "out": 41.74,
+          "revealStart": 40.8,
+          "revealEnd": 41.44,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p20_economist_asked",
+      "in": 41.74,
+      "out": 43.98,
+      "elements": [
+        {
+          "id": "p20_an_economist",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "an economist",
+          "in": 41.74,
+          "out": 43.98,
+          "revealStart": 41.74,
+          "revealEnd": 42.42,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p20_asked_musk",
+          "masterName": "per month",
+          "originalIndex": 40,
+          "text": "asked Musk",
+          "in": 42.7,
+          "out": 43.98,
+          "revealStart": 42.7,
+          "revealEnd": 43.35,
+          "animatorIndex": 1,
+          "position": [
+            540.086,
+            1126.261,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p21_musk_trying",
+      "in": 43.98,
+      "out": 46.22,
+      "elements": [
+        {
+          "id": "p21_elon_said",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "Elon said",
+          "in": 43.98,
+          "out": 46.22,
+          "revealStart": 43.98,
+          "revealEnd": 44.6,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p21_trying_things",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "trying things",
+          "in": 44.78,
+          "out": 46.22,
+          "revealStart": 44.78,
+          "revealEnd": 45.45,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p22_already_steps",
+      "in": 46.254,
+      "out": 48.82,
+      "elements": [
+        {
+          "id": "p22_already_taking",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "already taking",
+          "in": 46.254,
+          "out": 48.82,
+          "revealStart": 46.254,
+          "revealEnd": 46.914,
+          "animatorIndex": 1,
+          "position": [
+            541.152,
+            993.474,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p22_steps",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "steps",
+          "in": 46.914,
+          "out": 48.82,
+          "revealStart": 46.914,
+          "revealEnd": 47.464,
+          "animatorIndex": 2,
+          "position": [
+            537.459,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p23_understand_this",
+      "in": 48.82,
+      "out": 50.88,
+      "elements": [
+        {
+          "id": "p23_so_understand",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "so understand",
+          "in": 48.82,
+          "out": 50.88,
+          "revealStart": 48.82,
+          "revealEnd": 49.48,
+          "animatorIndex": 1,
+          "position": [
+            532,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p23_this_first",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "this first",
+          "in": 49.48,
+          "out": 50.88,
+          "revealStart": 49.48,
+          "revealEnd": 50.12,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p24_you_think",
+      "in": 50.88,
+      "out": 52.56,
+      "elements": [
+        {
+          "id": "p24_you_think",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "you think",
+          "in": 50.88,
+          "out": 52.56,
+          "revealStart": 50.88,
+          "revealEnd": 51.5,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p24_he_has",
+          "masterName": "per month",
+          "originalIndex": 40,
+          "text": "he has",
+          "in": 51.5,
+          "out": 52.56,
+          "revealStart": 51.5,
+          "revealEnd": 52.08,
+          "animatorIndex": 1,
+          "position": [
+            540.086,
+            1126.261,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p25_trillion_dollars",
+      "in": 52.56,
+      "out": 54.68,
+      "elements": [
+        {
+          "id": "p25_one_trillion",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "one trillion",
+          "in": 52.56,
+          "out": 54.68,
+          "revealStart": 52.56,
+          "revealEnd": 53.22,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p25_dollars_away",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "dollars to give",
+          "in": 53.22,
+          "out": 54.68,
+          "revealStart": 53.22,
+          "revealEnd": 54,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1126,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p26_definitely_no",
+      "in": 54.68,
+      "out": 56.59,
+      "elements": [
+        {
+          "id": "p26_definitely",
+          "masterName": "really do the ",
+          "originalIndex": 12,
+          "text": "that is",
+          "in": 54.68,
+          "out": 56.59,
+          "revealStart": 54.68,
+          "revealEnd": 55.23,
+          "animatorIndex": 1,
+          "position": [
+            528,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p26_not_true",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "not true",
+          "in": 55.23,
+          "out": 56.59,
+          "revealStart": 55.23,
+          "revealEnd": 55.9,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p27_not_cash",
+      "in": 57.024,
+      "out": 59.59,
+      "elements": [
+        {
+          "id": "p27_trillion_dollars",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "trillion dollars",
+          "in": 57.024,
+          "out": 59.59,
+          "revealStart": 57.024,
+          "revealEnd": 57.714,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p27_not_cash",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "not cash",
+          "in": 58.52,
+          "out": 59.59,
+          "revealStart": 58.52,
+          "revealEnd": 59.17,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p28_how_do_it",
+      "in": 59.59,
+      "out": 61.2,
+      "elements": [
+        {
+          "id": "p28_how_will",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "how will",
+          "in": 59.59,
+          "out": 61.2,
+          "revealStart": 59.59,
+          "revealEnd": 60.2,
+          "animatorIndex": 1,
+          "position": [
+            532,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p28_he_do_it",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "he do it?",
+          "in": 60.2,
+          "out": 61.2,
+          "revealStart": 60.2,
+          "revealEnd": 60.95,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p29_already_done",
+      "in": 61.2,
+      "out": 63.7,
+      "elements": [
+        {
+          "id": "p29_he_already",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "he already",
+          "in": 61.2,
+          "out": 63.7,
+          "revealStart": 61.2,
+          "revealEnd": 61.86,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p29_done_this",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "done this",
+          "in": 61.86,
+          "out": 63.7,
+          "revealStart": 61.86,
+          "revealEnd": 62.48,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p30_cars_pollution_a",
+      "in": 63.7,
+      "out": 65.28,
+      "elements": [
+        {
+          "id": "p30_normal_cars",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "normal cars",
+          "in": 63.7,
+          "out": 65.28,
+          "revealStart": 63.7,
+          "revealEnd": 64.35,
+          "animatorIndex": 1,
+          "position": [
+            541.152,
+            993.474,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p30_on_roads",
+          "masterName": "money as possible.",
+          "originalIndex": 22,
+          "text": "on roads",
+          "in": 64.35,
+          "out": 65.28,
+          "revealStart": 64.35,
+          "revealEnd": 64.98,
+          "animatorIndex": 1,
+          "position": [
+            537.459,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p30_cars_pollution_b",
+      "in": 65.28,
+      "out": 66.86,
+      "elements": [
+        {
+          "id": "p30_cars_create",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "cars create",
+          "in": 65.28,
+          "out": 66.86,
+          "revealStart": 65.28,
+          "revealEnd": 65.93,
+          "animatorIndex": 1,
+          "position": [
+            541.152,
+            993.474,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p30_create_pollution",
+          "masterName": "money as possible.",
+          "originalIndex": 22,
+          "text": "more pollution",
+          "in": 65.93,
+          "out": 66.86,
+          "revealStart": 65.93,
+          "revealEnd": 66.58,
+          "animatorIndex": 1,
+          "position": [
+            537.459,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p31_tesla_electric_a",
+      "in": 66.86,
+      "out": 68.5,
+      "elements": [
+        {
+          "id": "p31_tesla_made",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "Tesla made",
+          "in": 66.86,
+          "out": 68.5,
+          "revealStart": 66.86,
+          "revealEnd": 67.5,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p31_a_company",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "a company",
+          "in": 67.5,
+          "out": 68.5,
+          "revealStart": 67.5,
+          "revealEnd": 68.18,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p31_tesla_electric_b",
+      "in": 68.5,
+      "out": 70.1,
+      "elements": [
+        {
+          "id": "p31_electric_cars",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "electric cars",
+          "in": 68.5,
+          "out": 70.1,
+          "revealStart": 68.5,
+          "revealEnd": 69.18,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p31_came_out",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "came out",
+          "in": 69.18,
+          "out": 70.1,
+          "revealStart": 69.18,
+          "revealEnd": 69.82,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p32_other_companies_a",
+      "in": 70.1,
+      "out": 71.62,
+      "elements": [
+        {
+          "id": "p32_spacex_twitter",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "SpaceX Twitter",
+          "in": 70.1,
+          "out": 71.62,
+          "revealStart": 70.1,
+          "revealEnd": 70.82,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p32_are_companies",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "are companies",
+          "in": 70.82,
+          "out": 71.62,
+          "revealStart": 70.82,
+          "revealEnd": 71.46,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p32_other_companies_b",
+      "in": 71.62,
+      "out": 73.6,
+      "elements": [
+        {
+          "id": "p32_neuralink_too",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "Neuralink too",
+          "in": 71.62,
+          "out": 73.6,
+          "revealStart": 71.62,
+          "revealEnd": 72.28,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p32_more_companies",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "more companies",
+          "in": 72.28,
+          "out": 73.6,
+          "revealStart": 72.28,
+          "revealEnd": 72.94,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p33_behind_company",
+      "in": 73.6,
+      "out": 75.18,
+      "elements": [
+        {
+          "id": "p33_behind_each",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "behind each",
+          "in": 73.6,
+          "out": 75.18,
+          "revealStart": 73.6,
+          "revealEnd": 74.25,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p33_company",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "company",
+          "in": 74.25,
+          "out": 75.18,
+          "revealStart": 74.25,
+          "revealEnd": 74.8,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p34_root_problem",
+      "in": 75.18,
+      "out": 76.9,
+      "elements": [
+        {
+          "id": "p34_the_root",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "the root",
+          "in": 75.18,
+          "out": 76.9,
+          "revealStart": 75.18,
+          "revealEnd": 75.78,
+          "animatorIndex": 1,
+          "position": [
+            528,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p34_problem",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "problem",
+          "in": 75.78,
+          "out": 76.9,
+          "revealStart": 75.78,
+          "revealEnd": 76.33,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p35_solved_directly",
+      "in": 76.9,
+      "out": 78.71,
+      "elements": [
+        {
+          "id": "p35_solved",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "solve it",
+          "in": 76.9,
+          "out": 78.71,
+          "revealStart": 76.9,
+          "revealEnd": 77.45,
+          "animatorIndex": 1,
+          "position": [
+            541.152,
+            993.474,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p35_directly",
+          "masterName": "money as possible.",
+          "originalIndex": 22,
+          "text": "at root",
+          "in": 77.45,
+          "out": 78.71,
+          "revealStart": 77.45,
+          "revealEnd": 78,
+          "animatorIndex": 1,
+          "position": [
+            537.459,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p36_his_companies",
+      "in": 78.814,
+      "out": 81.38,
+      "elements": [
+        {
+          "id": "p36_look_at",
+          "masterName": "really do the ",
+          "originalIndex": 12,
+          "text": "look at",
+          "in": 78.814,
+          "out": 81.38,
+          "revealStart": 78.814,
+          "revealEnd": 79.424,
+          "animatorIndex": 1,
+          "position": [
+            532,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p36_his_companies",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "his companies",
+          "in": 79.82,
+          "out": 81.38,
+          "revealStart": 79.82,
+          "revealEnd": 80.52,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p37_profit_today",
+      "in": 81.38,
+      "out": 83.44,
+      "elements": [
+        {
+          "id": "p37_are_they",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "are they",
+          "in": 81.38,
+          "out": 83.44,
+          "revealStart": 81.38,
+          "revealEnd": 82,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p37_profitable_today",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "profitable today?",
+          "in": 82,
+          "out": 83.44,
+          "revealStart": 82,
+          "revealEnd": 82.74,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p38_not_helpful_a",
+      "in": 83.44,
+      "out": 85.04,
+      "elements": [
+        {
+          "id": "p38_except_few",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "except a few",
+          "in": 83.44,
+          "out": 85.04,
+          "revealStart": 83.44,
+          "revealEnd": 84.22,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p38_use_cases",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "use cases",
+          "in": 84.22,
+          "out": 85.04,
+          "revealStart": 84.22,
+          "revealEnd": 84.9,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p38_not_helpful_b",
+      "in": 85.04,
+      "out": 86.65,
+      "elements": [
+        {
+          "id": "p38_not_helpful",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "not helpful",
+          "in": 85.04,
+          "out": 86.65,
+          "revealStart": 85.04,
+          "revealEnd": 85.72,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        },
+        {
+          "id": "p38_for_us",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "for us",
+          "in": 85.72,
+          "out": 86.65,
+          "revealStart": 85.72,
+          "revealEnd": 86.36,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p39_all_projects",
+      "in": 86.65,
+      "out": 88.8,
+      "elements": [
+        {
+          "id": "p39_all_these",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": "all these",
+          "in": 86.65,
+          "out": 88.8,
+          "revealStart": 86.65,
+          "revealEnd": 87.27,
+          "animatorIndex": 1,
+          "position": [
+            534,
+            986,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p39_projects",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "projects",
+          "in": 87.27,
+          "out": 88.8,
+          "revealStart": 87.27,
+          "revealEnd": 87.82,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p40_long_term",
+      "in": 88.8,
+      "out": 90.69,
+      "elements": [
+        {
+          "id": "p40_long_term",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "long term",
+          "in": 88.8,
+          "out": 90.69,
+          "revealStart": 88.8,
+          "revealEnd": 89.45,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1000.496,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p40_focus",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "focus",
+          "in": 89.45,
+          "out": 90.69,
+          "revealStart": 89.45,
+          "revealEnd": 90,
+          "animatorIndex": 2,
+          "position": [
+            540,
+            1123,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p41_humanity_focus",
+      "in": 90.69,
+      "out": 92.52,
+      "elements": [
+        {
+          "id": "p41_humanity",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "humanity focus",
+          "in": 90.69,
+          "out": 92.52,
+          "revealStart": 90.69,
+          "revealEnd": 91.12,
+          "animatorIndex": 1,
+          "position": [
+            549.758,
+            986.098,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p41_focus",
+          "masterName": "per month",
+          "originalIndex": 40,
+          "text": "comes first",
+          "in": 91.12,
+          "out": 92.52,
+          "revealStart": 91.12,
+          "revealEnd": 91.8,
+          "animatorIndex": 1,
+          "position": [
+            540.086,
+            1126.261,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p42_what_next",
+      "in": 92.52,
+      "out": 94.74,
+      "elements": [
+        {
+          "id": "p42_what_should",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "what should",
+          "in": 92.52,
+          "out": 94.74,
+          "revealStart": 92.52,
+          "revealEnd": 93.18,
+          "animatorIndex": 1,
+          "position": [
+            532,
+            1000,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p42_musk_do_next",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "Musk do next",
+          "in": 93.18,
+          "out": 94.74,
+          "revealStart": 93.18,
+          "revealEnd": 93.96,
+          "animatorIndex": 1,
+          "position": [
+            540,
+            1124,
+            0
+          ],
+          "scale": [
+            68,
+            68,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p43_tell_comments",
+      "in": 94.74,
+      "out": 96.48,
+      "elements": [
+        {
+          "id": "p43_tell_me",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "tell me",
+          "in": 94.74,
+          "out": 96.48,
+          "revealStart": 94.74,
+          "revealEnd": 95.36,
+          "animatorIndex": 1,
+          "position": [
+            541.152,
+            993.474,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        },
+        {
+          "id": "p43_in_comments",
+          "masterName": "money as possible.",
+          "originalIndex": 22,
+          "text": "in comments",
+          "in": 95.36,
+          "out": 96.48,
+          "revealStart": 95.36,
+          "revealEnd": 96.04,
+          "animatorIndex": 1,
+          "position": [
+            537.459,
+            1122,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-08-01T09-54-20/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 657.524
+  }
+}

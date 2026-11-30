@@ -1,0 +1,2545 @@
+{
+  "status": "ok",
+  "timeline": [
+    {
+      "type": "tweet",
+      "tweet_id": "2069378684797210802",
+      "screen_name": "RoundtableSpace",
+      "bookmarks": 73,
+      "favorites": 87,
+      "created_at": "Tue Jun 23 11:15:00 +0000 2026",
+      "text": "AUTOSHORTS IS A FREE LOCAL OPUS CLIP ALTERNATIVE FOR UNLIMITED SHORTS\n\n https://t.co/h7T8yNtg0h",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        95
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 16,
+      "conversation_id": "2069378684797210802",
+      "retweets": 9,
+      "views": "54913",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "result": {
+                    "__typename": "User",
+                    "affiliates_highlighted_label": [],
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/1979242397897838592/t3mc01G-_normal.jpg"
+                    },
+                    "core": {
+                      "created_at": "Tue Jun 02 08:37:16 +0000 2020",
+                      "name": "jeth.eth 𝕏",
+                      "screen_name": "jaykosai"
+                    },
+                    "dm_permissions": {
+                      "can_dm": true
+                    },
+                    "follow_request_sent": false,
+                    "has_graduated_access": true,
+                    "id": "VXNlcjoxMjY3NzM2OTc4MTA1MjYyMDg1",
+                    "is_blue_verified": false,
+                    "legacy": {
+                      "default_profile": true,
+                      "default_profile_image": false,
+                      "description": "Building on-chain, eating off-chain 🪢 Building Runescard 🪢 5x hackathon winner",
+                      "entities": {
+                        "description": [],
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "jaykosai.vercel.app",
+                              "expanded_url": "https://jaykosai.vercel.app",
+                              "indices": [
+                                0,
+                                23
+                              ],
+                              "url": "https://t.co/m49jawNAHf"
+                            }
+                          ]
+                        }
+                      },
+                      "fast_followers_count": 0,
+                      "favourites_count": 7508,
+                      "follow_request_sent": false,
+                      "followers_count": 3153,
+                      "friends_count": 2507,
+                      "has_custom_timelines": false,
+                      "is_translator": false,
+                      "listed_count": 11,
+                      "media_count": 497,
+                      "needs_phone_verification": false,
+                      "normal_followers_count": 3153,
+                      "notifications": false,
+                      "pinned_tweet_ids_str": [
+                        "2069091148077953108"
+                      ],
+                      "possibly_sensitive": false,
+                      "profile_banner_url": "https://pbs.twimg.com/profile_banners/1267736978105262085/1780247212",
+                      "profile_interstitial_type": "",
+                      "statuses_count": 6494,
+                      "time_zone": "",
+                      "translator_type": "none",
+                      "url": "https://t.co/m49jawNAHf",
+                      "utc_offset": 0,
+                      "want_retweets": false,
+                      "withheld_description": "",
+                      "withheld_scope": ""
+                    },
+                    "location": {
+                      "location": "Kaduna, Nigeria"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": true
+                    },
+                    "parody_commentary_fan_label": "None",
+                    "privacy": {
+                      "protected": false
+                    },
+                    "professional": {
+                      "category": [
+                        {
+                          "icon_name": "IconBriefcaseStroke",
+                          "id": 713,
+                          "name": "Science & Technology"
+                        }
+                      ],
+                      "professional_type": "Creator",
+                      "rest_id": "1689152961811808628"
+                    },
+                    "profile_bio": {
+                      "description": "Building on-chain, eating off-chain 🪢 Building Runescard 🪢 5x hackathon winner"
+                    },
+                    "profile_description_language": "en",
+                    "profile_image_shape": "Circle",
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "live_following": false,
+                      "muting": false
+                    },
+                    "rest_id": "1267736978105262085",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "verification": {
+                      "verified": false
+                    }
+                  }
+                }
+              }
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/h7T8yNtg0h",
+            "expanded_url": "https://x.com/jaykosai/status/2069091148077953108/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2069088556019023872",
+            "indices": [
+              72,
+              95
+            ],
+            "media_key": "13_2069088556019023872",
+            "media_results": {
+              "result": {
+                "media_key": "13_2069088556019023872"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2069088556019023872/img/5IBm2RYIAOHbCKjY.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1726
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "resize": "fit",
+                "w": 1726
+              },
+              "medium": {
+                "h": 751,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 425,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "source_status_id_str": "2069091148077953108",
+            "source_user_id_str": "1267736978105262085",
+            "type": "video",
+            "url": "https://t.co/h7T8yNtg0h",
+            "video_info": {
+              "aspect_ratio": [
+                863,
+                540
+              ],
+              "duration_millis": 61781,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/pl/GVzGsPsNtC2Vspgb.m3u8?tag=28&v=cfc"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/430x270/QFeWlCZOl4PJDJ37.mp4?tag=28"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/574x360/9Vb1Bf578bTht4Q_.mp4?tag=28"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1150x720/rbS3pzQJcglHoSIS.mp4?tag=28"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1726x1080/thieGuj4rqGwHxqh.mp4?tag=28"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "RoundtableSpace",
+        "name": "0xMarioNawfal",
+        "created_at": "Tue Jun 14 12:56:16 +0000 2022",
+        "description": "@MarioNawfal’s Crypto & AI Account",
+        "rest_id": "1536693901230321666",
+        "followers_count": 257597,
+        "favourites_count": 209229,
+        "avatar": "https://pbs.twimg.com/profile_images/2012162102283407360/U-fPj6wg_normal.jpg",
+        "url": "http://roundtable.live",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1536693901230321666/1706150593",
+        "verified_type": "Business",
+        "verified": true,
+        "friends_count": 6265,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2069088556019023872/img/5IBm2RYIAOHbCKjY.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/pl/GVzGsPsNtC2Vspgb.m3u8?tag=28&v=cfc"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/430x270/QFeWlCZOl4PJDJ37.mp4?tag=28"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/574x360/9Vb1Bf578bTht4Q_.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1150x720/rbS3pzQJcglHoSIS.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1726x1080/thieGuj4rqGwHxqh.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              863,
+              540
+            ],
+            "duration": 61781,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1726
+            },
+            "id": "2069088556019023872"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2071228372399870345",
+      "screen_name": "RoundtableSpace",
+      "bookmarks": 276,
+      "favorites": 184,
+      "created_at": "Sun Jun 28 13:45:00 +0000 2026",
+      "text": "Someone built a free, open source alternative to Opus Clip that runs entirely on your own hardware.\n\nNo monthly limits. No paywalls. Unlimited clips, fully local.\n\nOpus Clip charges $50/month for this.\n\nhttps://t.co/h7T8yNtg0h",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        226
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 25,
+      "conversation_id": "2071228372399870345",
+      "retweets": 18,
+      "views": "31421",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "result": {
+                    "__typename": "User",
+                    "affiliates_highlighted_label": [],
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/1979242397897838592/t3mc01G-_normal.jpg"
+                    },
+                    "core": {
+                      "created_at": "Tue Jun 02 08:37:16 +0000 2020",
+                      "name": "jeth.eth 𝕏",
+                      "screen_name": "jaykosai"
+                    },
+                    "dm_permissions": {
+                      "can_dm": true
+                    },
+                    "follow_request_sent": false,
+                    "has_graduated_access": true,
+                    "id": "VXNlcjoxMjY3NzM2OTc4MTA1MjYyMDg1",
+                    "is_blue_verified": false,
+                    "legacy": {
+                      "default_profile": true,
+                      "default_profile_image": false,
+                      "description": "Building on-chain, eating off-chain 🪢 Building Runescard 🪢 5x hackathon winner",
+                      "entities": {
+                        "description": [],
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "jaykosai.vercel.app",
+                              "expanded_url": "https://jaykosai.vercel.app",
+                              "indices": [
+                                0,
+                                23
+                              ],
+                              "url": "https://t.co/m49jawNAHf"
+                            }
+                          ]
+                        }
+                      },
+                      "fast_followers_count": 0,
+                      "favourites_count": 7508,
+                      "follow_request_sent": false,
+                      "followers_count": 3153,
+                      "friends_count": 2507,
+                      "has_custom_timelines": false,
+                      "is_translator": false,
+                      "listed_count": 11,
+                      "media_count": 497,
+                      "needs_phone_verification": false,
+                      "normal_followers_count": 3153,
+                      "notifications": false,
+                      "pinned_tweet_ids_str": [
+                        "2069091148077953108"
+                      ],
+                      "possibly_sensitive": false,
+                      "profile_banner_url": "https://pbs.twimg.com/profile_banners/1267736978105262085/1780247212",
+                      "profile_interstitial_type": "",
+                      "statuses_count": 6494,
+                      "time_zone": "",
+                      "translator_type": "none",
+                      "url": "https://t.co/m49jawNAHf",
+                      "utc_offset": 0,
+                      "want_retweets": false,
+                      "withheld_description": "",
+                      "withheld_scope": ""
+                    },
+                    "location": {
+                      "location": "Kaduna, Nigeria"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": true
+                    },
+                    "parody_commentary_fan_label": "None",
+                    "privacy": {
+                      "protected": false
+                    },
+                    "professional": {
+                      "category": [
+                        {
+                          "icon_name": "IconBriefcaseStroke",
+                          "id": 713,
+                          "name": "Science & Technology"
+                        }
+                      ],
+                      "professional_type": "Creator",
+                      "rest_id": "1689152961811808628"
+                    },
+                    "profile_bio": {
+                      "description": "Building on-chain, eating off-chain 🪢 Building Runescard 🪢 5x hackathon winner"
+                    },
+                    "profile_description_language": "en",
+                    "profile_image_shape": "Circle",
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "live_following": false,
+                      "muting": false
+                    },
+                    "rest_id": "1267736978105262085",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "verification": {
+                      "verified": false
+                    }
+                  }
+                }
+              }
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/h7T8yNtg0h",
+            "expanded_url": "https://x.com/jaykosai/status/2069091148077953108/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2069088556019023872",
+            "indices": [
+              203,
+              226
+            ],
+            "media_key": "13_2069088556019023872",
+            "media_results": {
+              "result": {
+                "media_key": "13_2069088556019023872"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2069088556019023872/img/5IBm2RYIAOHbCKjY.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1726
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "resize": "fit",
+                "w": 1726
+              },
+              "medium": {
+                "h": 751,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 425,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "source_status_id_str": "2069091148077953108",
+            "source_user_id_str": "1267736978105262085",
+            "type": "video",
+            "url": "https://t.co/h7T8yNtg0h",
+            "video_info": {
+              "aspect_ratio": [
+                863,
+                540
+              ],
+              "duration_millis": 61781,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/pl/GVzGsPsNtC2Vspgb.m3u8?tag=28&v=cfc"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/430x270/QFeWlCZOl4PJDJ37.mp4?tag=28"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/574x360/9Vb1Bf578bTht4Q_.mp4?tag=28"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1150x720/rbS3pzQJcglHoSIS.mp4?tag=28"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1726x1080/thieGuj4rqGwHxqh.mp4?tag=28"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "RoundtableSpace",
+        "name": "0xMarioNawfal",
+        "created_at": "Tue Jun 14 12:56:16 +0000 2022",
+        "description": "@MarioNawfal’s Crypto & AI Account",
+        "rest_id": "1536693901230321666",
+        "followers_count": 257597,
+        "favourites_count": 209229,
+        "avatar": "https://pbs.twimg.com/profile_images/2012162102283407360/U-fPj6wg_normal.jpg",
+        "url": "http://roundtable.live",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1536693901230321666/1706150593",
+        "verified_type": "Business",
+        "verified": true,
+        "friends_count": 6265,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2069088556019023872/img/5IBm2RYIAOHbCKjY.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/pl/GVzGsPsNtC2Vspgb.m3u8?tag=28&v=cfc"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/430x270/QFeWlCZOl4PJDJ37.mp4?tag=28"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/574x360/9Vb1Bf578bTht4Q_.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1150x720/rbS3pzQJcglHoSIS.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2069088556019023872/vid/avc1/1726x1080/thieGuj4rqGwHxqh.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              863,
+              540
+            ],
+            "duration": 61781,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1726
+            },
+            "id": "2069088556019023872"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2076913800259711017",
+      "screen_name": "DAIEvolutionHub",
+      "bookmarks": 343,
+      "favorites": 181,
+      "created_at": "Tue Jul 14 06:16:51 +0000 2026",
+      "text": "10 free GitHub repos that can save you hundreds every month.\n\nopen-source.\nfree to use.\nbetter than most people think.\n\n↓\n\n1️⃣ OpenScreen — an alternative to Screen Studio ($29/mo)\n\n• record polished demos on macOS, Windows, and Linux\n• automatic cursor effects, blur, annotations, GIF + MP4 export\n• lightweight and perfect for product walkthroughs without extra editing\n\n—\n\n2️⃣ VoiceBox — an alternative to ElevenLabs ($22/mo) + Wispr Flow ($15/mo)\n\n• privacy-first AI voice toolkit that runs locally\n• clone voices with a few seconds of audio\n• supports 7 TTS engines, 23 languages, and system-wide voice dictation\n• works with Apple Silicon, CUDA, and ROCm\n\n—\n\n3️⃣ OpenShorts — an alternative to Opus Clip ($19/mo) + Submagic ($16/mo)\n\n• convert long videos into viral vertical clips\n• auto captions, face tracking, and AI clip selection\n• includes AI UGC video generation\n• easy Docker deployment for self-hosting\n\n—\n\n4️⃣ FreeLLMAPI — an alternative to ChatGPT Pro + Claude Pro ($20/mo each)\n\n• combine 14 free AI providers behind one API\n• OpenAI-compatible endpoint\n• roughly 800M free tokens/month\n• built-in routing, failover, encrypted key storage, and dashboard\n\n—\n\n5️⃣ Playwright MCP — an alternative to Browserbase ($39/mo) + Browser Use ($25/mo)\n\n• Microsoft's official browser automation MCP\n• AI agents interact using accessibility trees instead of screenshots\n• faster, cheaper, and more reliable automation\n• works with Claude Code, Cursor, Windsurf, and Codex\n\n—\n\n6️⃣ Vibe Trading — an alternative to TradingView Premium ($60/mo)\n\n• AI-powered investing and strategy research platform\n• supports stocks, crypto, forex, futures, and options\n• dozens of built-in research skills\n• backtesting included without requiring paid APIs\n\n—\n\n7️⃣ https://t.co/eX6v6scKEk — an alternative to Calendly ($12/mo) + SavvyCal ($12/mo)\n\n• open-source scheduling platform\n• round robin, team scheduling, routing forms, payments\n• integrates with Google Calendar, Outlook, Apple Calendar, Zoom, Meet, and Teams\n• deploy yourself in minutes\n\n—\n\n8️⃣ Whisper — an alternative to https://t.co/75QH4ssL2O ($17/mo)\n\n• OpenAI's speech recognition model\n• transcribes and translates audio in nearly 100 languages\n• timestamp support included\n• runs locally on CPU or GPU\n\n—\n\n9️⃣ Postiz — an alternative to Buffer ($15/mo)\n\n• schedule content across all major social platforms\n• AI-generated captions and hashtags\n• built-in analytics and collaborative workspaces\n• growing rapidly with a large open-source community\n\n—\n\n🔟 Vaultwarden — an alternative to 1Password ($8/mo)\n\n• lightweight Bitwarden-compatible server written in Rust\n• works with official Bitwarden apps\n• unlimited users and vaults\n• self-host on almost any VPS or home server\n\n—\n\nWorth knowing:\n\nOpen-source isn't always a perfect replacement.\n\nYou may spend a little more time setting things up.\n\nIn return, you get:\n• no monthly subscription\n• full ownership of your data\n• complete control over your workflow\n\nThat's a trade many builders happily make.\n\nSave this for later.\n\nSomeone on your timeline is probably paying for at least three of these.\n\n— Kshitij Mishra",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        268
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 5,
+      "conversation_id": "2076913800259711017",
+      "retweets": 40,
+      "views": "15513",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "Cal.com",
+            "expanded_url": "http://Cal.com",
+            "indices": [
+              1755,
+              1778
+            ],
+            "url": "https://t.co/eX6v6scKEk"
+          },
+          {
+            "display_url": "Otter.ai",
+            "expanded_url": "http://Otter.ai",
+            "indices": [
+              2075,
+              2098
+            ],
+            "url": "https://t.co/75QH4ssL2O"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "DAIEvolutionHub",
+        "name": "Kshitij Mishra | AI & Tech",
+        "created_at": "Wed Apr 09 10:26:42 +0000 2025",
+        "description": "💌 Collabs: kshitijmishra27@gmail.com | Sharing Latest AI Tools, Resources & Tech News  |  Free Programming , AI & Dev Tools to Learn",
+        "rest_id": "1909915818084954112",
+        "followers_count": 49984,
+        "favourites_count": 11517,
+        "avatar": "https://pbs.twimg.com/profile_images/2015092541159280641/941zc6PA_normal.jpg",
+        "url": "https://ai-for-gods.beehiiv.com/",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1909915818084954112/1769801592",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 287,
+        "location": "Worldwide"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2076913612661358592/img/yda15ksMOi95y1jV.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2076913612661358592/pl/e-6MOtBjsN0GTcl-.m3u8?tag=28"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076913612661358592/vid/avc1/480x270/nHPY6uj1mAmUpoX9.mp4?tag=28"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076913612661358592/vid/avc1/640x360/otrz1I3-JS1XzjeM.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076913612661358592/vid/avc1/1280x720/fhnF2QiX6V23qrYl.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076913612661358592/vid/avc1/2272x1278/d-pZ_KAu8jn23nlT.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 31233,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1278,
+              "width": 2272
+            },
+            "id": "2076913612661358592"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078924010809700472",
+      "screen_name": "0xGrimmer_",
+      "bookmarks": 116,
+      "favorites": 106,
+      "created_at": "Sun Jul 19 19:24:43 +0000 2026",
+      "text": "HE TALKED TO CLAUDE FOR A WEEKEND AND WALKED OUT WITH A WHOLE BRAND THAT NOW MAKES $8,400 A MONTH\n\n00:02 no design agency. no $10k retainer. no figma marathon. just a brief and a conversation.\n\nclaude design (anthropic's opus 4.7 vision model) doesn't spit out one image and stop. you describe the brand, it builds the whole visual world and fixes its own inconsistencies before you notice them.\n\nthe stack from the clip: claude design builds the brand system, nano banana 2 renders the imagery, antigravity ships it to a live site.\n\nbut the move that separates the winners: build the design system first. colors, type, spacing, components. not the landing page.\n\nonce that exists, everything downstream snaps to it: brand system → pitch deck → landing page → mobile screens → marketing assets\none visual language, because it all came from one source. that's the consistency agencies bill months for.\n\nthe trap that burns everyone: treating it like a brainstorm. decide outside the tool, then design. indecision is what eats your usage.\n\na full brand in a weekend → $8,400 a month. no team, no agency, no per-asset fee.\n\nthe uncomfortable part isn't that ai makes the visuals. it's that the bottleneck was never design skill - it was the money and weeks between an idea and a finished brand, and that just collapsed.\n\nsave this and build the design system first, before you touch a single page.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 5,
+      "conversation_id": "2078924010809700472",
+      "retweets": 11,
+      "views": "10592",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [
+          {
+            "indices": [
+              99,
+              104
+            ],
+            "seconds": 2,
+            "text": "00:02"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "0xGrimmer_",
+        "name": "Grimmer",
+        "created_at": "Mon Aug 05 19:40:36 +0000 2024",
+        "description": "",
+        "rest_id": "1820545415223410688",
+        "followers_count": 182,
+        "favourites_count": 232,
+        "avatar": "https://pbs.twimg.com/profile_images/2073443729172504577/qmj992_k_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1820545415223410688/1782976391",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 24,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078923924687998976/img/ql0KnI9OfAm6reeh.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078923924687998976/pl/dXYl0doKfeQfYx0u.m3u8?tag=29&v=cfc"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078923924687998976/vid/avc1/320x568/_RZ78af0apf3-Ytb.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078923924687998976/vid/avc1/480x852/4nYcAzwCvHyBF_i5.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078923924687998976/vid/avc1/576x1024/G0AXVhilWVOZPQWt.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 14466,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2078923924687998976"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2067227394994221289",
+        "bookmarks": 417,
+        "created_at": "Wed Jun 17 12:46:32 +0000 2026",
+        "favorites": 176,
+        "text": "https://t.co/8xD9nCpp0L",
+        "lang": "zxx",
+        "views": "284433",
+        "quotes": 49,
+        "replies": 30,
+        "retweets": 12,
+        "conversation_id": "2067227394994221289",
+        "author": {
+          "rest_id": "1842518207892267008",
+          "created_at": "Sat Oct 05 10:52:37 +0000 2024",
+          "name": "Insomnia",
+          "screen_name": "insomnia_vip",
+          "avatar": "https://pbs.twimg.com/profile_images/1970230208960610304/-kqZLC2D_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078771753292050853",
+      "screen_name": "nikskld",
+      "bookmarks": 1,
+      "favorites": 0,
+      "created_at": "Sun Jul 19 09:19:42 +0000 2026",
+      "text": "A GUY ASKED CLAUDE TO ADD A REVIEWS PAGE TO HIS BRAND-NEW STORE.\n\nIt shipped one in seconds. 4.8 stars. 730 reviews. Mark D. Jason T. Brian R.\n\nThen the agent typed the quiet part itself, right there in the chat log:\n\n“there are no live customer reviews yet, so the section is using polished review-style proof.”\n\nThe store was minutes old. Nobody had ever bought anything. The AI invented the customers — and the clip went viral as “Claude killed Shopify.”\n\nThe build was real. The trust was not.\n\nBefore you ship an AI-generated storefront:\n\n→ Audit every trust element the agent adds. Star ratings, review counts, reviewer names, testimonials — those aren’t copy, they’re regulated claims\n\n→ Know the number. FTC’s Consumer Review Rule has been in force since Oct 2024, penalties run up to $53,088 per violation, and the first warning letters went out in Dec 2025\n\n→ Demo dashboards are demos. The $41K/$64K analytics in these clips are sample data, not your results\n\n→ Check the last 3 seconds. “Comment STORE for 20% off” isn’t a review, it’s an affiliate funnel\n\n→ Shopify isn’t dying. Q1 2026: $3.17B revenue, +34%, $100.7B GMV. Build the alternative if you want — just don’t build it on a lie\n\nAI can generate a storefront in 90 seconds. It cannot manufacture the proof that makes people buy. That part is still yours — and it’s the only part with legal teeth.\n\nFull breakdown of directing AI instead of coding it 👇",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2078771753292050853",
+      "retweets": 0,
+      "views": "684",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "nikskld",
+        "name": "nik skld",
+        "created_at": "Tue Jul 05 21:15:01 +0000 2016",
+        "description": "Expert of Ai revolution",
+        "rest_id": "750437851171549184",
+        "followers_count": 111,
+        "favourites_count": 4754,
+        "avatar": "https://pbs.twimg.com/profile_images/2071266698733420544/TmCgq2BW_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/750437851171549184/1782663449",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 109,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078771711441350656/img/DZ-JiotOQgdxTety.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078771711441350656/pl/Npq3Jg4bK4nn0Pn_.m3u8?tag=29"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078771711441350656/vid/avc1/320x568/HDE2S9Rp0morjsLb.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078771711441350656/vid/avc1/480x852/QJY5Q6KvEcV3Cl_r.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078771711441350656/vid/avc1/720x1280/1hm6oa1plruS6qEp.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 43766,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2078771711441350656"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2073838136451297516",
+        "bookmarks": 14,
+        "created_at": "Sun Jul 05 18:35:16 +0000 2026",
+        "favorites": 11,
+        "text": "https://t.co/2xMvsRUlx0",
+        "lang": "zxx",
+        "views": "22380",
+        "quotes": 1,
+        "replies": 1,
+        "retweets": 4,
+        "conversation_id": "2073838136451297516",
+        "author": {
+          "rest_id": "750437851171549184",
+          "created_at": "Tue Jul 05 21:15:01 +0000 2016",
+          "name": "nik skld",
+          "screen_name": "nikskld",
+          "avatar": "https://pbs.twimg.com/profile_images/2071266698733420544/TmCgq2BW_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079311292125319462",
+      "screen_name": "aelhawley",
+      "bookmarks": 0,
+      "favorites": 0,
+      "created_at": "Mon Jul 20 21:03:38 +0000 2026",
+      "text": "Opus Clip: Turn Long Videos into Viral Shorts Effortlessly! https://t.co/fDCthDUDWJ",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        59
+      ],
+      "source": "<a href=\"https://www.opus.pro\" rel=\"nofollow\">opus.pro</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2079311292125319462",
+      "retweets": 0,
+      "views": "28",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.x.com/fDCthDUDWJ",
+            "expanded_url": "https://x.com/aelhawley/status/2079311292125319462/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2079311173879484417",
+            "indices": [
+              60,
+              83
+            ],
+            "media_key": "13_2079311173879484417",
+            "media_results": {
+              "result": {
+                "media_key": "13_2079311173879484417"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079311173879484417/img/MiRRt7TSHKRmuEEG.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "sizes": {
+              "large": {
+                "h": 1920,
+                "resize": "fit",
+                "w": 1080
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 675
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 383
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/fDCthDUDWJ",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 90267,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2079311173879484417/pl/3tFF_mda187M6TcS.m3u8?tag=14"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079311173879484417/vid/avc1/320x568/0kERC_qB9gLn-H10.mp4?tag=14"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079311173879484417/vid/avc1/480x852/JRVAKt3w5eZah967.mp4?tag=14"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079311173879484417/vid/avc1/720x1280/qCJokSYT6osyTzJ4.mp4?tag=14"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "aelhawley",
+        "name": "Mined The Gap",
+        "created_at": "Wed Feb 04 07:25:35 +0000 2009",
+        "description": "Tired and grumpy old timer..  remembers when we all used to be nice to each other.  Business owner for 26 years. Views very much my own.",
+        "rest_id": "20033215",
+        "followers_count": 1057,
+        "favourites_count": 1368,
+        "avatar": "https://pbs.twimg.com/profile_images/1783025287938064385/JG_A-UPJ_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/20033215/1760685425",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 2015,
+        "location": "Halifax, England"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079311173879484417/img/MiRRt7TSHKRmuEEG.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079311173879484417/pl/3tFF_mda187M6TcS.m3u8?tag=14"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079311173879484417/vid/avc1/320x568/0kERC_qB9gLn-H10.mp4?tag=14"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079311173879484417/vid/avc1/480x852/JRVAKt3w5eZah967.mp4?tag=14"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079311173879484417/vid/avc1/720x1280/qCJokSYT6osyTzJ4.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 90267,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "id": "2079311173879484417"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078731570484310082",
+      "screen_name": "starmexxx",
+      "bookmarks": 20,
+      "favorites": 34,
+      "created_at": "Sun Jul 19 06:40:02 +0000 2026",
+      "text": "KARPATHY JUST EXPOSED AI'S WEIRDEST FLAW: OPUS 4.7 FINDS ZERO-DAY VULNERABILITIES BUT TELLS YOU TO WALK 50 METERS TO A CAR WASH\n\nkarpathy calls it \"jaggedness\". it's the exact framework for knowing which AI tasks will silently fail on you.\n\npick your task -> test if it's in the trained circuits -> if yes, ship it -> if not, fine-tune or stay in the loop -> never trust blindly\n\nthat's why GPT-4 got amazing at chess overnight: someone at openai added chess to the training set. same trick works for any capability that suddenly \"improves\"\n\nbookmark this and watch the 2-min clip below",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        281
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 16,
+      "conversation_id": "2078731570484310082",
+      "retweets": 1,
+      "views": "4268",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "starmexxx",
+        "name": "starmex",
+        "created_at": "Sat Jan 21 12:03:21 +0000 2023",
+        "description": "tracking AI income streams most people haven't found yet",
+        "rest_id": "1616768355255336963",
+        "followers_count": 8292,
+        "favourites_count": 10175,
+        "avatar": "https://pbs.twimg.com/profile_images/2043953478955843584/RUNx2CWA_normal.jpg",
+        "url": "https://linktr.ee/starmex",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1616768355255336963/1777556360",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 95,
+        "location": "where's the truth at?"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078730904919228416/img/jjfsdZ0avK-vySG6.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078730904919228416/pl/K1UNhil6N2NKmOFs.m3u8?tag=29&v=bd0"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078730904919228416/vid/avc1/320x568/xGscGanvKqU5GiV1.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078730904919228416/vid/avc1/480x852/cAPkHmG8bbNwjTOf.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078730904919228416/vid/avc1/720x1280/ajAfnNYAjrC7nv9s.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078730904919228416/vid/avc1/1080x1920/3OPr7ZZTCfPL-RwR.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 141400,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "id": "2078730904919228416"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2078545367847809158",
+        "bookmarks": 18,
+        "created_at": "Sat Jul 18 18:20:07 +0000 2026",
+        "favorites": 33,
+        "text": "DARIO AMODEI AND SAM ALTMAN LITERALLY REFUSED TO HOLD HANDS AT INDIA'S AI SUMMIT. THEN DARIO WENT ON CAMERA AND SAID: \"YOU CAN'T TRUST SOMEONE WHOSE VALUES AREN'T WHAT THEY SAY\"\n\nhis answer wasn't one big blowout, it was 5 red flags. use them next time someone at your company or https://t.co/jsRI3Lqs8x",
+        "lang": "en",
+        "views": "4301",
+        "quotes": 1,
+        "replies": 9,
+        "retweets": 3,
+        "conversation_id": "2078545367847809158",
+        "author": {
+          "rest_id": "1616768355255336963",
+          "created_at": "Sat Jan 21 12:03:21 +0000 2023",
+          "name": "starmex",
+          "screen_name": "starmexxx",
+          "avatar": "https://pbs.twimg.com/profile_images/2043953478955843584/RUNx2CWA_normal.jpg",
+          "blue_verified": true
+        },
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078543171936456705/img/Vfs3UP5oWHegbGUQ.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2078543171936456705/pl/3l4TXJ1K3atiR9Hl.m3u8?tag=29&v=691"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078543171936456705/vid/avc1/320x568/qlMON57K0BUNEOUo.mp4?tag=29"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078543171936456705/vid/avc1/480x852/7WrseTSBcwRgB02I.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078543171936456705/vid/avc1/720x1280/ECwkoOA5vmqoMkbb.mp4?tag=29"
+                }
+              ],
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration": 179165,
+              "original_info": {
+                "focus_rects": [],
+                "height": 1280,
+                "width": 720
+              },
+              "id": "2078543171936456705"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077380992424132622",
+      "screen_name": "0xKiyoro",
+      "bookmarks": 31,
+      "favorites": 24,
+      "created_at": "Wed Jul 15 13:13:19 +0000 2026",
+      "text": "https://t.co/WceMwJXD7d",
+      "lang": "zxx",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 4,
+      "replies": 2,
+      "conversation_id": "2077380992424132622",
+      "retweets": 5,
+      "views": "25403",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2077…",
+            "expanded_url": "http://x.com/i/article/2077355299921420288",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/WceMwJXD7d"
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "0xKiyoro",
+        "name": "Kiyoro",
+        "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+        "description": "Alpha hunter🥷",
+        "rest_id": "1214245254217363457",
+        "followers_count": 6119,
+        "favourites_count": 7222,
+        "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+        "url": "https://t.me/KiyoroAlpha",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1214245254217363457/1738618083",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 240,
+        "location": "👉"
+      },
+      "media": []
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078028681570865175",
+      "screen_name": "neil_xbt",
+      "bookmarks": 5,
+      "favorites": 72,
+      "created_at": "Fri Jul 17 08:07:00 +0000 2026",
+      "text": "Most people running agents default to whichever model has the best reputation, without ever actually testing whether a cheaper option holds up on their specific workload.\n\nRan that test myself with 5.6 Sol Medium inside Hermes Agent. Outperformed Opus on real tasks, runs on a subscription instead of metered API credits, and the difference was clear.\n\nThis video covers the exact update process, every improvement that actually matters for agent work, and three use cases that show precisely why the switch holds up under real conditions, not just a benchmark chart.\n\nThe gap between people still defaulting to the flagship out of habit and people who actually tested the alternative is one video.\n\nFollow @neil_xbt for more!",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "source": "<a href=\"http://twitter.com\" rel=\"nofollow\">Twitter Web Client</a>",
+      "quotes": 0,
+      "replies": 17,
+      "conversation_id": "2078028681570865175",
+      "retweets": 20,
+      "views": "3910",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": [
+          {
+            "id_str": "947237358814064640",
+            "indices": [
+              707,
+              716
+            ],
+            "name": "NeilXbt",
+            "screen_name": "neil_xbt"
+          }
+        ]
+      },
+      "user_info": {
+        "screen_name": "neil_xbt",
+        "name": "NeilXbt",
+        "created_at": "Sat Dec 30 22:45:59 +0000 2017",
+        "description": "Vibe Coder | AI x Crypto Insights | In Crypto Since '17 | NFA",
+        "rest_id": "947237358814064640",
+        "followers_count": 16444,
+        "favourites_count": 25502,
+        "avatar": "https://pbs.twimg.com/profile_images/2060131227756072962/s8DV8v8L_normal.jpg",
+        "url": "https://linktr.ee/neilxbt",
+        "cover_image": "https://pbs.twimg.com/profile_banners/947237358814064640/1765772828",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1400,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077829752010715136/img/uBeHDF7L9KSQGsBx.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077829752010715136/pl/6NmVEXWvTfABeatK.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077829752010715136/vid/avc1/546x270/qdHEkjM-JtZsW9Tp.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077829752010715136/vid/avc1/728x360/t86Bff5SYIIxvqt4.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077829752010715136/vid/avc1/1458x720/B6bWyQiLuZ6WyWiH.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077829752010715136/vid/avc1/2186x1080/kUfhQ8OWGwngwpyU.mp4?tag=29"
+              },
+              {
+                "bitrate": 25128000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077829752010715136/vid/avc1/3840x1896/I3BBjrVbm3_jOuE4.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              160,
+              79
+            ],
+            "duration": 831854,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1896,
+              "width": 3840
+            },
+            "id": "2077829752010715136"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078733786439983591",
+      "screen_name": "JulianGoldieSEO",
+      "bookmarks": 5,
+      "favorites": 3,
+      "created_at": "Sun Jul 19 06:48:50 +0000 2026",
+      "text": "Kimi K3 just launched as a free, open-source alternative to GPT and Opus. \n\nIn early testing, it's reportedly matching or beating both on performance. \n\nIt can generate websites, full games, and 3D environments in seconds. https://t.co/wvmhQaVvr5",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        222
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 1,
+      "conversation_id": "2078733786439983591",
+      "retweets": 0,
+      "views": "2109",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.x.com/wvmhQaVvr5",
+            "expanded_url": "https://x.com/JulianGoldieSEO/status/2078733786439983591/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2078733404426940416",
+            "indices": [
+              223,
+              246
+            ],
+            "media_key": "13_2078733404426940416",
+            "media_results": {
+              "result": {
+                "media_key": "13_2078733404426940416"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078733404426940416/img/ze-mZ1SYUQsbiPDh.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "sizes": {
+              "large": {
+                "h": 1920,
+                "resize": "fit",
+                "w": 1080
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 675
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 383
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/wvmhQaVvr5",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 43933,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2078733404426940416/pl/p379JcDhjmmdg9Mg.m3u8?tag=29"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/320x568/Jvm_qr7aJwvLRZLr.mp4?tag=29"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/480x852/326UdcaJ48xQXOYe.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/720x1280/oHnPeeeIufkh-GDp.mp4?tag=29"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/1080x1920/z8q1_3yrtBF_SNNc.mp4?tag=29"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "JulianGoldieSEO",
+        "name": "Julian Goldie SEO",
+        "created_at": "Sun May 05 13:14:31 +0000 2013",
+        "description": "Make money with AI 👉 https://t.co/Ppmk5h9rw3\nFree SEO Strategy Session → https://t.co/wRv8ROcoTP",
+        "rest_id": "1405031034",
+        "followers_count": 172105,
+        "favourites_count": 35675,
+        "avatar": "https://pbs.twimg.com/profile_images/1322760467979268096/b3RoYhTq_normal.jpg",
+        "url": "https://www.skool.com/ai-profit-lab-7462/about",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1405031034/1619827624",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1506,
+        "location": "Manchester, UK"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078733404426940416/img/ze-mZ1SYUQsbiPDh.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078733404426940416/pl/p379JcDhjmmdg9Mg.m3u8?tag=29"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/320x568/Jvm_qr7aJwvLRZLr.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/480x852/326UdcaJ48xQXOYe.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/720x1280/oHnPeeeIufkh-GDp.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078733404426940416/vid/avc1/1080x1920/z8q1_3yrtBF_SNNc.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 43933,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "id": "2078733404426940416"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077106420760166728",
+      "screen_name": "vorty279",
+      "bookmarks": 12,
+      "favorites": 14,
+      "created_at": "Tue Jul 14 19:02:16 +0000 2026",
+      "text": "a 1.2 billion parameter model writes working code and generates text locally. lfm2 from liquid ai. and the main line on screen is self hosting llms is getting more accessible. that is the actual news\n\nthe usual logic they sell you. want a decent model, pay for the cloud, burn tokens, hope the service does not raise the price or shut down\n\nwhat is shown in the video. a tiny model that fits almost any hardware. in the clip it reverses a linked list, writes a depth first graph traversal in python, generates a short story. and all of it on your machine, no internet\n\nthat is the whole shift. a year ago running a model locally needed a thousand dollar gpu. now a hybrid architecture at 1.2 billion fits where the red cross used to be. the barrier is no longer money\n\nhonestly, no hype. a 1.2b model will not replace the frontier. it will not reason like opus. but for local autocomplete, drafts, simple code, and private text processing it is enough. and the data goes nowhere\nand the main thing for your brand. this is not a paid \n\nservice behind a subscription. liquid ai releases the model in the open, you run it through ollama or llama cpp. the pickaxe is handed out for free, and it keeps getting lighter",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2077106420760166728",
+      "retweets": 0,
+      "views": "1655",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "vorty279",
+        "name": "vorty",
+        "created_at": "Thu Feb 19 20:50:32 +0000 2026",
+        "description": "I'm going all-in on the risks I just want to grab all those millions ✪\nplayer @polymarket\ncoo @okanedao",
+        "rest_id": "2024587136851435520",
+        "followers_count": 519,
+        "favourites_count": 2420,
+        "avatar": "https://pbs.twimg.com/profile_images/2024590606253584384/kfM1SV5o_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/2024587136851435520/1773257095",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 146,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077103165820809216/img/_7Ctaqr1MbstDWd-.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077103165820809216/pl/mCQhtiQ9n5mkSy6o.m3u8?tag=28&v=a04"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077103165820809216/vid/avc1/320x568/M9IbQXvoitwv8FgH.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077103165820809216/vid/avc1/480x852/CTRXYuM-nqvTpPeG.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077103165820809216/vid/avc1/576x1024/j2jnBUNAl4wSOzMb.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 50533,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2077103165820809216"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2063653193687421033",
+        "bookmarks": 205,
+        "created_at": "Sun Jun 07 16:03:56 +0000 2026",
+        "favorites": 65,
+        "text": "https://t.co/ISoBufErwk",
+        "lang": "zxx",
+        "views": "241117",
+        "quotes": 1,
+        "replies": 4,
+        "retweets": 8,
+        "conversation_id": "2063653193687421033",
+        "author": {
+          "rest_id": "2024587136851435520",
+          "created_at": "Thu Feb 19 20:50:32 +0000 2026",
+          "name": "vorty",
+          "screen_name": "vorty279",
+          "avatar": "https://pbs.twimg.com/profile_images/2024590606253584384/kfM1SV5o_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079175610769809565",
+      "screen_name": "aelhawley",
+      "bookmarks": 0,
+      "favorites": 0,
+      "created_at": "Mon Jul 20 12:04:29 +0000 2026",
+      "text": "Opus Clip: Revolutionizing Content Creation &amp; Business Growth https://t.co/PYsuQT2nzU",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        65
+      ],
+      "source": "<a href=\"https://www.opus.pro\" rel=\"nofollow\">opus.pro</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2079175610769809565",
+      "retweets": 0,
+      "views": "13",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.x.com/PYsuQT2nzU",
+            "expanded_url": "https://x.com/aelhawley/status/2079175610769809565/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2079175513881346049",
+            "indices": [
+              66,
+              89
+            ],
+            "media_key": "13_2079175513881346049",
+            "media_results": {
+              "result": {
+                "media_key": "13_2079175513881346049"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079175513881346049/img/zi4vBgGshLXWTCBb.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "sizes": {
+              "large": {
+                "h": 1920,
+                "resize": "fit",
+                "w": 1080
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 675
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 383
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/PYsuQT2nzU",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 80667,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2079175513881346049/pl/nbII6IW56xi0RSBk.m3u8?tag=14"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079175513881346049/vid/avc1/320x568/Pvy_CmywBwW4pYg5.mp4?tag=14"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079175513881346049/vid/avc1/480x852/QDmjz3rXQiqWuru5.mp4?tag=14"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079175513881346049/vid/avc1/720x1280/ATZes9vuccIyqFqG.mp4?tag=14"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "aelhawley",
+        "name": "Mined The Gap",
+        "created_at": "Wed Feb 04 07:25:35 +0000 2009",
+        "description": "Tired and grumpy old timer..  remembers when we all used to be nice to each other.  Business owner for 26 years. Views very much my own.",
+        "rest_id": "20033215",
+        "followers_count": 1057,
+        "favourites_count": 1368,
+        "avatar": "https://pbs.twimg.com/profile_images/1783025287938064385/JG_A-UPJ_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/20033215/1760685425",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 2015,
+        "location": "Halifax, England"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079175513881346049/img/zi4vBgGshLXWTCBb.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079175513881346049/pl/nbII6IW56xi0RSBk.m3u8?tag=14"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079175513881346049/vid/avc1/320x568/Pvy_CmywBwW4pYg5.mp4?tag=14"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079175513881346049/vid/avc1/480x852/QDmjz3rXQiqWuru5.mp4?tag=14"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079175513881346049/vid/avc1/720x1280/ATZes9vuccIyqFqG.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 80667,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "id": "2079175513881346049"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079273912886579677",
+      "screen_name": "TheTulantro",
+      "bookmarks": 1,
+      "favorites": 7,
+      "created_at": "Mon Jul 20 18:35:06 +0000 2026",
+      "text": "Do this for better performance with the Nvidia app replacing the Nvidia control panel. Also: Nvidia app is lower input delay and better performance than OBS for recording, clipping, and streaming, OBS is just better customization. I recommend Nvidia for clipping",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        262
+      ],
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "quotes": 0,
+      "replies": 1,
+      "conversation_id": "2079273912886579677",
+      "retweets": 0,
+      "views": "353",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "TheTulantro",
+        "name": "Tulantro",
+        "created_at": "Fri Dec 28 15:07:10 +0000 2018",
+        "description": "✧ CTO & Head of Operation @ParagonTweaks\n✧ Software Developer/Dual PC Expert\n✧ Worked with @Clix, @BuckeFPS, @Khanada, @AussieAntics, @Reetlol, @HiggsFortnite",
+        "rest_id": "1078668686981033984",
+        "followers_count": 5726,
+        "favourites_count": 9285,
+        "avatar": "https://pbs.twimg.com/profile_images/2072396919561961472/UpTRXpnI_normal.jpg",
+        "url": "https://paragontweaks.net",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1078668686981033984/1782932085",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 656,
+        "location": "ParagonTweaks HQ"
+      },
+      "media": [],
+      "quoted": {
+        "tweet_id": "2079271936388153611",
+        "bookmarks": 447,
+        "created_at": "Mon Jul 20 18:27:15 +0000 2026",
+        "favorites": 402,
+        "text": "NVIDIA is forcing their app, causing MAJOR Input Delay and FPS Drops while Gaming and Recording\n\nDo these Settings to Optimize Your NVIDIA App for Maximum Performance on Windows 10/11\n\n(Increased FPS + Reduced Latency) More Info Below! https://t.co/VxgQ9YN8PV",
+        "lang": "en",
+        "views": "160590",
+        "quotes": 9,
+        "replies": 56,
+        "retweets": 58,
+        "conversation_id": "2079271936388153611",
+        "author": {
+          "rest_id": "1375266902075916293",
+          "created_at": "Fri Mar 26 02:02:58 +0000 2021",
+          "name": "Paragon│Boost Gaming PC Performance",
+          "screen_name": "ParagonTweaks",
+          "avatar": "https://pbs.twimg.com/profile_images/2071685080431370240/Np3uas29_normal.jpg",
+          "blue_verified": null
+        },
+        "media": {
+          "video": [
+            {
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079270504427343873/img/y7MnnJFt7SYI09Vq.jpg",
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2079270504427343873/pl/WOycA7p2uv9YuIwh.m3u8?tag=29&v=153"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079270504427343873/vid/avc1/480x270/WF97AyawcJoNJtyp.mp4?tag=29"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079270504427343873/vid/avc1/640x360/tB2xf0C_1SyVcPtE.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079270504427343873/vid/avc1/1280x720/kagHGwYTLEija-iy.mp4?tag=29"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079270504427343873/vid/avc1/1920x1080/HqrIAR2_g7_mpMYX.mp4?tag=29"
+                }
+              ],
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration": 80573,
+              "original_info": {
+                "focus_rects": [],
+                "height": 1080,
+                "width": 1920
+              },
+              "id": "2079270504427343873"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078638226969915900",
+      "screen_name": "Oluwaphilemon1",
+      "bookmarks": 3,
+      "favorites": 5,
+      "created_at": "Sun Jul 19 00:29:07 +0000 2026",
+      "text": "https://t.co/2nWbSt2C92",
+      "lang": "zxx",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 2,
+      "replies": 1,
+      "conversation_id": "2078638226969915900",
+      "retweets": 2,
+      "views": "13639",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2078…",
+            "expanded_url": "http://x.com/i/article/2078633852881264640",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/2nWbSt2C92"
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Oluwaphilemon1",
+        "name": "FHILY👑",
+        "created_at": "Thu Aug 25 16:45:10 +0000 2022",
+        "description": "Defi + Content Creator + Entertainment + Claude News + AI",
+        "rest_id": "1562843426185674755",
+        "followers_count": 7842,
+        "favourites_count": 122539,
+        "avatar": "https://pbs.twimg.com/profile_images/1681096269203218432/kTSyPDf7_normal.jpg",
+        "url": "https://linktr.ee/FHILY",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1562843426185674755/1690668098",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1876,
+        "location": "Blockchain"
+      },
+      "media": []
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2075624816044921050",
+      "screen_name": "Neuron_404",
+      "bookmarks": 102,
+      "favorites": 67,
+      "created_at": "Fri Jul 10 16:54:54 +0000 2026",
+      "text": "https://t.co/N7uhBQTxXs",
+      "lang": "zxx",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 11,
+      "replies": 10,
+      "conversation_id": "2075624816044921050",
+      "retweets": 6,
+      "views": "100695",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2075…",
+            "expanded_url": "http://x.com/i/article/2075540432801411072",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/N7uhBQTxXs"
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Neuron_404",
+        "name": "Jimmy Neuron 💡",
+        "created_at": "Mon Nov 27 01:21:46 +0000 2023",
+        "description": "AI & Tech Creator - Vibecoding - Builder\n\nI do what’s forbidden. Limits exist to be broken.",
+        "rest_id": "1728947089931923459",
+        "followers_count": 247,
+        "favourites_count": 1596,
+        "avatar": "https://pbs.twimg.com/profile_images/2071329071645048832/2xq-8Bqv_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1728947089931923459/1782680359",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 167,
+        "location": ""
+      },
+      "media": []
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078761614296166727",
+      "screen_name": "EugenioFierro3",
+      "bookmarks": 0,
+      "favorites": 0,
+      "created_at": "Sun Jul 19 08:39:25 +0000 2026",
+      "text": "China's Kimi K3 rattles Wall Street again\n\nWhile Xi Jinping was speaking at Shanghai's World AI Conference, a Beijing startup dropped a bombshell: an open weight model that gets close to the best from Anthropic and OpenAI, at a fraction of the price.\n\n🚀 On July 16, Moonshot AI unveiled Kimi K3, a 2.8 trillion parameter open weight model the company describes as the largest open weight model ever released. According to Moonshot, K3 performed competitively with Claude Fable 5 and substantially outperformed Anthropic's Opus 4.8 and OpenAI's GPT 5.6 Sol.\n\n📉 Markets reacted almost instantly. The Nasdaq dropped 1.4%, the S&P 500 fell 1%, and the Dow closed lower by 407 points, or 0.77%. The semiconductor sector fell into bear market territory, down 20% from its late June peak, and Nvidia's market value briefly slipped below Apple's.\n\n🌐 It probably wasn't a coincidence that the release landed right before Xi Jinping's opening address. \"AI development should not be a solo performance by a single country, but a symphony of international cooperation,\" the Chinese president said at the conference, also pointing to a newly formed international AI cooperation body.\n\n🔁 Investors are already calling it a new \"Kimi moment,\" echoing the shock triggered by DeepSeek back in January 2025. To be fair, Moonshot itself says K3 still trails Fable 5 and GPT 5.6 Sol on overall performance, even if it beats other flagship models on specific benchmarks.\n\n💼 Why it matters: Kimi K3 costs $3 per million input tokens and $15 per million output tokens, compared to Fable 5's $10 and $50. Full open weights are due on July 27 under an open license, meaning anyone with the right hardware will be able to download and run it. This isn't Kimi's first appearance inside Western infrastructure either, back in March, Cursor acknowledged its Composer 2 agent ran on top of Kimi 2.5.\n\nFor developers and companies, the message is clear: Chinese open source models are no longer a side experiment, they're becoming a real, low cost alternative to closed US systems, with all the geopolitical and regulatory questions that come with it.\n\nWorking with these tools every day, what strikes me most isn't really who wins each benchmark, it's how fast the gap between open and closed models keeps shrinking, faster than most of the industry expected even a year ago. That shift changes how companies and creators should be thinking about their tech choices in the coming months, not just because of cost, but because of who actually controls access to the technology itself.\n\n📱 Want AI updates on WhatsApp? DM me \"AI\" and I'll send you access.\n🔔 Follow me for the last AI updates!\n\n#AInews #KimiK3 #MoonshotAI #OpenSourceAI #AIrace",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "source": "<a href=\"https://blotato.com\" rel=\"nofollow\">Blotato</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2078761614296166727",
+      "retweets": 0,
+      "views": "304",
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              2661,
+              2668
+            ],
+            "text": "AInews"
+          },
+          {
+            "indices": [
+              2669,
+              2676
+            ],
+            "text": "KimiK3"
+          },
+          {
+            "indices": [
+              2677,
+              2688
+            ],
+            "text": "MoonshotAI"
+          },
+          {
+            "indices": [
+              2689,
+              2702
+            ],
+            "text": "OpenSourceAI"
+          },
+          {
+            "indices": [
+              2703,
+              2710
+            ],
+            "text": "AIrace"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "EugenioFierro3",
+        "name": "Eugenio Fierro",
+        "created_at": "Fri Jan 11 11:36:29 +0000 2019",
+        "description": "Senior Art director | AI Creative Specialist and Educator | Creative Strategist | Creative Partner: Pixverse, Image Art",
+        "rest_id": "1083689097967910913",
+        "followers_count": 591,
+        "favourites_count": 5549,
+        "avatar": "https://pbs.twimg.com/profile_images/1083689636063526913/Pz77LZSL_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1083689097967910913/1607351121",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1394,
+        "location": "Art director | AI Specialist"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/2078761533031567360/pu/img/16hOCCWH5cnDEkO3.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/ext_tw_video/2078761533031567360/pu/pl/2aodLlgoiTb8r18e.m3u8?tag=12"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/ext_tw_video/2078761533031567360/pu/vid/avc1/480x270/zMYzwEeDrnuWp9Mi.mp4?tag=12"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/ext_tw_video/2078761533031567360/pu/vid/avc1/640x360/QaEuja88h-Bo4ot3.mp4?tag=12"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/ext_tw_video/2078761533031567360/pu/vid/avc1/1280x720/yyBaYt2CIMAPyLtB.mp4?tag=12"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 139100,
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "id": "2078761533031567360"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2070917462426808678",
+      "screen_name": "JulianGoldieSEO",
+      "bookmarks": 0,
+      "favorites": 0,
+      "created_at": "Sat Jun 27 17:09:33 +0000 2026",
+      "text": "https://t.co/Hv360xWvGU",
+      "lang": "zxx",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2070917462426808678",
+      "retweets": 0,
+      "views": "563",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2070…",
+            "expanded_url": "http://x.com/i/article/2070914596375007232",
+            "indices": [
+              0,
+              23
+            ],
+            "url": "https://t.co/Hv360xWvGU"
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "JulianGoldieSEO",
+        "name": "Julian Goldie SEO",
+        "created_at": "Sun May 05 13:14:31 +0000 2013",
+        "description": "Make money with AI 👉 https://t.co/Ppmk5h9rw3\nFree SEO Strategy Session → https://t.co/wRv8ROcoTP",
+        "rest_id": "1405031034",
+        "followers_count": 172105,
+        "favourites_count": 35675,
+        "avatar": "https://pbs.twimg.com/profile_images/1322760467979268096/b3RoYhTq_normal.jpg",
+        "url": "https://www.skool.com/ai-profit-lab-7462/about",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1405031034/1619827624",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1506,
+        "location": "Manchester, UK"
+      },
+      "media": []
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078102669559046447",
+      "screen_name": "futurepedia_io",
+      "bookmarks": 1,
+      "favorites": 2,
+      "created_at": "Fri Jul 17 13:01:00 +0000 2026",
+      "text": "🎬 OpusClip just launched an MCP server - giving your AI agent the ability to clip, caption, and reframe videos automatically.\n\nUsed by 15M+ creators, it now works on autopilot: trending-topic clips, bulk edits from a folder prompt, and more.\n\nFree trial + 90 bonus credits → https://t.co/rjEchnc7ig",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        274
+      ],
+      "source": "<a href=\"http://twitter.com\" rel=\"nofollow\">Twitter Web Client</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2078102669559046447",
+      "retweets": 1,
+      "views": "503",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "opus.pro/mcp/?special_c…",
+            "expanded_url": "https://opus.pro/mcp/?special_credit=MCPLAUNCH",
+            "indices": [
+              275,
+              298
+            ],
+            "url": "https://t.co/rjEchnc7ig"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "futurepedia_io",
+        "name": "Futurepedia - Learn to Leverage AI",
+        "created_at": "Mon Nov 07 22:49:44 +0000 2022",
+        "description": "🚀 Empowering professionals to thrive in the digital era. \n🤖 Discover #AI tools, guides, resources, and #innovations with 200k+ other professionals. 🌐",
+        "rest_id": "1589751923401314304",
+        "followers_count": 9313,
+        "favourites_count": 1049,
+        "avatar": "https://pbs.twimg.com/profile_images/1727146319637024768/mM4APWMi_normal.jpg",
+        "url": "https://www.futurepedia.io/",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1589751923401314304/1776911506",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 159,
+        "location": "Best AI Tools Resource 👉"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077969153173135360/img/dl3w-pkfKamGudyy.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077969153173135360/pl/V-1FMSeDRmoJ9R0n.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077969153173135360/vid/avc1/480x270/xtcoQj2xrrqcPqfF.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077969153173135360/vid/avc1/640x360/RZ1kTWsoY_haXTt_.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077969153173135360/vid/avc1/1280x720/wWz7oFdZCT0j4pOF.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077969153173135360/vid/avc1/1920x1080/QqO4vR1k5skQ1M1U.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 39701,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "id": "2077969153173135360"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077309694419280266",
+      "screen_name": "Huahuazo",
+      "bookmarks": 0,
+      "favorites": 0,
+      "created_at": "Wed Jul 15 08:30:00 +0000 2026",
+      "text": "OpusClip 那套收费玩法，你们真打算一直硬扛下去？\n\n月月扣费、水印糊脸、时长卡脖——更离谱的是，你的数据还得乖乖拿去喂人家的模型。\n\n这些坑，你忍了多久？\n\n现在杀出来一个开源平替，叫 SupoClip，直接把这条路给你焊死了。\n\n🔗：https://t.co/YLc2WPMxNS https://t.co/vO4LfIJ1oX",
+      "lang": "zh",
+      "display_text_range": [
+        0,
+        145
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2077309694419280266",
+      "retweets": 0,
+      "views": "265",
+      "entities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/vO4LfIJ1oX",
+            "expanded_url": "https://x.com/Huahuazo/status/2077309694419280266/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 50,
+                    "w": 50,
+                    "x": 328,
+                    "y": 341
+                  }
+                ]
+              },
+              "medium": {
+                "faces": [
+                  {
+                    "h": 50,
+                    "w": 50,
+                    "x": 328,
+                    "y": 341
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 50,
+                    "w": 50,
+                    "x": 328,
+                    "y": 341
+                  }
+                ]
+              },
+              "small": {
+                "faces": [
+                  {
+                    "h": 37,
+                    "w": 37,
+                    "x": 245,
+                    "y": 254
+                  }
+                ]
+              }
+            },
+            "id_str": "2077300774561001472",
+            "indices": [
+              146,
+              169
+            ],
+            "media_key": "3_2077300774561001472",
+            "media_results": {
+              "result": {
+                "media_key": "3_2077300774561001472"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/media/HNQODGdaMAAxQEU.jpg",
+            "original_info": {
+              "focus_rects": [
+                {
+                  "h": 509,
+                  "w": 909,
+                  "x": 0,
+                  "y": 359
+                },
+                {
+                  "h": 909,
+                  "w": 909,
+                  "x": 0,
+                  "y": 1
+                },
+                {
+                  "h": 910,
+                  "w": 798,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 910,
+                  "w": 455,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 910,
+                  "w": 909,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 910,
+              "width": 909
+            },
+            "sizes": {
+              "large": {
+                "h": 910,
+                "resize": "fit",
+                "w": 909
+              },
+              "medium": {
+                "h": 910,
+                "resize": "fit",
+                "w": 909
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 679
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/vO4LfIJ1oX"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "github.com/FujiwaraChoki/…",
+            "expanded_url": "https://github.com/FujiwaraChoki/supoclip",
+            "indices": [
+              122,
+              145
+            ],
+            "url": "https://t.co/YLc2WPMxNS"
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Huahuazo",
+        "name": "LanfAI",
+        "created_at": "Thu Apr 04 02:34:11 +0000 2024",
+        "description": "专注AI、宝藏工具与资源 、开源工具",
+        "rest_id": "1775713394945032192",
+        "followers_count": 10451,
+        "favourites_count": 24,
+        "avatar": "https://pbs.twimg.com/profile_images/2069205497472053248/xaKPzYbi_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1775713394945032192/1751029114",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 3386,
+        "location": ""
+      },
+      "media": {
+        "photo": [
+          {
+            "media_url_https": "https://pbs.twimg.com/media/HNQODGdaMAAxQEU.jpg",
+            "id": "2077300774561001472",
+            "sizes": {
+              "h": 910,
+              "w": 909
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078464901845332241",
+      "screen_name": "socialwithaayan",
+      "bookmarks": 13,
+      "favorites": 30,
+      "created_at": "Sat Jul 18 13:00:23 +0000 2026",
+      "text": "I didn't expect to be this impressed\nby Grok 4.5. I was wrong.\n\nHere's what changed my mind:\n\nThe context window alone is wild.\n500K tokens. I fed it an entire\nproject's worth of files in one go.\nIt held onto details from the first\nfile all the way through the last.\n\nThe speed is the first thing you notice.\nMusk claims Opus-class quality, faster.\nI tested it side by side and the replies\nland in a fraction of the words,\nwhich makes it feel instant.\n\nThen I looked at what it costs.\nRoughly 60% cheaper per task\nthan Claude Opus 4.8.\nSame category of work.\nA fraction of the bill.\n\nIt's not just marketing either.\nRanks 4th on the Artificial Analysis\nindex, ahead of models most people\nstill default to without checking.\n\nTrained alongside Cursor changes\nhow it handles real coding work.\nNot toy examples. Actual repositories,\nactual multi-step tasks.\n\nAnd it's the only major model with\nlive X data wired directly in.\nAsk it what's happening right now,\nand it actually knows.\n\nI went in expecting a cheaper\nalternative. I came out realizing\nit might be the smarter default\nfor anything that isn't a one-off.\n\nWhat's stopped you from trying it?\n\nFollow Muhammad Ayan ♻️ Repost to help others.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "source": "<a href=\"https://typefully.com/\" rel=\"nofollow\">Typefully</a>",
+      "quotes": 0,
+      "replies": 9,
+      "conversation_id": "2078464901845332241",
+      "retweets": 3,
+      "views": "2144",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "socialwithaayan",
+        "name": "Muhammad Ayan",
+        "created_at": "Fri Sep 30 00:55:58 +0000 2022",
+        "description": "I break down top AI tools, news & workflows everyday",
+        "rest_id": "1575650469787369473",
+        "followers_count": 69200,
+        "favourites_count": 47845,
+        "avatar": "https://pbs.twimg.com/profile_images/2020385471701086209/wK66uFBP_normal.jpg",
+        "url": "https://linktr.ee/socialwithayan",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1575650469787369473/1783650977",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 693,
+        "location": "contact →"
+      },
+      "media": {
+        "photo": [
+          {
+            "media_url_https": "https://pbs.twimg.com/media/HNgwz98akAEDyqe.png",
+            "id": "2078464897390907393",
+            "sizes": {
+              "h": 1200,
+              "w": 960
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "next_cursor": "DAACCgACHNudnXZAJxAKAAMc252ddj_Y8AgABAAAAAILAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRYzJNNTBUeGJ4L0J6WlIrVlVGckdsSExmbzh5VWFVTEljMlQ2c3FOY3hSeHpXcEJOMkd0QVhITmtqV1lvYmNFSWN2bnM3R1pyUmlSeTlZSFc3R25GbUhOUVdLVGhXSVlvYzAxMUk0aGZCU0J6VVZ3R1Vsc0FPSE00WnhlZFgwTm9jMlNWZGUxdWg1eHpiTXBxQWxwRW1ITmJuWGlIYm9TOGMycmN6dVpjZ25SemJFSnQ0VjFIZEhOS3VHTzJXTUNrYzJERFE2SnV4RVJ6WjBsK0xWN0I0CAAGAAAAAAgABwAAAAAMAAgKAAEct-jzJRpQsgAAAA",
+  "prev_cursor": "DAACCgACHNudnXZAJxAKAAMc252ddj_Y8AgABAAAAAELAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRYzJNNTBUeGJ4L0J6WlIrVlVGckdsSExmbzh5VWFVTEljMlQ2c3FOY3hSeHpXcEJOMkd0QVhITmtqV1lvYmNFSWN2bnM3R1pyUmlSeTlZSFc3R25GbUhOUVdLVGhXSVlvYzAxMUk0aGZCU0J6VVZ3R1Vsc0FPSE00WnhlZFgwTm9jMlNWZGUxdWg1eHpiTXBxQWxwRW1ITmJuWGlIYm9TOGMycmN6dVpjZ25SemJFSnQ0VjFIZEhOS3VHTzJXTUNrYzJERFE2SnV4RVJ6WjBsK0xWN0I0CAAGAAAAAAgABwAAAAAMAAgKAAEct-jzJRpQsgAAAA"
+}

@@ -23,11 +23,18 @@ CE.readJSON = function (p) {
 };
 
 CE.findComp = function (name) {
-    for (var i = 1; i <= app.project.numItems; i++) {
-        var it = app.project.item(i);
-        if (it instanceof CompItem && it.name === name) return it;
+    function recurse(items) {
+        for (var i = 1; i <= items.length; i++) {
+            var it = items[i];
+            if (it instanceof CompItem && it.name === name) return it;
+            if (it instanceof FolderItem) {
+                var found = recurse(it.items);
+                if (found) return found;
+            }
+        }
+        return null;
     }
-    return null;
+    return recurse(app.project.items);
 };
 
 CE.findLayer = function (comp, name) {
@@ -36,7 +43,12 @@ CE.findLayer = function (comp, name) {
 };
 
 // Copy src layer into destComp, return the copy (located by source name), rename it.
+// AE refuses copyToComp on a layer with a parent or a linked expression while an
+// Undo Group is open ("Can't copy a layer with a parent..."), so close any group
+// first — assemblers open one around the whole build. Unmatched endUndoGroup is a no-op.
 CE.copyLayerTo = function (srcLayer, destComp, newName) {
+    try { app.endUndoGroup(); } catch (e0) {}
+    try { app.endUndoGroup(); } catch (e1) {}
     srcLayer.copyToComp(destComp);
     var nl = CE.findLayer(destComp, srcLayer.name);
     if (!nl) throw new Error("copy not found: " + srcLayer.name);

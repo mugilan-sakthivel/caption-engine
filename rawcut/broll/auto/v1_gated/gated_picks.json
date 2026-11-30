@@ -1,0 +1,30 @@
+[
+ {
+  "beat": 0,
+  "t0": 0.1,
+  "t1": 5.2,
+  "hq": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/hq/beat0.mp4",
+  "layout": "center-card"
+ },
+ {
+  "beat": 1,
+  "t0": 7.3,
+  "t1": 12.3,
+  "hq": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/hq/beat1.mp4",
+  "layout": "center-card"
+ },
+ {
+  "beat": 3,
+  "t0": 18.7,
+  "t1": 23.8,
+  "hq": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/hq/beat3.mp4",
+  "layout": "center-card"
+ },
+ {
+  "beat": 5,
+  "t0": 37.6,
+  "t1": 42.2,
+  "hq": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/hq/beat5.mp4",
+  "layout": "center-card"
+ }
+]

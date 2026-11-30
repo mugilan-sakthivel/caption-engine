@@ -5,10 +5,10 @@
   "w": 1080,
   "h": 1920,
   "fps": 29.97,
-  "dur": 119.987,
-  "targetComp": "Comp 1",
+  "dur": 87.254,
+  "targetComp": "RAW CUT - Comp 1",
   "targetLayerIndex": 1,
   "layerStart": 0,
-  "prepLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-09T03-34-14/prep.log",
-  "nestLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-09T03-34-14/nest.log"
+  "prepLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-09-13T10-37-40/prep.log",
+  "nestLog": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-09-13T10-37-40/nest.log"
 }

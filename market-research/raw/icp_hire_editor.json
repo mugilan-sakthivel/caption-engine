@@ -1,0 +1,3332 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1uwjczm",
+                      "createdAt": "2026-07-14T19:53:10.053000+0000",
+                      "postTitle": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+                      "url": "https://www.reddit.com/r/HireAnEditor/comments/1uwjczm/hiring_shortform_video_editor_for_instagram_reels/",
+                      "content": {
+                        "markdown": "I'm looking for a reliable short-form video editor for ongoing work.\n\nDetails:\n\n30 short-form videos per month\n\nInstagram Reels & YouTube Shorts\n\nBudget: \\*\\*$40 per video\\*\\*\n\nLong-term opportunity for the right editor",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I'm looking for a reliable short-form video editor for ongoing work.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Details:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"30 short-form videos per month\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Instagram Reels \\u0026 YouTube Shorts\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Budget: **$40 per video**\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Long-term opportunity for the right editor\"}],\"e\":\"par\"}]}",
+                        "html": "I'm looking for a reliable short-form video editor for ongoing work.\nDetails:\n30 short-form videos per month\nInstagram Reels & YouTube Shorts\nBudget: **$40 per video**\nLong-term opportunity for the right editor",
+                        "preview": "I'm looking for a reliable short-form video editor for ongoing work. Details: 30 short-form videos per month Instagram Reels & YouTube Shorts Budget: **$40 per video** Long-term opportunity for the right editor"
+                      },
+                      "domain": "self.HireAnEditor",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 4,
+                      "commentCount": 13,
+                      "authorInfo": {
+                        "id": "t2_mmhsmwbm",
+                        "name": "Additional_Compote82",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/HireAnEditor/comments/1uwjczm/hiring_shortform_video_editor_for_instagram_reels/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3lfrl",
+                        "name": "HireAnEditor",
+                        "prefixedName": "r/HireAnEditor",
+                        "isQuarantined": false,
+                        "title": "Freelance Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 61701,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "legacyPrimaryColor": "#25B79F"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/HireAnEditor/comments/1uwjczm/hiring_shortform_video_editor_for_instagram_reels/",
+                        "expiresAt": "2026-07-21T09:45:56.204734+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3lfrl",
+                        "name": "HireAnEditor",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uwjczm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_mmhsmwbm",
+                              "name": "Additional_Compote82"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uwjczm",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uwjczm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_mmhsmwbm",
+                              "name": "Additional_Compote82"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_6b413d",
+                        "name": "u_Additional_Compote82",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uwjczm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_mmhsmwbm",
+                              "name": "Additional_Compote82"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uwjczm",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uwjczm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_mmhsmwbm",
+                              "name": "Additional_Compote82"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1uwjczm",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3lfrl",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "HireAnEditor"
+                        },
+                        "profile": {
+                          "id": "t2_mmhsmwbm",
+                          "name": "Additional_Compote82"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1rb3t2x",
+                      "createdAt": "2026-02-21T21:59:25.775000+0000",
+                      "postTitle": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) – $1.5K–$2K/month – Podcast/Growth Brand",
+                      "url": "https://www.reddit.com/r/HireAnEditor/comments/1rb3t2x/hiring_semi_experienced_shortform_editor/",
+                      "content": {
+                        "markdown": "I have a YT channel which is growing rapidly (80K subs) and I want to scale it.   \n  \nLooking to hire an experienced short-form video editor for a growing podcast/media brand. This is not basic clipping.\n\nI’m looking for someone who understands retention, hooks, pacing, and platform-native editing.   \n\n\n# Scope\n\n* Deliverables:\n   * 12–20 high-quality short-form clips per month\n   * 2 polished long-form YouTube edits\n* Work delivered in **2 batches per week**\n* Ongoing monthly engagement\n\n# What I Need\n\nYou must:\n\n* Have experience editing podcast clips for Reels/Shorts/TikTok\n* Understand strong hooks in the first 2 seconds\n* Cut aggressively (remove filler, tighten pacing)\n* Add dynamic captions (clean, modern style)\n* Use punch-ins, zooms, pattern interrupts where appropriate\n* Know how to optimize framing for vertical\n* Understand platform behavior (YT Shorts ≠ TikTok ≠ IG Reels)\n\nThis is about **retention engineering**, not pretty transitions.\n\n# Style\n\nLooking for:\n\n* Clean but bold\n* Fast-paced but not chaotic\n* Strong subtitles\n* Minimal dead air\n* Clips that feel native to each platform\n\nIf your portfolio is wedding videos or corporate explainers, this won’t be a fit.\n\n# Budget\n\n$1,500–$2,000/month depending on experience and quality. This is long-term if the fit is right.\n\n# To Apply\n\nDM me with:\n\n1. Portfolio (specifically short-form clips)\n2. 3 examples of podcast clips you’ve edited\n3. Your workflow (tools, turnaround time)\n4. Your timezone\n\nIf shortlisted, I’ll provide a paid test edit.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I have a YT channel which is growing rapidly (80K subs) and I want to scale it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Looking to hire an experienced short-form video editor for a growing podcast/media brand. This is not basic clipping.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m looking for someone who understands retention, hooks, pacing, and platform-native editing.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"raw\",\"t\":\"Scope\"}],\"e\":\"h\",\"l\":1},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Deliverables:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"12\\u201320 high-quality short-form clips per month\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"2 polished long-form YouTube edits\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,18,18]],\"t\":\"Work delivered in 2 batches per week\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Ongoing monthly engagement\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"raw\",\"t\":\"What I Need\"}],\"e\":\"h\",\"l\":1},{\"c\":[{\"e\":\"text\",\"t\":\"You must:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Have experience editing podcast clips for Reels/Shorts/TikTok\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Understand strong hooks in the first 2 seconds\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Cut aggressively (remove filler, tighten pacing)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Add dynamic captions (clean, modern style)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Use punch-ins, zooms, pattern interrupts where appropriate\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Know how to optimize framing for vertical\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Understand platform behavior (YT Shorts \\u2260 TikTok \\u2260 IG Reels)\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,14,21]],\"t\":\"This is about retention engineering, not pretty transitions.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"raw\",\"t\":\"Style\"}],\"e\":\"h\",\"l\":1},{\"c\":[{\"e\":\"text\",\"t\":\"Looking for:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Clean but bold\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Fast-paced but not chaotic\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Strong subtitles\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Minimal dead air\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Clips that feel native to each platform\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"If your portfolio is wedding videos or corporate explainers, this won\\u2019t be a fit.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"raw\",\"t\":\"Budget\"}],\"e\":\"h\",\"l\":1},{\"c\":[{\"e\":\"text\",\"t\":\"$1,500\\u2013$2,000/month depending on experience and quality. This is long-term if the fit is right.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"raw\",\"t\":\"To Apply\"}],\"e\":\"h\",\"l\":1},{\"c\":[{\"e\":\"text\",\"t\":\"DM me with:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Portfolio (specifically short-form clips)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"3 examples of podcast clips you\\u2019ve edited\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your workflow (tools, turnaround time)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your timezone\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":true},{\"c\":[{\"e\":\"text\",\"t\":\"If shortlisted, I\\u2019ll provide a paid test edit.\"}],\"e\":\"par\"}]}",
+                        "html": "I have a YT channel which is growing rapidly (80K subs) and I want to scale it.   \nLooking to hire an experienced short-form video editor for a growing podcast/media brand. This is not basic clipping.\nI’m looking for someone who understands retention, hooks, pacing, and platform-native editing.   \nScope\nDeliverables:\n12–20 high-quality short-form clips per month\n2 polished long-form YouTube edits\nWork delivered in 2 batches per week\nOngoing monthly engagement\nWhat I Need\nYou must:\nHave experience editing podcast clips for Reels/Shorts/TikTok\nUnderstand strong hooks in the first 2 seconds\nCut aggressively (remove filler, tighten pacing)\nAdd dynamic captions (clean, modern style)\nUse punch-ins, zooms, pattern interrupts where appropriate\nKnow how to optimize framing for vertical\nUnderstand platform behavior (YT Shorts ≠ TikTok ≠ IG Reels)\nThis is about retention engineering, not pretty transitions.\nStyle\nLooking for:\nClean but bold\nFast-paced but not chaotic\nStrong subtitles\nMinimal dead air\nClips that feel native to each platform\nIf your portfolio is wedding videos or corporate explainers, this won’t be a fit.\nBudget\n$1,500–$2,000/month depending on experience and quality. This is long-term if the fit is right.\nTo Apply\nDM me with:\nPortfolio (specifically short-form clips)\n3 examples of podcast clips you’ve edited\nYour workflow (tools, turnaround time)\nYour timezone\nIf shortlisted, I’ll provide a paid test edit.",
+                        "preview": "I have a YT channel which is growing rapidly (80K subs) and I want to scale it. Looking to hire an experienced short-form video editor for a growing podcast/media brand. This is not basic clipping. I’m looking for someone who understands retention, hooks, pacing, and platform-native editing. Scope D"
+                      },
+                      "domain": "self.HireAnEditor",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 11,
+                      "commentCount": 36,
+                      "authorInfo": {
+                        "id": "t2_7j0din9c",
+                        "name": "South-Signature1486",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/1275737f-6438-4f05-bf4f-6d9ce5c540bb-headshot.png?auto=webp&s=9a4f3314f89c97874c3ce8631a9b6d0874071e2a",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/1275737f-6438-4f05-bf4f-6d9ce5c540bb-headshot.png?width=50&height=50&auto=webp&s=c4dd93b178539257a5a9c33be09f82af9f127c8c",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/1275737f-6438-4f05-bf4f-6d9ce5c540bb.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/HireAnEditor/comments/1rb3t2x/hiring_semi_experienced_shortform_editor/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3lfrl",
+                        "name": "HireAnEditor",
+                        "prefixedName": "r/HireAnEditor",
+                        "isQuarantined": false,
+                        "title": "Freelance Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 61701,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "legacyPrimaryColor": "#25B79F"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/HireAnEditor/comments/1rb3t2x/hiring_semi_experienced_shortform_editor/",
+                        "expiresAt": "2026-07-21T09:45:56.204732+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3lfrl",
+                        "name": "HireAnEditor",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1rb3t2x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) – $1.5K–$2K/month – Podcast/Growth Brand",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_7j0din9c",
+                              "name": "South-Signature1486"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rb3t2x",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1rb3t2x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) – $1.5K–$2K/month – Podcast/Growth Brand",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_7j0din9c",
+                              "name": "South-Signature1486"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_2z81au",
+                        "name": "u_South-Signature1486",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1rb3t2x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) – $1.5K–$2K/month – Podcast/Growth Brand",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_7j0din9c",
+                              "name": "South-Signature1486"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rb3t2x",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1rb3t2x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) – $1.5K–$2K/month – Podcast/Growth Brand",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_7j0din9c",
+                              "name": "South-Signature1486"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1rb3t2x",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) – $1.5K–$2K/month – Podcast/Growth Brand",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3lfrl",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "HireAnEditor"
+                        },
+                        "profile": {
+                          "id": "t2_7j0din9c",
+                          "name": "South-Signature1486"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1urmovj",
+                      "createdAt": "2026-07-09T10:46:28.630000+0000",
+                      "postTitle": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+                      "url": "https://www.reddit.com/r/VideoEditingRequests/comments/1urmovj/hiring_shortform_video_editor_68_per_reel_200_per/",
+                      "content": {
+                        "markdown": "**Hiring: Short-Form Video Editor**\n\nHey everyone!\n\nI'm looking for a **long-term short-form video editor** who can consistently deliver **1 reel per day**.\n\n**Requirements:**\n\n* Able to recreate the editing style in the reference.\n* Serious about long-term work.\n* Reliable with daily uploads.\n\n**Details:**\n\n* **Budget:** $6–8 per reel (with increases based on performance).\n* **Volume:** Around 30 reels per month.\n\n**Reference:**  \n[https://www.instagram.com/reel/DaVmmhQK690/?utm\\_source=ig\\_web\\_copy\\_link&igsh=MzRlODBiNWFlZA==](https://www.instagram.com/reel/DaVmmhQK690/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==)\n\nIf you're confident you can match this style, send me your portfolio and turnaround time.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,31]],\"t\":\"Hiring: Short-Form Video Editor\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Hey everyone!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,18,33],[1,81,14]],\"t\":\"I'm looking for a long-term short-form video editor who can consistently deliver 1 reel per day.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,13]],\"t\":\"Requirements:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Able to recreate the editing style in the reference.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Serious about long-term work.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Reliable with daily uploads.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,8]],\"t\":\"Details:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7]],\"t\":\"Budget: $6\\u20138 per reel (with increases based on performance).\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7]],\"t\":\"Volume: Around 30 reels per month.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,10]],\"t\":\"Reference:\"},{\"e\":\"br\"},{\"e\":\"link\",\"t\":\"https://www.instagram.com/reel/DaVmmhQK690/?utm_source=ig_web_copy_link\\u0026igsh=MzRlODBiNWFlZA==\",\"u\":\"https://www.instagram.com/reel/DaVmmhQK690/?utm_source=ig_web_copy_link\\u0026igsh=MzRlODBiNWFlZA==\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you're confident you can match this style, send me your portfolio and turnaround time.\"}],\"e\":\"par\"}]}",
+                        "html": "Hiring: Short-Form Video Editor\nHey everyone!\nI'm looking for a long-term short-form video editor who can consistently deliver 1 reel per day.\nRequirements:\nAble to recreate the editing style in the reference.\nSerious about long-term work.\nReliable with daily uploads.\nDetails:\nBudget: $6–8 per reel (with increases based on performance).\nVolume: Around 30 reels per month.\nReference:\nhttps://www.instagram.com/reel/DaVmmhQK690/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==\nIf you're confident you can match this style, send me your portfolio and turnaround time.",
+                        "preview": "Hiring: Short-Form Video Editor Hey everyone! I'm looking for a long-term short-form video editor who can consistently deliver 1 reel per day. Requirements: Able to recreate the editing style in the reference. Serious about long-term work. Reliable with daily uploads. Details: Budget: $6–8 per reel "
+                      },
+                      "domain": "self.VideoEditingRequests",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 8,
+                      "commentCount": 38,
+                      "flair": {
+                        "type": "richtext",
+                        "text": ":Untitled-1-01:Paid:Untitled-1-01:",
+                        "richtext": "[{\"a\":\":Untitled-1-01:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/khw57v3kvyy41_t5_3622m/Untitled-1-01\"},{\"e\":\"text\",\"t\":\"Paid\"},{\"a\":\":Untitled-1-01:\",\"e\":\"emoji\",\"u\":\"https://emoji.redditmedia.com/khw57v3kvyy41_t5_3622m/Untitled-1-01\"}]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "7df3c0fa-a41b-11e4-9665-22000b3886e7",
+                          "isEditable": false
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_ac33w0xa",
+                        "name": "Zookeaper",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_403bnw/styles/profileIcon_snoob5c65bf1-9027-4b24-909e-dedccd5f534e-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=9809483732eeaee63342a237ec3776396d7bfa52",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_403bnw/styles/profileIcon_snoob5c65bf1-9027-4b24-909e-dedccd5f534e-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3162ccdcf9c37e489fd3b25678395f61a2f6c448",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/b5c65bf1-9027-4b24-909e-dedccd5f534e.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditingRequests/comments/1urmovj/hiring_shortform_video_editor_68_per_reel_200_per/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3622m",
+                        "name": "VideoEditingRequests",
+                        "prefixedName": "r/VideoEditingRequests",
+                        "isQuarantined": false,
+                        "title": "Video Editing Requests",
+                        "type": "PUBLIC",
+                        "subscribersCount": 38397,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_3622m/styles/communityIcon_y5oeaour1ir41.png?width=64&frame=1&auto=webp&s=f2189631502cac5883faee6eba74f6add9440c25",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_3622m/styles/bannerBackgroundImage_y65jpbdowhr41.png?frame=1&auto=webp&s=4da73a2b28b502d6faad16a6004f70471e30d77f"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditingRequests/comments/1urmovj/hiring_shortform_video_editor_68_per_reel_200_per/",
+                        "expiresAt": "2026-07-21T09:45:56.204709+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3622m",
+                        "name": "VideoEditingRequests",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1urmovj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3622m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingRequests"
+                            },
+                            "profile": {
+                              "id": "t2_ac33w0xa",
+                              "name": "Zookeaper"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1urmovj",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1urmovj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3622m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingRequests"
+                            },
+                            "profile": {
+                              "id": "t2_ac33w0xa",
+                              "name": "Zookeaper"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_403bnw",
+                        "name": "u_Zookeaper",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1urmovj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3622m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingRequests"
+                            },
+                            "profile": {
+                              "id": "t2_ac33w0xa",
+                              "name": "Zookeaper"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1urmovj",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1urmovj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3622m",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingRequests"
+                            },
+                            "profile": {
+                              "id": "t2_ac33w0xa",
+                              "name": "Zookeaper"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1urmovj",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3622m",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditingRequests"
+                        },
+                        "profile": {
+                          "id": "t2_ac33w0xa",
+                          "name": "Zookeaper"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u5fmid",
+                      "createdAt": "2026-06-14T08:27:30.318000+0000",
+                      "postTitle": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20–30s Edits (From India)",
+                      "url": "https://www.reddit.com/r/VideoEditingJobs/comments/1u5fmid/hiring_freelance_video_editor_for_shortform/",
+                      "content": {
+                        "markdown": "We are looking for a reliable freelance video editor to help us create clean, engaging Instagram Reels. If you have experience with short-form vertical content and a good eye for pacing, we’d love to connect.\n\n🔹 **Scope of Work**:\n\nContent Length: 20–30 seconds per reel.\n\nEditing Style: Clean and professional edits featuring precise cuts, seamless transitions, color correction and basic music synchronization.  \nThe edits mainly include B-rolls.\n\nTurnaround: Quick and consistent delivery.\n\n💰 **Compensation:**\n\n₹400 – ₹500 INR per finalized reel (paid per video).\n\n📩 **How to Apply:**\n\nIf you are interested, please send a DM with the following details:\n\nPortfolio: Links to a few samples of your previous short-form work (Google Drive, portfolio link, or IG handles).\n\n**Turnaround Time:** 24-48 hours.\n\n**Availability**: 5-10 reels per month.\n\nLooking forward to seeing your work!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"We are looking for a reliable freelance video editor to help us create clean, engaging Instagram Reels. If you have experience with short-form vertical content and a good eye for pacing, we\\u2019d love to connect.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,2,13]],\"t\":\"\\ud83d\\udd39\\u00a0Scope of Work:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Content Length: 20\\u201330 seconds per reel.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Editing Style: Clean and professional edits featuring precise cuts, seamless transitions, color correction and basic music synchronization.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"The edits mainly include B-rolls.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Turnaround: Quick and consistent delivery.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,2,13]],\"t\":\"\\ud83d\\udcb0\\u00a0Compensation:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\u20b9400 \\u2013 \\u20b9500 INR per finalized reel (paid per video).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,2,13]],\"t\":\"\\ud83d\\udce9\\u00a0How to Apply:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you are interested, please send a DM with the following details:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Portfolio: Links to a few samples of your previous short-form work (Google Drive, portfolio link, or IG handles).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,16]],\"t\":\"Turnaround Time:\\u00a024-48 hours.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12]],\"t\":\"Availability: 5-10 reels per month.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Looking forward to seeing your work!\"}],\"e\":\"par\"}]}",
+                        "html": "We are looking for a reliable freelance video editor to help us create clean, engaging Instagram Reels. If you have experience with short-form vertical content and a good eye for pacing, we’d love to connect.\n🔹 Scope of Work:\nContent Length: 20–30 seconds per reel.\nEditing Style: Clean and professional edits featuring precise cuts, seamless transitions, color correction and basic music synchronization.\nThe edits mainly include B-rolls.\nTurnaround: Quick and consistent delivery.\n💰 Compensation:\n₹400 – ₹500 INR per finalized reel (paid per video).\n📩 How to Apply:\nIf you are interested, please send a DM with the following details:\nPortfolio: Links to a few samples of your previous short-form work (Google Drive, portfolio link, or IG handles).\nTurnaround Time: 24-48 hours.\nAvailability: 5-10 reels per month.\nLooking forward to seeing your work!",
+                        "preview": "We are looking for a reliable freelance video editor to help us create clean, engaging Instagram Reels. If you have experience with short-form vertical content and a good eye for pacing, we’d love to connect. 🔹 Scope of Work: Content Length: 20–30 seconds per reel. Editing Style: Clean and professio"
+                      },
+                      "domain": "self.VideoEditingJobs",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 10,
+                      "authorInfo": {
+                        "id": "t2_v9x22jqg",
+                        "name": "notyourdaddy_69",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_7ocliq/styles/profileIcon_snoo9f5f33a0-8b29-4262-8d79-c0f690cd6e93-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=dfd33daa6ae75f6a7c79b7b682de2ee76f7279de",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_7ocliq/styles/profileIcon_snoo9f5f33a0-8b29-4262-8d79-c0f690cd6e93-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=49f2ef5cad38771498b3e45c1b007335a2472d63",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/9f5f33a0-8b29-4262-8d79-c0f690cd6e93.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditingJobs/comments/1u5fmid/hiring_freelance_video_editor_for_shortform/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3s4yf3",
+                        "name": "VideoEditingJobs",
+                        "prefixedName": "r/VideoEditingJobs",
+                        "isQuarantined": false,
+                        "title": "VideoEditingJobs",
+                        "type": "PUBLIC",
+                        "subscribersCount": 13208,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_3s4yf3/styles/communityIcon_wyf0zfif5id61.png?width=64&frame=1&auto=webp&s=b3200231cce450915d6dbf34b55f7f774f19969d"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditingJobs/comments/1u5fmid/hiring_freelance_video_editor_for_shortform/",
+                        "expiresAt": "2026-07-21T09:45:56.204782+0000"
+                      },
+                      "upvoteRatio": 0.8,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3s4yf3",
+                        "name": "VideoEditingJobs",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u5fmid",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20–30s Edits (From India)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3s4yf3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingJobs"
+                            },
+                            "profile": {
+                              "id": "t2_v9x22jqg",
+                              "name": "notyourdaddy_69"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u5fmid",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u5fmid",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20–30s Edits (From India)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3s4yf3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingJobs"
+                            },
+                            "profile": {
+                              "id": "t2_v9x22jqg",
+                              "name": "notyourdaddy_69"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_7ocliq",
+                        "name": "u_notyourdaddy_69",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u5fmid",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20–30s Edits (From India)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3s4yf3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingJobs"
+                            },
+                            "profile": {
+                              "id": "t2_v9x22jqg",
+                              "name": "notyourdaddy_69"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u5fmid",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u5fmid",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20–30s Edits (From India)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3s4yf3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingJobs"
+                            },
+                            "profile": {
+                              "id": "t2_v9x22jqg",
+                              "name": "notyourdaddy_69"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1u5fmid",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20–30s Edits (From India)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3s4yf3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditingJobs"
+                        },
+                        "profile": {
+                          "id": "t2_v9x22jqg",
+                          "name": "notyourdaddy_69"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uwezqi",
+                      "createdAt": "2026-07-14T17:17:34.422000+0000",
+                      "postTitle": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+                      "url": "https://www.reddit.com/r/VideoEditors_forhire/comments/1uwezqi/hiring_video_editor_for_reelsshorts_and_social/",
+                      "content": {
+                        "markdown": "Hi,\n\nI'm looking to hire a video editor for short-form content, such as Reels, YouTube Shorts, and videos for social media.\n\n\n\nWhat the work involves:\n\n\\* Editing Reels / Shorts\n\n\\* Clean cuts and dynamic pacing\n\n\\* Captions / on-screen text\n\n\\* B-roll and basic motion graphics\n\n\\* Music and sound effects\n\n\\* Zooms, transitions, and dynamic visual effects\n\n\\* Editing for business promo / branded content, when needed\n\n\n\nRequirements:\n\n\\* Previous editing samples or a portfolio\n\n\\* Able to edit short, engaging videos\n\n\\* Good communication\n\n\\* Able to follow a given reference style\n\n\\* On-time delivery\n\n\n\nProject details:\n\n\\* Video length: 30–60 seconds\n\n\\* Collaboration: Project-based or long-term if quality is good\n\n\\* Budget: $10–15 per short video, can increase based on quality and complexity\n\n\\* Payment: After preview approval, or via milestones\n\n\\* Revisions: 1–2 revisions per video\n\n\n\nIf interested, comment or DM me with:\n\n1. Your portfolio or editing samples\n\n2. Your price per video\n\n3. Your turnaround time\n\n4. What software/apps you use\n\n5. Your availability for long-term collaboration\n\n\n\nI'll start with a test project first. If the quality is good, we can move to regular collaboration.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'm looking to hire a video editor for short-form content, such as Reels, YouTube Shorts, and videos for social media.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What the work involves:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Editing Reels / Shorts\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Clean cuts and dynamic pacing\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Captions / on-screen text\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* B-roll and basic motion graphics\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Music and sound effects\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Zooms, transitions, and dynamic visual effects\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Editing for business promo / branded content, when needed\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Requirements:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Previous editing samples or a portfolio\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Able to edit short, engaging videos\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Good communication\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Able to follow a given reference style\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* On-time delivery\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Project details:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Video length: 30\\u201360 seconds\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Collaboration: Project-based or long-term if quality is good\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Budget: $10\\u201315 per short video, can increase based on quality and complexity\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Payment: After preview approval, or via milestones\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"* Revisions: 1\\u20132 revisions per video\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If interested, comment or DM me with:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your portfolio or editing samples\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your price per video\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your turnaround time\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"What software/apps you use\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your availability for long-term collaboration\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":true},{\"c\":[{\"e\":\"text\",\"t\":\"I'll start with a test project first. If the quality is good, we can move to regular collaboration.\"}],\"e\":\"par\"}]}",
+                        "html": "Hi,\nI'm looking to hire a video editor for short-form content, such as Reels, YouTube Shorts, and videos for social media.\nWhat the work involves:\n* Editing Reels / Shorts\n* Clean cuts and dynamic pacing\n* Captions / on-screen text\n* B-roll and basic motion graphics\n* Music and sound effects\n* Zooms, transitions, and dynamic visual effects\n* Editing for business promo / branded content, when needed\nRequirements:\n* Previous editing samples or a portfolio\n* Able to edit short, engaging videos\n* Good communication\n* Able to follow a given reference style\n* On-time delivery\nProject details:\n* Video length: 30–60 seconds\n* Collaboration: Project-based or long-term if quality is good\n* Budget: $10–15 per short video, can increase based on quality and complexity\n* Payment: After preview approval, or via milestones\n* Revisions: 1–2 revisions per video\nIf interested, comment or DM me with:\nYour portfolio or editing samples\nYour price per video\nYour turnaround time\nWhat software/apps you use\nYour availability for long-term collaboration\nI'll start with a test project first. If the quality is good, we can move to regular collaboration.",
+                        "preview": "Hi, I'm looking to hire a video editor for short-form content, such as Reels, YouTube Shorts, and videos for social media. What the work involves: * Editing Reels / Shorts * Clean cuts and dynamic pacing * Captions / on-screen text * B-roll and basic motion graphics * Music and sound effects * Zooms"
+                      },
+                      "domain": "self.VideoEditors_forhire",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 25,
+                      "flair": {
+                        "type": "text",
+                        "text": "[Hiring]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "c9a86d12-8774-11ed-b0b9-862e427f45b9",
+                          "isEditable": true,
+                          "backgroundColor": "#00FF00"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2ijqs0fnn9",
+                        "name": "boggabriel",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors_forhire/comments/1uwezqi/hiring_video_editor_for_reelsshorts_and_social/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_78qs3c",
+                        "name": "VideoEditors_forhire",
+                        "prefixedName": "r/VideoEditors_forhire",
+                        "isQuarantined": false,
+                        "title": "Video Editor for hire",
+                        "type": "PUBLIC",
+                        "subscribersCount": 148954,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_78qs3c/styles/communityIcon_jl8ck5u8kbke1.jpg?width=64&frame=1&auto=webp&s=5645db323bbd867ed77ef73cdd37feb3e2286a95",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_78qs3c/styles/bannerBackgroundImage_hxceyoyilbke1.jpg?frame=1&auto=webp&format=pjpg&s=aeae60961118729a17b8e9580cafc508f2f870b2"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors_forhire/comments/1uwezqi/hiring_video_editor_for_reelsshorts_and_social/",
+                        "expiresAt": "2026-07-21T09:45:56.204701+0000"
+                      },
+                      "upvoteRatio": 0.875,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_78qs3c",
+                        "name": "VideoEditors_forhire",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwezqi",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_78qs3c",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors_forhire"
+                            },
+                            "profile": {
+                              "id": "t2_2ijqs0fnn9",
+                              "name": "boggabriel"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uwezqi",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwezqi",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_78qs3c",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors_forhire"
+                            },
+                            "profile": {
+                              "id": "t2_2ijqs0fnn9",
+                              "name": "boggabriel"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_izjazn",
+                        "name": "u_boggabriel",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwezqi",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_78qs3c",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors_forhire"
+                            },
+                            "profile": {
+                              "id": "t2_2ijqs0fnn9",
+                              "name": "boggabriel"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uwezqi",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwezqi",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_78qs3c",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors_forhire"
+                            },
+                            "profile": {
+                              "id": "t2_2ijqs0fnn9",
+                              "name": "boggabriel"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1uwezqi",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_78qs3c",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors_forhire"
+                        },
+                        "profile": {
+                          "id": "t2_2ijqs0fnn9",
+                          "name": "boggabriel"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uhanx2",
+                      "createdAt": "2026-06-27T18:51:04.263000+0000",
+                      "postTitle": "[Hiring] 🎬 Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+                      "url": "https://www.reddit.com/r/JobPH/comments/1uhanx2/hiring_shortform_video_editor_reelstiktok_3hr/",
+                      "content": {
+                        "markdown": "Hi everyone! 👋\n\nWe're looking for a reliable video editor to turn raw clips into finished vertical reels for one of our social media accounts. This is **ongoing, long-term work** — not a one-time gig.\n\n**Day-to-day, here's exactly what you'll do:**\n\n* 📂 We drop raw clips into a shared Google Drive / Dropbox folder\n* ✂️ You cut them into finished 9:16 reels (Instagram / TikTok style)\n* 🎯 Around 5–10 videos per day\n* 📤 You upload the finished versions back into a designated folder\n* We handle the posting\n\n**What the edits need:** clean cuts, tight pacing, music sync, and text/captions where it fits — fast, punchy short-form built to hold attention. If you've edited reels or TikToks before, this'll feel familiar.\n\n**Compensation:**\n\n* 💵 $3/hr starting pay\n* 📈 Raises based on reliability + quality\n* 🗓️ Flexible hours — set your own schedule, as long as the day's videos get done\n* 🚀 Currently light but scaling up — more hours and likely additional accounts down the line for the right person, especially heading into a busier season later this year\n\n**To apply:** Comment **\"interested\"** below**.** Have a couple samples of your short-form edits ready (reels/portfolio links) plus your time zone and availability for when I reach out.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi everyone! \\ud83d\\udc4b\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,135,23]],\"t\":\"We're looking for a reliable video editor to turn raw clips into finished vertical reels for one of our social media accounts. This is ongoing, long-term work \\u2014 not a one-time gig.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,42]],\"t\":\"Day-to-day, here's exactly what you'll do:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\udcc2 We drop raw clips into a shared Google Drive / Dropbox folder\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\u2702\\ufe0f You cut them into finished 9:16 reels (Instagram / TikTok style)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83c\\udfaf Around 5\\u201310 videos per day\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\udce4 You upload the finished versions back into a designated folder\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"We handle the posting\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,20]],\"t\":\"What the edits need: clean cuts, tight pacing, music sync, and text/captions where it fits \\u2014 fast, punchy short-form built to hold attention. If you've edited reels or TikToks before, this'll feel familiar.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,13]],\"t\":\"Compensation:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\udcb5 $3/hr starting pay\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\udcc8 Raises based on reliability + quality\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\uddd3\\ufe0f Flexible hours \\u2014 set your own schedule, as long as the day's videos get done\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"\\ud83d\\ude80 Currently light but scaling up \\u2014 more hours and likely additional accounts down the line for the right person, especially heading into a busier season later this year\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9],[1,18,12]],\"t\":\"To apply: Comment \\\"interested\\\" below**.** Have a couple samples of your short-form edits ready (reels/portfolio links) plus your time zone and availability for when I reach out.\"}],\"e\":\"par\"}]}",
+                        "html": "Hi everyone! 👋\nWe're looking for a reliable video editor to turn raw clips into finished vertical reels for one of our social media accounts. This is ongoing, long-term work — not a one-time gig.\nDay-to-day, here's exactly what you'll do:\n📂 We drop raw clips into a shared Google Drive / Dropbox folder\n✂️ You cut them into finished 9:16 reels (Instagram / TikTok style)\n🎯 Around 5–10 videos per day\n📤 You upload the finished versions back into a designated folder\nWe handle the posting\nWhat the edits need: clean cuts, tight pacing, music sync, and text/captions where it fits — fast, punchy short-form built to hold attention. If you've edited reels or TikToks before, this'll feel familiar.\nCompensation:\n💵 $3/hr starting pay\n📈 Raises based on reliability + quality\n🗓️ Flexible hours — set your own schedule, as long as the day's videos get done\n🚀 Currently light but scaling up — more hours and likely additional accounts down the line for the right person, especially heading into a busier season later this year\nTo apply: Comment \"interested\" below. Have a couple samples of your short-form edits ready (reels/portfolio links) plus your time zone and availability for when I reach out.",
+                        "preview": "Hi everyone! 👋 We're looking for a reliable video editor to turn raw clips into finished vertical reels for one of our social media accounts. This is ongoing, long-term work — not a one-time gig. Day-to-day, here's exactly what you'll do: 📂 We drop raw clips into a shared Google Drive / Dropbox fold"
+                      },
+                      "domain": "self.JobPH",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 12,
+                      "commentCount": 66,
+                      "authorInfo": {
+                        "id": "t2_77wbivvi",
+                        "name": "TREW--26",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/JobPH/comments/1uhanx2/hiring_shortform_video_editor_reelstiktok_3hr/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_12fet3",
+                        "name": "JobPH",
+                        "prefixedName": "r/JobPH",
+                        "isQuarantined": false,
+                        "title": "JobPH",
+                        "type": "PUBLIC",
+                        "subscribersCount": 114311,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_12fet3/styles/communityIcon_okz2fm8x05jf1.png?width=64&frame=1&auto=webp&s=dd864a29a8a0f7c52e3629bbfba26da2442cc32d",
+                          "primaryColor": "#CC3600",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_12fet3/styles/bannerBackgroundImage_co4aiija15jf1.png?frame=1&auto=webp&s=67951d7a6dec519b76b18494b4c84c0240d9b34f"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/JobPH/comments/1uhanx2/hiring_shortform_video_editor_reelstiktok_3hr/",
+                        "expiresAt": "2026-07-21T09:45:56.204703+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_12fet3",
+                        "name": "JobPH",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uhanx2",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] 🎬 Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_12fet3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JobPH"
+                            },
+                            "profile": {
+                              "id": "t2_77wbivvi",
+                              "name": "TREW--26"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uhanx2",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uhanx2",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] 🎬 Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_12fet3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JobPH"
+                            },
+                            "profile": {
+                              "id": "t2_77wbivvi",
+                              "name": "TREW--26"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_2ug8vn",
+                        "name": "u_TREW--26",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uhanx2",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] 🎬 Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_12fet3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JobPH"
+                            },
+                            "profile": {
+                              "id": "t2_77wbivvi",
+                              "name": "TREW--26"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uhanx2",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uhanx2",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[Hiring] 🎬 Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_12fet3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JobPH"
+                            },
+                            "profile": {
+                              "id": "t2_77wbivvi",
+                              "name": "TREW--26"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1uhanx2",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[Hiring] 🎬 Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_12fet3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "JobPH"
+                        },
+                        "profile": {
+                          "id": "t2_77wbivvi",
+                          "name": "TREW--26"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1v0aj7n",
+                      "createdAt": "2026-07-18T23:22:18.817000+0000",
+                      "postTitle": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+                      "url": "https://www.reddit.com/r/HireAnEditor/comments/1v0aj7n/hiring_shortform_video_editor_tiktokreels/",
+                      "content": {
+                        "markdown": "Hey everyone! 👋\n\nWe're looking for a **reliable short-form video editor** to join our team.\n\nWe produce **a LOT of content every day**, so we're looking for someone who enjoys fast-paced editing and can be consistent with deadlines.\n\n**The content:**\n\n* TikTok-style short-form videos\n* Viral trends\n* Games & challenges\n* Pranks\n* Funny/social content\n\nThis **isn't heavy cinematic editing** or complicated VFX. Most of the edits are simple, fast-paced TikTok-style videos using captions, sound effects, zooms, transitions, memes and trending editing styles.\n\n**What we're looking for:**\n\n* Experience editing TikTok/Reels/Shorts\n* Able to produce **15+ videos per day**\n* Consistent and reliable\n* Good communication\n* Can follow references and feedback\n* Available for long-term work\n\nSince the edits are straightforward, we're looking for someone who can work efficiently while maintaining good quality.\n\n**To apply, please send:**\n\n* Your portfolio or examples of short-form edits\n* What editing software you use\n* The word cat\n\nIf you're someone who loves creating engaging TikTok content and can keep up with a high volume of edits, we'd love to hear from you!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hey everyone! \\ud83d\\udc4b\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,20,32]],\"t\":\"We're looking for a reliable short-form video editor to join our team.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,11,26]],\"t\":\"We produce a LOT of content every day, so we're looking for someone who enjoys fast-paced editing and can be consistent with deadlines.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12]],\"t\":\"The content:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"TikTok-style short-form videos\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Viral trends\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Games \\u0026 challenges\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Pranks\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Funny/social content\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,5,29]],\"t\":\"This isn't heavy cinematic editing or complicated VFX. Most of the edits are simple, fast-paced TikTok-style videos using captions, sound effects, zooms, transitions, memes and trending editing styles.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,23]],\"t\":\"What we're looking for:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Experience editing TikTok/Reels/Shorts\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,16,18]],\"t\":\"Able to produce 15+ videos per day\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Consistent and reliable\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Good communication\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Can follow references and feedback\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Available for long-term work\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"Since the edits are straightforward, we're looking for someone who can work efficiently while maintaining good quality.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,22]],\"t\":\"To apply, please send:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Your portfolio or examples of short-form edits\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"What editing software you use\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"The word cat\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"If you're someone who loves creating engaging TikTok content and can keep up with a high volume of edits, we'd love to hear from you!\"}],\"e\":\"par\"}]}",
+                        "html": "Hey everyone! 👋\nWe're looking for a reliable short-form video editor to join our team.\nWe produce a LOT of content every day, so we're looking for someone who enjoys fast-paced editing and can be consistent with deadlines.\nThe content:\nTikTok-style short-form videos\nViral trends\nGames & challenges\nPranks\nFunny/social content\nThis isn't heavy cinematic editing or complicated VFX. Most of the edits are simple, fast-paced TikTok-style videos using captions, sound effects, zooms, transitions, memes and trending editing styles.\nWhat we're looking for:\nExperience editing TikTok/Reels/Shorts\nAble to produce 15+ videos per day\nConsistent and reliable\nGood communication\nCan follow references and feedback\nAvailable for long-term work\nSince the edits are straightforward, we're looking for someone who can work efficiently while maintaining good quality.\nTo apply, please send:\nYour portfolio or examples of short-form edits\nWhat editing software you use\nThe word cat\nIf you're someone who loves creating engaging TikTok content and can keep up with a high volume of edits, we'd love to hear from you!",
+                        "preview": "Hey everyone! 👋 We're looking for a reliable short-form video editor to join our team. We produce a LOT of content every day, so we're looking for someone who enjoys fast-paced editing and can be consistent with deadlines. The content: TikTok-style short-form videos Viral trends Games & challenges P"
+                      },
+                      "domain": "self.HireAnEditor",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 9,
+                      "authorInfo": {
+                        "id": "t2_n6xd90fnv",
+                        "name": "Illustrious_Lead6506",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/HireAnEditor/comments/1v0aj7n/hiring_shortform_video_editor_tiktokreels/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3lfrl",
+                        "name": "HireAnEditor",
+                        "prefixedName": "r/HireAnEditor",
+                        "isQuarantined": false,
+                        "title": "Freelance Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 61701,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "legacyPrimaryColor": "#25B79F"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/HireAnEditor/comments/1v0aj7n/hiring_shortform_video_editor_tiktokreels/",
+                        "expiresAt": "2026-07-21T09:45:56.204693+0000"
+                      },
+                      "upvoteRatio": 0.4,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3lfrl",
+                        "name": "HireAnEditor",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1v0aj7n",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_n6xd90fnv",
+                              "name": "Illustrious_Lead6506"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1v0aj7n",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1v0aj7n",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_n6xd90fnv",
+                              "name": "Illustrious_Lead6506"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_9unalt",
+                        "name": "u_Illustrious_Lead6506",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1v0aj7n",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_n6xd90fnv",
+                              "name": "Illustrious_Lead6506"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1v0aj7n",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "hire editor short form reels",
+                              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1v0aj7n",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3lfrl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HireAnEditor"
+                            },
+                            "profile": {
+                              "id": "t2_n6xd90fnv",
+                              "name": "Illustrious_Lead6506"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "hire editor short form reels",
+                          "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1v0aj7n",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3lfrl",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "HireAnEditor"
+                        },
+                        "profile": {
+                          "id": "t2_n6xd90fnv",
+                          "name": "Illustrious_Lead6506"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "hire editor short form reels",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "hire editor short form reels",
+                        "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "hire editor short form reels",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "hire editor short form reels",
+                      "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "hire editor short form reels",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "hire editor short form reels",
+                      "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "hire editor short form reels",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "hire editor short form reels",
+                      "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "hire editor short form reels",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "hire editor short form reels",
+                      "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "hire editor short form reels",
+              "queryID": "69c2106b-3ef1-470a-859a-daf432f00209"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,9 +1,0 @@
-{
-  "violations": [
-    "page 17: isolates the filler word \"do\" as its own line; standalone lines must be meaningful punch/setup units, not filler words used only to wrap",
-    "page 18: emphasis is not on the final word/phrase; \"expertise\" is enlarged but followed by non-emphasized filler \"is\", which breaks the usual final-punch emphasis position",
-    "page 19: out time 26.94 exceeds the profile composition duration of 25.96",
-    "page 20: in/out times 26.94-27.904 fall beyond the profile composition duration of 25.96"
-  ],
-  "pass": false
-}

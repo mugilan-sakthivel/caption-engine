@@ -15,6 +15,13 @@
         if (!comp && app.project.activeItem && app.project.activeItem instanceof CompItem) comp = app.project.activeItem;
         if (!comp) throw new Error("comp not found: " + (params.compName || "(active)"));
 
+        // Caption the FULL comp: the render queue renders the work area, and an
+        // accidentally-narrowed work area once silently cut captions at 89s of a
+        // 2-minute video. Widen for the export, restore the editor's setting after.
+        var savedWAStart = comp.workAreaStart, savedWADur = comp.workAreaDuration;
+        var narrowed = (savedWAStart > 0.001 || savedWADur < comp.duration - 0.001);
+        if (narrowed) { comp.workAreaStart = 0; comp.workAreaDuration = comp.duration; }
+
         var rq = app.project.renderQueue;
         var parked = [];
         for (var i = 1; i <= rq.numItems; i++) {
@@ -37,6 +44,8 @@
         for (var p = 0; p < parked.length; p++) {
             try { rq.item(parked[p]).render = true; } catch (eP) {}
         }
+        if (narrowed) { comp.workAreaStart = savedWAStart; comp.workAreaDuration = savedWADur; }
+        if (narrowed) CE.log("NOTE: work area was " + savedWADur.toFixed(1) + "s of " + comp.duration.toFixed(1) + "s — exported the FULL comp (work area restored)");
         if (!new File(preview).exists) throw new Error("render queue produced no file at " + preview);
 
         function jstr(s) { return '"' + String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"'; }

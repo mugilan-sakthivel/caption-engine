@@ -1,0 +1,3319 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1usl0yd",
+                      "createdAt": "2026-07-10T11:32:09.121000+0000",
+                      "editedAt": "2026-07-10T12:24:38.378000+0000",
+                      "postTitle": "For Those Interested In The Clipping Income Post From Yesterday",
+                      "url": "https://i.redd.it/ahlf9unp1ech1.jpeg",
+                      "content": {
+                        "markdown": "Hi guys! Didn’t expect the post from yesterday to blow up as much as it did! Anyways I wanted to provide proof to the numbers I claimed from the post. Like I said May and July have been so so months but June it really did well. While I’m struggling to make the income consistent for now one thing I have cracked the code with is how videos can go viral in short form content, (or at least how to increase the odds of it going viral). I have a lot of ways I can share on how I’ve done it consistently but I’m not sure what the rules are when it comes to self promoting my skills on this forum. Anyways I’ll show you guys the numbers and although I have many channels my main one is called Iron Clips and it’s on Tik Tok. There you will see that I was able to generate the views to get this kind of money in the first place. It’s not a lot of cash but it’s a start. Now what I’m trying to do is find podcasts, businesses, streamers, or creators to work with so I don’t have to be reliant on platforms and campaigns anymore. It’s a long journey but clipping does have a future it’s the new form of advertising in my opinion. To anyone who is interested let me know.\n\nFor reference I started on May 11th with this which is why it’s blank the other months :).\n\nAlso anyone who has a podcast who wants to work with me to help get their content more views please drop name of your podcast and I’ll see if there’s viral content in there I can help with and if so maybe we can work together but let’s see who’s open to that.\n\nEdit- Ok you guys since I’m getting flooded with dm requests about tips and tricks for this do you guys want me to make an ebook or something for this? I hate to be that “oh buy my course guy” but oh my god if I get one more DM asking how I did this lol. Anyways if you guys want that comment that you want it below and maybe I’ll make a tip and tricks sheet or something. I definitely have a system I use that helps A LOT to get views. ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi guys! Didn\\u2019t expect the post from yesterday to blow up as much as it did! Anyways I wanted to provide proof to the numbers I claimed from the post. Like I said May and July have been so so months but June it really did well. While I\\u2019m struggling to make the income consistent for now one thing I have cracked the code with is how videos can go viral in short form content, (or at least how to increase the odds of it going viral). I have a lot of ways I can share on how I\\u2019ve done it consistently but I\\u2019m not sure what the rules are when it comes to self promoting my skills on this forum. Anyways I\\u2019ll show you guys the numbers and although I have many channels my main one is called Iron Clips and it\\u2019s on Tik Tok. There you will see that I was able to generate the views to get this kind of money in the first place. It\\u2019s not a lot of cash but it\\u2019s a start. Now what I\\u2019m trying to do is find podcasts, businesses, streamers, or creators to work with so I don\\u2019t have to be reliant on platforms and campaigns anymore. It\\u2019s a long journey but clipping does have a future it\\u2019s the new form of advertising in my opinion. To anyone who is interested let me know.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"For reference I started on May 11th with this which is why it\\u2019s blank the other months :).\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Also anyone who has a podcast who wants to work with me to help get their content more views please drop name of your podcast and I\\u2019ll see if there\\u2019s viral content in there I can help with and if so maybe we can work together but let\\u2019s see who\\u2019s open to that.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Edit- Ok you guys since I\\u2019m getting flooded with dm requests about tips and tricks for this do you guys want me to make an ebook or something for this? I hate to be that \\u201coh buy my course guy\\u201d but oh my god if I get one more DM asking how I did this lol. Anyways if you guys want that comment that you want it below and maybe I\\u2019ll make a tip and tricks sheet or something. I definitely have a system I use that helps A LOT to get views.\"}],\"e\":\"par\"}]}",
+                        "html": "Hi guys! Didn’t expect the post from yesterday to blow up as much as it did! Anyways I wanted to provide proof to the numbers I claimed from the post. Like I said May and July have been so so months but June it really did well. While I’m struggling to make the income consistent for now one thing I have cracked the code with is how videos can go viral in short form content, (or at least how to increase the odds of it going viral). I have a lot of ways I can share on how I’ve done it consistently but I’m not sure what the rules are when it comes to self promoting my skills on this forum. Anyways I’ll show you guys the numbers and although I have many channels my main one is called Iron Clips and it’s on Tik Tok. There you will see that I was able to generate the views to get this kind of money in the first place. It’s not a lot of cash but it’s a start. Now what I’m trying to do is find podcasts, businesses, streamers, or creators to work with so I don’t have to be reliant on platforms and campaigns anymore. It’s a long journey but clipping does have a future it’s the new form of advertising in my opinion. To anyone who is interested let me know.\nFor reference I started on May 11th with this which is why it’s blank the other months :).\nAlso anyone who has a podcast who wants to work with me to help get their content more views please drop name of your podcast and I’ll see if there’s viral content in there I can help with and if so maybe we can work together but let’s see who’s open to that.\nEdit- Ok you guys since I’m getting flooded with dm requests about tips and tricks for this do you guys want me to make an ebook or something for this? I hate to be that “oh buy my course guy” but oh my god if I get one more DM asking how I did this lol. Anyways if you guys want that comment that you want it below and maybe I’ll make a tip and tricks sheet or something. I definitely have a system I use that helps A LOT to get views.",
+                        "preview": "Hi guys! Didn’t expect the post from yesterday to blow up as much as it did! Anyways I wanted to provide proof to the numbers I claimed from the post. Like I said May and July have been so so months but June it really did well. While I’m struggling to make the income consistent for now one thing I h"
+                      },
+                      "domain": "i.redd.it",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 132,
+                      "commentCount": 63,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "My Experience",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"My Experience\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "fdc4fbcc-6640-11ea-bfd0-0eea9c1acfd1",
+                          "isEditable": false,
+                          "backgroundColor": "#0079D3"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_xp3m9sbvx",
+                        "name": "Deep-Wealth8494",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": true,
+                      "thumbnail": {
+                        "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=99cdb4fbd17410d4a54baf5c6933b351cd659bca",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 140
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "ahlf9unp1ech1",
+                        "still": {
+                          "source": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?auto=webp&s=92e75a33e2e429ece2dcad22773edd75c99d3484",
+                            "dimensions": {
+                              "width": 1105,
+                              "height": 1377
+                            }
+                          },
+                          "small": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=108&auto=webp&s=f1b77bb3cee7764ce3d3c45e0a66994d72b51b1e",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 134
+                            }
+                          },
+                          "medium": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=216&auto=webp&s=1ab2b7d3dd962764cb3b2c816924151354858aa3",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 269
+                            }
+                          },
+                          "large": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=320&auto=webp&s=b32cf7c0792d4caa91d53a73e91632b4fdf888eb",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 398
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=640&auto=webp&s=0a5f91e5d9ac3a36c545139fa1077e6deedee91c",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 797
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=960&auto=webp&s=120d6fa673bd491b1072fb2da1bb1c21a20dbf54",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 1196
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://preview.redd.it/ahlf9unp1ech1.jpeg?width=1080&auto=webp&s=31386aac43622377983aeba95c0742be76891c9e",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 1345
+                            }
+                          },
+                          "altText": "Your Earnings $2,343.50 No earnings in previous period Last 6 months S1.8K $323 $206 Feb Mar May Jun Jul Apr"
+                        },
+                        "typeHint": "IMAGE"
+                      },
+                      "permalink": "/r/passive_income/comments/1usl0yd/for_those_interested_in_the_clipping_income_post/",
+                      "isSelfPost": false,
+                      "postHint": "IMAGE",
+                      "subreddit": {
+                        "id": "t5_2v763",
+                        "name": "passive_income",
+                        "prefixedName": "r/passive_income",
+                        "isQuarantined": false,
+                        "title": "Passive Income",
+                        "type": "PUBLIC",
+                        "subscribersCount": 1204929,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2v763/styles/communityIcon_j0g8qs42cl1f1.png?width=64&frame=1&auto=webp&s=4cd177b6c107b0d95f5e06d3323272ffc3964f9f",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2v763/styles/bannerBackgroundImage_59785mxu08re1.png?frame=1&auto=webp&s=d9441eac50df943e9261b62759a600e0a7a90d2f"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://i.redd.it/ahlf9unp1ech1.jpeg",
+                        "expiresAt": "2026-07-21T09:48:12.752804+0000"
+                      },
+                      "upvoteRatio": 0.8324873096446701,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2v763",
+                        "name": "passive_income",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usl0yd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "For Those Interested In The Clipping Income Post From Yesterday",
+                              "type": "IMAGE"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_xp3m9sbvx",
+                              "name": "Deep-Wealth8494"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1usl0yd",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usl0yd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "For Those Interested In The Clipping Income Post From Yesterday",
+                              "type": "IMAGE"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_xp3m9sbvx",
+                              "name": "Deep-Wealth8494"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_baemmj",
+                        "name": "u_Deep-Wealth8494",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usl0yd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "For Those Interested In The Clipping Income Post From Yesterday",
+                              "type": "IMAGE"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_xp3m9sbvx",
+                              "name": "Deep-Wealth8494"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1usl0yd",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1usl0yd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "For Those Interested In The Clipping Income Post From Yesterday",
+                              "type": "IMAGE"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_xp3m9sbvx",
+                              "name": "Deep-Wealth8494"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1usl0yd",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "For Those Interested In The Clipping Income Post From Yesterday",
+                          "type": "IMAGE"
+                        },
+                        "subreddit": {
+                          "id": "t5_2v763",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "passive_income"
+                        },
+                        "profile": {
+                          "id": "t2_xp3m9sbvx",
+                          "name": "Deep-Wealth8494"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u6rq90",
+                      "createdAt": "2026-06-15T20:05:45.601000+0000",
+                      "postTitle": "Cliping platforms",
+                      "url": "https://www.reddit.com/r/passive_income/comments/1u6rq90/cliping_platforms/",
+                      "content": {
+                        "markdown": "Guys please list the platforms or websites that have cliping campaigns in which I can take part and earn with some decent payrate please let me know all the big / small / medium platforms. ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Guys please list the platforms or websites that have cliping campaigns in which I can take part and earn with some decent payrate please let me know all the big / small / medium platforms.\"}],\"e\":\"par\"}]}",
+                        "html": "Guys please list the platforms or websites that have cliping campaigns in which I can take part and earn with some decent payrate please let me know all the big / small / medium platforms.",
+                        "preview": "Guys please list the platforms or websites that have cliping campaigns in which I can take part and earn with some decent payrate please let me know all the big / small / medium platforms."
+                      },
+                      "domain": "self.passive_income",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 29,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Seeking Advice/Help",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Seeking Advice/Help\"}]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "6ee50358-663f-11ea-9a51-0ee2aff39beb",
+                          "isEditable": false,
+                          "backgroundColor": "#FFD635"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_21vz3tqzvk",
+                        "name": "nova_prime8877",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/22060e67-9142-4df9-9b81-f988bce071e7-headshot.png?auto=webp&s=6af279ce0ea462a0ebaa36bc519ca43d5f46f112",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/22060e67-9142-4df9-9b81-f988bce071e7-headshot.png?width=50&height=50&auto=webp&s=293812f5e9d3b68293a86629ac7fe1b29ea028b0",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/22060e67-9142-4df9-9b81-f988bce071e7.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/passive_income/comments/1u6rq90/cliping_platforms/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2v763",
+                        "name": "passive_income",
+                        "prefixedName": "r/passive_income",
+                        "isQuarantined": false,
+                        "title": "Passive Income",
+                        "type": "PUBLIC",
+                        "subscribersCount": 1204929,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2v763/styles/communityIcon_j0g8qs42cl1f1.png?width=64&frame=1&auto=webp&s=4cd177b6c107b0d95f5e06d3323272ffc3964f9f",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2v763/styles/bannerBackgroundImage_59785mxu08re1.png?frame=1&auto=webp&s=d9441eac50df943e9261b62759a600e0a7a90d2f"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/passive_income/comments/1u6rq90/cliping_platforms/",
+                        "expiresAt": "2026-07-21T09:48:12.752861+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2v763",
+                        "name": "passive_income",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u6rq90",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Cliping platforms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_21vz3tqzvk",
+                              "name": "nova_prime8877"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u6rq90",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u6rq90",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Cliping platforms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_21vz3tqzvk",
+                              "name": "nova_prime8877"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_fvyvye",
+                        "name": "u_nova_prime8877",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u6rq90",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Cliping platforms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_21vz3tqzvk",
+                              "name": "nova_prime8877"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u6rq90",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u6rq90",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Cliping platforms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v763",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "passive_income"
+                            },
+                            "profile": {
+                              "id": "t2_21vz3tqzvk",
+                              "name": "nova_prime8877"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1u6rq90",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Cliping platforms",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2v763",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "passive_income"
+                        },
+                        "profile": {
+                          "id": "t2_21vz3tqzvk",
+                          "name": "nova_prime8877"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1sy4jan",
+                      "createdAt": "2026-04-28T15:22:36.741000+0000",
+                      "postTitle": "decent money selling faceless youtube shorts with AI. is it worth the time?",
+                      "url": "https://www.reddit.com/r/HustleHacks/comments/1sy4jan/decent_money_selling_faceless_youtube_shorts_with/",
+                      "content": {
+                        "markdown": "been running 2 faceless youtube shorts channels for 5 months. one on \"weird history facts\" and one on \"money tips.\"\n\n**the workflow:**\n1. generate script with claude (2 min)\n2. generate voiceover with elevenlabs (1 min)\n3. generate visuals with midjourney or stock footage (5 min)\n4. edit in capcut (10 min)\n5. upload with SEO title + tags (3 min)\n\ntotal per short: ~20 minutes\n\n**the numbers:**\n- channel 1 (history): 4.2k subs, 1.8M views total, $180/month from YPP\n- channel 2 (money): 2.8k subs, 900k views total, $220/month from YPP\n- total: ~$400/month\n- i post 2 shorts per day per channel = ~80 min/day\n\n**hourly rate: about $10/hr.** not great.\n\n**why i keep doing it:**\n- the channels are growing. revenue doubles roughly every 2 months\n- it's mostly passive once i batch-produce a week of content on sunday\n- at current growth rate i should hit $1k/month in 2-3 months\n- if one video goes viral the whole channel gets a boost\n\n**honest take:** right now the hourly rate is bad. but i'm betting on the compound growth. ask me again in 6 months.\n\nanyone else running faceless channels? what niches are working?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"been running 2 faceless youtube shorts channels for 5 months. one on \\\"weird history facts\\\" and one on \\\"money tips.\\\"\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,13]],\"t\":\"the workflow:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"generate script with claude (2 min)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"generate voiceover with elevenlabs (1 min)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"generate visuals with midjourney or stock footage (5 min)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"edit in capcut (10 min)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"upload with SEO title + tags (3 min)\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":true},{\"c\":[{\"e\":\"text\",\"t\":\"total per short: ~20 minutes\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12]],\"t\":\"the numbers:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"channel 1 (history): 4.2k subs, 1.8M views total, $180/month from YPP\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"channel 2 (money): 2.8k subs, 900k views total, $220/month from YPP\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"total: ~$400/month\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"i post 2 shorts per day per channel = ~80 min/day\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,26]],\"t\":\"hourly rate: about $10/hr. not great.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,20]],\"t\":\"why i keep doing it:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"the channels are growing. revenue doubles roughly every 2 months\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"it's mostly passive once i batch-produce a week of content on sunday\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"at current growth rate i should hit $1k/month in 2-3 months\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"if one video goes viral the whole channel gets a boost\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12]],\"t\":\"honest take: right now the hourly rate is bad. but i'm betting on the compound growth. ask me again in 6 months.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"anyone else running faceless channels? what niches are working?\"}],\"e\":\"par\"}]}",
+                        "html": "been running 2 faceless youtube shorts channels for 5 months. one on \"weird history facts\" and one on \"money tips.\"\nthe workflow:\n1. generate script with claude (2 min)\n2. generate voiceover with elevenlabs (1 min)\n3. generate visuals with midjourney or stock footage (5 min)\n4. edit in capcut (10 min)\n5. upload with SEO title + tags (3 min)\ntotal per short: ~20 minutes\nthe numbers:\n- channel 1 (history): 4.2k subs, 1.8M views total, $180/month from YPP\n- channel 2 (money): 2.8k subs, 900k views total, $220/month from YPP\n- total: ~$400/month\n- i post 2 shorts per day per channel = ~80 min/day\nhourly rate: about $10/hr. not great.\nwhy i keep doing it:\n- the channels are growing. revenue doubles roughly every 2 months\n- it's mostly passive once i batch-produce a week of content on sunday\n- at current growth rate i should hit $1k/month in 2-3 months\n- if one video goes viral the whole channel gets a boost\nhonest take: right now the hourly rate is bad. but i'm betting on the compound growth. ask me again in 6 months.\nanyone else running faceless channels? what niches are working?",
+                        "preview": "been running 2 faceless youtube shorts channels for 5 months. one on \"weird history facts\" and one on \"money tips.\" the workflow: 1. generate script with claude (2 min) 2. generate voiceover with elevenlabs (1 min) 3. generate visuals with midjourney or stock footage (5 min) 4. edit in capcut (10 mi"
+                      },
+                      "domain": "self.HustleHacks",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "awardings": [
+                        {
+                          "award": {
+                            "id": "award_free_bravo",
+                            "name": "精彩",
+                            "tags": [
+                              "award:quick_give",
+                              "award:unlimited_free",
+                              "award:legacy",
+                              "award:sort:10"
+                            ],
+                            "static_icon_16": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_16.png",
+                              "dimensions": {
+                                "width": 16,
+                                "height": 16
+                              }
+                            },
+                            "static_icon_24": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_24.png",
+                              "dimensions": {
+                                "width": 24,
+                                "height": 24
+                              }
+                            },
+                            "static_icon_32": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_32.png",
+                              "dimensions": {
+                                "width": 32,
+                                "height": 32
+                              }
+                            },
+                            "static_icon_48": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_48.png",
+                              "dimensions": {
+                                "width": 48,
+                                "height": 48
+                              }
+                            },
+                            "static_icon_64": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_64.png",
+                              "dimensions": {
+                                "width": 64,
+                                "height": 64
+                              }
+                            }
+                          },
+                          "total": 1
+                        }
+                      ],
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 9,
+                      "commentCount": 7,
+                      "flair": {
+                        "type": "text",
+                        "text": "Method Breakdown",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "1f67aae0-2acb-11f1-9691-061cce21924d",
+                          "isEditable": false,
+                          "backgroundColor": "#0079D3"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2xp5tkut",
+                        "name": "botsmy"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/HustleHacks/comments/1sy4jan/decent_money_selling_faceless_youtube_shorts_with/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_h693hj",
+                        "name": "HustleHacks",
+                        "prefixedName": "r/HustleHacks",
+                        "isQuarantined": false,
+                        "title": "Hustle Hacks — Side Hustles, Income Tricks, Money Methods",
+                        "type": "RESTRICTED",
+                        "subscribersCount": 1295,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://b.thumbs.redditmedia.com/DYDZ7GJN19vrhOEzOcsT21R3zWCjSmcXgca1FLX6YXE.jpg",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/DYDZ7GJN19vrhOEzOcsT21R3zWCjSmcXgca1FLX6YXE.jpg"
+                          },
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_h693hj/styles/bannerBackgroundImage_rxqnl5mzbsrg1.jpg?frame=1&auto=webp&format=pjpg&s=7d8423b1f85d1b553d3372f02d0578de66e8f2fe",
+                          "legacyPrimaryColor": "#0079D3"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/HustleHacks/comments/1sy4jan/decent_money_selling_faceless_youtube_shorts_with/",
+                        "expiresAt": "2026-07-21T09:48:12.752845+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_h693hj",
+                        "name": "HustleHacks",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1sy4jan",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "decent money selling faceless youtube shorts with AI. is it worth the time?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_h693hj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HustleHacks"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sy4jan",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1sy4jan",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "decent money selling faceless youtube shorts with AI. is it worth the time?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_h693hj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HustleHacks"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sy4jan",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1sy4jan",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "decent money selling faceless youtube shorts with AI. is it worth the time?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_h693hj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "HustleHacks"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1sy4jan",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "decent money selling faceless youtube shorts with AI. is it worth the time?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_h693hj",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "HustleHacks"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1swlylu",
+                      "createdAt": "2026-04-26T22:42:25.546000+0000",
+                      "postTitle": "What AI tools are you guys using for faceless short-form videos? Trying to build a side hustle",
+                      "url": "https://www.reddit.com/r/generativeAI/comments/1swlylu/what_ai_tools_are_you_guys_using_for_faceless/",
+                      "content": {
+                        "markdown": "I’m trying to start a side hustle creating **faceless short-form videos** (TikTok, YouTube Shorts, Reels), and I’m looking for recommendations on **AI video generators/tools** that actually work.\n\nI’m open to experimenting with **different niches** (motivation, storytelling, facts, finance, fitness, etc.), so I’d love to know:\n\nWhat AI tools are you using for video creation (script → voice → visuals)?\n\nWhich ones are beginner-friendly but still high quality?\n\nAre there any tools that can automate most of the process?\n\nWhat niches are still working right now and not completely saturated?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,43,26],[1,142,25]],\"t\":\"I\\u2019m trying to start a side hustle creating faceless short-form videos (TikTok, YouTube Shorts, Reels), and I\\u2019m looking for recommendations on AI video generators/tools that actually work.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,31,16]],\"t\":\"I\\u2019m open to experimenting with different niches (motivation, storytelling, facts, finance, fitness, etc.), so I\\u2019d love to know:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What AI tools are you using for video creation (script \\u2192 voice \\u2192 visuals)?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Which ones are beginner-friendly but still high quality?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Are there any tools that can automate most of the process?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What niches are still working right now and not completely saturated?\"}],\"e\":\"par\"}]}",
+                        "html": "I’m trying to start a side hustle creating faceless short-form videos (TikTok, YouTube Shorts, Reels), and I’m looking for recommendations on AI video generators/tools that actually work.\nI’m open to experimenting with different niches (motivation, storytelling, facts, finance, fitness, etc.), so I’d love to know:\nWhat AI tools are you using for video creation (script → voice → visuals)?\nWhich ones are beginner-friendly but still high quality?\nAre there any tools that can automate most of the process?\nWhat niches are still working right now and not completely saturated?",
+                        "preview": "I’m trying to start a side hustle creating faceless short-form videos (TikTok, YouTube Shorts, Reels), and I’m looking for recommendations on AI video generators/tools that actually work. I’m open to experimenting with different niches (motivation, storytelling, facts, finance, fitness, etc.), so I’"
+                      },
+                      "domain": "self.generativeAI",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 25,
+                      "authorInfo": {
+                        "id": "t2_0",
+                        "name": "[deleted]"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/generativeAI/comments/1swlylu/what_ai_tools_are_you_guys_using_for_faceless/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_4y4ddf",
+                        "name": "generativeAI",
+                        "prefixedName": "r/generativeAI",
+                        "isQuarantined": false,
+                        "title": "generativeAI",
+                        "type": "PUBLIC",
+                        "subscribersCount": 131190,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_4y4ddf/styles/communityIcon_qdp1f5tghtbe1.jpg?width=64&frame=1&auto=webp&s=eed2daf7d8f7d9fcac570fd1c4d0f371e58b4d5e",
+                          "primaryColor": "#AF3CC3",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_4y4ddf/styles/bannerBackgroundImage_blrcj4tghtbe1.jpg?frame=1&auto=webp&format=pjpg&s=f95d74e14c8b97870ed673005ff5394c80af7124"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "NO_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/generativeAI/comments/1swlylu/what_ai_tools_are_you_guys_using_for_faceless/",
+                        "expiresAt": "2026-07-21T09:48:12.752825+0000"
+                      },
+                      "upvoteRatio": 0.6666666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_4y4ddf",
+                        "name": "generativeAI",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1swlylu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What AI tools are you guys using for faceless short-form videos? Trying to build a side hustle",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_4y4ddf",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "generativeAI"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1swlylu",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1swlylu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What AI tools are you guys using for faceless short-form videos? Trying to build a side hustle",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_4y4ddf",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "generativeAI"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1swlylu",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1swlylu",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What AI tools are you guys using for faceless short-form videos? Trying to build a side hustle",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_4y4ddf",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "generativeAI"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1swlylu",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "What AI tools are you guys using for faceless short-form videos? Trying to build a side hustle",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_4y4ddf",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "generativeAI"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1sv0bpx",
+                      "createdAt": "2026-04-25T03:00:28.248000+0000",
+                      "postTitle": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+                      "url": "https://www.reddit.com/r/MakeMoneyHacks/comments/1sv0bpx/faceless_shortform_content_with_ai_tools/",
+                      "content": {
+                        "markdown": "2026 money hack: Faceless TikTok/Reels using AI voice + stock clips. Made my first $420 in month 2 with zero face time. Batch 5 videos in an hour. Anyone else scaling this?\"\n\nCreate 15–60 second videos using stock footage, AI voiceovers (ElevenLabs or CapCut), and screen recordings demonstrating apps, life hacks, or product reviews. Monetize via Creator Funds, affiliate links (Amazon, app referrals), or TikTok Shop. Consistent posters hit $500–$2k+/month once momentum builds.\n\nHack tip: Post the same video across TikTok, Reels, and YouTube Shorts—multiplies earnings from one piece of content. Focus on niches like \"AI tools for busy people\" or \"hidden app features.\"\n\nHope this helps.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"2026 money hack: Faceless TikTok/Reels using AI voice + stock clips. Made my first $420 in month 2 with zero face time. Batch 5 videos in an hour. Anyone else scaling this?\\\"\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Create 15\\u201360 second videos using stock footage, AI voiceovers (ElevenLabs or CapCut), and screen recordings demonstrating apps, life hacks, or product reviews. Monetize via Creator Funds, affiliate links (Amazon, app referrals), or TikTok Shop. Consistent posters hit $500\\u2013$2k+/month once momentum builds.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Hack tip: Post the same video across TikTok, Reels, and YouTube Shorts\\u2014multiplies earnings from one piece of content. Focus on niches like \\\"AI tools for busy people\\\" or \\\"hidden app features.\\\"\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Hope this helps.\"}],\"e\":\"par\"}]}",
+                        "html": "2026 money hack: Faceless TikTok/Reels using AI voice + stock clips. Made my first $420 in month 2 with zero face time. Batch 5 videos in an hour. Anyone else scaling this?\"\nCreate 15–60 second videos using stock footage, AI voiceovers (ElevenLabs or CapCut), and screen recordings demonstrating apps, life hacks, or product reviews. Monetize via Creator Funds, affiliate links (Amazon, app referrals), or TikTok Shop. Consistent posters hit $500–$2k+/month once momentum builds.\nHack tip: Post the same video across TikTok, Reels, and YouTube Shorts—multiplies earnings from one piece of content. Focus on niches like \"AI tools for busy people\" or \"hidden app features.\"\nHope this helps.",
+                        "preview": "2026 money hack: Faceless TikTok/Reels using AI voice + stock clips. Made my first $420 in month 2 with zero face time. Batch 5 videos in an hour. Anyone else scaling this?\" Create 15–60 second videos using stock footage, AI voiceovers (ElevenLabs or CapCut), and screen recordings demonstrating apps"
+                      },
+                      "domain": "self.MakeMoneyHacks",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 9,
+                      "commentCount": 18,
+                      "flair": {
+                        "type": "text",
+                        "text": "Guides & Tips",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "19c1669c-6ead-11f0-8520-36a07f1db05a",
+                          "isEditable": false,
+                          "backgroundColor": "#94E044"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_mrhthlu0w",
+                        "name": "Short_Emotion2901",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_bmmhx0/styles/profileIcon_l83w4sxg5urg1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=3f3a08f96cf3cbb72cde00a1cc12f4f60ef862a9",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_bmmhx0/styles/profileIcon_l83w4sxg5urg1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=a10b27077c28d6cddd70cbdf5446981578de05b6",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/MakeMoneyHacks/comments/1sv0bpx/faceless_shortform_content_with_ai_tools/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_f2h8oc",
+                        "name": "MakeMoneyHacks",
+                        "prefixedName": "r/MakeMoneyHacks",
+                        "isQuarantined": false,
+                        "title": "MakeMoneyHacks",
+                        "type": "PUBLIC",
+                        "subscribersCount": 85908,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_f2h8oc/styles/communityIcon_l17j24cafbgf1.png?width=64&frame=1&auto=webp&s=88972bfcdf8590b2dd5c325d6a377e5addcc8c0d",
+                          "primaryColor": "#71BF40",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_f2h8oc/styles/bannerBackgroundImage_i1npstcafbgf1.png?frame=1&auto=webp&s=5efb8378dfa7a24a9b0751c424662339730eee72"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "richtext": "{\"document\":[]}"
+                          },
+                          "emoji": {
+                            "name": "upvote",
+                            "url": "https://emoji.redditmedia.com/ad1td4bx9ezz_t5_3nqvj/upvote"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/MakeMoneyHacks/comments/1sv0bpx/faceless_shortform_content_with_ai_tools/",
+                        "expiresAt": "2026-07-21T09:48:12.752822+0000"
+                      },
+                      "upvoteRatio": 0.9090909090909091,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_f2h8oc",
+                        "name": "MakeMoneyHacks",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1sv0bpx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_mrhthlu0w",
+                              "name": "Short_Emotion2901"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sv0bpx",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1sv0bpx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_mrhthlu0w",
+                              "name": "Short_Emotion2901"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_bmmhx0",
+                        "name": "u_Short_Emotion2901",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1sv0bpx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_mrhthlu0w",
+                              "name": "Short_Emotion2901"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sv0bpx",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1sv0bpx",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_mrhthlu0w",
+                              "name": "Short_Emotion2901"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1sv0bpx",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_f2h8oc",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "MakeMoneyHacks"
+                        },
+                        "profile": {
+                          "id": "t2_mrhthlu0w",
+                          "name": "Short_Emotion2901"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1t7k3pl",
+                      "createdAt": "2026-05-08T20:44:16.776000+0000",
+                      "postTitle": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                      "url": "https://www.reddit.com/r/FacelessVideos/comments/1t7k3pl/how_to_make_10k_a_month_passive_income_by/",
+                      "content": {
+                        "markdown": "I want to be real with you—making **$10k a month in passive income** is the dream, but let’s face it: it is NOT easy. I’ve been grinding in the digital space for a long time, and after countless trials, I’ve realized one thing: in the world of Faceless YouTube and Facebook, **Quantity + Quality is the only way to win.**\n\nI’ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently—not just once a week, but multiple times a day. But how do you create high-quality, unique crime documentaries or forensic stories daily without burning out? Manual editing was killing my progress.\n\n**My Solution:** Since I’m a software developer, I decided to stop complaining and start building. I’ve developed a custom AI-driven automation tool that I use for my own channels. This isn't some \"magic button,\" but it’s a powerful engine that helps me generate **5 to 10 unique, high-quality videos every single day** in my specific niche.\n\n**How my challenge is going:**\n\n* **Efficiency:** I’ve automated the most boring parts—syncing assets, generating timelines, and rendering.\n* **Growth:** My Spanish crime page (50k+ followers) is already seeing 10k+ views per video because I can now keep up with the algorithm.\n* **The Goal:** I’m now scaling this workflow to launch daily 1-hour documentaries on YouTube.\n\nI’m in the middle of this challenge right now, and the results are looking incredibly promising. I truly believe that if you want to reach that $10k milestone in 2026, you have to work smarter and use automation to your advantage.\n\nI’m not selling a course or a dream. I’m a creator just like you, building tools to solve real problems. **If you want to know more about the specific niche I’m working in or how the tool I built works to simplify my workflow, feel free to shoot me a DM.** I’m happy to share my journey and help fellow creators who are on the same path!\n\nLet’s get to that $10k together. 🚀",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,34,30],[1,271,42]],\"t\":\"I want to be real with you\\u2014making $10k a month in passive income is the dream, but let\\u2019s face it: it is NOT easy. I\\u2019ve been grinding in the digital space for a long time, and after countless trials, I\\u2019ve realized one thing: in the world of Faceless YouTube and Facebook, Quantity + Quality is the only way to win.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently\\u2014not just once a week, but multiple times a day. But how do you create high-quality, unique crime documentaries or forensic stories daily without burning out? Manual editing was killing my progress.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12],[1,259,52]],\"t\":\"My Solution: Since I\\u2019m a software developer, I decided to stop complaining and start building. I\\u2019ve developed a custom AI-driven automation tool that I use for my own channels. This isn't some \\\"magic button,\\\" but it\\u2019s a powerful engine that helps me generate 5 to 10 unique, high-quality videos every single day in my specific niche.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,26]],\"t\":\"How my challenge is going:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,11]],\"t\":\"Efficiency: I\\u2019ve automated the most boring parts\\u2014syncing assets, generating timelines, and rendering.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7]],\"t\":\"Growth: My Spanish crime page (50k+ followers) is already seeing 10k+ views per video because I can now keep up with the algorithm.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9]],\"t\":\"The Goal: I\\u2019m now scaling this workflow to launch daily 1-hour documentaries on YouTube.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m in the middle of this challenge right now, and the results are looking incredibly promising. I truly believe that if you want to reach that $10k milestone in 2026, you have to work smarter and use automation to your advantage.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,105,147]],\"t\":\"I\\u2019m not selling a course or a dream. I\\u2019m a creator just like you, building tools to solve real problems. If you want to know more about the specific niche I\\u2019m working in or how the tool I built works to simplify my workflow, feel free to shoot me a DM. I\\u2019m happy to share my journey and help fellow creators who are on the same path!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Let\\u2019s get to that $10k together. \\ud83d\\ude80\"}],\"e\":\"par\"}]}",
+                        "html": "I want to be real with you—making $10k a month in passive income is the dream, but let’s face it: it is NOT easy. I’ve been grinding in the digital space for a long time, and after countless trials, I’ve realized one thing: in the world of Faceless YouTube and Facebook, Quantity + Quality is the only way to win.\nI’ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently—not just once a week, but multiple times a day. But how do you create high-quality, unique crime documentaries or forensic stories daily without burning out? Manual editing was killing my progress.\nMy Solution: Since I’m a software developer, I decided to stop complaining and start building. I’ve developed a custom AI-driven automation tool that I use for my own channels. This isn't some \"magic button,\" but it’s a powerful engine that helps me generate 5 to 10 unique, high-quality videos every single day in my specific niche.\nHow my challenge is going:\nEfficiency: I’ve automated the most boring parts—syncing assets, generating timelines, and rendering.\nGrowth: My Spanish crime page (50k+ followers) is already seeing 10k+ views per video because I can now keep up with the algorithm.\nThe Goal: I’m now scaling this workflow to launch daily 1-hour documentaries on YouTube.\nI’m in the middle of this challenge right now, and the results are looking incredibly promising. I truly believe that if you want to reach that $10k milestone in 2026, you have to work smarter and use automation to your advantage.\nI’m not selling a course or a dream. I’m a creator just like you, building tools to solve real problems. If you want to know more about the specific niche I’m working in or how the tool I built works to simplify my workflow, feel free to shoot me a DM. I’m happy to share my journey and help fellow creators who are on the same path!\nLet’s get to that $10k together. 🚀",
+                        "preview": "I want to be real with you—making $10k a month in passive income is the dream, but let’s face it: it is NOT easy. I’ve been grinding in the digital space for a long time, and after countless trials, I’ve realized one thing: in the world of Faceless YouTube and Facebook, Quantity + Quality is the onl"
+                      },
+                      "domain": "self.FacelessVideos",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 57,
+                      "commentCount": 18,
+                      "flair": {
+                        "type": "text",
+                        "text": "Community",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "f8b91802-289a-11f1-a8ce-f6ae98620841",
+                          "isEditable": false,
+                          "backgroundColor": "#DADADA"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1wi5274vdh",
+                        "name": "Rahvo_",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/FacelessVideos/comments/1t7k3pl/how_to_make_10k_a_month_passive_income_by/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_cqffql",
+                        "name": "FacelessVideos",
+                        "prefixedName": "r/FacelessVideos",
+                        "isQuarantined": false,
+                        "title": "FacelessVideos",
+                        "type": "PUBLIC",
+                        "subscribersCount": 3731,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_cqffql/styles/communityIcon_0gs5nj00w0kg1.png?width=64&frame=1&auto=webp&s=9a909d0ca5990a239babee01a19b7b2e5effd038",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_cqffql/styles/bannerBackgroundImage_omcwgpesz0kg1.png?frame=1&auto=webp&s=c6e877b0af848ad4b3e91aa2e57f36e2dc19c0b9"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/FacelessVideos/comments/1t7k3pl/how_to_make_10k_a_month_passive_income_by/",
+                        "expiresAt": "2026-07-21T09:48:12.752854+0000"
+                      },
+                      "upvoteRatio": 0.9384615384615385,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_cqffql",
+                        "name": "FacelessVideos",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1t7k3pl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_cqffql",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FacelessVideos"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1t7k3pl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1t7k3pl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_cqffql",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FacelessVideos"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_f9xr2z",
+                        "name": "u_Rahvo_",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1t7k3pl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_cqffql",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FacelessVideos"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1t7k3pl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1t7k3pl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_cqffql",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "FacelessVideos"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1t7k3pl",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_cqffql",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "FacelessVideos"
+                        },
+                        "profile": {
+                          "id": "t2_1wi5274vdh",
+                          "name": "Rahvo_"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1t7k67h",
+                      "createdAt": "2026-05-08T20:46:53.545000+0000",
+                      "postTitle": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                      "url": "https://www.reddit.com/r/MakeMoneyHacks/comments/1t7k67h/how_to_make_10k_a_month_passive_income_by/",
+                      "content": {
+                        "markdown": "I want to be real with you—making **$10k a month in passive income** is the dream, but let’s face it: it is NOT easy. I’ve been grinding in the digital space for a long time, and after countless trials, I’ve realized one thing: in the world of Faceless YouTube and Facebook, **Quantity + Quality is the only way to win.**\n\nI’ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently—not just once a week, but multiple times a day. But how do you create high-quality, unique crime documentaries or forensic stories daily without burning out? Manual editing was killing my progress.\n\n**My Solution:** Since I’m a software developer, I decided to stop complaining and start building. I’ve developed a custom AI-driven automation tool that I use for my own channels. This isn't some \"magic button,\" but it’s a powerful engine that helps me generate **5 to 10 unique, high-quality videos every single day** in my specific niche.\n\n**How my challenge is going:**\n\n* **Efficiency:** I’ve automated the most boring parts—syncing assets, generating timelines, and rendering.\n* **Growth:** My Spanish crime page (50k+ followers) is already seeing 10k+ views per video because I can now keep up with the algorithm.\n* **The Goal:** I’m now scaling this workflow to launch daily 1-hour documentaries on YouTube.\n\nI’m in the middle of this challenge right now, and the results are looking incredibly promising. I truly believe that if you want to reach that $10k milestone in 2026, you have to work smarter and use automation to your advantage.\n\nLet’s get to that $10k together. 🚀",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,34,30],[1,271,42]],\"t\":\"I want to be real with you\\u2014making $10k a month in passive income is the dream, but let\\u2019s face it: it is NOT easy. I\\u2019ve been grinding in the digital space for a long time, and after countless trials, I\\u2019ve realized one thing: in the world of Faceless YouTube and Facebook, Quantity + Quality is the only way to win.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently\\u2014not just once a week, but multiple times a day. But how do you create high-quality, unique crime documentaries or forensic stories daily without burning out? Manual editing was killing my progress.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12],[1,259,52]],\"t\":\"My Solution: Since I\\u2019m a software developer, I decided to stop complaining and start building. I\\u2019ve developed a custom AI-driven automation tool that I use for my own channels. This isn't some \\\"magic button,\\\" but it\\u2019s a powerful engine that helps me generate 5 to 10 unique, high-quality videos every single day in my specific niche.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,26]],\"t\":\"How my challenge is going:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,11]],\"t\":\"Efficiency: I\\u2019ve automated the most boring parts\\u2014syncing assets, generating timelines, and rendering.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7]],\"t\":\"Growth: My Spanish crime page (50k+ followers) is already seeing 10k+ views per video because I can now keep up with the algorithm.\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9]],\"t\":\"The Goal: I\\u2019m now scaling this workflow to launch daily 1-hour documentaries on YouTube.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m in the middle of this challenge right now, and the results are looking incredibly promising. I truly believe that if you want to reach that $10k milestone in 2026, you have to work smarter and use automation to your advantage.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Let\\u2019s get to that $10k together. \\ud83d\\ude80\"}],\"e\":\"par\"}]}",
+                        "html": "I want to be real with you—making $10k a month in passive income is the dream, but let’s face it: it is NOT easy. I’ve been grinding in the digital space for a long time, and after countless trials, I’ve realized one thing: in the world of Faceless YouTube and Facebook, Quantity + Quality is the only way to win.\nI’ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently—not just once a week, but multiple times a day. But how do you create high-quality, unique crime documentaries or forensic stories daily without burning out? Manual editing was killing my progress.\nMy Solution: Since I’m a software developer, I decided to stop complaining and start building. I’ve developed a custom AI-driven automation tool that I use for my own channels. This isn't some \"magic button,\" but it’s a powerful engine that helps me generate 5 to 10 unique, high-quality videos every single day in my specific niche.\nHow my challenge is going:\nEfficiency: I’ve automated the most boring parts—syncing assets, generating timelines, and rendering.\nGrowth: My Spanish crime page (50k+ followers) is already seeing 10k+ views per video because I can now keep up with the algorithm.\nThe Goal: I’m now scaling this workflow to launch daily 1-hour documentaries on YouTube.\nI’m in the middle of this challenge right now, and the results are looking incredibly promising. I truly believe that if you want to reach that $10k milestone in 2026, you have to work smarter and use automation to your advantage.\nLet’s get to that $10k together. 🚀",
+                        "preview": "I want to be real with you—making $10k a month in passive income is the dream, but let’s face it: it is NOT easy. I’ve been grinding in the digital space for a long time, and after countless trials, I’ve realized one thing: in the world of Faceless YouTube and Facebook, Quantity + Quality is the onl"
+                      },
+                      "domain": "self.MakeMoneyHacks",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 30,
+                      "commentCount": 33,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussions",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "53326a7a-6ead-11f0-b438-7e2d520a65ea",
+                          "isEditable": false,
+                          "backgroundColor": "#24A0ED"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1wi5274vdh",
+                        "name": "Rahvo_",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/MakeMoneyHacks/comments/1t7k67h/how_to_make_10k_a_month_passive_income_by/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_f2h8oc",
+                        "name": "MakeMoneyHacks",
+                        "prefixedName": "r/MakeMoneyHacks",
+                        "isQuarantined": false,
+                        "title": "MakeMoneyHacks",
+                        "type": "PUBLIC",
+                        "subscribersCount": 85908,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_f2h8oc/styles/communityIcon_l17j24cafbgf1.png?width=64&frame=1&auto=webp&s=88972bfcdf8590b2dd5c325d6a377e5addcc8c0d",
+                          "primaryColor": "#71BF40",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_f2h8oc/styles/bannerBackgroundImage_i1npstcafbgf1.png?frame=1&auto=webp&s=5efb8378dfa7a24a9b0751c424662339730eee72"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "richtext": "{\"document\":[]}"
+                          },
+                          "emoji": {
+                            "name": "upvote",
+                            "url": "https://emoji.redditmedia.com/ad1td4bx9ezz_t5_3nqvj/upvote"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/MakeMoneyHacks/comments/1t7k67h/how_to_make_10k_a_month_passive_income_by/",
+                        "expiresAt": "2026-07-21T09:48:12.752809+0000"
+                      },
+                      "upvoteRatio": 0.8,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_f2h8oc",
+                        "name": "MakeMoneyHacks",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t7k67h",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1t7k67h",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t7k67h",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_f9xr2z",
+                        "name": "u_Rahvo_",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t7k67h",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1t7k67h",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "clipping shorts faceless passive income tool",
+                              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t7k67h",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_f2h8oc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "MakeMoneyHacks"
+                            },
+                            "profile": {
+                              "id": "t2_1wi5274vdh",
+                              "name": "Rahvo_"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "clipping shorts faceless passive income tool",
+                          "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1t7k67h",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_f2h8oc",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "MakeMoneyHacks"
+                        },
+                        "profile": {
+                          "id": "t2_1wi5274vdh",
+                          "name": "Rahvo_"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "clipping shorts faceless passive income tool",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "clipping shorts faceless passive income tool",
+                        "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "clipping shorts faceless passive income tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "clipping shorts faceless passive income tool",
+                      "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "clipping shorts faceless passive income tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "clipping shorts faceless passive income tool",
+                      "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "clipping shorts faceless passive income tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "clipping shorts faceless passive income tool",
+                      "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "clipping shorts faceless passive income tool",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "clipping shorts faceless passive income tool",
+                      "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "clipping shorts faceless passive income tool",
+              "queryID": "e9c8fd0b-77c2-4032-898b-e6444f4ead71"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,152 @@
+[
+ {
+  "i": 0,
+  "t0": 0.1,
+  "t1": 5.2,
+  "type": "event",
+  "layout": "hook-split",
+  "what": "Loyola College Chennai job-fair: dense crowd of students in uniform with umbrellas",
+  "queries": [
+   "Loyola College Chennai job fair freshers crowd",
+   "Loyola College job fair students queue"
+  ],
+  "his": "Loyola College Chennai"
+ },
+ {
+  "i": 1,
+  "t0": 7.3,
+  "t1": 12.3,
+  "type": "event",
+  "layout": "evidence-split",
+  "what": "people falling / stampede at a walk-in interview when a railing breaks",
+  "queries": [
+   "Bharuch walk-in interview hotel stampede railing",
+   "job interview crowd railing collapse people fall"
+  ],
+  "his": "Bharuch Viral Video"
+ },
+ {
+  "i": 2,
+  "t0": 13.9,
+  "t1": 18.7,
+  "type": "chart",
+  "layout": "center-card",
+  "what": "clean chart: length of tasks AI can do doubling every ~7 months (METR)",
+  "img_query": "length of tasks AI can do doubling every 7 months METR chart",
+  "his": "85b0b7c9"
+ },
+ {
+  "i": 3,
+  "t0": 18.7,
+  "t1": 23.8,
+  "type": "crowd",
+  "layout": "full",
+  "what": "massive dense job-fair crowd, reads instantly as a crowd of job seekers",
+  "queries": [
+   "massive crowd Chennai job fair youth employment",
+   "huge crowd job fair India job seekers"
+  ],
+  "his": "Massive Crowd at Chennai Job Fair"
+ },
+ {
+  "i": 4,
+  "t0": 23.8,
+  "t1": 31.2,
+  "type": "chart",
+  "layout": "center-card",
+  "what": "India unemployment concentrated among educated youth heatmap, 2023 (SWI Fig 2.3)",
+  "img_query": "State of Working India 2023 unemployment educated youth figure heatmap",
+  "his": "figure_"
+ },
+ {
+  "i": 5,
+  "t0": 37.6,
+  "t1": 42.2,
+  "type": "movie",
+  "layout": "center-card",
+  "what": "an interview / office table scene about getting into a job",
+  "queries": [
+   "Tamil movie job interview office scene",
+   "3BHK Tamil movie job interview scene"
+  ],
+  "his": null
+ },
+ {
+  "i": 6,
+  "t0": 42.2,
+  "t1": 46.7,
+  "type": "podcast",
+  "layout": "center-card",
+  "what": "a wealthy founder/CEO talking on a podcast mic (short clip)",
+  "queries": [
+   "startup founder podcast short clip advice",
+   "Indian CEO founder interview short reel mic"
+  ],
+  "his": null
+ },
+ {
+  "i": 7,
+  "t0": 46.7,
+  "t1": 56.0,
+  "type": "movie",
+  "layout": "center-card",
+  "what": "a person working at a laptop in an office, focused/satisfied (project done, enjoying it)",
+  "queries": [
+   "Tamil movie software engineer working laptop office scene",
+   "man working laptop office happy focused Tamil movie",
+   "coding working late laptop office scene movie"
+  ],
+  "his": "dragon"
+ },
+ {
+  "i": 8,
+  "t0": 61.6,
+  "t1": 76.0,
+  "type": "movie",
+  "layout": "center-card",
+  "what": "a big crowd gathering from a MOVIE or a real famous event (students/people together), reel-worthy not corporate stock",
+  "queries": [
+   "12th Fail motivation restart students scene",
+   "Tamil movie college students crowd gathering scene",
+   "graduation convocation students crowd celebration"
+  ],
+  "his": null
+ },
+ {
+  "i": 9,
+  "t0": 78.2,
+  "t1": 83.8,
+  "type": "screenrec",
+  "layout": "center-card",
+  "what": "LinkedIn job search screen recording (SELF-SHOT \u2014 placeholder only)",
+  "queries": [],
+  "his": "SELF"
+ },
+ {
+  "i": 10,
+  "t0": 84.2,
+  "t1": 94.0,
+  "type": "movie",
+  "layout": "center-card",
+  "what": "ONE person on a phone call, SERIOUS / professional tone (calling about a job), not two laughing lovers",
+  "queries": [
+   "Tamil movie man serious phone call office scene",
+   "VIP 2 Dhanush serious phone call job scene",
+   "man calling recruiter serious phone conversation movie"
+  ],
+  "his": null
+ },
+ {
+  "i": 11,
+  "t0": 94.0,
+  "t1": 98.6,
+  "type": "movie",
+  "layout": "center-card",
+  "what": "a video-interview / online interview call scene (laptop, formal)",
+  "queries": [
+   "online video call job interview scene short film",
+   "work from home video interview laptop scene"
+  ],
+  "his": null
+ }
+]

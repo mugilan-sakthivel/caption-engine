@@ -1,0 +1,18 @@
+{
+  "mode": "inplace",
+  "pagesPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/swiggy_zomato/video_pages.json",
+  "srcComp": "face",
+  "masterLayer": null,
+  "outComp": "CE_CAPTIONS",
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-08-01T09-54-20/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 657.524
+  },
+  "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/swiggy_zomato/assembler_video.log",
+  "saveAs": null
+}

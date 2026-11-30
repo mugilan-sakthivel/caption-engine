@@ -60,6 +60,11 @@ reproduce it exactly.
 
 - `copyToComp` does not insert at a predictable index → always locate the copy by
   its source name (`CE.copyLayerTo` does this).
+- AE throws "Can't copy a layer with a parent or with a linked expression, while an
+  Undo Group is open" when the source text layer is parented or expression-linked
+  (real editor projects often parent captions to a null/face track). `CE.copyLayerTo`
+  closes any open undo group before copying — never call `srcLayer.copyToComp` raw,
+  and never assume an undo group survives across a `CE.copyLayerTo` call.
 - Spatial properties (Position) take exactly ONE KeyframeEase per key;
   multi-dimension properties take one per dimension. Use `CE.setEase` — never call
   setTemporalEaseAtKey directly.

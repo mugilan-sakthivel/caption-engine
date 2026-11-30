@@ -1,0 +1,229 @@
+{
+  "schema": "caption-elements-v1",
+  "comp": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "duration": 12.917
+  },
+  "parents": [
+    {
+      "name": "Null 3",
+      "in": 3.067,
+      "out": 5.633
+    },
+    {
+      "name": "Null 5",
+      "in": 7.717,
+      "out": 9.217
+    }
+  ],
+  "pages": [
+    {
+      "id": "p01_opening",
+      "in": 0,
+      "out": 1.55,
+      "elements": [
+        {
+          "id": "p01_when_i_was",
+          "masterName": "  When I was ",
+          "originalIndex": 42,
+          "text": "  When I was ",
+          "in": 0,
+          "out": 1.55,
+          "revealStart": 0.05,
+          "revealEnd": 0.983,
+          "animatorIndex": 1,
+          "position": [362.005, 988.425, 0],
+          "scale": [100, 100, 100],
+          "ranges": [
+            {
+              "start": 7,
+              "end": 14,
+              "font": "SFProDisplay-Medium"
+            }
+          ]
+        },
+        {
+          "id": "p01_earning",
+          "masterName": "earning",
+          "originalIndex": 41,
+          "text": "earning",
+          "in": 0.967,
+          "out": 1.55,
+          "revealStart": 0.967,
+          "revealEnd": 1.483,
+          "animatorIndex": 2,
+          "position": [530, 1122.931, 0],
+          "scale": [100, 100, 100]
+        }
+      ]
+    },
+    {
+      "id": "p02_amount",
+      "in": 1.55,
+      "out": 3.067,
+      "elements": [
+        {
+          "id": "p02_27000",
+          "masterName": "27,000/-",
+          "originalIndex": 39,
+          "text": "27,000/-",
+          "in": 1.55,
+          "out": 3.067,
+          "revealStart": 1.533,
+          "revealEnd": 2.067,
+          "animatorIndex": 1,
+          "position": [540, 1000.496, 0],
+          "scale": [100, 100, 100]
+        },
+        {
+          "id": "p02_per_month",
+          "masterName": "per month",
+          "originalIndex": 40,
+          "text": "per month",
+          "in": 2.1,
+          "out": 3.067,
+          "revealStart": 2.1,
+          "revealEnd": 2.75,
+          "animatorIndex": 1,
+          "position": [540.086, 1126.261, 0],
+          "scale": [100, 100, 100]
+        }
+      ]
+    },
+    {
+      "id": "p03_every_card",
+      "in": 3.067,
+      "out": 5.633,
+      "elements": [
+        {
+          "id": "p03_every",
+          "masterName": " every",
+          "originalIndex": 34,
+          "text": " every",
+          "in": 3.067,
+          "out": 5.633,
+          "revealStart": 3.067,
+          "revealEnd": 3.683,
+          "animatorIndex": 1,
+          "parentName": "Null 3",
+          "position": [-244.1, -363.797, 0],
+          "scale": [100, 100, 100]
+        },
+        {
+          "id": "p03_meant_so_much",
+          "masterName": "meant so much",
+          "originalIndex": 33,
+          "text": "meant so much",
+          "in": 4.55,
+          "out": 5.633,
+          "revealStart": 4.55,
+          "revealEnd": 5.417,
+          "animatorIndex": 1,
+          "parentName": "Null 3",
+          "position": [70.129, 329.992, 0],
+          "scale": [133, 133, 100]
+        }
+      ]
+    },
+    {
+      "id": "p04_money_spent",
+      "in": 5.633,
+      "out": 7.7,
+      "elements": [
+        {
+          "id": "p04_any_money",
+          "masterName": "Any money ",
+          "originalIndex": 25,
+          "text": "Any money ",
+          "in": 5.633,
+          "out": 6.083,
+          "position": [549.758, 986.098, 0],
+          "scale": [100, 100, 100]
+        },
+        {
+          "id": "p04_that_i_spent_on",
+          "masterName": "that I spent on",
+          "originalIndex": 24,
+          "text": "that I spent on",
+          "in": 6.083,
+          "out": 7.7,
+          "revealStart": 6.067,
+          "revealEnd": 7.167,
+          "animatorIndex": 1,
+          "position": [540, 1000, 0],
+          "scale": [68, 68, 100]
+        }
+      ]
+    },
+    {
+      "id": "p05_had_to",
+      "in": 7.717,
+      "out": 9.217,
+      "elements": [
+        {
+          "id": "p05_i_had_to",
+          "masterName": "I had to ",
+          "originalIndex": 16,
+          "text": "I had to ",
+          "in": 7.717,
+          "out": 9.217,
+          "revealStart": 7.717,
+          "revealEnd": 8.267,
+          "animatorIndex": 1,
+          "parentName": "Null 5",
+          "position": [-168.905, -539.658, 0],
+          "scale": [100, 100, 100]
+        },
+        {
+          "id": "p05_really_do_the",
+          "masterName": "really do the ",
+          "originalIndex": 12,
+          "text": "really do the ",
+          "in": 8.133,
+          "out": 9.217,
+          "revealStart": 8.133,
+          "revealEnd": 8.933,
+          "animatorIndex": 1,
+          "parentName": "Null 5",
+          "position": [8.135, -406.485, 0],
+          "scale": [100, 100, 100]
+        }
+      ]
+    },
+    {
+      "id": "p06_final_saving",
+      "in": 11.233,
+      "out": 12.9,
+      "elements": [
+        {
+          "id": "p06_save_as_much",
+          "masterName": "save as much",
+          "originalIndex": 23,
+          "text": "save as much",
+          "in": 11.233,
+          "out": 12.9,
+          "revealStart": 11.233,
+          "revealEnd": 11.95,
+          "animatorIndex": 1,
+          "position": [541.152, 993.474, 0],
+          "scale": [68, 68, 100]
+        },
+        {
+          "id": "p06_money_as_possible",
+          "masterName": "money as possible.",
+          "originalIndex": 22,
+          "text": "money as possible.",
+          "in": 11.95,
+          "out": 12.9,
+          "revealStart": 11.95,
+          "revealEnd": 12.667,
+          "animatorIndex": 1,
+          "position": [537.459, 1081.094, 0],
+          "scale": [68, 68, 100]
+        }
+      ]
+    }
+  ]
+}

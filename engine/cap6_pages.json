@@ -1,0 +1,706 @@
+{
+ "pages": [
+  {
+   "text": "I got the idea for Cora",
+   "start": 3.0,
+   "end": 4.88,
+   "n": 6
+  },
+  {
+   "text": "from a simple problem. An AI",
+   "start": 4.98,
+   "end": 7.259,
+   "n": 6
+  },
+  {
+   "text": "agent can learn during one chat,",
+   "start": 7.339,
+   "end": 9.599,
+   "n": 6
+  },
+  {
+   "text": "then forget everything when the next",
+   "start": 9.939,
+   "end": 11.939,
+   "n": 6
+  },
+  {
+   "text": "chat starts. This is serious when",
+   "start": 12.039,
+   "end": 14.539,
+   "n": 6
+  },
+  {
+   "text": "an agent asks customer to pay.",
+   "start": 14.599,
+   "end": 16.859,
+   "n": 6
+  },
+  {
+   "text": "It may message someone who already",
+   "start": 16.959,
+   "end": 19.26,
+   "n": 6
+  },
+  {
+   "text": "promised to pay or questions a",
+   "start": 19.359,
+   "end": 21.699,
+   "n": 6
+  },
+  {
+   "text": "bill that is already under dispute.",
+   "start": 21.819,
+   "end": 23.979,
+   "n": 6
+  },
+  {
+   "text": "I want one memory system that",
+   "start": 24.059,
+   "end": 26.119,
+   "n": 6
+  },
+  {
+   "text": "many agents could use. That became",
+   "start": 26.359,
+   "end": 28.859,
+   "n": 6
+  },
+  {
+   "text": "Cora.",
+   "start": 28.979,
+   "end": 29.479,
+   "n": 1
+  },
+  {
+   "text": "Every choice has a name and",
+   "start": 30.159,
+   "end": 32.259,
+   "n": 6
+  },
+  {
+   "text": "a clear reason. This customer promised",
+   "start": 32.279,
+   "end": 34.98,
+   "n": 6
+  },
+  {
+   "text": "to pay by the eighth, so",
+   "start": 35.0,
+   "end": 36.679,
+   "n": 6
+  },
+  {
+   "text": "the agent waits. This customer says",
+   "start": 36.739,
+   "end": 38.92,
+   "n": 6
+  },
+  {
+   "text": "the invoice is wrong, so the",
+   "start": 38.979,
+   "end": 40.64,
+   "n": 6
+  },
+  {
+   "text": "agent stops and asks a person",
+   "start": 40.739,
+   "end": 42.96,
+   "n": 6
+  },
+  {
+   "text": "for help. Which the rules makes",
+   "start": 43.079,
+   "end": 45.399,
+   "n": 6
+  },
+  {
+   "text": "these choices? An AI model may",
+   "start": 45.559,
+   "end": 48.359,
+   "n": 6
+  },
+  {
+   "text": "write the message, but it can't",
+   "start": 48.42,
+   "end": 50.579,
+   "n": 6
+  },
+  {
+   "text": "choose the action. Every step can",
+   "start": 50.659,
+   "end": 53.219,
+   "n": 6
+  },
+  {
+   "text": "be checked later. This demo has",
+   "start": 53.279,
+   "end": 55.539,
+   "n": 6
+  },
+  {
+   "text": "fifty unpaid invoices, twenty customers, and",
+   "start": 55.639,
+   "end": 59.299,
+   "n": 6
+  },
+  {
+   "text": "twenty-one days. First, I run it",
+   "start": 59.439,
+   "end": 62.579,
+   "n": 6
+  },
+  {
+   "text": "without memory.",
+   "start": 62.619,
+   "end": 63.559,
+   "n": 2
+  },
+  {
+   "text": "It recover six lakh thirty-three thousand",
+   "start": 64.279,
+   "end": 66.819,
+   "n": 6
+  },
+  {
+   "text": "and three hundred rupees, but sends",
+   "start": 67.119,
+   "end": 70.3,
+   "n": 6
+  },
+  {
+   "text": "two hundred and sixteen messages to",
+   "start": 70.46,
+   "end": 73.319,
+   "n": 6
+  },
+  {
+   "text": "do it.",
+   "start": 73.399,
+   "end": 73.819,
+   "n": 2
+  },
+  {
+   "text": "Now I run the same test",
+   "start": 74.38,
+   "end": 76.059,
+   "n": 6
+  },
+  {
+   "text": "with Cola. Nothing has changed. The...",
+   "start": 76.199,
+   "end": 78.92,
+   "n": 6
+  },
+  {
+   "text": "It recover exactly the same six",
+   "start": 78.979,
+   "end": 81.34,
+   "n": 6
+  },
+  {
+   "text": "lakh thirty-three thousand three hundred rupees",
+   "start": 81.399,
+   "end": 84.319,
+   "n": 6
+  },
+  {
+   "text": "with forty-nine messages instead of two",
+   "start": 84.979,
+   "end": 87.979,
+   "n": 6
+  },
+  {
+   "text": "hundred and sixteen messages This is",
+   "start": 88.079,
+   "end": 91.12,
+   "n": 6
+  },
+  {
+   "text": "167 fewer messages,",
+   "start": 91.279,
+   "end": 93.959,
+   "n": 3
+  },
+  {
+   "text": "a 70% drop.",
+   "start": 94.539,
+   "end": 96.759,
+   "n": 3
+  },
+  {
+   "text": "The agent gets the same money",
+   "start": 97.399,
+   "end": 99.619,
+   "n": 6
+  },
+  {
+   "text": "without message that are not needed.",
+   "start": 99.8,
+   "end": 102.679,
+   "n": 6
+  },
+  {
+   "text": "Before sending anything, the agent asked",
+   "start": 103.259,
+   "end": 105.619,
+   "n": 6
+  },
+  {
+   "text": "Cora what happened with this customer",
+   "start": 105.779,
+   "end": 108.639,
+   "n": 6
+  },
+  {
+   "text": "before. Cora remember past messages,",
+   "start": 108.719,
+   "end": 111.559,
+   "n": 5
+  },
+  {
+   "text": "no replies, promises, disputes, payment, and",
+   "start": 112.139,
+   "end": 116.319,
+   "n": 6
+  },
+  {
+   "text": "cases already given to a person",
+   "start": 116.539,
+   "end": 119.6,
+   "n": 6
+  },
+  {
+   "text": "Your customer promised to pay on",
+   "start": 120.239,
+   "end": 122.079,
+   "n": 6
+  },
+  {
+   "text": "Friday. On Thursday, Razorpay still shown--",
+   "start": 122.2,
+   "end": 126.46,
+   "n": 6
+  },
+  {
+   "text": "show-- Razorpay",
+   "start": 126.98,
+   "end": 128.44,
+   "n": 2
+  },
+  {
+   "text": "still shows an unpaid invoice, but",
+   "start": 129.119,
+   "end": 132.219,
+   "n": 6
+  },
+  {
+   "text": "Cora remembered the promise, so the",
+   "start": 132.34,
+   "end": 134.619,
+   "n": 6
+  },
+  {
+   "text": "agent waits.",
+   "start": 134.799,
+   "end": 135.639,
+   "n": 2
+  },
+  {
+   "text": "Without Cora, it sends another message.",
+   "start": 136.779,
+   "end": 139.899,
+   "n": 6
+  },
+  {
+   "text": "I also found a bug. It",
+   "start": 140.459,
+   "end": 142.26,
+   "n": 6
+  },
+  {
+   "text": "stored all customers together, so the",
+   "start": 142.319,
+   "end": 145.34,
+   "n": 6
+  },
+  {
+   "text": "right promise could be hidden by",
+   "start": 145.459,
+   "end": 147.379,
+   "n": 6
+  },
+  {
+   "text": "another customer hist-- Given each Each",
+   "start": 147.5,
+   "end": 150.34,
+   "n": 6
+  },
+  {
+   "text": "customer their own memory space, fix",
+   "start": 150.399,
+   "end": 152.659,
+   "n": 6
+  },
+  {
+   "text": "that.",
+   "start": 152.759,
+   "end": 153.0,
+   "n": 1
+  },
+  {
+   "text": "I built a Razorpay agent to",
+   "start": 154.719,
+   "end": 156.719,
+   "n": 6
+  },
+  {
+   "text": "test this idea. It follows up",
+   "start": 156.879,
+   "end": 158.819,
+   "n": 6
+  },
+  {
+   "text": "on unpaid invoices.",
+   "start": 159.019,
+   "end": 160.519,
+   "n": 3
+  },
+  {
+   "text": "Each day, it reads invoice from",
+   "start": 161.159,
+   "end": 163.439,
+   "n": 6
+  },
+  {
+   "text": "Razorpay. Razorpay is searched for the",
+   "start": 163.619,
+   "end": 166.559,
+   "n": 6
+  },
+  {
+   "text": "amount, due date, and payment status.",
+   "start": 166.6,
+   "end": 169.1,
+   "n": 6
+  },
+  {
+   "text": "Simple rule: tell the agent to",
+   "start": 169.18,
+   "end": 171.179,
+   "n": 6
+  },
+  {
+   "text": "wait, send a reminder, share a",
+   "start": 171.219,
+   "end": 173.639,
+   "n": 6
+  },
+  {
+   "text": "payment link, or ask the person",
+   "start": 173.76,
+   "end": 176.299,
+   "n": 6
+  },
+  {
+   "text": "for help. Cora gives it the",
+   "start": 176.379,
+   "end": 178.579,
+   "n": 6
+  },
+  {
+   "text": "customer's past hi- screen. The demo",
+   "start": 178.639,
+   "end": 181.019,
+   "n": 6
+  },
+  {
+   "text": "users fetch the data and the",
+   "start": 181.179,
+   "end": 183.399,
+   "n": 6
+  },
+  {
+   "text": "project also supports Razorpay test mode.",
+   "start": 183.539,
+   "end": 187.419,
+   "n": 6
+  },
+  {
+   "text": "The demo showed how memory helped",
+   "start": 187.96,
+   "end": 190.019,
+   "n": 6
+  },
+  {
+   "text": "the agent. I also need to",
+   "start": 190.039,
+   "end": 191.699,
+   "n": 6
+  },
+  {
+   "text": "test how well Cora finds old",
+   "start": 191.88,
+   "end": 193.899,
+   "n": 6
+  },
+  {
+   "text": "memory. I connected Cora to Supermemory's",
+   "start": 193.96,
+   "end": 196.779,
+   "n": 6
+  },
+  {
+   "text": "open source memory bench. Its loco",
+   "start": 196.899,
+   "end": 199.539,
+   "n": 6
+  },
+  {
+   "text": "mode test asked two hundred questions",
+   "start": 199.619,
+   "end": 202.319,
+   "n": 6
+  },
+  {
+   "text": "about old chats. Cora scored sixty-nine",
+   "start": 202.459,
+   "end": 205.639,
+   "n": 6
+  },
+  {
+   "text": "percent, but AI model creates the",
+   "start": 205.779,
+   "end": 208.5,
+   "n": 6
+  },
+  {
+   "text": "memory, answers the question and unchecked",
+   "start": 208.559,
+   "end": 210.899,
+   "n": 6
+  },
+  {
+   "text": "the answer. This made the number",
+   "start": 211.039,
+   "end": 212.939,
+   "n": 6
+  },
+  {
+   "text": "hard to repeat and the problem",
+   "start": 213.139,
+   "end": 215.219,
+   "n": 6
+  },
+  {
+   "text": "hard to find. I built a",
+   "start": 215.339,
+   "end": 216.859,
+   "n": 6
+  },
+  {
+   "text": "second test with fixed answers and",
+   "start": 216.94,
+   "end": 219.579,
+   "n": 6
+  },
+  {
+   "text": "no AI calls. In forty-three out",
+   "start": 219.639,
+   "end": 222.239,
+   "n": 6
+  },
+  {
+   "text": "of forty-three tests, Qora found the",
+   "start": 222.279,
+   "end": 224.46,
+   "n": 6
+  },
+  {
+   "text": "right memory but placed it too",
+   "start": 224.559,
+   "end": 226.719,
+   "n": 6
+  },
+  {
+   "text": "low. I fixed that. How Qora",
+   "start": 226.779,
+   "end": 229.279,
+   "n": 6
+  },
+  {
+   "text": "mixed text and vector search hit",
+   "start": 229.359,
+   "end": 231.68,
+   "n": 6
+  },
+  {
+   "text": "a 10 win from zero point",
+   "start": 231.76,
+   "end": 233.979,
+   "n": 6
+  },
+  {
+   "text": "seven two to zero point seven",
+   "start": 234.079,
+   "end": 235.739,
+   "n": 6
+  },
+  {
+   "text": "seven. The test showed me what",
+   "start": 235.779,
+   "end": 237.379,
+   "n": 6
+  },
+  {
+   "text": "to fix.",
+   "start": 237.479,
+   "end": 238.059,
+   "n": 2
+  },
+  {
+   "text": "The racer pit agent use Python",
+   "start": 239.0,
+   "end": 242.2,
+   "n": 6
+  },
+  {
+   "text": "to talk to Cora. Other agent",
+   "start": 242.22,
+   "end": 244.279,
+   "n": 6
+  },
+  {
+   "text": "can use Rest, gRPC or mCP.",
+   "start": 244.44,
+   "end": 247.98,
+   "n": 6
+  },
+  {
+   "text": "I tried to build Cora in",
+   "start": 248.22,
+   "end": 250.219,
+   "n": 6
+  },
+  {
+   "text": "an enterprise level, uh, grade. It's",
+   "start": 250.26,
+   "end": 253.219,
+   "n": 6
+  },
+  {
+   "text": "built Kubernetes native memory engine, not",
+   "start": 253.399,
+   "end": 257.199,
+   "n": 6
+  },
+  {
+   "text": "an embedded library inside one agent.",
+   "start": 257.279,
+   "end": 260.02,
+   "n": 6
+  },
+  {
+   "text": "It builds...",
+   "start": 260.34,
+   "end": 261.18,
+   "n": 2
+  },
+  {
+   "text": "I built it for Kubernetes from",
+   "start": 261.739,
+   "end": 264.119,
+   "n": 6
+  },
+  {
+   "text": "the start. It has a Helm",
+   "start": 264.219,
+   "end": 266.079,
+   "n": 6
+  },
+  {
+   "text": "chart, access control, health checks, metrics,",
+   "start": 266.159,
+   "end": 269.159,
+   "n": 6
+  },
+  {
+   "text": "network load backup and restores.",
+   "start": 269.26,
+   "end": 272.039,
+   "n": 5
+  },
+  {
+   "text": "The same flow can help support",
+   "start": 272.619,
+   "end": 274.599,
+   "n": 6
+  },
+  {
+   "text": "coding, research, sales, and many other",
+   "start": 275.079,
+   "end": 277.839,
+   "n": 6
+  },
+  {
+   "text": "agents. Remember, choose, act, and save",
+   "start": 277.879,
+   "end": 281.88,
+   "n": 6
+  },
+  {
+   "text": "what happened. Cora is open source",
+   "start": 281.96,
+   "end": 284.839,
+   "n": 6
+  },
+  {
+   "text": "and run in your Kubernetes cluster.",
+   "start": 284.92,
+   "end": 287.479,
+   "n": 6
+  },
+  {
+   "text": "The result is simple. The same",
+   "start": 287.539,
+   "end": 289.619,
+   "n": 6
+  },
+  {
+   "text": "money with one hundred and sixty-seven",
+   "start": 289.719,
+   "end": 292.219,
+   "n": 6
+  },
+  {
+   "text": "fewer messages. I started with an",
+   "start": 292.299,
+   "end": 294.279,
+   "n": 6
+  },
+  {
+   "text": "agent that forgot, and I ended",
+   "start": 294.399,
+   "end": 296.939,
+   "n": 6
+  },
+  {
+   "text": "with one that know when to",
+   "start": 297.0,
+   "end": 298.879,
+   "n": 6
+  },
+  {
+   "text": "act, wait or Ask the person",
+   "start": 298.959,
+   "end": 301.019,
+   "n": 6
+  },
+  {
+   "text": "for help. Thank you.",
+   "start": 301.1,
+   "end": 302.379,
+   "n": 4
+  }
+ ]
+}

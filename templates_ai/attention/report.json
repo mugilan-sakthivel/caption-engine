@@ -1,0 +1,18 @@
+{
+  "name": "attention",
+  "comp": "Comp 1",
+  "iterations": [
+    {
+      "iter": 1,
+      "result": "compared",
+      "meanSSIM": 0.997508,
+      "worstFrame": {
+        "time": "2.44",
+        "ssim": 0.992671
+      }
+    }
+  ],
+  "finalSSIM": 0.997508,
+  "passed": true,
+  "cost": "~$0.181 (63400 in / 10173 out tok, 0s ASR)"
+}

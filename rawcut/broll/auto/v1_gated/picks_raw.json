@@ -1,0 +1,38 @@
+[
+ {
+  "beat": 0,
+  "t0": 0.1,
+  "t1": 5.2,
+  "vid": "9GwMixpLSBc",
+  "start": 54.8,
+  "end": 60.43,
+  "why": "the actual Loyola job-fair crowd (named event), match .257"
+ },
+ {
+  "beat": 1,
+  "t0": 7.3,
+  "t1": 12.3,
+  "vid": "dmhAlL0zj8Q",
+  "start": 22.04,
+  "end": 27.76,
+  "why": "real Gujarat walk-in-interview stampede news footage, match .263"
+ },
+ {
+  "beat": 3,
+  "t0": 18.7,
+  "t1": 23.8,
+  "vid": "RezXRS8wm1E",
+  "start": 98.03,
+  "end": 103.27,
+  "why": "thousands crowding a job fair, match .232"
+ },
+ {
+  "beat": 5,
+  "t0": 37.6,
+  "t1": 42.2,
+  "vid": "UUDKEbX5OQw",
+  "start": 0.0,
+  "end": 6.36,
+  "why": "Pursuit of Happyness interview scene \u2014 CLIP false-negative, judgment override"
+ }
+]

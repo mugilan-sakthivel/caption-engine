@@ -99,6 +99,27 @@ Assemble the cut audio (ffmpeg concat of the exact segments) and interrogate the
   from scratch — so the fix provably comes from the system, and the next video inherits
   it. Hand edits die with the video; rules compound.
 
+## Learned from the editor's own pass (2026-07-17, Comp 1)
+
+The editor hand-finished an engine cut (5 min of edits, 42→38 segments, 123→116s); the
+diff between his layers and `rawcut_cuts.json` was measured segment by segment:
+
+- **Timing was already right**: his final audio has ZERO pauses ≥0.25s — the measured
+  profile and the breath-squeeze threshold match his ear exactly. Every edit he made
+  was CONTENT, not timing.
+- **Slivers are junk** (6/6 deleted): he deleted every kept segment under 0.5s and kept
+  nothing under 0.54s. → Rule: segments <0.50s are dropped at build; segments <1.2s
+  with ≤2 words get a `CHECK sliver:` marker so the editor's eye lands on them.
+- **Trailing wrap-up clauses get cut**: he removed complete restating sentence tails
+  ("...ரொம்ப helpful இருக்கும்" after the tip was already made). → semantic pass prompt
+  now asks for redundant wrap-up tails, not just retakes.
+- Minor: on 3/38 heads he extended lead air 0.2–1.2s — watch, not yet a rule.
+
+Method (repeatable): scan the edited RAW CUT comp → diff layer edges vs
+`rawcut_cuts.json` in source time → words-in-removed-spans via the cached transcript →
+assemble his segment audio and silencedetect it. `projects/<slug>/edit_diff.json` holds
+the raw diff.
+
 ## Known blind spot
 
 **Silence-free stumble chains**: when the flub and its retake share one breath (no gap,

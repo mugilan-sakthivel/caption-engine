@@ -1,0 +1,4 @@
+file '/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/reel_cards/card5.mp4'
+file '/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/reel_cards/card7.mp4'
+file '/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/reel_cards/card8.mp4'
+file '/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/reel_cards/card9.mp4'

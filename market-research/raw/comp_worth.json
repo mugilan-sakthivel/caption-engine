@@ -1,0 +1,3307 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1uqfy7x",
+                      "createdAt": "2026-07-08T02:33:38.587000+0000",
+                      "postTitle": "Best AI video editing platforms for content? I don’t mind paying",
+                      "url": "https://www.reddit.com/r/ContentCreators/comments/1uqfy7x/best_ai_video_editing_platforms_for_content_i/",
+                      "content": {
+                        "markdown": "I’m looking for high quality AI video editing platforms that I can use to up my content creation game. Currently just using CapCut and TikTok. But I know there’s better out there. I don’t mind using more than one and I don’t mind paying. I just need to find a good stack.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m looking for high quality AI video editing platforms that I can use to up my content creation game. Currently just using CapCut and TikTok. But I know there\\u2019s better out there. I don\\u2019t mind using more than one and I don\\u2019t mind paying. I just need to find a good stack.\"}],\"e\":\"par\"}]}",
+                        "html": "I’m looking for high quality AI video editing platforms that I can use to up my content creation game. Currently just using CapCut and TikTok. But I know there’s better out there. I don’t mind using more than one and I don’t mind paying. I just need to find a good stack.",
+                        "preview": "I’m looking for high quality AI video editing platforms that I can use to up my content creation game. Currently just using CapCut and TikTok. But I know there’s better out there. I don’t mind using more than one and I don’t mind paying. I just need to find a good stack."
+                      },
+                      "domain": "self.ContentCreators",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 28,
+                      "flair": {
+                        "type": "text",
+                        "text": "Question",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "b9ba6e1c-82a8-11ed-9165-8226867e6003",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_158ggm46jl",
+                        "name": "BidnessmanD",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/500a50aa-6f1f-4520-9f95-43ca43c1eb8a-headshot.png?auto=webp&s=08a5118abd6bc1b074ce322516d5f937b7acb225",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/500a50aa-6f1f-4520-9f95-43ca43c1eb8a-headshot.png?width=50&height=50&auto=webp&s=63526269c559079c9e26944ddd19d2a786495d67",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/500a50aa-6f1f-4520-9f95-43ca43c1eb8a.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/ContentCreators/comments/1uqfy7x/best_ai_video_editing_platforms_for_content_i/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "prefixedName": "r/ContentCreators",
+                        "isQuarantined": false,
+                        "title": "Content Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 82708,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2sju3/styles/communityIcon_n1cdb7ckbyza1.png?width=64&frame=1&auto=webp&s=7002b74ed101e55288cfe758c1b00b2a2e3d82ce",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/GCmDiR8kxdamEeBNaLo3YN72n9QoECoPAHyUn6llg1s.png"
+                          },
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2sju3/styles/bannerBackgroundImage_nhtbeikm3kgc1.png?frame=1&auto=webp&s=ed6b65d0bb63d151f040c975a7d7b906b8332ef4"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "SOME_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/ContentCreators/comments/1uqfy7x/best_ai_video_editing_platforms_for_content_i/",
+                        "expiresAt": "2026-07-21T09:45:44.564767+0000"
+                      },
+                      "upvoteRatio": 0.6,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uqfy7x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Best AI video editing platforms for content? I don’t mind paying",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_158ggm46jl",
+                              "name": "BidnessmanD"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uqfy7x",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uqfy7x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Best AI video editing platforms for content? I don’t mind paying",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_158ggm46jl",
+                              "name": "BidnessmanD"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_g8kuoe",
+                        "name": "u_BidnessmanD",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uqfy7x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Best AI video editing platforms for content? I don’t mind paying",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_158ggm46jl",
+                              "name": "BidnessmanD"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uqfy7x",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uqfy7x",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Best AI video editing platforms for content? I don’t mind paying",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_158ggm46jl",
+                              "name": "BidnessmanD"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1uqfy7x",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Best AI video editing platforms for content? I don’t mind paying",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sju3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "ContentCreators"
+                        },
+                        "profile": {
+                          "id": "t2_158ggm46jl",
+                          "name": "BidnessmanD"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1td336d",
+                      "createdAt": "2026-05-14T16:19:10.644000+0000",
+                      "postTitle": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+                      "url": "https://www.reddit.com/r/editing/comments/1td336d/has_ai_actually_replaced_video_editing_workflows/",
+                      "content": {
+                        "markdown": "Hey redditors!\n\nI’ve been seeing this question everywhere lately: \"is AI actually replacing video editing workflows?\"\n\n**My short answer**: no.    \nAI isn’t replacing ***entire*** workflows. It’s just speeding up parts of them. \n\n**My long answer**:  As a full-time editor, I use AI tools all the time, but never as a full replacement. I haven’t come across a single tool I’d trust to take over an entire edit. What AI is good at is removing friction. I find AI tools to be helpful when it comes to stuff like prepping, generating assets and overall repetitive tasks.\n\n**What AI** ***can*** **vs can’t replace**\n\nWhat AI can handle well: \n\n* Asset generation\n* Rough cuts / basic A-roll\n* Audio cleanup \n\nWhat AI can’t replace: \n\n* Pacing & rhythm (cut timing, emotional beats)\n* Story decisions (what stays, what goes)\n* Creative direction (tone, style, intent)\n\nThat second category is basically… the part that actually makes an edit good  😅 \n\nLike I said, as a full-time editor, I use AI as *an assistive layer*. \n\nSo, most of my workflow looks like this: \n\n1. **Adobe Firefly** → generating b-roll / visual assets (mainly for supporting assets, not the core edit) \n2. **Premiere** → editing (text-based editing (rough cuts), generative extend, search panel) \n3. **Adobe Podcast** → audio cleanup, voice enhancement. \n\nThis is still very much human controlled and the most important part that actually makes an edit good. This is what clients are paying for. \n\nThe real benefit of AI is speed, such as:\n\n* Cutting down time sourcing footage\n* Speeding up rough cuts\n* Cleaning audio in seconds \n\nIt helps you edit faster, but it **doesn’t** make decisions.  \n\nMost pro editors I know use it like this. Beginner workflows might lean more heavily on AI, but at a pro level, editing is still about control, decision-making, and storytelling. AI just helps you get there faster :)\n\nI don’t really see this changing anytime soon.\n\nCurious if anyone here has actually replaced their workflow ***completely*** with AI??",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hey redditors!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been seeing this question everywhere lately: \\\"is AI actually replacing video editing workflows?\\\"\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,15]],\"t\":\"My short answer: no.\\u2028\"},{\"e\":\"br\"},{\"e\":\"text\",\"f\":[[3,19,6]],\"t\":\"AI isn\\u2019t replacing entire workflows. It\\u2019s just speeding up parts of them.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,14]],\"t\":\"My long answer:\\u2028 As a full-time editor, I use AI tools all the time, but never as a full replacement. I haven\\u2019t come across a single tool I\\u2019d trust to take over an entire edit. What AI is good at is removing friction. I find AI tools to be helpful when it comes to stuff like prepping, generating assets and overall repetitive tasks.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7],[3,8,3],[1,12,16]],\"t\":\"What AI can vs can\\u2019t replace\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What AI can handle well:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Asset generation\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Rough cuts / basic A-roll\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Audio cleanup\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"What AI can\\u2019t replace:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Pacing \\u0026 rhythm (cut timing, emotional beats)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Story decisions (what stays, what goes)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Creative direction (tone, style, intent)\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"That second category is basically\\u2026 the part that actually makes an edit good  \\ud83d\\ude05\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[2,48,18]],\"t\":\"Like I said, as a full-time editor, I use AI as an assistive layer.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So, most of my workflow looks like this:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,13]],\"t\":\"Adobe Firefly \\u2192 generating b-roll / visual assets (mainly for supporting assets, not the core edit)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,8]],\"t\":\"Premiere \\u2192 editing (text-based editing (rough cuts), generative extend, search panel)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,13]],\"t\":\"Adobe Podcast \\u2192 audio cleanup, voice enhancement.\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":true},{\"c\":[{\"e\":\"text\",\"t\":\"This is still very much human controlled and the most important part that actually makes an edit good. This is what clients are paying for.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The real benefit of AI is speed, such as:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Cutting down time sourcing footage\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Speeding up rough cuts\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Cleaning audio in seconds\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,33,7]],\"t\":\"It helps you edit faster, but it doesn\\u2019t make decisions.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Most pro editors I know use it like this. Beginner workflows might lean more heavily on AI, but at a pro level, editing is still about control, decision-making, and storytelling. AI just helps you get there faster :)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I don\\u2019t really see this changing anytime soon.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[3,60,10]],\"t\":\"Curious if anyone here has actually replaced their workflow completely with AI??\"}],\"e\":\"par\"}]}",
+                        "html": "Hey redditors!\nI’ve been seeing this question everywhere lately: \"is AI actually replacing video editing workflows?\"\nMy short answer: no. \nAI isn’t replacing entire workflows. It’s just speeding up parts of them. \nMy long answer:  As a full-time editor, I use AI tools all the time, but never as a full replacement. I haven’t come across a single tool I’d trust to take over an entire edit. What AI is good at is removing friction. I find AI tools to be helpful when it comes to stuff like prepping, generating assets and overall repetitive tasks.\nWhat AI can vs can’t replace\nWhat AI can handle well: \nAsset generation\nRough cuts / basic A-roll\nAudio cleanup \nWhat AI can’t replace: \nPacing & rhythm (cut timing, emotional beats)\nStory decisions (what stays, what goes)\nCreative direction (tone, style, intent)\nThat second category is basically… the part that actually makes an edit good  😅 \nLike I said, as a full-time editor, I use AI as an assistive layer. \nSo, most of my workflow looks like this: \nAdobe Firefly → generating b-roll / visual assets (mainly for supporting assets, not the core edit)\nPremiere → editing (text-based editing (rough cuts), generative extend, search panel)\nAdobe Podcast → audio cleanup, voice enhancement. \nThis is still very much human controlled and the most important part that actually makes an edit good. This is what clients are paying for. \nThe real benefit of AI is speed, such as:\nCutting down time sourcing footage\nSpeeding up rough cuts\nCleaning audio in seconds \nIt helps you edit faster, but it doesn’t make decisions.  \nMost pro editors I know use it like this. Beginner workflows might lean more heavily on AI, but at a pro level, editing is still about control, decision-making, and storytelling. AI just helps you get there faster :)\nI don’t really see this changing anytime soon.\nCurious if anyone here has actually replaced their workflow completely with AI??",
+                        "preview": "Hey redditors! I’ve been seeing this question everywhere lately: \"is AI actually replacing video editing workflows?\" My short answer: no.  AI isn’t replacing entire workflows. It’s just speeding up parts of them. My long answer:  As a full-time editor, I use AI tools all the time, but never as a ful"
+                      },
+                      "domain": "self.editing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 14,
+                      "authorInfo": {
+                        "id": "t2_22brmzu",
+                        "name": "lilafromyoutube",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/editing/comments/1td336d/has_ai_actually_replaced_video_editing_workflows/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sail",
+                        "name": "editing",
+                        "prefixedName": "r/editing",
+                        "isQuarantined": false,
+                        "title": "Editing: Post-Production Articles ",
+                        "type": "PUBLIC",
+                        "subscribersCount": 56659,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "legacyPrimaryColor": "#0DD3BB"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/editing/comments/1td336d/has_ai_actually_replaced_video_editing_workflows/",
+                        "expiresAt": "2026-07-21T09:45:44.564723+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sail",
+                        "name": "editing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1td336d",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_22brmzu",
+                              "name": "lilafromyoutube"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1td336d",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1td336d",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_22brmzu",
+                              "name": "lilafromyoutube"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_2209o4",
+                        "name": "u_lilafromyoutube",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1td336d",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_22brmzu",
+                              "name": "lilafromyoutube"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1td336d",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1td336d",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_22brmzu",
+                              "name": "lilafromyoutube"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1td336d",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sail",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "editing"
+                        },
+                        "profile": {
+                          "id": "t2_22brmzu",
+                          "name": "lilafromyoutube"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uldmjk",
+                      "createdAt": "2026-07-02T09:42:19.638000+0000",
+                      "postTitle": "Ai tools for video editing",
+                      "url": "https://www.reddit.com/r/contentcreation/comments/1uldmjk/ai_tools_for_video_editing/",
+                      "content": {
+                        "markdown": "Hello fellow creators. What are some of the best ai tools/platform you have been using for your post production ? Eg : cuts, captions, multiple shots, video editing, color grading. Also open to paid options.\n\n  \nJust need the best easy to use platform",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hello fellow creators. What are some of the best ai tools/platform you have been using for your post production ? Eg : cuts, captions, multiple shots, video editing, color grading. Also open to paid options.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Just need the best easy to use platform\"}],\"e\":\"par\"}]}",
+                        "html": "Hello fellow creators. What are some of the best ai tools/platform you have been using for your post production ? Eg : cuts, captions, multiple shots, video editing, color grading. Also open to paid options.\nJust need the best easy to use platform",
+                        "preview": "Hello fellow creators. What are some of the best ai tools/platform you have been using for your post production ? Eg : cuts, captions, multiple shots, video editing, color grading. Also open to paid options. Just need the best easy to use platform"
+                      },
+                      "domain": "self.contentcreation",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 16,
+                      "authorInfo": {
+                        "id": "t2_5kck2trs",
+                        "name": "Left_Ad_3132",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/d6410c63-05e9-4d68-880e-d0a419b43f67-headshot.png?auto=webp&s=b5e74b1b5ad079643dc184714d9582e8519ae107",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/d6410c63-05e9-4d68-880e-d0a419b43f67-headshot.png?width=50&height=50&auto=webp&s=2ff0f4e4325be14e11e3c18457d2608fb03cf877",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/d6410c63-05e9-4d68-880e-d0a419b43f67.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "NEW",
+                      "permalink": "/r/contentcreation/comments/1uldmjk/ai_tools_for_video_editing/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2za8i",
+                        "name": "contentcreation",
+                        "prefixedName": "r/contentcreation",
+                        "isQuarantined": false,
+                        "title": "All Things Content Creation!",
+                        "type": "PUBLIC",
+                        "subscribersCount": 27200,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2za8i/styles/communityIcon_9qn1de0ekzu31.png?width=64&frame=1&auto=webp&s=e59d0c0d3d6454fdbfd9e536725c92fb8d3990a6",
+                          "primaryColor": "#5A74CC",
+                          "legacyPrimaryColor": "#7E53C1"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/contentcreation/comments/1uldmjk/ai_tools_for_video_editing/",
+                        "expiresAt": "2026-07-21T09:45:44.564811+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2za8i",
+                        "name": "contentcreation",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uldmjk",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Ai tools for video editing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2za8i",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "contentcreation"
+                            },
+                            "profile": {
+                              "id": "t2_5kck2trs",
+                              "name": "Left_Ad_3132"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uldmjk",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uldmjk",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Ai tools for video editing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2za8i",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "contentcreation"
+                            },
+                            "profile": {
+                              "id": "t2_5kck2trs",
+                              "name": "Left_Ad_3132"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_3rdel7",
+                        "name": "u_Left_Ad_3132",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uldmjk",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Ai tools for video editing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2za8i",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "contentcreation"
+                            },
+                            "profile": {
+                              "id": "t2_5kck2trs",
+                              "name": "Left_Ad_3132"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uldmjk",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uldmjk",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Ai tools for video editing",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2za8i",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "contentcreation"
+                            },
+                            "profile": {
+                              "id": "t2_5kck2trs",
+                              "name": "Left_Ad_3132"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1uldmjk",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Ai tools for video editing",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2za8i",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "contentcreation"
+                        },
+                        "profile": {
+                          "id": "t2_5kck2trs",
+                          "name": "Left_Ad_3132"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uytnfp",
+                      "createdAt": "2026-07-17T08:21:42.419000+0000",
+                      "postTitle": "What’s actually working for AI-assisted editing right now, curious what people are using",
+                      "url": "https://www.reddit.com/r/VideoEditingTips/comments/1uytnfp/whats_actually_working_for_aiassisted_editing/",
+                      "content": {
+                        "markdown": "I’ve been trying to speed up my workflow lately and have been experimenting with AI tools for the parts that used to eat up the most time mostly generating rough scene drafts from a script, and cleaning up shaky or cluttered footage before the real edit begins. I use filmora’s AI text to video for the early drafts and the object remover for the cleanup so that I can save myself a good chunk of time on the boring parts and focus on the actual creative editing. I'm curious what the rest of you are running for this kind of stuff. Especially if you've found something better on the image to video side, that's the part I'm not 100% happy with yet.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been trying to speed up my workflow lately and have been experimenting with AI tools for the parts that used to eat up the most time mostly generating rough scene drafts from a script, and cleaning up shaky or cluttered footage before the real edit begins. I use filmora\\u2019s AI text to video for the early drafts and the object remover for the cleanup so that I can save myself a good chunk of time on the boring parts and focus on the actual creative editing. I'm curious what the rest of you are running for this kind of stuff. Especially if you've found something better on the image to video side, that's the part I'm not 100% happy with yet.\"}],\"e\":\"par\"}]}",
+                        "html": "I’ve been trying to speed up my workflow lately and have been experimenting with AI tools for the parts that used to eat up the most time mostly generating rough scene drafts from a script, and cleaning up shaky or cluttered footage before the real edit begins. I use filmora’s AI text to video for the early drafts and the object remover for the cleanup so that I can save myself a good chunk of time on the boring parts and focus on the actual creative editing. I'm curious what the rest of you are running for this kind of stuff. Especially if you've found something better on the image to video side, that's the part I'm not 100% happy with yet.",
+                        "preview": "I’ve been trying to speed up my workflow lately and have been experimenting with AI tools for the parts that used to eat up the most time mostly generating rough scene drafts from a script, and cleaning up shaky or cluttered footage before the real edit begins. I use filmora’s AI text to video for t"
+                      },
+                      "domain": "self.VideoEditingTips",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 6,
+                      "authorInfo": {
+                        "id": "t2_2inv6rl4x5",
+                        "name": "MajorCauliflower5994",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditingTips/comments/1uytnfp/whats_actually_working_for_aiassisted_editing/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3kcz5",
+                        "name": "VideoEditingTips",
+                        "prefixedName": "r/VideoEditingTips",
+                        "isQuarantined": false,
+                        "title": "Video Editing Tutorials",
+                        "type": "PUBLIC",
+                        "subscribersCount": 9828,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_3kcz5/styles/communityIcon_5lxenz0yxdle1.png?width=64&frame=1&auto=webp&s=c1f9691863802feed063176eddc2534a1550b983",
+                          "legacyPrimaryColor": "#222222"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditingTips/comments/1uytnfp/whats_actually_working_for_aiassisted_editing/",
+                        "expiresAt": "2026-07-21T09:45:44.564799+0000"
+                      },
+                      "upvoteRatio": 0.4444444444444444,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3kcz5",
+                        "name": "VideoEditingTips",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1uytnfp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What’s actually working for AI-assisted editing right now, curious what people are using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_2inv6rl4x5",
+                              "name": "MajorCauliflower5994"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uytnfp",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1uytnfp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What’s actually working for AI-assisted editing right now, curious what people are using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_2inv6rl4x5",
+                              "name": "MajorCauliflower5994"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_j0gffa",
+                        "name": "u_MajorCauliflower5994",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1uytnfp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What’s actually working for AI-assisted editing right now, curious what people are using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_2inv6rl4x5",
+                              "name": "MajorCauliflower5994"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uytnfp",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1uytnfp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What’s actually working for AI-assisted editing right now, curious what people are using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_2inv6rl4x5",
+                              "name": "MajorCauliflower5994"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1uytnfp",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "What’s actually working for AI-assisted editing right now, curious what people are using",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3kcz5",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditingTips"
+                        },
+                        "profile": {
+                          "id": "t2_2inv6rl4x5",
+                          "name": "MajorCauliflower5994"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1tccbvf",
+                      "createdAt": "2026-05-13T20:46:25.811000+0000",
+                      "postTitle": "Is there actually an ai video editor that does the editing FOR you?",
+                      "url": "https://www.reddit.com/r/aitubers/comments/1tccbvf/is_there_actually_an_ai_video_editor_that_does/",
+                      "content": {
+                        "markdown": "I feel like i've been gaslit by the marketing because every tool i've tested calls itself an \"ai video editor\" but when i open it, it's a timeline with a cursor. and i still have to drag clips, pick where the captions go, choose the b-roll, decide the cuts.\n\nThe only \"ai\" part is autocaptioning and maybe a magic-cut feature that removes silences.\n\nWhat I actually need right now for my work is to paste a script, get back a finished video. no timeline, no nothing, and definitely not a static avatar reading the script either, that's something else entirely. \n\nI saw some people here mention Argil and Heygen among others but I am yet to test any.\n\n\r\n\nis the real category just \"ai video generators\" and \"ai video editors\" is mostly marketing?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I feel like i've been gaslit by the marketing because every tool i've tested calls itself an \\\"ai video editor\\\" but when i open it, it's a timeline with a cursor. and i still have to drag clips, pick where the captions go, choose the b-roll, decide the cuts.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The only \\\"ai\\\" part is autocaptioning and maybe a magic-cut feature that removes silences.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What I actually need right now for my work is to paste a script, get back a finished video. no timeline, no nothing, and definitely not a static avatar reading the script either, that's something else entirely.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I saw some people here mention Argil and Heygen among others but I am yet to test any.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"is the real category just \\\"ai video generators\\\" and \\\"ai video editors\\\" is mostly marketing?\"}],\"e\":\"par\"}]}",
+                        "html": "I feel like i've been gaslit by the marketing because every tool i've tested calls itself an \"ai video editor\" but when i open it, it's a timeline with a cursor. and i still have to drag clips, pick where the captions go, choose the b-roll, decide the cuts.\nThe only \"ai\" part is autocaptioning and maybe a magic-cut feature that removes silences.\nWhat I actually need right now for my work is to paste a script, get back a finished video. no timeline, no nothing, and definitely not a static avatar reading the script either, that's something else entirely. \nI saw some people here mention Argil and Heygen among others but I am yet to test any.\nis the real category just \"ai video generators\" and \"ai video editors\" is mostly marketing?",
+                        "preview": "I feel like i've been gaslit by the marketing because every tool i've tested calls itself an \"ai video editor\" but when i open it, it's a timeline with a cursor. and i still have to drag clips, pick where the captions go, choose the b-roll, decide the cuts. The only \"ai\" part is autocaptioning and m"
+                      },
+                      "domain": "self.aitubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 44,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECHNICAL QUESTION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECHNICAL QUESTION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "8233c42c-4dec-11f0-9528-7257b961fe9b",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_3ujwf0bo",
+                        "name": "dettol99perc",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/aitubers/comments/1tccbvf/is_there_actually_an_ai_video_editor_that_does/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "prefixedName": "r/aitubers",
+                        "isQuarantined": false,
+                        "title": "AITubers - The Premiere AI Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 25821,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_8lopsj/styles/communityIcon_8uxr26izi28f1.png?width=64&frame=1&auto=webp&s=8b5badb1241b3d1fc2fbe3c9d56a341c36997bde",
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_8lopsj/styles/bannerBackgroundImage_6tjdm7bz728f1.png?frame=1&auto=webp&s=cd997f65e17a370a1ebf2a1f84eb440d6c0c13ef"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/aitubers/comments/1tccbvf/is_there_actually_an_ai_video_editor_that_does/",
+                        "expiresAt": "2026-07-21T09:45:44.564839+0000"
+                      },
+                      "upvoteRatio": 0.45454545454545453,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tccbvf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is there actually an ai video editor that does the editing FOR you?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3ujwf0bo",
+                              "name": "dettol99perc"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1tccbvf",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tccbvf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is there actually an ai video editor that does the editing FOR you?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3ujwf0bo",
+                              "name": "dettol99perc"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_12510y",
+                        "name": "u_dettol99perc",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tccbvf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is there actually an ai video editor that does the editing FOR you?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3ujwf0bo",
+                              "name": "dettol99perc"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1tccbvf",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tccbvf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is there actually an ai video editor that does the editing FOR you?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3ujwf0bo",
+                              "name": "dettol99perc"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1tccbvf",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Is there actually an ai video editor that does the editing FOR you?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_8lopsj",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "aitubers"
+                        },
+                        "profile": {
+                          "id": "t2_3ujwf0bo",
+                          "name": "dettol99perc"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1pv51lj",
+                      "createdAt": "2025-12-25T04:17:11.534000+0000",
+                      "editedAt": "2025-12-25T04:24:32.950000+0000",
+                      "postTitle": "AI video editors: worth it?",
+                      "url": "https://www.reddit.com/r/aitubers/comments/1pv51lj/ai_video_editors_worth_it/",
+                      "content": {
+                        "markdown": "Hi everyone 👋\nQuick question for those of you who produce and edit videos regularly:\nDo you use any AI-powered video editing tools (like automatic editors, \"direct\", etc.) in your workflow?\nIf yes:\nWhich tools are you using?\nWhat parts of the editing process are handled by AI (cuts, pacing, captions, B-roll, transitions, storytelling, etc.)?\nRoughly how much time does AI save compared to a fully manual edit?\nFor example: a 1–2 hour manual edit → X minutes/hours with AI\nI’m especially curious about real-world results, not marketing claims — what actually works and what doesn’t.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi everyone \\ud83d\\udc4b Quick question for those of you who produce and edit videos regularly: Do you use any AI-powered video editing tools (like automatic editors, \\\"direct\\\", etc.) in your workflow? If yes: Which tools are you using? What parts of the editing process are handled by AI (cuts, pacing, captions, B-roll, transitions, storytelling, etc.)? Roughly how much time does AI save compared to a fully manual edit? For example: a 1\\u20132 hour manual edit \\u2192 X minutes/hours with AI I\\u2019m especially curious about real-world results, not marketing claims \\u2014 what actually works and what doesn\\u2019t.\"}],\"e\":\"par\"}]}",
+                        "html": "Hi everyone 👋\nQuick question for those of you who produce and edit videos regularly:\nDo you use any AI-powered video editing tools (like automatic editors, \"direct\", etc.) in your workflow?\nIf yes:\nWhich tools are you using?\nWhat parts of the editing process are handled by AI (cuts, pacing, captions, B-roll, transitions, storytelling, etc.)?\nRoughly how much time does AI save compared to a fully manual edit?\nFor example: a 1–2 hour manual edit → X minutes/hours with AI\nI’m especially curious about real-world results, not marketing claims — what actually works and what doesn’t.",
+                        "preview": "Hi everyone 👋 Quick question for those of you who produce and edit videos regularly: Do you use any AI-powered video editing tools (like automatic editors, \"direct\", etc.) in your workflow? If yes: Which tools are you using? What parts of the editing process are handled by AI (cuts, pacing, captions"
+                      },
+                      "domain": "self.aitubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 4,
+                      "commentCount": 25,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECHNICAL QUESTION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECHNICAL QUESTION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "8233c42c-4dec-11f0-9528-7257b961fe9b",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_3jngzkwv",
+                        "name": "julianoosantoos",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/bcf0211e-afb0-43aa-bea2-e34d02f7f799-headshot.png?auto=webp&s=165056a5999539276583e607b31c6a8cc91f11a6",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/bcf0211e-afb0-43aa-bea2-e34d02f7f799-headshot.png?width=50&height=50&auto=webp&s=36cb5c717bae96cb88991ad1d65fa1b859fdc0b7",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/bcf0211e-afb0-43aa-bea2-e34d02f7f799.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/aitubers/comments/1pv51lj/ai_video_editors_worth_it/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "prefixedName": "r/aitubers",
+                        "isQuarantined": false,
+                        "title": "AITubers - The Premiere AI Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 25821,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_8lopsj/styles/communityIcon_8uxr26izi28f1.png?width=64&frame=1&auto=webp&s=8b5badb1241b3d1fc2fbe3c9d56a341c36997bde",
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_8lopsj/styles/bannerBackgroundImage_6tjdm7bz728f1.png?frame=1&auto=webp&s=cd997f65e17a370a1ebf2a1f84eb440d6c0c13ef"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/aitubers/comments/1pv51lj/ai_video_editors_worth_it/",
+                        "expiresAt": "2026-07-21T09:45:44.564908+0000"
+                      },
+                      "upvoteRatio": 0.6666666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1pv51lj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editors: worth it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3jngzkwv",
+                              "name": "julianoosantoos"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1pv51lj",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1pv51lj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editors: worth it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3jngzkwv",
+                              "name": "julianoosantoos"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_zatq8",
+                        "name": "u_julianoosantoos",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1pv51lj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editors: worth it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3jngzkwv",
+                              "name": "julianoosantoos"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1pv51lj",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1pv51lj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "AI video editors: worth it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_3jngzkwv",
+                              "name": "julianoosantoos"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1pv51lj",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "AI video editors: worth it?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_8lopsj",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "aitubers"
+                        },
+                        "profile": {
+                          "id": "t2_3jngzkwv",
+                          "name": "julianoosantoos"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1rqwarj",
+                      "createdAt": "2026-03-11T15:06:07.422000+0000",
+                      "postTitle": "Do you think AI will change the video editing industry?",
+                      "url": "https://www.reddit.com/r/editing/comments/1rqwarj/do_you_think_ai_will_change_the_video_editing/",
+                      "content": {
+                        "markdown": "Automatic editing, AI-generated graphics, AI presenters, and script-to-video platforms are just a few of the rapidly evolving AI video capabilities.  \n  \nWhile some feel professional editing will always require human creativity, others think these tools will replace a lot of editing effort.  \n  \nWhat impact do you think AI will have on the industry in the next years, editors?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Automatic editing, AI-generated graphics, AI presenters, and script-to-video platforms are just a few of the rapidly evolving AI video capabilities.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"While some feel professional editing will always require human creativity, others think these tools will replace a lot of editing effort.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What impact do you think AI will have on the industry in the next years, editors?\"}],\"e\":\"par\"}]}",
+                        "html": "Automatic editing, AI-generated graphics, AI presenters, and script-to-video platforms are just a few of the rapidly evolving AI video capabilities.  \nWhile some feel professional editing will always require human creativity, others think these tools will replace a lot of editing effort.  \nWhat impact do you think AI will have on the industry in the next years, editors?",
+                        "preview": "Automatic editing, AI-generated graphics, AI presenters, and script-to-video platforms are just a few of the rapidly evolving AI video capabilities. While some feel professional editing will always require human creativity, others think these tools will replace a lot of editing effort. What impact d"
+                      },
+                      "domain": "self.editing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "awardings": [
+                        {
+                          "award": {
+                            "id": "award_free_bravo",
+                            "name": "精彩",
+                            "tags": [
+                              "award:quick_give",
+                              "award:unlimited_free",
+                              "award:legacy",
+                              "award:sort:10"
+                            ],
+                            "static_icon_16": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_16.png",
+                              "dimensions": {
+                                "width": 16,
+                                "height": 16
+                              }
+                            },
+                            "static_icon_24": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_24.png",
+                              "dimensions": {
+                                "width": 24,
+                                "height": 24
+                              }
+                            },
+                            "static_icon_32": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_32.png",
+                              "dimensions": {
+                                "width": 32,
+                                "height": 32
+                              }
+                            },
+                            "static_icon_48": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_48.png",
+                              "dimensions": {
+                                "width": 48,
+                                "height": 48
+                              }
+                            },
+                            "static_icon_64": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_64.png",
+                              "dimensions": {
+                                "width": 64,
+                                "height": 64
+                              }
+                            }
+                          },
+                          "total": 1
+                        }
+                      ],
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 18,
+                      "commentCount": 33,
+                      "authorInfo": {
+                        "id": "t2_26sy42tff1",
+                        "name": "Content-Vanilla6951"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/editing/comments/1rqwarj/do_you_think_ai_will_change_the_video_editing/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sail",
+                        "name": "editing",
+                        "prefixedName": "r/editing",
+                        "isQuarantined": false,
+                        "title": "Editing: Post-Production Articles ",
+                        "type": "PUBLIC",
+                        "subscribersCount": 56659,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "legacyPrimaryColor": "#0DD3BB"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/editing/comments/1rqwarj/do_you_think_ai_will_change_the_video_editing/",
+                        "expiresAt": "2026-07-21T09:45:44.564787+0000"
+                      },
+                      "upvoteRatio": 0.8461538461538461,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sail",
+                        "name": "editing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1rqwarj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Do you think AI will change the video editing industry?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rqwarj",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1rqwarj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Do you think AI will change the video editing industry?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rqwarj",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI video editing tool worth it",
+                              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1rqwarj",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Do you think AI will change the video editing industry?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI video editing tool worth it",
+                          "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1rqwarj",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Do you think AI will change the video editing industry?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sail",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "editing"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI video editing tool worth it",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI video editing tool worth it",
+                        "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI video editing tool worth it",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI video editing tool worth it",
+                      "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI video editing tool worth it",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI video editing tool worth it",
+                      "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI video editing tool worth it",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI video editing tool worth it",
+                      "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI video editing tool worth it",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI video editing tool worth it",
+                      "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "AI video editing tool worth it",
+              "queryID": "16a1311c-0e34-4c78-8eff-9b4e572a6ac0"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

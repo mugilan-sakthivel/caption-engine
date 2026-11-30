@@ -1,0 +1,3382 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1sxe0qm",
+                      "createdAt": "2026-04-27T19:30:27.078000+0000",
+                      "postTitle": "Opus Clip? Anyone use it yet?",
+                      "url": "https://www.reddit.com/r/podcasting/comments/1sxe0qm/opus_clip_anyone_use_it_yet/",
+                      "content": {
+                        "markdown": "My audio podcast growth has been good, but really struggling on the YouTube/video side of things. I'm considering launching a clipping strategy to see what happens. Anyone out there try OpusClip? Would love to hear your thoughts. \n\nTHANKS!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"My audio podcast growth has been good, but really struggling on the YouTube/video side of things. I'm considering launching a clipping strategy to see what happens. Anyone out there try OpusClip? Would love to hear your thoughts.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"THANKS!\"}],\"e\":\"par\"}]}",
+                        "html": "My audio podcast growth has been good, but really struggling on the YouTube/video side of things. I'm considering launching a clipping strategy to see what happens. Anyone out there try OpusClip? Would love to hear your thoughts. \nTHANKS!",
+                        "preview": "My audio podcast growth has been good, but really struggling on the YouTube/video side of things. I'm considering launching a clipping strategy to see what happens. Anyone out there try OpusClip? Would love to hear your thoughts. THANKS!"
+                      },
+                      "domain": "self.podcasting",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "awardings": [
+                        {
+                          "award": {
+                            "id": "award_free_popcorn_2",
+                            "name": "吃瓜",
+                            "tags": [
+                              "award:legacy",
+                              "award:unlimited_free",
+                              "award:sort:50",
+                              "award:quick_give"
+                            ],
+                            "static_icon_16": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_16.png",
+                              "dimensions": {
+                                "width": 16,
+                                "height": 16
+                              }
+                            },
+                            "static_icon_24": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_24.png",
+                              "dimensions": {
+                                "width": 24,
+                                "height": 24
+                              }
+                            },
+                            "static_icon_32": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_32.png",
+                              "dimensions": {
+                                "width": 32,
+                                "height": 32
+                              }
+                            },
+                            "static_icon_48": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_48.png",
+                              "dimensions": {
+                                "width": 48,
+                                "height": 48
+                              }
+                            },
+                            "static_icon_64": {
+                              "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/Popcorn_64.png",
+                              "dimensions": {
+                                "width": 64,
+                                "height": 64
+                              }
+                            }
+                          },
+                          "total": 1
+                        }
+                      ],
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 52,
+                      "authorInfo": {
+                        "id": "t2_kpgea4i4",
+                        "name": "DreamInADream24fps",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_76ldqx/styles/profileIcon_0prsoc8cuqxg1.jpeg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=eda6e6dc617719ee0a5e023afbed0cff260d0212",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_76ldqx/styles/profileIcon_0prsoc8cuqxg1.jpeg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=1adcf228aeed0dd57bc50f0b2646852bc42c17db",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/podcasting/comments/1sxe0qm/opus_clip_anyone_use_it_yet/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2s41r",
+                        "name": "podcasting",
+                        "prefixedName": "r/podcasting",
+                        "isQuarantined": false,
+                        "title": "/r/podcasting: Podcast News and Discussion for Podcasters and Their Podcasts",
+                        "type": "PUBLIC",
+                        "subscribersCount": 187641,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2s41r/styles/communityIcon_szc07q2ba6s31.png?width=64&frame=1&auto=webp&s=c18083da0d46628ad861bfbbb3451ba1e475dfb0",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2s41r/styles/bannerBackgroundImage_floxy7enxyt01.png?frame=1&auto=webp&s=748e4dff6c3a23ae03a17ec4477516d786b49132"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/podcasting/comments/1sxe0qm/opus_clip_anyone_use_it_yet/",
+                        "expiresAt": "2026-07-21T09:45:31.735884+0000"
+                      },
+                      "upvoteRatio": 0.875,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2s41r",
+                        "name": "podcasting",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1sxe0qm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Opus Clip? Anyone use it yet?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s41r",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "podcasting"
+                            },
+                            "profile": {
+                              "id": "t2_kpgea4i4",
+                              "name": "DreamInADream24fps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sxe0qm",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1sxe0qm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Opus Clip? Anyone use it yet?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s41r",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "podcasting"
+                            },
+                            "profile": {
+                              "id": "t2_kpgea4i4",
+                              "name": "DreamInADream24fps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_76ldqx",
+                        "name": "u_DreamInADream24fps",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1sxe0qm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Opus Clip? Anyone use it yet?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s41r",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "podcasting"
+                            },
+                            "profile": {
+                              "id": "t2_kpgea4i4",
+                              "name": "DreamInADream24fps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sxe0qm",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1sxe0qm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Opus Clip? Anyone use it yet?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2s41r",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "podcasting"
+                            },
+                            "profile": {
+                              "id": "t2_kpgea4i4",
+                              "name": "DreamInADream24fps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1sxe0qm",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Opus Clip? Anyone use it yet?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2s41r",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "podcasting"
+                        },
+                        "profile": {
+                          "id": "t2_kpgea4i4",
+                          "name": "DreamInADream24fps"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u5jc9u",
+                      "createdAt": "2026-06-14T12:02:14.361000+0000",
+                      "postTitle": "Can you share good alternatives of Opus Clip",
+                      "url": "https://www.reddit.com/r/YouTubeCreators/comments/1u5jc9u/can_you_share_good_alternatives_of_opus_clip/",
+                      "content": {
+                        "markdown": "Hey guys,\n\nI’ve been creating long-form YouTube videos for a while and I’m getting tired of the repurposing process. \n\nI tried Opus Clip, Castmagic, and even manual work with Claude, but almost every time the output feels generic, and I end up rewriting most of the text anyway.\n\nDoes anyone else face the same pain? Can you share alternatives and advantages of it",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hey guys,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been creating long-form YouTube videos for a while and I\\u2019m getting tired of the repurposing process.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I tried Opus Clip, Castmagic, and even manual work with Claude, but almost every time the output feels generic, and I end up rewriting most of the text anyway.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Does anyone else face the same pain? Can you share alternatives and advantages of it\"}],\"e\":\"par\"}]}",
+                        "html": "Hey guys,\nI’ve been creating long-form YouTube videos for a while and I’m getting tired of the repurposing process. \nI tried Opus Clip, Castmagic, and even manual work with Claude, but almost every time the output feels generic, and I end up rewriting most of the text anyway.\nDoes anyone else face the same pain? Can you share alternatives and advantages of it",
+                        "preview": "Hey guys, I’ve been creating long-form YouTube videos for a while and I’m getting tired of the repurposing process. I tried Opus Clip, Castmagic, and even manual work with Claude, but almost every time the output feels generic, and I end up rewriting most of the text anyway. Does anyone else face th"
+                      },
+                      "domain": "self.YouTubeCreators",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 19,
+                      "authorInfo": {
+                        "id": "t2_1upubxarha",
+                        "name": "yerassyldesign",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/YouTubeCreators/comments/1u5jc9u/can_you_share_good_alternatives_of_opus_clip/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2vpwi",
+                        "name": "YouTubeCreators",
+                        "prefixedName": "r/YouTubeCreators",
+                        "isQuarantined": false,
+                        "title": "YouTube Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 95581,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/YouTubeCreators/comments/1u5jc9u/can_you_share_good_alternatives_of_opus_clip/",
+                        "expiresAt": "2026-07-21T09:45:31.735873+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2vpwi",
+                        "name": "YouTubeCreators",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u5jc9u",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Can you share good alternatives of Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u5jc9u",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u5jc9u",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Can you share good alternatives of Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_f2d6cs",
+                        "name": "u_yerassyldesign",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u5jc9u",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Can you share good alternatives of Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u5jc9u",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u5jc9u",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Can you share good alternatives of Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vpwi",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "YouTubeCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1u5jc9u",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Can you share good alternatives of Opus Clip",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2vpwi",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "YouTubeCreators"
+                        },
+                        "profile": {
+                          "id": "t2_1upubxarha",
+                          "name": "yerassyldesign"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1rcfk20",
+                      "createdAt": "2026-02-23T11:59:21.180000+0000",
+                      "postTitle": "Looking for a free Opus Clip alternative",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1rcfk20/looking_for_a_free_opus_clip_alternative/",
+                      "content": {
+                        "markdown": "Hey everyone,\n\nI’ve been using Opus Clip for turning long videos into short clips, but I’m trying to find a free alternative that actually works well. Ideally something that can automatically detect good moments, add captions, and format for TikTok or Reels without a huge watermark.\n\nI don’t mind signing up for an account, I just don’t want something that locks everything behind a paywall after one export.\n\nWhat are you all using right now? Any solid free tools you’d recommend?\n\nAppreciate any suggestions 🙏",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hey everyone,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been using Opus Clip for turning long videos into short clips, but I\\u2019m trying to find a free alternative that actually works well. Ideally something that can automatically detect good moments, add captions, and format for TikTok or Reels without a huge watermark.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I don\\u2019t mind signing up for an account, I just don\\u2019t want something that locks everything behind a paywall after one export.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What are you all using right now? Any solid free tools you\\u2019d recommend?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Appreciate any suggestions \\ud83d\\ude4f\"}],\"e\":\"par\"}]}",
+                        "html": "Hey everyone,\nI’ve been using Opus Clip for turning long videos into short clips, but I’m trying to find a free alternative that actually works well. Ideally something that can automatically detect good moments, add captions, and format for TikTok or Reels without a huge watermark.\nI don’t mind signing up for an account, I just don’t want something that locks everything behind a paywall after one export.\nWhat are you all using right now? Any solid free tools you’d recommend?\nAppreciate any suggestions 🙏",
+                        "preview": "Hey everyone, I’ve been using Opus Clip for turning long videos into short clips, but I’m trying to find a free alternative that actually works well. Ideally something that can automatically detect good moments, add captions, and format for TikTok or Reels without a huge watermark. I don’t mind sign"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 73,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECH HELP",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECH HELP\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "5d70ed0c-bb01-11e8-9d6d-0ec68a99b12c",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_c1yc9jok",
+                        "name": "Chemical_Detail_607",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1rcfk20/looking_for_a_free_opus_clip_alternative/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707557,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1rcfk20/looking_for_a_free_opus_clip_alternative/",
+                        "expiresAt": "2026-07-21T09:45:31.735892+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rcfk20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Looking for a free Opus Clip alternative",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_c1yc9jok",
+                              "name": "Chemical_Detail_607"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rcfk20",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rcfk20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Looking for a free Opus Clip alternative",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_c1yc9jok",
+                              "name": "Chemical_Detail_607"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_4e4052",
+                        "name": "u_Chemical_Detail_607",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rcfk20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Looking for a free Opus Clip alternative",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_c1yc9jok",
+                              "name": "Chemical_Detail_607"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rcfk20",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rcfk20",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Looking for a free Opus Clip alternative",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_c1yc9jok",
+                              "name": "Chemical_Detail_607"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1rcfk20",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Looking for a free Opus Clip alternative",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_c1yc9jok",
+                          "name": "Chemical_Detail_607"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1sqrbbs",
+                      "createdAt": "2026-04-20T14:40:29.906000+0000",
+                      "postTitle": "Are there any alternatives to Opus Clip?",
+                      "url": "https://www.reddit.com/r/AIVideoCut/comments/1sqrbbs/are_there_any_alternatives_to_opus_clip/",
+                      "content": {
+                        "markdown": "Are there any Hello，everyone,\n\nI’ve been using Opus Clip and CapCut to create my videos. What I value most about Opus Clip is its ability to turn long videos into short clips, but AI’s understanding of context is still limited. It often cuts at random or awkward moments. I’ve spent a lot of credits without getting the results I want, and I don’t have control over what gets generated. Its virality score isn’t entirely reliable either. I don’t want AI deciding which content is worth sharing.\n\nAs for CapCut, many features that used to be free have started charging this year. Even though I already have a subscription, I still need to use additional credits, which is frustrating.\n\nSo I started testing other AI tools, and Wayin Video is one of them. It has the key feature I need from Opus Clip，turning long videos into short clips. But it has the same issue， its understanding of context still doesn’t fully satisfy me. And like other AI editing tools, it doesn’t support fine editing such as color grading, audio adjustments, or more advanced effects. It’s mainly for basic creation, though for simple livestream clips, that’s acceptable. One advantage is that it allows custom clip selection. You can input keywords to locate specific parts of the video, which at least lets me decide what content is worth turning into a standalone clip.\n\nHowever, I’m conflicted because almost all AI editing tools require uploading content to the cloud. I still worry about privacy. Even though they support links, we all know that relying on links usually limits you to rough secondary edits, which is concerning.\n\nDoes anyone have other tools to recommend? I’m thinking about trying Klap next—has anyone used it? Open to discussion. I’m willing to pay, I just don’t want to keep paying repeatedly for overlapping tools.\n\nAppreciate any suggestions！alternatives to Opus Clip?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Are there any Hello\\uff0ceveryone,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been using Opus Clip and CapCut to create my videos. What I value most about Opus Clip is its ability to turn long videos into short clips, but AI\\u2019s understanding of context is still limited. It often cuts at random or awkward moments. I\\u2019ve spent a lot of credits without getting the results I want, and I don\\u2019t have control over what gets generated. Its virality score isn\\u2019t entirely reliable either. I don\\u2019t want AI deciding which content is worth sharing.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"As for CapCut, many features that used to be free have started charging this year. Even though I already have a subscription, I still need to use additional credits, which is frustrating.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So I started testing other AI tools, and Wayin Video is one of them. It has the key feature I need from Opus Clip\\uff0cturning long videos into short clips. But it has the same issue\\uff0c its understanding of context still doesn\\u2019t fully satisfy me. And like other AI editing tools, it doesn\\u2019t support fine editing such as color grading, audio adjustments, or more advanced effects. It\\u2019s mainly for basic creation, though for simple livestream clips, that\\u2019s acceptable. One advantage is that it allows custom clip selection. You can input keywords to locate specific parts of the video, which at least lets me decide what content is worth turning into a standalone clip.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"However, I\\u2019m conflicted because almost all AI editing tools require uploading content to the cloud. I still worry about privacy. Even though they support links, we all know that relying on links usually limits you to rough secondary edits, which is concerning.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Does anyone have other tools to recommend? I\\u2019m thinking about trying Klap next\\u2014has anyone used it? Open to discussion. I\\u2019m willing to pay, I just don\\u2019t want to keep paying repeatedly for overlapping tools.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Appreciate any suggestions\\uff01alternatives to Opus Clip?\"}],\"e\":\"par\"}]}",
+                        "html": "Are there any Hello，everyone,\nI’ve been using Opus Clip and CapCut to create my videos. What I value most about Opus Clip is its ability to turn long videos into short clips, but AI’s understanding of context is still limited. It often cuts at random or awkward moments. I’ve spent a lot of credits without getting the results I want, and I don’t have control over what gets generated. Its virality score isn’t entirely reliable either. I don’t want AI deciding which content is worth sharing.\nAs for CapCut, many features that used to be free have started charging this year. Even though I already have a subscription, I still need to use additional credits, which is frustrating.\nSo I started testing other AI tools, and Wayin Video is one of them. It has the key feature I need from Opus Clip，turning long videos into short clips. But it has the same issue， its understanding of context still doesn’t fully satisfy me. And like other AI editing tools, it doesn’t support fine editing such as color grading, audio adjustments, or more advanced effects. It’s mainly for basic creation, though for simple livestream clips, that’s acceptable. One advantage is that it allows custom clip selection. You can input keywords to locate specific parts of the video, which at least lets me decide what content is worth turning into a standalone clip.\nHowever, I’m conflicted because almost all AI editing tools require uploading content to the cloud. I still worry about privacy. Even though they support links, we all know that relying on links usually limits you to rough secondary edits, which is concerning.\nDoes anyone have other tools to recommend? I’m thinking about trying Klap next—has anyone used it? Open to discussion. I’m willing to pay, I just don’t want to keep paying repeatedly for overlapping tools.\nAppreciate any suggestions！alternatives to Opus Clip?",
+                        "preview": "Are there any Hello，everyone, I’ve been using Opus Clip and CapCut to create my videos. What I value most about Opus Clip is its ability to turn long videos into short clips, but AI’s understanding of context is still limited. It often cuts at random or awkward moments. I’ve spent a lot of credits w"
+                      },
+                      "domain": "self.AIVideoCut",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 25,
+                      "authorInfo": {
+                        "id": "t2_244mhmg07o",
+                        "name": "Vegetable_Tree_7374",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e736fbb3-6187-4024-a21c-efab12f36a22-headshot.png?auto=webp&s=214b814dd364f2b3df2926ce0e7c567960f044a3",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e736fbb3-6187-4024-a21c-efab12f36a22-headshot.png?width=50&height=50&auto=webp&s=fd994bab1e99f5b68840178cb0828e6e5006e19a",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/e736fbb3-6187-4024-a21c-efab12f36a22.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/AIVideoCut/comments/1sqrbbs/are_there_any_alternatives_to_opus_clip/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_bogdz9",
+                        "name": "AIVideoCut",
+                        "prefixedName": "r/AIVideoCut",
+                        "isQuarantined": false,
+                        "title": "AIVideoCut",
+                        "type": "PUBLIC",
+                        "subscribersCount": 129,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_bogdz9/styles/communityIcon_dmtnac8xu0hd1.png?width=64&frame=1&auto=webp&s=524e44626ebd864673177b4bbace9541dd1f1355",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_bogdz9/styles/bannerBackgroundImage_mkro0a5zv0hd1.png?frame=1&auto=webp&s=7fad3c24c4b5d4d5fc8b2282e92790a43b87340e"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "[New output modes are available](https://www.aivideocut.com/blog/meet-new-set-of-output-types)! Try them out :)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"link\",\"t\":\"New output modes are available\",\"u\":\"https://www.aivideocut.com/blog/meet-new-set-of-output-types\"},{\"e\":\"text\",\"t\":\"! Try them out :)\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "hamster",
+                            "url": "https://emoji.redditmedia.com/63xo3dun1guz_t5_3nqvj/hamster"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/AIVideoCut/comments/1sqrbbs/are_there_any_alternatives_to_opus_clip/",
+                        "expiresAt": "2026-07-21T09:45:31.735868+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_bogdz9",
+                        "name": "AIVideoCut",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sqrbbs",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Are there any alternatives to Opus Clip?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bogdz9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIVideoCut"
+                            },
+                            "profile": {
+                              "id": "t2_244mhmg07o",
+                              "name": "Vegetable_Tree_7374"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sqrbbs",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sqrbbs",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Are there any alternatives to Opus Clip?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bogdz9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIVideoCut"
+                            },
+                            "profile": {
+                              "id": "t2_244mhmg07o",
+                              "name": "Vegetable_Tree_7374"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_g50w5w",
+                        "name": "u_Vegetable_Tree_7374",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sqrbbs",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Are there any alternatives to Opus Clip?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bogdz9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIVideoCut"
+                            },
+                            "profile": {
+                              "id": "t2_244mhmg07o",
+                              "name": "Vegetable_Tree_7374"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sqrbbs",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1sqrbbs",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Are there any alternatives to Opus Clip?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_bogdz9",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIVideoCut"
+                            },
+                            "profile": {
+                              "id": "t2_244mhmg07o",
+                              "name": "Vegetable_Tree_7374"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1sqrbbs",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Are there any alternatives to Opus Clip?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_bogdz9",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "AIVideoCut"
+                        },
+                        "profile": {
+                          "id": "t2_244mhmg07o",
+                          "name": "Vegetable_Tree_7374"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1s2b7i7",
+                      "createdAt": "2026-03-24T11:32:22.773000+0000",
+                      "postTitle": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+                      "url": "https://www.reddit.com/r/editing/comments/1s2b7i7/what_do_you_guys_actually_think_about_tools_like/",
+                      "content": {
+                        "markdown": "been seeing it everywhere lately. curious if people actually use it or if it's just hype. does it save time or is the output still mid?\n\ngenuinely asking — worth paying for or nah?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"been seeing it everywhere lately. curious if people actually use it or if it's just hype. does it save time or is the output still mid?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"genuinely asking \\u2014 worth paying for or nah?\"}],\"e\":\"par\"}]}",
+                        "html": "been seeing it everywhere lately. curious if people actually use it or if it's just hype. does it save time or is the output still mid?\ngenuinely asking — worth paying for or nah?",
+                        "preview": "been seeing it everywhere lately. curious if people actually use it or if it's just hype. does it save time or is the output still mid? genuinely asking — worth paying for or nah?"
+                      },
+                      "domain": "self.editing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 14,
+                      "authorInfo": {
+                        "id": "t2_26jbpzo023",
+                        "name": "Plastic_Race3978",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/182e9367-d9ec-468b-b3fe-9db79c9b3cb2-headshot.png?auto=webp&s=9ff21f7b6139a923c6b62a760c249778a4237871",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/182e9367-d9ec-468b-b3fe-9db79c9b3cb2-headshot.png?width=50&height=50&auto=webp&s=e2483dd1404d935a31d82939f2c5ce07b282ba39",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/182e9367-d9ec-468b-b3fe-9db79c9b3cb2.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/editing/comments/1s2b7i7/what_do_you_guys_actually_think_about_tools_like/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sail",
+                        "name": "editing",
+                        "prefixedName": "r/editing",
+                        "isQuarantined": false,
+                        "title": "Editing: Post-Production Articles ",
+                        "type": "PUBLIC",
+                        "subscribersCount": 56659,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "legacyPrimaryColor": "#0DD3BB"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/editing/comments/1s2b7i7/what_do_you_guys_actually_think_about_tools_like/",
+                        "expiresAt": "2026-07-21T09:45:31.735919+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sail",
+                        "name": "editing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1s2b7i7",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_26jbpzo023",
+                              "name": "Plastic_Race3978"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1s2b7i7",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1s2b7i7",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_26jbpzo023",
+                              "name": "Plastic_Race3978"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_gf4scu",
+                        "name": "u_Plastic_Race3978",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1s2b7i7",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_26jbpzo023",
+                              "name": "Plastic_Race3978"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1s2b7i7",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1s2b7i7",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sail",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "editing"
+                            },
+                            "profile": {
+                              "id": "t2_26jbpzo023",
+                              "name": "Plastic_Race3978"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1s2b7i7",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sail",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "editing"
+                        },
+                        "profile": {
+                          "id": "t2_26jbpzo023",
+                          "name": "Plastic_Race3978"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uavudm",
+                      "createdAt": "2026-06-20T12:50:25.715000+0000",
+                      "postTitle": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+                      "url": "https://www.reddit.com/r/opusclip/comments/1uavudm/tired_of_getting_30_clips_from_opus_clip_and_only/",
+                      "content": {
+                        "markdown": "I’ve been using Opus Clip for a few months on my youtube videos.\n\nSo I end up spending around 40 minutes going through them, and in the end I only post 1 or 2, or maximum 4. Most of them either feel generic, start in the middle of a thought, or just aren’t strong enough on their own. Seems to be it just gives you shorter version of your video.\n\nAt this point it feels like I’m not really saving time.\n\nHas anyone else experienced this? How do you deal with it? Can you share your experience in this and what you do?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve been using Opus Clip for a few months on my youtube videos.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So I end up spending around 40 minutes going through them, and in the end I only post 1 or 2, or maximum 4. Most of them either feel generic, start in the middle of a thought, or just aren\\u2019t strong enough on their own. Seems to be it just gives you shorter version of your video.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"At this point it feels like I\\u2019m not really saving time.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Has anyone else experienced this? How do you deal with it? Can you share your experience in this and what you do?\"}],\"e\":\"par\"}]}",
+                        "html": "I’ve been using Opus Clip for a few months on my youtube videos.\nSo I end up spending around 40 minutes going through them, and in the end I only post 1 or 2, or maximum 4. Most of them either feel generic, start in the middle of a thought, or just aren’t strong enough on their own. Seems to be it just gives you shorter version of your video.\nAt this point it feels like I’m not really saving time.\nHas anyone else experienced this? How do you deal with it? Can you share your experience in this and what you do?",
+                        "preview": "I’ve been using Opus Clip for a few months on my youtube videos. So I end up spending around 40 minutes going through them, and in the end I only post 1 or 2, or maximum 4. Most of them either feel generic, start in the middle of a thought, or just aren’t strong enough on their own. Seems to be it j"
+                      },
+                      "domain": "self.opusclip",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 4,
+                      "commentCount": 15,
+                      "authorInfo": {
+                        "id": "t2_1upubxarha",
+                        "name": "yerassyldesign",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/opusclip/comments/1uavudm/tired_of_getting_30_clips_from_opus_clip_and_only/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_c0xmdc",
+                        "name": "opusclip",
+                        "prefixedName": "r/opusclip",
+                        "isQuarantined": false,
+                        "title": "opusclip",
+                        "type": "PUBLIC",
+                        "subscribersCount": 253,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_c0xmdc/styles/communityIcon_w7nhthatuwdd1.png?width=64&frame=1&auto=webp&s=37a9f2b894b40623660da904540ee91ab341538f",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_c0xmdc/styles/bannerBackgroundImage_cca4uttzpw4h1.png?frame=1&auto=webp&s=ac3546d1c23d606edd3d6139f0f75954a3013236"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/opusclip/comments/1uavudm/tired_of_getting_30_clips_from_opus_clip_and_only/",
+                        "expiresAt": "2026-07-21T09:45:31.735917+0000"
+                      },
+                      "upvoteRatio": 0.8333333333333334,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_c0xmdc",
+                        "name": "opusclip",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uavudm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_c0xmdc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "opusclip"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uavudm",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uavudm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_c0xmdc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "opusclip"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_f2d6cs",
+                        "name": "u_yerassyldesign",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uavudm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_c0xmdc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "opusclip"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uavudm",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uavudm",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_c0xmdc",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "opusclip"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1uavudm",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_c0xmdc",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "opusclip"
+                        },
+                        "profile": {
+                          "id": "t2_1upubxarha",
+                          "name": "yerassyldesign"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uavwy8",
+                      "createdAt": "2026-06-20T12:54:01.370000+0000",
+                      "postTitle": "I still spend hours editing after using Opus Clip",
+                      "url": "https://www.reddit.com/r/ContentCreators/comments/1uavwy8/i_still_spend_hours_editing_after_using_opus_clip/",
+                      "content": {
+                        "markdown": "I started using Opus Clip because I wanted to save time on repurposing my long videos on YouTube\n\nIn real, I still spend a lot of time fixing the clips, adjusting start/end points, editing some parts.\n\nIt feels like the tool creates more work in a different form instead of actually reducing it.\n\nAlso it has strange scoring system.\n\nCurious if this is a common experience or if I’m using it wrong",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I started using Opus Clip because I wanted to save time on repurposing my long videos on YouTube\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"In real, I still spend a lot of time fixing the clips, adjusting start/end points, editing some parts.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It feels like the tool creates more work in a different form instead of actually reducing it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Also it has strange scoring system.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious if this is a common experience or if I\\u2019m using it wrong\"}],\"e\":\"par\"}]}",
+                        "html": "I started using Opus Clip because I wanted to save time on repurposing my long videos on YouTube\nIn real, I still spend a lot of time fixing the clips, adjusting start/end points, editing some parts.\nIt feels like the tool creates more work in a different form instead of actually reducing it.\nAlso it has strange scoring system.\nCurious if this is a common experience or if I’m using it wrong",
+                        "preview": "I started using Opus Clip because I wanted to save time on repurposing my long videos on YouTube In real, I still spend a lot of time fixing the clips, adjusting start/end points, editing some parts. It feels like the tool creates more work in a different form instead of actually reducing it. Also i"
+                      },
+                      "domain": "self.ContentCreators",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 15,
+                      "flair": {
+                        "type": "text",
+                        "text": "YouTube",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "38e4bb40-58ea-11ed-a464-aad5dc6a45d1",
+                          "isEditable": false,
+                          "backgroundColor": "#FF0000"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1upubxarha",
+                        "name": "yerassyldesign",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/ContentCreators/comments/1uavwy8/i_still_spend_hours_editing_after_using_opus_clip/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "prefixedName": "r/ContentCreators",
+                        "isQuarantined": false,
+                        "title": "Content Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 82708,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2sju3/styles/communityIcon_n1cdb7ckbyza1.png?width=64&frame=1&auto=webp&s=7002b74ed101e55288cfe758c1b00b2a2e3d82ce",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/GCmDiR8kxdamEeBNaLo3YN72n9QoECoPAHyUn6llg1s.png"
+                          },
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2sju3/styles/bannerBackgroundImage_nhtbeikm3kgc1.png?frame=1&auto=webp&s=ed6b65d0bb63d151f040c975a7d7b906b8332ef4"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "SOME_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/ContentCreators/comments/1uavwy8/i_still_spend_hours_editing_after_using_opus_clip/",
+                        "expiresAt": "2026-07-21T09:45:31.735876+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1uavwy8",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I still spend hours editing after using Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uavwy8",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1uavwy8",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I still spend hours editing after using Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_f2d6cs",
+                        "name": "u_yerassyldesign",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1uavwy8",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I still spend hours editing after using Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uavwy8",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "Opus Clip",
+                              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1uavwy8",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I still spend hours editing after using Opus Clip",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_1upubxarha",
+                              "name": "yerassyldesign"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "Opus Clip",
+                          "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1uavwy8",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I still spend hours editing after using Opus Clip",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sju3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "ContentCreators"
+                        },
+                        "profile": {
+                          "id": "t2_1upubxarha",
+                          "name": "yerassyldesign"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "Opus Clip",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "Opus Clip",
+                        "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "Opus Clip",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "Opus Clip",
+                      "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "Opus Clip",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "Opus Clip",
+                      "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "Opus Clip",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "Opus Clip",
+                      "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "Opus Clip",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "Opus Clip",
+                      "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "Opus Clip",
+              "queryID": "42ddba5e-718b-4972-acff-ae1386154c4e"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

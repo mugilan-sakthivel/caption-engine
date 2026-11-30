@@ -1,0 +1,2347 @@
+{
+  "status": "ok",
+  "timeline": [
+    {
+      "type": "tweet",
+      "tweet_id": "2077377043705332172",
+      "screen_name": "pyang1235005",
+      "bookmarks": 856,
+      "favorites": 548,
+      "created_at": "Wed Jul 15 12:57:37 +0000 2026",
+      "text": "拼贴动画 B-roll Skill 正式开源🔥\n评论区可见\n\n👹整个工作流程如下:\n1、Codex skill 安装与首次环境自检（缺什么教你配什么）\n2、一句口播文稿 → 压成一个视觉隐喻：核心意思、关键物件、底色、组装顺序\n3、隐喻确认后才生成彩色拼贴静帧 + contact sheet（Gate 2 再确认一次）\n4、静帧通过才烧钱：Gemini Omni Flash 首尾帧组装动画\n5、空色场开场，纸片逐件滑入卡位，stop-motion 质感\n6、自动去音轨，交付 9:16 竖版 5 秒成片，直接垫口播\n7、三重 QA：逐秒抽帧、首帧空场验证、尾帧与确认静帧对照\n\n🧐Tips: 三道确认闸门是故意设的——改文字免费，重生图便宜，重跑视频才是真花钱。批量丢 10 句文稿进去，只放行你看顺眼的\n\n黑白半调人物 + 彩色卡纸点缀，底色跟着语意换：焦橙讲消耗、深紫讲沉淀、青绿讲协作\n\n备注: 这个目前只跑 Codex（静帧生成依赖内置 image_gen），Claude Code 和其他还在适配\nMIT 开源，脚本全自带，clone 下来就能用",
+      "lang": "zh",
+      "display_text_range": [
+        0,
+        160
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 35,
+      "replies": 54,
+      "conversation_id": "2077377043705332172",
+      "retweets": 73,
+      "views": "108703",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "pyang1235005",
+        "name": "狗哥笔记",
+        "created_at": "Wed Jun 14 08:00:04 +0000 2023",
+        "description": "🧑‍💻全网45w 粉博主\n📱抖音/小红书/视频号/b站：狗哥笔记\n⚙️已开源我的内容/成长skill：小红书封面设计skill、拼贴动画broll skill",
+        "rest_id": "1668890996426547200",
+        "followers_count": 2000,
+        "favourites_count": 2554,
+        "avatar": "https://pbs.twimg.com/profile_images/1668891036305997825/QeU4nOAg_normal.jpg",
+        "url": null,
+        "cover_image": "",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 796,
+        "location": "Taipei City, Taiwan"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNRTQJ7akAAMUsv.jpg",
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HNRTQJ7akAAMUsv.mp4"
+              }
+            ],
+            "aspect_ratio": [
+              40,
+              71
+            ],
+            "duration": null,
+            "original_info": {
+              "focus_rects": [],
+              "height": 426,
+              "width": 240
+            },
+            "id": "2077376865132777472"
+          },
+          {
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNRTQJ4b0AAjt5O.jpg",
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HNRTQJ4b0AAjt5O.mp4"
+              }
+            ],
+            "aspect_ratio": [
+              40,
+              71
+            ],
+            "duration": null,
+            "original_info": {
+              "focus_rects": [],
+              "height": 426,
+              "width": 240
+            },
+            "id": "2077376865120276480"
+          },
+          {
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNRTQJ4aMAA3YND.jpg",
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HNRTQJ4aMAA3YND.mp4"
+              }
+            ],
+            "aspect_ratio": [
+              40,
+              71
+            ],
+            "duration": null,
+            "original_info": {
+              "focus_rects": [],
+              "height": 426,
+              "width": 240
+            },
+            "id": "2077376865120169984"
+          },
+          {
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNRTQJ5awAA2rx5.jpg",
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HNRTQJ5awAA2rx5.mp4"
+              }
+            ],
+            "aspect_ratio": [
+              40,
+              71
+            ],
+            "duration": null,
+            "original_info": {
+              "focus_rects": [],
+              "height": 426,
+              "width": 240
+            },
+            "id": "2077376865124401152"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077096916278714455",
+      "screen_name": "sulfurscales",
+      "bookmarks": 330,
+      "favorites": 175,
+      "created_at": "Tue Jul 14 18:24:30 +0000 2026",
+      "text": "how to CRACK the tiktok algorithm in 2026...\n\nthe algorithm in 2026 is not judging your account. it's judging your first 500 views. everyone overthinks this. \n\nhere's the actual method to crack it:\n\nevery video starts from ZERO. doesn't matter if your last one hit 1M or your account has 200k followers. tiktok takes the new post, runs it through content moderation first, THEN drops it to a small cold test pool. that pool isn't random. it's people who already watch your exact niche, because tiktok's whole goal is keeping people on the app, so it shows your video to the people most likely to sit through it.\n\nthen it reads 4 signals, in this order of weight:\n\ncompletion rate (did they finish it)\nrewatches (did they loop it)\nshares (did they send it to someone)\nvelocity (how FAST all of that came in)\n\nclear the wave, it pushes ~5x bigger. clear that, 5x again. it keeps expanding until the numbers drop below the bar for that wave, then it stops. that's it. that's \"going viral.\" it's just a video that kept clearing waves. nothing mystical.\n\nthe part that breaks people's brains: this resets EVERY post. tiktok is not youtube shorts. on youtube the channel carries momentum. on tiktok the VIDEO carries itself. your last banger does not pre-load the next one. all followers do is get you shown FIRST in the test pool, which is a head start, not a guarantee. every video still earns its reach from scratch.\n\nnow the myths that waste your time:\n\n\"warm up a new account by scrolling for 2-3 days before posting.\" MYTH. tiktok has said this directly, there is no warm-up requirement. the only real device-level flag is ban evasion, and that only triggers if your device/IP is tied to a previously banned account. clean device = post day one, no penalty.\n\n\"posting too much hurts the algorithm.\" also wrong. there is no volume throttle on your account. LOW volume is the real risk. every post is a fresh roll at the test pool. fewer posts = fewer rolls = fewer chances to hit a wave that clears. the accounts that grow fast post 1-3x a day, not once a week.\n\n\"you need trending audio to go viral.\" no. trending audio helps discovery marginally but a strong hook on a silent slideshow will beat a weak video on the #1 sound every time. the sound doesn't save a bad first 2 seconds.\n\nwhat ACTUALLY moves it:\n\nthe first 2 seconds are the whole game. that IS your completion rate. weak hook, the test pool bounces, the video dies in wave 1 and never recovers. front-load the payoff, cut the intro, no \"hey guys.\"\n\nshares > likes, by a lot. a like is passive, it barely registers. a share tells tiktok \"spread this\" and it's the single signal that widens the wave hardest. build for the share: a take people want to send to someone, a \"wait what\" fact, a screenshot-able line.\n\nvelocity beats total. 200 views in the first hour tells the algo more than 2,000 over a week. post when your specific audience is actually awake, check your analytics, don't guess \"peak times.\"\n\nthe format is disposable, the system isn't. 90% of your posts will die under 5,000 views, most under 300. that's not failure, that's the model working. you're not making one perfect video, you're feeding the test pool enough clean shots that a few clear all the waves. 10 accounts x 2 posts a day = 20 rolls daily. one hits 500k and pays for the other 19.\n\nand if monetization is the goal: creator rewards in 2026 is 10k followers + 100k views in the last 30 days, ROLLING (a viral month 6 months ago counts for nothing). only videos 60 SECONDS or longer earn a cent. and you have to be based in an eligible country to even apply: US, UK, germany, france, japan, korea, brazil, a few others. pakistan, india, most of MENA are not on the list. so \"target US for higher RPM\" isn't just a payout tip, geo is a hard gate on whether the program exists for you at all.\n\nstop trying to game it. feed it clean videos with a killer first 2 seconds and let the test pool do the sorting. the algo is dumber and more fair than people think.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 0,
+      "replies": 15,
+      "conversation_id": "2077096916278714455",
+      "retweets": 19,
+      "views": "43010",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "sulfurscales",
+        "name": "Sulfur",
+        "created_at": "Wed Mar 30 02:02:51 +0000 2011",
+        "description": "affiliates, organic marketing and ai agencies.",
+        "rest_id": "274277038",
+        "followers_count": 12164,
+        "favourites_count": 673,
+        "avatar": "https://pbs.twimg.com/profile_images/2050650423673954305/znlbEBw9_normal.jpg",
+        "url": "https://t.me/sulfurscales",
+        "cover_image": "https://pbs.twimg.com/profile_banners/274277038/1777748507",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 125,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077096817188077568/img/g38LQQ9kvIX9HNBv.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/pl/7wt9QlmXJUWNLOjq.m3u8?tag=28&v=cfc"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/320x692/URzjNA42Cv2xzB1V.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/480x1038/ZSw164_HcaznvNhG.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/720x1558/KMeFg64hdDceXDb2.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/1170x2532/S7VRk_kwj0uqQt9N.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              195,
+              422
+            ],
+            "duration": 10886,
+            "original_info": {
+              "focus_rects": [],
+              "height": 2532,
+              "width": 1170
+            },
+            "id": "2077096817188077568"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2073427511023972648",
+        "bookmarks": 1060,
+        "created_at": "Sat Jul 04 15:23:35 +0000 2026",
+        "favorites": 694,
+        "text": "https://t.co/g8m6E1vIX9",
+        "lang": "zxx",
+        "views": "191536",
+        "quotes": 5,
+        "replies": 36,
+        "retweets": 39,
+        "conversation_id": "2073427511023972648",
+        "author": {
+          "rest_id": "79748446",
+          "created_at": "Sun Oct 04 15:02:14 +0000 2009",
+          "name": "Mufasa",
+          "screen_name": "mufvza",
+          "avatar": "https://pbs.twimg.com/profile_images/2057674935552942080/VaquAvR9_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079117998716326280",
+      "screen_name": "AiwithZoaina",
+      "bookmarks": 64,
+      "favorites": 164,
+      "created_at": "Mon Jul 20 08:15:33 +0000 2026",
+      "text": "This YouTuber just dropped a 🔥 full AI video-editing workflow using Descript + a custom Claude skill.\n\nHe spent 10 hours fine-tuning it so Claude can handle:\n→ Smart cuts + retake removal\n→ Animations, zooms + B-roll\n→ Captions, music + follow-head tracking\n\nHe turned 18 raw shorts into pro edits in one pass. Game-changer for creators.\n\nGet the free skill here: https://t.co/yo1SgguwCY\n\nWho’s editing their next video with AI tonight? 👇",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "source": "<a href=\"https://typefully.com/\" rel=\"nofollow\">Typefully</a>",
+      "quotes": 0,
+      "replies": 11,
+      "conversation_id": "2079117998716326280",
+      "retweets": 91,
+      "views": "21560",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "buildloop.ai/prompts/video-…",
+            "expanded_url": "https://buildloop.ai/prompts/video-edit-skill",
+            "indices": [
+              364,
+              387
+            ],
+            "url": "https://t.co/yo1SgguwCY"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "AiwithZoaina",
+        "name": "ZoAina_AI",
+        "created_at": "Fri Dec 12 14:29:33 +0000 2025",
+        "description": "AI & Tech Educator | Codes with ZoAina ✦\nTeaching AI, coding & digital marketing in simple steps. HIGGS-FHC6S\nFor business inquiries: ✉️ aireportr@gmail.com",
+        "rest_id": "1999486719733956610",
+        "followers_count": 16861,
+        "favourites_count": 17255,
+        "avatar": "https://pbs.twimg.com/profile_images/2036316820798664704/hEorGa6c_normal.jpg",
+        "url": "https://hyperagent.com/s/cPjeDjvSIzVOtiAnRGXEig",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1999486719733956610/1778599671",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 12379,
+        "location": "New York, USA"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079117930504294400/img/Y1o5Cl6ErqIktulp.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079117930504294400/pl/X02j_hEuIWCOfKvN.m3u8?tag=14&v=a7e"
+              },
+              {
+                "bitrate": 288000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079117930504294400/vid/avc1/480x270/yNgzyfRCJ0v1FZqD.mp4?tag=14"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079117930504294400/vid/avc1/640x360/9qM1dc73whH7l6P4.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 389166,
+            "original_info": {
+              "focus_rects": [],
+              "height": 360,
+              "width": 640
+            },
+            "id": "2079117930504294400"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078729088403927394",
+      "screen_name": "SimplyAnnisa",
+      "bookmarks": 51,
+      "favorites": 135,
+      "created_at": "Sun Jul 19 06:30:10 +0000 2026",
+      "text": "Seedance 2.0 on @TapNow_AI\n\nA young Japanese woman in her early 20s with effortless natural beauty, warm expressive eyes, realistic sun-kissed skin, minimal makeup, and black straight hair tied in a loose low ponytail wears an oversized sand-beige linen shirt over a muted seafoam ribbed tank top, ivory drawstring linen pants, delicate gold necklace, silver hoop earrings, carrying cream canvas sneakers while walking barefoot on a quiet Japanese Pacific beach during golden hour. Maintain identical identity, facial features, hairstyle, clothing, body proportions, skin tone, and accessories throughout the video. The location features untouched sand, gentle Pacific waves, driftwood, rocky shoreline, weathered seawall, distant fishing boats, native grasses, and a small lifeguard tower with no crowds or commercial activity. Capture everything like a genuine 2026 vacation video using a handheld full-frame mirrorless camera with natural micro-shake, autofocus breathing, slight missed focus, rolling shutter, exposure shifts, authentic lens flare, imperfect framing, and realistic depth of field—no gimbal, drone, cinematic tracking, or slow motion. Ultra-realistic documentary style with lifelike skin texture, natural body language, realistic clothing physics, HDR lighting, soft highlight roll-off, accurate skin tones, airy pastel colors, and zero AI artifacts. Audio includes only ocean waves, seabirds, coastal wind, footsteps, fabric movement, distant fishing boats, and quiet ambient sounds.\n\nTimeline: 00:00–00:03 walks barefoot through shallow waves carrying sneakers and smiling as autofocus briefly hunts. 00:03–00:06 crouches to examine seashells, smiles, and gently returns one to the sand while the camera awkwardly reframes. 00:06–00:09 walks beside the seawall sipping iced tea as wind moves her shirt and sunlight sparkles across the water. 00:09–00:12 sits on driftwood watching the ocean, brushes hair behind her ear, then laughs naturally at a friend's joke. 00:12–00:15 softly says \"Kirei da ne\" (\"It's beautiful, isn't it?\"), continues walking along the shoreline, glances briefly toward the camera, and the recording ends unexpectedly mid-step as if the friend accidentally stopped filming.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "quotes": 0,
+      "replies": 52,
+      "conversation_id": "2078729088403927394",
+      "retweets": 15,
+      "views": "5394",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": [
+          {
+            "id_str": "1795803033843978240",
+            "indices": [
+              16,
+              26
+            ],
+            "name": "TapNow",
+            "screen_name": "TapNow_AI"
+          }
+        ]
+      },
+      "user_info": {
+        "screen_name": "SimplyAnnisa",
+        "name": "Anissa",
+        "created_at": "Fri Aug 08 01:00:50 +0000 2025",
+        "description": "AI Powered Content 💯\nPaid Collaborations & Brand Deals\nDM for Work. \nCPP: @higgsfield- @ImaStudio_ai- @Lart_AI- @itsPolloAI- @invideoOfficial",
+        "rest_id": "1953622291478462464",
+        "followers_count": 14089,
+        "favourites_count": 148761,
+        "avatar": "https://pbs.twimg.com/profile_images/1958119025436966912/XamzfdS7_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1953622291478462464/1755686901",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1997,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078728981709516800/img/jcIgHhRMOYOrx3CI.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078728981709516800/pl/vcgLtowKBX3sKg4h.m3u8?tag=29&v=cfc"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078728981709516800/vid/avc1/480x270/8Vz-jIH-ZNwhdgPP.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078728981709516800/vid/avc1/640x360/wA9CKWNwFgQ9rLx2.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078728981709516800/vid/avc1/1280x720/f3ZZhPCTAQakHbQ4.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 15069,
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "id": "2078728981709516800"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077745282784301172",
+      "screen_name": "alexgroberman",
+      "bookmarks": 30,
+      "favorites": 71,
+      "created_at": "Thu Jul 16 13:20:52 +0000 2026",
+      "text": "Just my personal opinion here:\n\nSaaS companies relying entirely on paid acquisition + outbound sales are going to struggle in 2026 and beyond.\n\nMeanwhile, we're adding $30,000+ per month with high-intent traffic from Google, ChatGPT, Claude, Perplexity and Gemini.\n\nWant to know how your SaaS ranks across Google and AI search?\n\nCheck here. It’s free:\n\nhttps://t.co/Pn764BHwyL\n\nAlright, let’s start at the top.\n\nIn order to send you traffic + citations, Google and AI systems need to understand:\n\nWhat your product does\n\nWho it is for\n\nWhy it should be trusted\n\nMost SaaS homepages make this unnecessarily difficult.\n\n“Transform your workflow.”\n\n“Unlock next-generation productivity.”\n\n“Empower your team to do more.”\n\nThese phrases sound polished, but they tell buyers and search engines almost nothing.\n\nCompare that with:\n\n“Automated invoice reconciliation software for mid-sized accounting teams.”\n\n“Customer support analytics for B2B SaaS companies using Intercom.”\n\n“Employee scheduling software for multi-location restaurants.”\n\nYour homepage should immediately explain:\n\nWhat the product is\n\nWho uses it\n\nWhat problem it solves\n\nHow it differs from alternatives\n\nWhat proof supports the claims\n\nIf someone cannot understand your SaaS in five seconds, Google and AI systems are going to struggle too.\n\nSpecific positioning makes everything else easier.\n\nIf you're unclear how to implement this, try SEO Stuff (https://t.co/wKpf0EILTx). \n\nNext, distribute authority properly.\n\nA lot of SaaS companies either build no backlinks or send nearly every backlink to the homepage.\n\nYour highest-value commercial pages should not sit several clicks deep with no links pointing toward them.\n\nThe goal is to strengthen the pages that can create demos, trials and sales conversations.\n\nNow let’s talk technical SEO, which is also key for AI search.\n\nA messy SaaS website makes every other part of the strategy harder. \n\nIt needs to be fast, well-organized and properly set up. \n\nThis becomes especially important when your site contains feature pages, integrations, industry pages, comparisons, documentation and programmatic landing pages.\n\nWithout a clear structure, those pages compete with each other or remain practically invisible.\n\nNext, map keywords to the funnel.\n\nBroad keywords often look attractive because they have high search volume.\n\nThey are not always where the revenue is.\n\nA project management platform may get more value from searches like:\n\n“Best project management software for construction teams”\n\n“Project management software with client portals”\n\n“Monday dot com alternative for agencies”\n\n“Software for tracking marketing deliverables”\n\n“Best Asana alternative for small teams”\n\n“[Your Brand] vs [Competitor]”\n\nThese searches reveal the buyer’s problem, audience, preferred feature or current alternative.\n\nLook for:\n\nClear commercial intent\n\nDifficulty below 30 where possible\n\nStrong CPC\n\nNatural-language phrasing\n\nA specific audience or use case\n\nThen map each search to the right page.\n\nCategory searches go to product or solution pages.\n\nFeature searches go to feature pages.\n\nIndustry searches go to industry pages.\n\nComparison searches go to comparison pages.\n\nEducational searches go to guides, templates or calculators.\n\nBuild one strong page for each meaningful buyer need.\n\nNext, improve your feature and product pages.\n\nMost SaaS feature pages contain a headline, screenshot, three vague benefits and a demo button.\n\nFor obvious reasons, that is rarely enough.\n\nA strong page should include:\n\nA clear explanation of the feature\n\nThe problem it solves\n\nWho benefits from it\n\nScreenshots or demonstrations\n\nRelevant use cases and integrations\n\nFAQs\n\nTrust signals\n\nA clear next step\n\nYour headings should reflect how buyers talk.\n\n“Work Smarter” tells people nothing.\n\n“Automatically Reconcile Invoices Across Multiple Accounts” is much clearer.\n\nYou also need to connect features to outcomes.\n\nAs in, literally explain what they accomplish.\n\nAutomated reports reduce manual reporting time.\n\nCustom dashboards help executives monitor the metrics that matter.\n\nReal-time alerts let teams respond before a problem affects customers or revenue.\n\nBuyers need to understand the result, not just the feature.\n\nNext, create content around purchase intent.\n\nA random blog post every week is not a strategy.\n\nBuild clusters around the problems your product solves.\n\nUseful SaaS content formats include:\n\nHow-to guides\n\nTemplates\n\nCalculators\n\nOriginal research\n\nIndustry benchmarks\n\nComparison pages\n\nAlternative pages\n\nIntegration tutorials\n\nCase studies\n\nThe best topics sit close to the product.\n\nContent that attracts traffic but has no logical connection to the software is unlikely to generate much pipeline.\n\nEvery page should naturally lead toward a feature, solution, integration, trial or demo.\n\nNow let’s talk about comparison and alternative pages since these are often some of the most valuable pages a SaaS company can create.\n\nExamples:\n\n“Best CRM software for small agencies”\n\n“HubSpot alternatives for growing SaaS companies”\n\n“[Your Brand] vs Salesforce”\n\n“Best customer analytics tools in 2026”\n\n“Intercom vs Zendesk for B2B SaaS”\n\nPeople searching these terms are already evaluating products.\n\nStructure these pages with:\n\nA direct answer\n\nA comparison table\n\nPricing information where available\n\nFeature differences\n\nBest-fit use cases\n\nLimitations\n\nCustomer proof\n\nA final verdict\n\nAlso, be honest about who each product is best for.\n\nA believable comparison will convert better than a page claiming your platform wins every category.\n\nNext, create industry and use-case pages.\n\n“Software for everyone” is rarely convincing.\n\nA finance team, healthcare company and marketing agency may use the same product for completely different reasons.\n\nGive each important audience a dedicated page.\n\nExamples:\n\n“Reporting Software for SaaS Finance Teams”\n\n“Scheduling Software for Multi-Location Restaurants”\n\n“Customer Analytics for Subscription Businesses”\n\n“Workflow Automation for Accounting Firms”\n\nInclude the audience’s specific problems, relevant features, integrations, proof and compliance requirements.\n\nThis gives buyers, Google and AI systems a much clearer understanding of where your product belongs.\n\nNext, turn customer proof into permanent assets.\n\nMany SaaS companies have their best proof trapped inside sales decks, recorded calls, Slack messages and internal reports.\n\nTurn it into:\n\nDetailed case studies\n\nIndustry-specific customer stories\n\nBefore-and-after metrics\n\nVideo testimonials with transcripts\n\nImplementation stories\n\nROI breakdowns\n\nDo not publish a case study saying the customer “improved efficiency.”\n\nShow what changed:\n\nTime saved\n\nRevenue added\n\nCosts reduced\n\nConversion rates improved\n\nChurn reduced\n\nHours eliminated\n\nSpecific outcomes make the story more useful and believable.\n\nYou also need authority outside your own website.\n\nUseful plays include:\n\nGetting included in software roundups\n\nPublishing original industry data\n\nAppearing on podcasts with transcripts\n\nGetting founders quoted in relevant publications\n\nBuilding integration partnerships\n\nSponsoring relevant events\n\nEarning links from sites already ranking for your target searches\n\nA relevant mention in a respected industry publication can be more valuable than a generic link from a larger but unrelated website.\n\nFinally, measure what creates revenue.\n\nTraffic alone is not the goal.\n\nTrack:\n\nMarketing-qualified leads\n\nSales-qualified leads\n\nDemo requests\n\nTrial signups\n\nPipeline created\n\nSales conversations\n\nBranded search growth\n\nAI citations and brand mentions\n\nConversion rates\n\nRevenue influenced\n\nA comparison page attracting 300 qualified visitors may create more revenue than a broad guide attracting 20,000 readers.\n\nConnect your content and landing pages to CRM data.\n\nYou need to know which pages create opportunities, which opportunities close and how much revenue those customers generate.\n\nMost SaaS companies still:\n\nUse vague positioning\n\nSend every backlink to the homepage\n\nPublish disconnected blog posts\n\nHave thin feature pages\n\nIgnore comparison searches\n\nLeave customer proof buried internally\n\nMeasure traffic without connecting it to pipeline\n\nThat is why so many are invisible when buyers ask Google, ChatGPT, Claude, Perplexity or Gemini which software they should use.\n\nThe winning system is straightforward:\n\nClear positioning\n\nStrong technical foundations\n\nCommercial keyword mapping\n\nDetailed feature and solution pages\n\nIntent-driven content\n\nCustomer proof\n\nThird-party authority\n\nRevenue-focused analytics\n\nGoogle needs enough evidence to rank the product.\n\nAI systems need enough evidence to recommend it.\n\nBuyers need enough evidence to book a demo or start a trial.\n\nWhen those signals align, search becomes a predictable source of pipeline.\n\nThe SEO Stuff Done-For-You package combines backlinks, keyword research and AI-optimized content in one package:\n\nhttps://t.co/MMsDTFf4rg\n\nAnd you can see how your SaaS currently ranks across Google and AI search here. It’s free:\n\nhttps://t.co/Pn764BHwyL",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 13,
+      "conversation_id": "2077745282784301172",
+      "retweets": 35,
+      "views": "23981",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [
+          {
+            "display_url": "seo-stuff.com/free-audit",
+            "expanded_url": "https://seo-stuff.com/free-audit",
+            "indices": [
+              353,
+              376
+            ],
+            "url": "https://t.co/Pn764BHwyL"
+          },
+          {
+            "display_url": "seo-stuff.com",
+            "expanded_url": "http://seo-stuff.com",
+            "indices": [
+              1417,
+              1440
+            ],
+            "url": "https://t.co/wKpf0EILTx"
+          },
+          {
+            "display_url": "seo-stuff.com/gold-plan-pack…",
+            "expanded_url": "https://www.seo-stuff.com/gold-plan-package",
+            "indices": [
+              8946,
+              8969
+            ],
+            "url": "https://t.co/MMsDTFf4rg"
+          },
+          {
+            "display_url": "seo-stuff.com/free-audit",
+            "expanded_url": "https://seo-stuff.com/free-audit",
+            "indices": [
+              9063,
+              9086
+            ],
+            "url": "https://t.co/Pn764BHwyL"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "alexgroberman",
+        "name": "Alex Groberman",
+        "created_at": "Fri Oct 18 04:43:54 +0000 2024",
+        "description": "Those who can, do. || $1M+ in annual profit from SEO, AI SEO and social media. || Sorry, I don't have a course to sell you. || email: info@alexgrobermanlabs.com",
+        "rest_id": "1847136431015448579",
+        "followers_count": 21443,
+        "favourites_count": 3450,
+        "avatar": "https://pbs.twimg.com/profile_images/1847759351802716160/5MTXOpZ__normal.jpg",
+        "url": "https://seo-stuff.com",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1847136431015448579/1730001270",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 12,
+        "location": "Los Angeles"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNWexH_bYAAjrVN.jpg",
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HNWexH_bYAAjrVN.mp4"
+              }
+            ],
+            "aspect_ratio": [
+              4,
+              5
+            ],
+            "duration": null,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1350,
+              "width": 1080
+            },
+            "id": "2077741369897213952"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2077421294572986409",
+        "bookmarks": 16,
+        "created_at": "Wed Jul 15 15:53:27 +0000 2026",
+        "favorites": 50,
+        "text": "The best way to get traffic from Google AI is no longer a secret.\n\nA Google AI Mode system prompt was extracted and published recently.\n\nIt helps explain why one page targeting one keyword is becoming a weaker way to think about Google visibility.\n\nGoogle AI Mode can take one https://t.co/CkxzbD9INr",
+        "lang": "en",
+        "views": "23491",
+        "quotes": 1,
+        "replies": 2,
+        "retweets": 32,
+        "conversation_id": "2077421294572986409",
+        "author": {
+          "rest_id": "1847136431015448579",
+          "created_at": "Fri Oct 18 04:43:54 +0000 2024",
+          "name": "Alex Groberman",
+          "screen_name": "alexgroberman",
+          "avatar": "https://pbs.twimg.com/profile_images/1847759351802716160/5MTXOpZ__normal.jpg",
+          "blue_verified": true
+        },
+        "media": {
+          "photo": [
+            {
+              "media_url_https": "https://pbs.twimg.com/media/HNR7FFPbwAAWwyM.jpg",
+              "id": "2077420655361114112",
+              "sizes": {
+                "h": 883,
+                "w": 996
+              }
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/HNR7GNGbgAALDT7.jpg",
+              "id": "2077420674650701824",
+              "sizes": {
+                "h": 467,
+                "w": 1475
+              }
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/HNR7HgWaMAAUIc5.jpg",
+              "id": "2077420696997867520",
+              "sizes": {
+                "h": 768,
+                "w": 1294
+              }
+            },
+            {
+              "media_url_https": "https://pbs.twimg.com/media/HNR7Ih3bgAAlb9O.png",
+              "id": "2077420714584670208",
+              "sizes": {
+                "h": 180,
+                "w": 646
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079165718613119121",
+      "screen_name": "ElaraGrace_AI",
+      "bookmarks": 41,
+      "favorites": 136,
+      "created_at": "Mon Jul 20 11:25:11 +0000 2026",
+      "text": "This YouTuber just dropped a 🔥 full AI video-editing workflow using Descript + a custom Claude skill.\n\nHe spent 10 hours fine-tuning it so Claude can handle:\n→ Smart cuts + retake removal\n→ Animations, zooms + B-roll\n→ Captions, music + follow-head tracking\n\nHe turned 18 raw shorts into pro edits in one pass. Game-changer for creators.\n\nGet the free skill here: https://t.co/oAj6F5Vecw\n\nWho’s editing their next video with AI tonight? 👇",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "source": "<a href=\"https://typefully.com/\" rel=\"nofollow\">Typefully</a>",
+      "quotes": 0,
+      "replies": 4,
+      "conversation_id": "2079165718613119121",
+      "retweets": 69,
+      "views": "23270",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "buildloop.ai/prompts/video-…",
+            "expanded_url": "https://buildloop.ai/prompts/video-edit-skill",
+            "indices": [
+              364,
+              387
+            ],
+            "url": "https://t.co/oAj6F5Vecw"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "ElaraGrace_AI",
+        "name": "Elara Grace",
+        "created_at": "Thu Mar 14 15:03:46 +0000 2024",
+        "description": "✨ AI Strategy & Ethics 🤖 Demystifying the future, one prompt at a time 💡CPP @yapper_so AI Educator 🚀 Helping you scale Generative AI ✉️elaragtech@gmail.com",
+        "rest_id": "1768291932143284224",
+        "followers_count": 32762,
+        "favourites_count": 5055,
+        "avatar": "https://pbs.twimg.com/profile_images/2054167952761536512/Ttf_yUPT_normal.jpg",
+        "url": "https://hyperagent.com/s/cPjeDjvSIzVOtiAnRGXEig",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1768291932143284224/1778587397",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 138,
+        "location": "California, USA"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079165645346983936/img/88BejQt26vGCrz4U.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079165645346983936/pl/zjm_gtQI-8QJYi6g.m3u8?tag=14&v=7c6"
+              },
+              {
+                "bitrate": 288000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079165645346983936/vid/avc1/480x270/8yIvo_hdaLhIQBuU.mp4?tag=14"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079165645346983936/vid/avc1/640x360/w-Ubg28rn7ylq1lv.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 389166,
+            "original_info": {
+              "focus_rects": [],
+              "height": 360,
+              "width": 640
+            },
+            "id": "2079165645346983936"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077089843772104739",
+      "screen_name": "bonsaixbt",
+      "bookmarks": 107,
+      "favorites": 81,
+      "created_at": "Tue Jul 14 17:56:23 +0000 2026",
+      "text": "ELEVENLABS JUST GOT AN OPEN-SOURCE RIVAL. OMNIVOICE STUDIO HAS RELEASED A FREE ALTERNATIVE FOR VOICE CLONING AND VOICE DESIGN\n\nThe creator in this video claims it supports 646 languages, has 5,700+ GitHub stars, and offers a desktop app for macOS, Windows, and Linux that runs 100% locally\n\nOpen the repository, and voice cloning from just a 3-second audio sample is right at the center. You also get controls for gender, age, accent, pitch, and emotion. A built-in MCP server connects the app directly to Claude and Cursor.\n\nThe video dubbing module can automatically translate and re-voice videos. Batch processing handles up to 50 videos at once. It also includes vocal isolation, system-wide dictation, and built-in AI watermarks. Everything runs on your own machine.\n\nThis isn’t just another cloud API behind a subscription. It’s a full-fledged AI voice studio that lives on your hard drive. It offers more voice design controls than ElevenLabs and works without accounts or API keys.\n\nThe project was open-sourced only recently.\n\nIt’s still completely free to use - no cloud, no third-party subscriptions, and no character generation limits.\n\nYou’re reading this on a device that could download the installer tonight and be running a near-perfect clone of your voice by tomorrow morning.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 2,
+      "replies": 7,
+      "conversation_id": "2077089843772104739",
+      "retweets": 14,
+      "views": "11987",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "bonsaixbt",
+        "name": "Bonsai 🌳",
+        "created_at": "Sun May 01 23:27:49 +0000 2022",
+        "description": "Creator | Video maker | Love playing with AI tools | Creativity is my middle name",
+        "rest_id": "1520907771788603392",
+        "followers_count": 2256,
+        "favourites_count": 28570,
+        "avatar": "https://pbs.twimg.com/profile_images/2059593751589216260/cUby09G6_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1520907771788603392/1779880401",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 978,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077089783377993728/img/gVxB5qB8n1PoTky5.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077089783377993728/pl/hwBAeIU4vsQ49-km.m3u8?tag=28&v=1e5"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077089783377993728/vid/avc1/320x568/LHann21HNI4w-3wj.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077089783377993728/vid/avc1/480x852/k0Lbu8Svc2eWk9Xp.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077089783377993728/vid/avc1/720x1280/FeFcVdjDqLF5l2_S.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 21605,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2077089783377993728"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2064751241415049709",
+        "bookmarks": 448,
+        "created_at": "Wed Jun 10 16:47:11 +0000 2026",
+        "favorites": 173,
+        "text": "https://t.co/AQkZ5uCzHE",
+        "lang": "zxx",
+        "views": "467683",
+        "quotes": 20,
+        "replies": 10,
+        "retweets": 21,
+        "conversation_id": "2064751241415049709",
+        "author": {
+          "rest_id": "1520907771788603392",
+          "created_at": "Sun May 01 23:27:49 +0000 2022",
+          "name": "Bonsai 🌳",
+          "screen_name": "bonsaixbt",
+          "avatar": "https://pbs.twimg.com/profile_images/2059593751589216260/cUby09G6_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079157239412113497",
+      "screen_name": "z0rynx",
+      "bookmarks": 14,
+      "favorites": 102,
+      "created_at": "Mon Jul 20 10:51:29 +0000 2026",
+      "text": "Airbnb hosts pay $1,500 for a walkthrough video that takes 2 browser tabs and 0 cameras to make.\n\nVideographers charge $800-$2,500 per property. Drone, gimbal, 2 weeks of turnaround.\n\nThis workflow takes 7 minutes.\n\nPart 1 — Find the customer\n\nOpen Airbnb. Pick any market. Lake cabins, Chicago condos, Traverse City rentals.\n\nLook for a listing with strong reviews and weak media. A 4.76-star cabin in Evart, Michigan. 123 reviews. Static photos from 2019. No video anywhere. That host is losing bookings to worse properties with better content.\n\nSave the listing photos.\n\nPart 2 — Build the engine\n\nGo to higgsfield → MCP & CLI.\n\nCopy the MCP URL.\n\nOpen Claude → Settings → Connectors → add custom connector. Name it Higgsfield. Paste the URL.\n\nClick connect. Sign in. Claude can now render cinematic video.\n\nPart 3 — Ship\n\nNew chat. Paste the photos. Prompt: \"Make a cinematic walkthrough of this cabin. Slow pans, warm light, 30 seconds.\"\n\nClaude calls Higgsfield. You get back a finished walkthrough built from the host's own rooms. No filming. No editing. No flight to Michigan.\n\nPart 4 — Sell\n\nDM the host: \"Made this from your listing photos. Want the full version for your page?\"\n\nRealistic math: \n— First 10 DMs: charge $200-$300, close maybe 2. You have no portfolio yet. \n— Month 1: 5 videos, $1,200 \n— Month 2: portfolio of 12, raise to $600, close 8 of 40 DMs $4,800 \n— Month 3: hosts refer hosts. Property managers run 20-80 units each. 1 manager deal beats 15 cold DMs.\nSame engine makes ads and UGC content. 1 pipeline, 3 revenue streams.\n\nThe host thinks he's buying a film crew.\nHe's buying a prompt.\n\nYou build your own life so choose the right path.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 3,
+      "replies": 30,
+      "conversation_id": "2079157239412113497",
+      "retweets": 18,
+      "views": "5427",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "z0rynx",
+        "name": "zoryn",
+        "created_at": "Sat Jun 27 21:53:06 +0000 2026",
+        "description": "prompt engineer",
+        "rest_id": "2070988137925386240",
+        "followers_count": 198,
+        "favourites_count": 247,
+        "avatar": "https://pbs.twimg.com/profile_images/2070989726115418112/KA7iIMbY_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/2070988137925386240/1782597415",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 17,
+        "location": "Stanford"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079157188681957376/img/U2FaKMIZI1DGCSQp.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079157188681957376/pl/zkgcLquqwu9z2vPb.m3u8?tag=29&v=227"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079157188681957376/vid/avc1/320x568/dbPh5YYfsH3JxrZ-.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079157188681957376/vid/avc1/480x852/_d_ktJ6FhU4ypB-d.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079157188681957376/vid/avc1/720x1280/WnMNQwfN3NVwnLIM.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 19667,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2079157188681957376"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2078907799212568640",
+        "bookmarks": 183,
+        "created_at": "Sun Jul 19 18:20:18 +0000 2026",
+        "favorites": 68,
+        "text": "https://t.co/xHKzSibakV",
+        "lang": "zxx",
+        "views": "216001",
+        "quotes": 11,
+        "replies": 2,
+        "retweets": 3,
+        "conversation_id": "2078907799212568640",
+        "author": {
+          "rest_id": "1279509337329852418",
+          "created_at": "Sat Jul 04 20:16:49 +0000 2020",
+          "name": "RGK🌹",
+          "screen_name": "rgk_degen",
+          "avatar": "https://pbs.twimg.com/profile_images/1978239786012860416/ytzcUdXR_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079267806588379433",
+      "screen_name": "tforschbach",
+      "bookmarks": 0,
+      "favorites": 2,
+      "created_at": "Mon Jul 20 18:10:50 +0000 2026",
+      "text": "The ONE CLICK video edit is here.\n\nRaw footage in -&gt; One Click -&gt; Finished video out\nAll in my style. Learned from one reference video.\n\nCuts\nB-roll\nMotion Graphics\nZooms\nCaptions\nMusic,...\n\nhttps://t.co/zVfqzXa7lu. Now in beta! https://t.co/E3b6mVfC8E",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        234
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 1,
+      "conversation_id": "2079267806588379433",
+      "retweets": 0,
+      "views": "186",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/E3b6mVfC8E",
+            "expanded_url": "https://x.com/tforschbach/status/2079267806588379433/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2079266469704298496",
+            "indices": [
+              235,
+              258
+            ],
+            "media_key": "13_2079266469704298496",
+            "media_results": {
+              "result": {
+                "media_key": "13_2079266469704298496"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079266469704298496/img/O0BPAuLgEWPJdwDD.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "resize": "fit",
+                "w": 1920
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/E3b6mVfC8E",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 26238,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2079266469704298496/pl/W0HCR8gpkz24F6z6.m3u8?tag=29"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/480x270/Sw_WOJGnaZy8XfNl.mp4?tag=29"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/640x360/TcZlnd277IRVA_56.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/1280x720/MPrgGBx2SQ-dj9Vu.mp4?tag=29"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/1920x1080/qretV7Ke4QpVDm1r.mp4?tag=29"
+                }
+              ]
+            }
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "Fludge.io",
+            "expanded_url": "https://Fludge.io",
+            "indices": [
+              197,
+              220
+            ],
+            "url": "https://t.co/zVfqzXa7lu"
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "tforschbach",
+        "name": "Thomas Forschbach",
+        "created_at": "Fri Dec 06 15:58:19 +0000 2024",
+        "description": "German pianist → 500K on YouTube → moved to California → now building AI.\nBuilding https://t.co/PFdaWvZUdj (AI Tools for YouTuber) + CodexRemote (Open Source)",
+        "rest_id": "1865063035695697923",
+        "followers_count": 282,
+        "favourites_count": 12692,
+        "avatar": "https://pbs.twimg.com/profile_images/2078689586763780096/4cwpS4T5_normal.jpg",
+        "url": "https://www.thomas-forschbach.com",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1865063035695697923/1784438741",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1208,
+        "location": "Santa Monica"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079266469704298496/img/O0BPAuLgEWPJdwDD.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079266469704298496/pl/W0HCR8gpkz24F6z6.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/480x270/Sw_WOJGnaZy8XfNl.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/640x360/TcZlnd277IRVA_56.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/1280x720/MPrgGBx2SQ-dj9Vu.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079266469704298496/vid/avc1/1920x1080/qretV7Ke4QpVDm1r.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 26238,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "id": "2079266469704298496"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077005529348546730",
+      "screen_name": "Atenov_D",
+      "bookmarks": 268,
+      "favorites": 191,
+      "created_at": "Tue Jul 14 12:21:21 +0000 2026",
+      "text": "FREE access to Opus 4.8, GPT-5.5, Sonnet 4.6, plus the best models for image, video, 3D, music, and code - all under one login. 500 credits free.\n\nIt's called GabAi.\n\nYour buddy pays $20 for ChatGPT, $20 for Claude, $30 for Midjourney, $20 for Runway. You get every top model in one chat. No card. No sub.\n\nSetup, 4 steps:\n\n→ Go to gab(.)ai and sign up with a real Google account (no aliases, they get blocked)\n→ Get 150 credits at signup\n→ Complete the on-screen tasks - unlocks another 300-400 credits\n→ Pick your model. 1 credit per message. Different models cost different rates\n\nInside:\n\n- Fable 5, Opus 4.6 through 4.8, GPT-5.5, Sonnet 4.6, GLM 5.2, Kimi K2.6, and more.\n- Best-in-class image, video, 3D animation, and music generation models.\n- Import memory from ChatGPT or Claude - your context follows you.\n- Ready-made templates: chat with a PDF, transcribe meetings, analyze CSVs, review code, compare contract diffs, translate documents, build custom agents.\n\nBookmark this before they add a waitlist.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 28,
+      "conversation_id": "2077005529348546730",
+      "retweets": 16,
+      "views": "18829",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Atenov_D",
+        "name": "Atenov int.",
+        "created_at": "Mon Oct 03 18:51:26 +0000 2022",
+        "description": "📚 | Part of @zscdao |  FullTime AI/X | @Polymarket Adept | Two master's degrees in engineering and marketing | Become part of our big family of smart-users",
+        "rest_id": "1577008378852802561",
+        "followers_count": 13710,
+        "favourites_count": 37938,
+        "avatar": "https://pbs.twimg.com/profile_images/2018766680860606464/8Omnaqqn_normal.jpg",
+        "url": "https://t.me/+Eo3B4s34t0A3ZWZi",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1577008378852802561/1764292595",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1026,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077005181800034304/img/CXhzDqwLdfhlNL0t.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077005181800034304/pl/3B_Am4kZ7UHEAkYS.m3u8?tag=28&v=50b"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077005181800034304/vid/avc1/572x270/qGr84nP056GzNS4n.mp4?tag=28"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077005181800034304/vid/avc1/762x360/sR4aGCPdmnvDTmOQ.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077005181800034304/vid/avc1/1524x720/FcFNjto_KbeDuADf.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077005181800034304/vid/avc1/1920x906/DRrUu59ZsXDm8Hcy.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              320,
+              151
+            ],
+            "duration": 78900,
+            "original_info": {
+              "focus_rects": [],
+              "height": 906,
+              "width": 1920
+            },
+            "id": "2077005181800034304"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2076742299930009613",
+        "bookmarks": 222,
+        "created_at": "Mon Jul 13 18:55:22 +0000 2026",
+        "favorites": 131,
+        "text": "https://t.co/RH000fERsM",
+        "lang": "zxx",
+        "views": "242921",
+        "quotes": 25,
+        "replies": 23,
+        "retweets": 12,
+        "conversation_id": "2076742299930009613",
+        "author": {
+          "rest_id": "1577008378852802561",
+          "created_at": "Mon Oct 03 18:51:26 +0000 2022",
+          "name": "Atenov int.",
+          "screen_name": "Atenov_D",
+          "avatar": "https://pbs.twimg.com/profile_images/2018766680860606464/8Omnaqqn_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077546703595749800",
+      "screen_name": "Limitlesss1",
+      "bookmarks": 131,
+      "favorites": 95,
+      "created_at": "Thu Jul 16 00:11:47 +0000 2026",
+      "text": "$SPY 📈FIRST THING I CHECK EVERY MARKET MORNING\n\n📚A video on Daily Net Gamma (GEX):  Made Simple\n\nOne of the first things I check every morning before the market opens is Daily Net Gamma Exposure on Unusual Whales. You'll hear a lot of technical definitions online, but I like to keep it simple and actually actionable. \n\nDaily Net Gamma measures how much liquidity market makers are supplying to the market.\n\nLong Gamma (positive gamma) = more liquidity.\nShort Gamma (negative gamma) = less liquidity.\n\nThe key is that my strategy isn't focused on just whether gamma is positive or negative. I'm focused on whether Daily Net Gamma increased or decreased from the previous day.\n\nIf Daily Net Gamma increases overnight, it tells me m\narket makers added liquidity. They've increased their long gamma positioning, which can create a market that's better able to handle buying pressure.\n\nIf Daily Net Gamma decreases and moves in a more negative direction, it tells me market makers pulled liquidity out of the market. When liquidity drops, price can move around much more aggressively, usually with a bearish bias.\n\nThat's why every morning I compare today's Daily Net Gamma to yesterday's. I'm not asking, \"Is gamma positive?\" I'm asking, \"Did market makers add liquidity or remove it?\" That simple comparison gives me an early read on the market before the opening bell.\n\nI've had a lot of success using this with both SPY and individual stocks, but it's important to understand that this isn't a standalone strategy. It's just the first thing I check.\n\nFrom there, I pair it with other Unusual Whales tools like Net Flow on whatever ticker I'm trading. When netflow and Gamma  line up, I have a much better picture of what's actually happening instead of relying on candlesticks\n\nThink of Daily Net Gamma as your morning temperature check. It won't tell you everything, but it'll give you a solid idea of how much liquidity is in the market before you start looking for bullish or bearish biased.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 0,
+      "conversation_id": "2077546703595749800",
+      "retweets": 10,
+      "views": "15678",
+      "entities": {
+        "hashtags": [],
+        "symbols": [
+          {
+            "indices": [
+              0,
+              4
+            ],
+            "tag": {
+              "info": {
+                "info": {
+                  "name": "State Street SPDR S&P 500 ETF",
+                  "ticker": "SPY"
+                }
+              }
+            },
+            "text": "SPY"
+          }
+        ],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Limitlesss1",
+        "name": "Scholar",
+        "created_at": "Tue Sep 01 02:49:36 +0000 2009",
+        "description": "Jesus| | 🇺🇸 | $SPY Options Enthusiast| Gamma Guy| NFA| LIVE Trading daily— $7 Discord",
+        "rest_id": "70578585",
+        "followers_count": 11115,
+        "favourites_count": 55220,
+        "avatar": "https://pbs.twimg.com/profile_images/1655037649005215744/qLAijM1a_normal.jpg",
+        "url": "https://www.launchpass.com/scholar-club-investing/launchpass-com-scholar-club-investing",
+        "cover_image": "https://pbs.twimg.com/profile_banners/70578585/1468603621",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 962,
+        "location": "$7 Discord "
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077546418546556928/img/Pkcgc-U28Fn-tQr5.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077546418546556928/pl/V6dfgbGJoIFO5dl_.m3u8?tag=29&v=47f"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077546418546556928/vid/avc1/480x270/CPz3oadg0H4Xxj22.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077546418546556928/vid/avc1/640x360/nwz8MMPtLwwknPnL.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077546418546556928/vid/avc1/1280x720/BmYQcr52dXP70L-c.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077546418546556928/vid/avc1/1920x1080/7Y6qkYYQ530pW7Pk.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 249366,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "id": "2077546418546556928"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078169905451442426",
+      "screen_name": "TheVallyD",
+      "bookmarks": 52,
+      "favorites": 181,
+      "created_at": "Fri Jul 17 17:28:10 +0000 2026",
+      "text": "Well…gotta get ahead of this brush fire & address previous comments I have made here a few years ago regarding the apparent current editor-in-chief of Marvel Comics:\n\n1) The “shirt” thing (which took place around ‘03), in which he was about to physically flirt in the office & then was like “oh fu*k I misinterpreted/didn’t receive the mating signal” & quietly retreated, *did* happen—though placed in the overall context of the entire tableau of the bananas stuff I have encountered with men over the past 35 years it does not rank within the “worst ten” or perhaps even “not-keen fifteen” of my overall bleh experiences. (Probably being ripped open like a piñata during intercourse with a comic book inker would be #1, and then hubby having a secret 2nd apartment with his mistress that he was paying for by taking my rent money would be #2, and then various grown-ass men attempting to groom me during my teen years would be #3, and so on & so on, insert John Cleese holding pig gif here). \n\n2. I believe in that previous thread I explained how my then-boyfriend (then: husband) (then: estranged husband) classified what happened in the “shirt incident” as “sexual assault.” But given his own status as being #2 in my “Bleh Experiences w/Dudes” list…I have to take that with, as they say, un grano de sal. \n\n3. The part I mentioned in that thread about the apparent new editor-in-chief of Marvel Comics suggesting to me back in ‘07 that I perhaps I “push”/market the “lesbian angle” even though I’m not a lesbian…Let’s face facts folks: I’m *not* a conventionally feminine woman. I’m just not. It’s not a “look”…it’s like an “energy.” And many many many people over the years have assumed, to make sense of it, that I’m a lesbian; not b/c they’re bad people, but b/c they literally are trying to make sense of who I am (And probably a few found the concept hot as well.) (Lesbians are, of course, not all masculine.)\n\n4. Having seen/experienced the entire “process” & scope of the “feminism in comics movement” for a number of years…to say it has been an imperfect mixed-bag, would be an understatement. But here’s the larger truth: SH*T IS COMPLICATED. In *life*, that is. Sh*t is complicated; it is not absolute. You may seek a sort of “absolute Justice,” this pinnacle, where all the goods & bads are clearly labeled & sorted & people are condemned for eternity…it’s not going to happen. B/c it’s not how life is. Behavior you may condemn in one person may get honestly  “overlooked” when it’s your friend; not b/c you’re a “bad person,” but b/c you’re a human being trying to make sense of all this crap. And this is all why I gave up on this super-idealistic “feminist justice quest” (well…that, & b/c they literally told me I was too “masculine” to be a spokesperson for them…which, ironically enough, would mean that the original suggestion that I pretend to be a lesbian might have ultimately worked in my favor). \n\n5. Based on the sum total of my life experiences…I have a VERY absurdist moderately-cynical sense of humor about the universe. It’s like Nietzsche with a touch of Mitch Hedberg & a warm dumb Peter Falk smile. That’s me. There are “problematic” male entertainers I avoid, & others are in my record collection (cough, *Lou Reed*!); I am imperfect. \n\nAnd that’s it: I have no enmity towards Stephen Wacker, & hope his new gig works out. Not so much b/c I’m this “enlightened” person. But because I’m tired. And my favorite “lost media” YouTuber just uploaded a new video & now I’m distracted. Thanks for reading & have a great day.",
+      "lang": "en",
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 12,
+      "replies": 1,
+      "retweets": 40,
+      "views": "33726",
+      "conversation_id": null,
+      "entities": {
+        "media": [
+          {
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/x4C5IQXi7c",
+            "expanded_url": "https://x.com/TheVallyD/status/2078169905451442426/photo/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2078169887780810752",
+            "indices": [
+              285,
+              308
+            ],
+            "media_key": "16_2078169887780810752",
+            "media_results": {
+              "result": {
+                "media_key": "16_2078169887780810752"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNckgJgWsAAs1NG.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 152,
+              "width": 200
+            },
+            "sizes": {
+              "large": {
+                "h": 152,
+                "resize": "fit",
+                "w": 200
+              },
+              "medium": {
+                "h": 152,
+                "resize": "fit",
+                "w": 200
+              },
+              "small": {
+                "h": 152,
+                "resize": "fit",
+                "w": 200
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "animated_gif",
+            "url": "https://t.co/x4C5IQXi7c",
+            "video_info": {
+              "aspect_ratio": [
+                25,
+                19
+              ],
+              "variants": [
+                {
+                  "bitrate": 0,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/tweet_video/HNckgJgWsAAs1NG.mp4"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "TheVallyD",
+        "description": "VALERIE D’ORAZIO is an author who’s worked for DC, Marvel, and MTV. She’s penned comics featuring The Punisher & X-Men.",
+        "rest_id": "854077989054812160",
+        "name": "Valerie D'Orazio",
+        "created_at": "Mon Apr 17 21:03:55 +0000 2017",
+        "followers_count": 5056,
+        "favourites_count": 69145,
+        "avatar": "https://pbs.twimg.com/profile_images/2041974942044942336/P6NRxg2K_normal.jpg",
+        "cover_image": "https://pbs.twimg.com/profile_banners/854077989054812160/1743291071",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1177,
+        "location": null
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HNckgJgWsAAs1NG.jpg",
+            "variants": [
+              {
+                "bitrate": 0,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/tweet_video/HNckgJgWsAAs1NG.mp4"
+              }
+            ],
+            "aspect_ratio": [
+              25,
+              19
+            ],
+            "duration": null,
+            "original_info": {
+              "focus_rects": [],
+              "height": 152,
+              "width": 200
+            },
+            "id": "2078169887780810752"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077453894465339439",
+      "screen_name": "Flandermaxx",
+      "bookmarks": 90,
+      "favorites": 78,
+      "created_at": "Wed Jul 15 18:03:00 +0000 2026",
+      "text": "A 28 YEAR OLD SEOUL DEV WIRED A MAC MINI TO AN ACASIS RENDER BOX FOR $890 AND NOW PULLS $34,200 A MONTH SHIPPING AI B-ROLL TO KDRAMA PRODUCTION HOUSES\n\njihoon is 28, gangnam basement studio, won 8 mac mini M2 units off a shuttered daegu ad agency in january at $310 per unit, ACASIS cube grabbed off aliexpress for $220\n\n8x mac mini M2 pro 32GB paired with ACASIS TB4 cube (holds 4x M.2 NVMe in RAID for asset cache) · wan 2.1 for text-to-video and flux dev for stills on mlx-lm · davinci resolve batches overnight\n\npause at 0:14 on the ACASIS cube, that is a $220 chinese storage box handling the b-roll cache of a $28,000 a month runway enterprise seat\n\n17 seoul kdrama production houses pay him ₩2,700,000 a month each for 400 AI-generated b-roll clips a week (transitions, mood inserts, establishing shots), $34,200 MRR\n\n$2,700 for 8 rigs, $47 in seoul power, first client covered 2 months of the whole build, no runway credits no adobe premiere sub\n\nwhile the ad agencies keep folding, follow and bookmark",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "source": "<a href=\"http://twitter.com\" rel=\"nofollow\">Twitter Web Client</a>",
+      "quotes": 0,
+      "replies": 6,
+      "conversation_id": "2077453894465339439",
+      "retweets": 8,
+      "views": "50358",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [
+          {
+            "indices": [
+              525,
+              529
+            ],
+            "seconds": 14,
+            "text": "0:14"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Flandermaxx",
+        "name": "Flandermaxx",
+        "created_at": "Tue May 12 21:39:28 +0000 2026",
+        "description": "traitor to manual work. loyal to leverage.",
+        "rest_id": "2054315503569547264",
+        "followers_count": 664,
+        "favourites_count": 422,
+        "avatar": "https://pbs.twimg.com/profile_images/2060818729173151747/hOg3YrWj_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/2054315503569547264/1780173956",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 49,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077385905527042048/img/2xn-XXaI7sbsKeSn.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077385905527042048/pl/zgxBHCERRs_LpNUv.m3u8?tag=28&v=185"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077385905527042048/vid/avc1/320x568/hm6kxr9ELkfu3rJ8.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077385905527042048/vid/avc1/480x852/SIZJKIOwG01Ukjw4.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077385905527042048/vid/avc1/576x1024/dhE9thKUJG1lDFiY.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 21153,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2077385905527042048"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2074564997280067942",
+        "bookmarks": 49,
+        "created_at": "Tue Jul 07 18:43:33 +0000 2026",
+        "favorites": 41,
+        "text": "https://t.co/m5r4nVxag2",
+        "lang": "zxx",
+        "views": "288500",
+        "quotes": 13,
+        "replies": 5,
+        "retweets": 4,
+        "conversation_id": "2074564997280067942",
+        "author": {
+          "rest_id": "2054315503569547264",
+          "created_at": "Tue May 12 21:39:28 +0000 2026",
+          "name": "Flandermaxx",
+          "screen_name": "Flandermaxx",
+          "avatar": "https://pbs.twimg.com/profile_images/2060818729173151747/hOg3YrWj_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079025326823493898",
+      "screen_name": "mrdejie",
+      "bookmarks": 31,
+      "favorites": 271,
+      "created_at": "Mon Jul 20 02:07:18 +0000 2026",
+      "text": "Seedance 2 is insane 🔥 it can colorized and upscale an old B&W video and it's mart enough to detect the right colors, restored it beautifully, and kept every single detail untouched.\nThis tech is unreal!\n\nMade on @capcutapp \n\nPrompt:\nColorized this video @(reference.) Take the original black and white scene and beautifully colorize it with vibrant and modern colors.\nKeep ALL details, characters, movements, expressions, scene composition, and timing 100% unchanged — only add color and significantly enhance quality.\nCharacters & Scene remains exactly the same.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        281
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 3,
+      "replies": 20,
+      "conversation_id": "2079025326823493898",
+      "retweets": 23,
+      "views": "69440",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": [
+          {
+            "id_str": "1258303237695795201",
+            "indices": [
+              213,
+              223
+            ],
+            "name": "CapCut",
+            "screen_name": "capcutapp"
+          }
+        ]
+      },
+      "user_info": {
+        "screen_name": "mrdejie",
+        "name": "MrDejie",
+        "created_at": "Mon Oct 19 02:36:30 +0000 2020",
+        "description": "Founder @GuhitArtStudio | AI + Web3 Content Creator |\nCapCut • Renoise • Lovart Partner | @CoinMarketCap Creator | marketing.mrdejie@gmail.com 📩 for collabs",
+        "rest_id": "1318018096355966976",
+        "followers_count": 9587,
+        "favourites_count": 34786,
+        "avatar": "https://pbs.twimg.com/profile_images/2047587292928524288/ocf-T57x_normal.jpg",
+        "url": "https://coinmarketcap.com/community/profile/mrdejie",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1318018096355966976/1782457088",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 977,
+        "location": "DM for collab"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079023282930765824/img/jxqFv8DTnHd0ZcvK.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079023282930765824/pl/0tIFl3f7BZaaUKM6.m3u8?tag=29&v=cfc"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079023282930765824/vid/avc1/480x270/EvTnsWBOI3eNrzFl.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079023282930765824/vid/avc1/640x360/UPiBdhuoXcE_ggWL.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079023282930765824/vid/avc1/1280x720/p1AI-VCf4uk6ZYuL.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079023282930765824/vid/avc1/1920x1080/SXk1GbXP8WUFu34-.mp4?tag=29"
+              },
+              {
+                "bitrate": 25128000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079023282930765824/vid/avc1/3840x2160/duhxbGP08dlLfZhm.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 12066,
+            "original_info": {
+              "focus_rects": [],
+              "height": 2160,
+              "width": 3840
+            },
+            "id": "2079023282930765824"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078795244145922055",
+      "screen_name": "doublenickk",
+      "bookmarks": 22,
+      "favorites": 47,
+      "created_at": "Sun Jul 19 10:53:03 +0000 2026",
+      "text": "A developer let GPT-5.6 Ultra run unsupervised overnight on a real codebase\n\n10 subagents spawned from one main agent, zero human checkpoints\n\nTask: implement, test, and merge whatever passed\n\nAll 10 subtasks reported success\n\nThe main agent merged the PR to main automatically\n\nOne of the 10 outputs shipped a bug straight to production before anyone woke up\n\nNothing lied. The agent just graded its own homework\n\nSame week, Claude Code's own team admitted their job isn't writing fixes anymore, it's writing the loops that run agents like this while they sleep\n\nThe fix costs one extra agent: a separate verifier with zero access to the first agent's reasoning, that can only approve with cited file and line evidence\n\nEvery team racing to add more subagents\n\nAlmost nobody building the one that checks the merge\n\nThe article below breaks down the exact verify layer that would have caught it",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 0,
+      "replies": 32,
+      "conversation_id": "2078795244145922055",
+      "retweets": 7,
+      "views": "1824",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "doublenickk",
+        "name": "Shadow Nick",
+        "created_at": "Sat Jul 08 23:22:12 +0000 2023",
+        "description": "Co-founder @CloseAI_hq | AI has already taken over the world | Team: @WowmaxExchange",
+        "rest_id": "1677820368751403008",
+        "followers_count": 12572,
+        "favourites_count": 60975,
+        "avatar": "https://pbs.twimg.com/profile_images/1842562391172644864/mpz7b-q8_normal.jpg",
+        "url": "https://t.me/nickgalaxyalpha",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1677820368751403008/1763222921",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1230,
+        "location": "More Alpha →"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078795211388448768/img/nRs9O7Y3wmXqj-Ba.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078795211388448768/pl/YOuIYOtF1V0bMkj8.m3u8?tag=29"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078795211388448768/vid/avc1/320x568/98dbouZhJ9IqFvEy.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078795211388448768/vid/avc1/480x852/nSmTyRbGiXnaJxvi.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078795211388448768/vid/avc1/720x1280/bzYWTqmvcI1lqCDu.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078795211388448768/vid/avc1/1080x1920/Vej2LEtACMuB7yd_.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 9335,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "id": "2078795211388448768"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2074468964105703845",
+        "bookmarks": 79,
+        "created_at": "Tue Jul 07 12:21:57 +0000 2026",
+        "favorites": 112,
+        "text": "https://t.co/dDBswiiS0f",
+        "lang": "zxx",
+        "views": "98824",
+        "quotes": 12,
+        "replies": 30,
+        "retweets": 2,
+        "conversation_id": "2074468964105703845",
+        "author": {
+          "rest_id": "1562895622348234753",
+          "created_at": "Thu Aug 25 20:12:23 +0000 2022",
+          "name": "ALEXYZ",
+          "screen_name": "Alexvx_nft",
+          "avatar": "https://pbs.twimg.com/profile_images/2007248682807066624/wytu083L_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078055094399201324",
+      "screen_name": "_avichawla",
+      "bookmarks": 350,
+      "favorites": 251,
+      "created_at": "Fri Jul 17 09:51:57 +0000 2026",
+      "text": "Researchers made LLM inference 14x faster and 90% cheaper.\n\nThe video below depicts the speed up in action.\n\nProviders discount cached input tokens by as much as 90% because a cache hit skips prefill compute entirely.\n\nFor stable system prompts and tool definitions, hit rates of 60 to 85% are achievable, which makes it the highest-leverage inference optimization.\n\nBut the cost saving only works when the cached text is an exact, byte-for-byte prefix of the new request. If you change one character anywhere before it, the entire cached region is missed.\n\nThree common request patterns produce full cache misses:\n\n- A query that needs documents A and B together can't reuse B's standalone cache, because those KV entries were computed without A in front of them.\n\n- The same three documents retrieved in a different order produce a full cache miss, even though nothing about the documents changed.\n\n- In multi-turn conversations, every new turn invalidates whatever was cached beyond the stable prefix.\n\nAlibaba's production data did a study on this and found that just 10% of cached KV blocks serve 77% of all cache hits.\n\nSo most of what gets cached sits in storage and is never used a single time. And the root cause is that KV entries are position-dependent.\n\nEach token's KV encodes attention to everything before it, so a cached block is only valid in the exact context it was computed in.\n\nThere's a second, less discussed problem as well.\n\nCache management runs inside the inference engine's process.\n\nMoving KV tensors between GPU, CPU, and disk competes with inference for the same resources.\n\nThis is why Google's TurboQuant compresses KV caches to 3 bits with no accuracy loss and still causes a 20%+ slowdown when it runs in-process.\n\nFixing both problems means restructuring where caching lives. Cache management moves into its own process, the engine only exchanges block IDs over shared GPU memory, and heavy data movement runs across GPU, CPU, disk, and remote storage in parallel.\n\nNon-prefix reuse gets handled by selectively recomputing only the small set of tokens that attend across document boundaries.\n\nLMCache is the open-source project (10k+ stars) that implements this exact architecture, and it plugs into vLLM, SGLang, and TensorRT-LLM.\n\nThe selective recomputation part is implemented in its CacheBlend technique, which makes cached docs in any order and combination, with 2-4x faster multi-document processing.\n\nOn H200s running Qwen3-235B with 50 concurrent users, LMCache's multiprocess mode delivers 14x faster time-to-first-token and 4x faster decoding compared to in-process caching.\n\nGitHub repo: https://t.co/MiOCiMoRgo\n\n(don't forget to star 🌟)\n\nMy co-founder wrote a full breakdown of KV cache management.\n\nIt covers the disaggregated architecture behind the 14x speed up, how CacheBlend preserves generation quality while skipping recomputation, and how to turn every document in a knowledge base into a reusable cached asset.\n\nRead it below.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"https://typefully.com/\" rel=\"nofollow\">Typefully</a>",
+      "quotes": 1,
+      "replies": 16,
+      "conversation_id": "2078055094399201324",
+      "retweets": 40,
+      "views": "29405",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "github.com/LMCache/LMCache",
+            "expanded_url": "https://github.com/LMCache/LMCache",
+            "indices": [
+              2636,
+              2659
+            ],
+            "url": "https://t.co/MiOCiMoRgo"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "_avichawla",
+        "name": "Avi Chawla",
+        "created_at": "Fri Sep 20 21:55:02 +0000 2019",
+        "description": "Daily tutorials and insights on DS, ML, LLMs, and RAGs • Co-founder @dailydoseofds_ • IIT Varanasi • ex-AI Engineer @ MastercardAI",
+        "rest_id": "1175166450832687104",
+        "followers_count": 72017,
+        "favourites_count": 2457,
+        "avatar": "https://pbs.twimg.com/profile_images/1868297128801390593/Ovl677JQ_normal.jpg",
+        "url": "https://join.dailydoseofds.com/",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1175166450832687104/1734257238",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 154,
+        "location": "Learn AI Engineering →"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078055076892123136/img/7QeOqmWYJp3U3zX5.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078055076892123136/pl/ZwlMaLTdZ-VLMN4K.m3u8?tag=14"
+              },
+              {
+                "bitrate": 432000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078055076892123136/vid/avc1/320x320/7HRkVF4v4ZxA9NQ1.mp4?tag=14"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078055076892123136/vid/avc1/540x540/D3AN7b2RWok61NHW.mp4?tag=14"
+              },
+              {
+                "bitrate": 1280000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078055076892123136/vid/avc1/720x720/nToTAhnG3regXZec.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              1,
+              1
+            ],
+            "duration": 34983,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1080
+            },
+            "id": "2078055076892123136"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2074502882812952666",
+        "bookmarks": 343,
+        "created_at": "Tue Jul 07 14:36:44 +0000 2026",
+        "favorites": 205,
+        "text": "https://t.co/3DkJWEFHaJ",
+        "lang": "zxx",
+        "views": "231183",
+        "quotes": 7,
+        "replies": 15,
+        "retweets": 31,
+        "conversation_id": "2074502882812952666",
+        "author": {
+          "rest_id": "703601972",
+          "created_at": "Wed Jul 18 18:58:39 +0000 2012",
+          "name": "Akshay 🚀",
+          "screen_name": "akshay_pachaar",
+          "avatar": "https://pbs.twimg.com/profile_images/1578327351544360960/YFpWSWIX_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077386728281870684",
+      "screen_name": "openmarket_xyz",
+      "bookmarks": 91,
+      "favorites": 223,
+      "created_at": "Wed Jul 15 13:36:06 +0000 2026",
+      "text": "TradingView can't replay the order book. It can't even rewind.\n\nToday, we are releasing Market Replay. In the clip, we replayed yesterday's CPI print release tick by tick.\n\nThey replay the chart. We replay the market.\n\nIt allows you to jump back in time and replay every candle, every order book tick, every liquidation, exactly as it happened.\n\nPick any moment from years back. Scrub it like a video. What you will see is exactly what a live trader saw at that second.\n\nHere's what's inside:\n\n• The full order book, replayed. Rebuilt second by second at tick resolution: walls stacking, getting pulled, getting swept.\n\n• A real scrubber. Drag anywhere, both directions, instantly. Pause, step, or play at ten speeds from 0.25x to 30x.\n\n• Honest playback. Speed changes how fast you watch, never what happened.\n\n• Live data is gated out during replay. Replay is the only thing painting the chart.\n\n• 71 indicators replay in sync: CVD, open interest, funding, liquidations, footprint, volume delta, TPO, session profiles, VWAP, long/short ratios, ETF flows, dominance.\n\n• Your own scripts replay too, including ones built on orderbook and orderflow data.\n\n• Watch candles form: a 4h candle builds update by update, and at tick resolution second by second, with the book moving behind it.\n\n• Depth and liquidity readouts show the book as it stood at that moment, not now.\n\n• Years of candle and indicator history. Jump with the calendar or click any candle. Add an indicator mid-replay and it joins the timeline.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 3,
+      "conversation_id": "2077386728281870684",
+      "retweets": 19,
+      "views": "11680",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "openmarket_xyz",
+        "name": "OpenMarket",
+        "created_at": "Sat Nov 16 06:20:35 +0000 2024",
+        "description": "Market intelligence platform.",
+        "rest_id": "1857670051392028672",
+        "followers_count": 23299,
+        "favourites_count": 962,
+        "avatar": "https://pbs.twimg.com/profile_images/2077662191982088192/D4a3OEaa_normal.png",
+        "url": "https://openmarket.xyz",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1857670051392028672/1784188243",
+        "verified_type": "Business",
+        "verified": true,
+        "friends_count": 6,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077367556802007040/img/R_tMSJLufUv85iCg.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077367556802007040/pl/b9qA8KxuRSXeU8Cc.m3u8?tag=28"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077367556802007040/vid/avc1/486x270/ORum-Qa0D_Dg8uv4.mp4?tag=28"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077367556802007040/vid/avc1/650x360/I7UxYBh01L0Fa8M7.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077367556802007040/vid/avc1/1300x720/oHjRJf5DndwYGVjB.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077367556802007040/vid/avc1/1950x1080/MtsM2h4DbWhXf9kV.mp4?tag=28"
+              },
+              {
+                "bitrate": 25128000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077367556802007040/vid/avc1/3840x2126/8E2ROJ4ZqvIF88lR.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              1920,
+              1063
+            ],
+            "duration": 43500,
+            "original_info": {
+              "focus_rects": [],
+              "height": 2126,
+              "width": 3840
+            },
+            "id": "2077367556802007040"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078761111902437867",
+      "screen_name": "skryberai",
+      "bookmarks": 0,
+      "favorites": 1,
+      "created_at": "Sun Jul 19 08:37:25 +0000 2026",
+      "text": "Save hours using https://t.co/Vq9QRKWh8E!🚀\n-UGC videos\n-Add already ready b-roll\n- Add ready to use background music\n-Translate you video into over 30 languages\n\n🔥All of this and so much more  trys https://t.co/Vq9QRKWh8E for FREE!\n\n#SkryberAI #ContentCreator #VideoEditing https://t.co/2rS7hIbCY7",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        273
+      ],
+      "source": "<a href=\"https://skryber.com\" rel=\"nofollow\">1871032156069273600mr_multitud</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2078761111902437867",
+      "retweets": 0,
+      "views": "51",
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              233,
+              243
+            ],
+            "text": "SkryberAI"
+          },
+          {
+            "indices": [
+              244,
+              259
+            ],
+            "text": "ContentCreator"
+          },
+          {
+            "indices": [
+              260,
+              273
+            ],
+            "text": "VideoEditing"
+          }
+        ],
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.x.com/2rS7hIbCY7",
+            "expanded_url": "https://x.com/skryberai/status/2078761111902437867/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2078761082424905728",
+            "indices": [
+              274,
+              297
+            ],
+            "media_key": "7_2078761082424905728",
+            "media_results": {
+              "result": {
+                "media_key": "7_2078761082424905728"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/2078761082424905728/pu/img/WG8FBvfxGOlzbaQn.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "sizes": {
+              "large": {
+                "h": 1920,
+                "resize": "fit",
+                "w": 1080
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 675
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 383
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/2rS7hIbCY7",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                16
+              ],
+              "duration_millis": 25600,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/pl/Wq4nM6L9VO3wuoF1.m3u8?tag=12"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/vid/avc1/320x568/3YHmRt9bW_AaE7n0.mp4?tag=12"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/vid/avc1/480x852/rrgi0FALWb12oB2u.mp4?tag=12"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/vid/avc1/720x1280/9l9F4lbUVcGgyldp.mp4?tag=12"
+                }
+              ]
+            }
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "Skryber.com",
+            "expanded_url": "http://Skryber.com",
+            "indices": [
+              17,
+              40
+            ],
+            "url": "https://t.co/Vq9QRKWh8E"
+          },
+          {
+            "display_url": "Skryber.com",
+            "expanded_url": "http://Skryber.com",
+            "indices": [
+              198,
+              221
+            ],
+            "url": "https://t.co/Vq9QRKWh8E"
+          }
+        ],
+        "symbols": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "skryberai",
+        "name": "Skryber AI",
+        "created_at": "Thu Dec 30 21:49:24 +0000 2021",
+        "description": "AI-powered content creation for modern brands. Write smarter. Publish faster. 🚀 \n🤑Make money! Click the link for our affiliate program!",
+        "rest_id": "1476671173773574148",
+        "followers_count": 3887,
+        "favourites_count": 3738,
+        "avatar": "https://pbs.twimg.com/profile_images/2073196364738285568/EGZpjfZT_normal.jpg",
+        "url": "https://www.skryber.com/?utm_source=x&utm_medium=profile",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1476671173773574148/1783200112",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1063,
+        "location": "Colorado Springs, CO, United S"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/2078761082424905728/pu/img/WG8FBvfxGOlzbaQn.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/pl/Wq4nM6L9VO3wuoF1.m3u8?tag=12"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/vid/avc1/320x568/3YHmRt9bW_AaE7n0.mp4?tag=12"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/vid/avc1/480x852/rrgi0FALWb12oB2u.mp4?tag=12"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/ext_tw_video/2078761082424905728/pu/vid/avc1/720x1280/9l9F4lbUVcGgyldp.mp4?tag=12"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 25600,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1920,
+              "width": 1080
+            },
+            "id": "2078761082424905728"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079163156258037777",
+      "screen_name": "gippp69",
+      "bookmarks": 63,
+      "favorites": 106,
+      "created_at": "Mon Jul 20 11:15:00 +0000 2026",
+      "text": "I FOUND A 9,600+ STAR GITHUB REPO WITH 15 CLAUDE CODE SKILLS THAT TURNS OBSIDIAN INTO A SELF-ORGANIZING SECOND BRAIN WITH PERMANENT MEMORY\n\n00:04 it opens to a ready-made vault where claude reads every source, extracts the useful ideas, connects them to existing notes, and grows one searchable knowledge graph.\n\ndrop in a document, article, transcript, or research dump and it can create 8–15 linked wiki pages, update the index, and file every concept, entity, and source automatically.\n\nsetup takes about 2 minutes. clone the repo, open the folder as an obsidian vault, launch claude code inside it, and type /wiki to scaffold the whole system.\n\ncommands like /save, /autoresearch, and /canvas turn conversations into permanent notes, research missing context, build visual maps, and keep the vault clean without manual sorting.\n\none repository gives claude a memory layer that survives every new session, stays readable as plain markdown, and keeps getting smarter every time you add another source.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 0,
+      "replies": 42,
+      "conversation_id": "2079163156258037777",
+      "retweets": 6,
+      "views": "4435",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [
+          {
+            "indices": [
+              140,
+              145
+            ],
+            "seconds": 4,
+            "text": "00:04"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "gippp69",
+        "name": "Gipp 🦅",
+        "created_at": "Fri May 02 16:48:51 +0000 2025",
+        "description": "18 / ai workflows print money / vibe coding / dm open",
+        "rest_id": "1918346924463202304",
+        "followers_count": 8006,
+        "favourites_count": 55347,
+        "avatar": "https://pbs.twimg.com/profile_images/2027054297456750592/GyRDR4PD_normal.jpg",
+        "url": "https://t.me/GipArcAI",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1918346924463202304/1772218951",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 407,
+        "location": "AI"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079163080823451648/img/Hc7KhPfzxOasjYWi.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079163080823451648/pl/HpxPvV_l_lQS5-sJ.m3u8?tag=29&v=cfc"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079163080823451648/vid/avc1/552x270/55OubYce1AtewGL0.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079163080823451648/vid/avc1/738x360/6e2-Jow3gFeUCk_o.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079163080823451648/vid/avc1/1280x624/oAymhn9xm0QmQx0K.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              80,
+              39
+            ],
+            "duration": 33633,
+            "original_info": {
+              "focus_rects": [],
+              "height": 624,
+              "width": 1280
+            },
+            "id": "2079163080823451648"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2079145870881325551",
+        "bookmarks": 141,
+        "created_at": "Mon Jul 20 10:06:18 +0000 2026",
+        "favorites": 107,
+        "text": "https://t.co/ITKQ6Eq8sI",
+        "lang": "zxx",
+        "views": "68764",
+        "quotes": 31,
+        "replies": 29,
+        "retweets": 8,
+        "conversation_id": "2079145870881325551",
+        "author": {
+          "rest_id": "1918346924463202304",
+          "created_at": "Fri May 02 16:48:51 +0000 2025",
+          "name": "Gipp 🦅",
+          "screen_name": "gippp69",
+          "avatar": "https://pbs.twimg.com/profile_images/2027054297456750592/GyRDR4PD_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2076966013229568072",
+      "screen_name": "DataChaz",
+      "bookmarks": 144,
+      "favorites": 98,
+      "created_at": "Tue Jul 14 09:44:20 +0000 2026",
+      "text": "HOLY F*CK THIS IS THE MOST ADVANCED AI WARDROBE I’VE EVER SEEN\n\n@cdngdev let the new GPT-5.6 Sol AI scan his phone’s camera roll.\n\nIt automatically found and cut out every piece of clothing he owned from his everyday photos.\n\nThen, GPT Image generated entirely new outfit combinations and showed him wearing them 🤯\n\nI added the open-source Codex skill used to extract the clothing images in the 🧵↓",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        271
+      ],
+      "source": "<a href=\"https://typefully.com/\" rel=\"nofollow\">Typefully</a>",
+      "quotes": 3,
+      "replies": 14,
+      "conversation_id": "2076966013229568072",
+      "retweets": 6,
+      "views": "25495",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": [
+          {
+            "id_str": "1235989037938167808",
+            "indices": [
+              64,
+              72
+            ],
+            "name": "Thijs",
+            "screen_name": "cdngdev"
+          }
+        ]
+      },
+      "user_info": {
+        "screen_name": "DataChaz",
+        "name": "Charly Wargnier",
+        "created_at": "Wed Jan 28 01:11:07 +0000 2009",
+        "description": "Ex @Streamlit @Snowflake Maestro • I write about AI agents, LLMs and automation • My ❤️ is open source • DM for collabs 📩",
+        "rest_id": "19628766",
+        "followers_count": 177389,
+        "favourites_count": 103977,
+        "avatar": "https://pbs.twimg.com/profile_images/1967672234056523776/FoFd2843_normal.jpg",
+        "url": "https://www.charlywargnier.com/",
+        "cover_image": "https://pbs.twimg.com/profile_banners/19628766/1760428936",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 49117,
+        "location": "London 🇬🇧 ⇆ 🇫🇷 Pyrenees"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2076965956283441152/img/T2gvd6qDcSid2EEW.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2076965956283441152/pl/CxfCxjbcRFzWvWqc.m3u8?tag=14"
+              },
+              {
+                "bitrate": 288000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076965956283441152/vid/avc1/430x270/t5eN66up7UhPF_Fk.mp4?tag=14"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076965956283441152/vid/avc1/574x360/rzr9enkv_5xO_oNl.mp4?tag=14"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2076965956283441152/vid/avc1/1148x720/4Qcma41apa0CNVkg.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              287,
+              180
+            ],
+            "duration": 47065,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1722
+            },
+            "id": "2076965956283441152"
+          }
+        ]
+      }
+    }
+  ],
+  "next_cursor": "DAACCgACHNudqmOAJxAKAAMc252qY3_Y8AgABAAAAAILAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRYzB0MlZ0UnVRU0J6VFRqVkFtNkFqSE5xQ3pkK2JrWWdjMWFKVGlob1FkQnpVVTJveW00SE1ITlJjT1JCYUVWd2MwMVNqOHRvZ1Z4elpJUmVpbG5GaUhOcXIzKzdYSUJFYzFyd1pMVnJ3TEJ6WlhVSzRGdEFISE5zTERieWJJU2tjMnFaK1QxZEFXUnphTG9VRVd0RUtITmNraExWWElQb2MxTzI0T0J2QnFCelRBWVpGVjZDcUhOcXVOSWNhMEpFYzJUNDNyOWRCNnh6VW1VOW8yOEF2CAAGAAAAAAgABwAAAAAMAAgKAAEc0t2VtRuQSAAAAA",
+  "prev_cursor": "DAACCgACHNudqmOAJxAKAAMc252qY3_Y8AgABAAAAAELAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRYzB0MlZ0UnVRU0J6VFRqVkFtNkFqSE5xQ3pkK2JrWWdjMWFKVGlob1FkQnpVVTJveW00SE1ITlJjT1JCYUVWd2MwMVNqOHRvZ1Z4elpJUmVpbG5GaUhOcXIzKzdYSUJFYzFyd1pMVnJ3TEJ6WlhVSzRGdEFISE5zTERieWJJU2tjMnFaK1QxZEFXUnphTG9VRVd0RUtITmNraExWWElQb2MxTzI0T0J2QnFCelRBWVpGVjZDcUhOcXVOSWNhMEpFYzJUNDNyOWRCNnh6VW1VOW8yOEF2CAAGAAAAAAgABwAAAAAMAAgKAAEc0t2VtRuQSAAAAA"
+}

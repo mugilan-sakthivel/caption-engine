@@ -1,20 +1,29 @@
 {
   "schema": "caption-template-v1",
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-09-13T10-17-44/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 87.254
+  },
   "pages": [
     {
-      "id": "caption_01",
-      "in": 0.08,
-      "out": 2.76,
+      "id": "caption_001",
+      "in": 0.04,
+      "out": 2.78,
       "elements": [
         {
-          "stackIndex": 4,
-          "masterName": "What’s the",
-          "text": "I tried to start",
-          "in": 0.08,
-          "out": 2.76,
+          "stackIndex": 1,
+          "masterName": "What\u2019s the",
+          "text": "A real",
+          "in": 0.04,
+          "out": 2.78,
           "position": [
             542.569,
-            1048.412,
+            1218,
             0
           ],
           "scale": [
@@ -25,53 +34,53 @@
         },
         {
           "stackIndex": 2,
-          "masterName": "30,000ft",
-          "text": "content creation",
-          "in": 0.82,
-          "out": 2.76,
+          "masterName": "Perfect Sleep",
+          "text": "friend",
+          "in": 0.58,
+          "out": 2.78,
           "position": [
-            548.865,
-            1137.327,
+            542.143,
+            1284.938,
             0
           ],
           "scale": [
-            155,
-            155,
+            169,
+            169,
             100
           ]
         },
         {
           "stackIndex": 3,
-          "masterName": "view on",
-          "text": "three times",
-          "in": 1.86,
-          "out": 2.76,
+          "masterName": "is really important",
+          "text": "won't lend money on demand",
+          "in": 1.76,
+          "out": 2.78,
           "position": [
-            540.696,
-            1229.033,
+            542.569,
+            1338,
             0
           ],
           "scale": [
-            101,
-            101,
+            60,
+            60,
             100
           ]
         }
       ]
     },
     {
-      "id": "caption_02",
-      "in": 2.76,
-      "out": 4.46,
+      "id": "caption_002",
+      "in": 2.78,
+      "out": 4.92,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "this is my",
-          "in": 2.76,
-          "out": 4.46,
+          "stackIndex": 4,
+          "masterName": "Timing of",
+          "text": "When you ask",
+          "in": 2.84,
+          "out": 4.92,
           "position": [
-            542.569,
+            536.569,
             1218,
             0
           ],
@@ -82,14 +91,14 @@
           ]
         },
         {
-          "stackIndex": 7,
-          "masterName": "Perfect Sleep",
-          "text": "fourth time",
-          "in": 3.34,
-          "out": 4.46,
+          "stackIndex": 5,
+          "masterName": "FOOD",
+          "text": "clock code",
+          "in": 4.12,
+          "out": 4.92,
           "position": [
-            544.763,
-            1308.504,
+            540.143,
+            1284.938,
             0
           ],
           "scale": [
@@ -97,80 +106,155 @@
             169,
             100
           ]
+        },
+        {
+          "stackIndex": 6,
+          "masterName": "is really important",
+          "text": "is what they give",
+          "in": 4.46,
+          "out": 4.92,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
         }
       ]
     },
     {
-      "id": "caption_03",
-      "in": 4.46,
-      "out": 6.66,
+      "id": "caption_003",
+      "in": 4.92,
+      "out": 7,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "Every time I'll quit",
-          "in": 4.46,
-          "out": 6.66,
+          "stackIndex": 7,
+          "masterName": "Timing of",
+          "text": "Only then",
+          "in": 5.02,
+          "out": 7,
           "position": [
-            542.569,
+            548.569,
             1218,
             0
           ],
           "scale": [
-            101,
-            101,
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 8,
+          "masterName": "Perfect Sleep",
+          "text": "key feature",
+          "in": 5.46,
+          "out": 7,
+          "position": [
+            540.136,
+            1284.938,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 9,
+          "masterName": "Before Bed",
+          "text": "gets pushed",
+          "in": 6.36,
+          "out": 7,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_004",
+      "in": 7,
+      "out": 10.6,
+      "elements": [
+        {
+          "stackIndex": 10,
+          "masterName": "What\u2019s the",
+          "text": "Suddenly the",
+          "in": 7,
+          "out": 10.6,
+          "position": [
+            532.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
             100
           ]
         },
         {
           "stackIndex": 11,
-          "masterName": "Resting Heart Rate",
-          "text": "failure",
-          "in": 5.34,
-          "out": 6.66,
+          "masterName": "Perfect Sleep",
+          "text": "clock limit",
+          "in": 7.72,
+          "out": 10.6,
           "position": [
-            544.865,
+            540.865,
             1284.938,
             0
           ],
           "scale": [
-            206.8,
-            206.8,
+            169,
+            169,
             100
           ]
         },
         {
           "stackIndex": 12,
-          "masterName": "Before Bed",
-          "text": "because of",
-          "in": 5.58,
-          "out": 6.66,
+          "masterName": "is really important",
+          "text": "ends four hours later",
+          "in": 9.06,
+          "out": 10.6,
           "position": [
             542.569,
-            1372,
+            1338,
             0
           ],
           "scale": [
-            87.9,
-            87.9,
+            60,
+            60,
             100
           ]
         }
       ]
     },
     {
-      "id": "caption_04",
-      "in": 6.66,
-      "out": 8.08,
+      "id": "caption_005",
+      "in": 10.6,
+      "out": 12.18,
       "elements": [
         {
-          "stackIndex": 4,
-          "masterName": "What’s the",
-          "text": "What if someone",
-          "in": 6.66,
-          "out": 8.08,
+          "stackIndex": 13,
+          "masterName": "Timing of",
+          "text": "Then we",
+          "in": 10.74,
+          "out": 12.18,
           "position": [
-            542.098,
+            548.569,
             1218,
             0
           ],
@@ -181,14 +265,72 @@
           ]
         },
         {
-          "stackIndex": 25,
+          "stackIndex": 14,
           "masterName": "Perfect Sleep",
-          "text": "judges me?",
-          "in": 7.34,
-          "out": 8.08,
+          "text": "stand stuck",
+          "in": 11.6,
+          "out": 12.18,
           "position": [
-            543.136,
-            1308.157,
+            540.518,
+            1284.938,
+            0
+          ],
+          "scale": [
+            162.3,
+            162.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 15,
+          "masterName": "Before Bed",
+          "text": "just watching",
+          "in": 11.9,
+          "out": 12.18,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_006",
+      "in": 12.18,
+      "out": 13.78,
+      "elements": [
+        {
+          "stackIndex": 16,
+          "masterName": "Timing of",
+          "text": "Some people",
+          "in": 12.18,
+          "out": 13.78,
+          "position": [
+            536.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 17,
+          "masterName": "FOOD",
+          "text": "clock code",
+          "in": 12.88,
+          "out": 13.78,
+          "position": [
+            540.143,
+            1284.938,
             0
           ],
           "scale": [
@@ -196,22 +338,155 @@
             169,
             100
           ]
+        },
+        {
+          "stackIndex": 18,
+          "masterName": "is really important",
+          "text": "will give",
+          "in": 13.14,
+          "out": 13.78,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
         }
       ]
     },
     {
-      "id": "caption_05",
-      "in": 8.08,
-      "out": 9.83,
+      "id": "caption_007",
+      "in": 13.78,
+      "out": 15.14,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "I think like",
-          "in": 8.08,
-          "out": 9.83,
+          "stackIndex": 19,
+          "masterName": "What\u2019s the",
+          "text": "They may",
+          "in": 13.78,
+          "out": 15.14,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 20,
+          "masterName": "Perfect Sleep",
+          "text": "give code",
+          "in": 13.98,
+          "out": 15.14,
+          "position": [
+            540.136,
+            1284.938,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 21,
+          "masterName": "Before Bed",
+          "text": "code sometimes",
+          "in": 14.6,
+          "out": 15.14,
           "position": [
             542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_008",
+      "in": 15.14,
+      "out": 18.89,
+      "elements": [
+        {
+          "stackIndex": 22,
+          "masterName": "Timing of",
+          "text": "If you want",
+          "in": 15.2,
+          "out": 18.89,
+          "position": [
+            532.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 23,
+          "masterName": "Perfect Sleep",
+          "text": "avoid that",
+          "in": 15.76,
+          "out": 18.89,
+          "position": [
+            540.865,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 24,
+          "masterName": "is really important",
+          "text": "follow these techniques",
+          "in": 17.66,
+          "out": 18.89,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_009",
+      "in": 18.89,
+      "out": 21.44,
+      "elements": [
+        {
+          "stackIndex": 25,
+          "masterName": "Lower Your",
+          "text": "First thing",
+          "in": 18.98,
+          "out": 21.44,
+          "position": [
+            548.569,
             1218,
             0
           ],
@@ -224,12 +499,70 @@
         {
           "stackIndex": 26,
           "masterName": "Perfect Sleep",
-          "text": "everyone",
-          "in": 8.72,
-          "out": 9.83,
+          "text": "product",
+          "in": 20.2,
+          "out": 21.44,
           "position": [
-            541.518,
-            1284.407,
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 27,
+          "masterName": "Before Bed",
+          "text": "before development",
+          "in": 20.6,
+          "out": 21.44,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_010",
+      "in": 21.44,
+      "out": 23.62,
+      "elements": [
+        {
+          "stackIndex": 28,
+          "masterName": "What\u2019s the",
+          "text": "Ask me for",
+          "in": 21.44,
+          "out": 23.62,
+          "position": [
+            536.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 29,
+          "masterName": "Perfect Sleep",
+          "text": "detail doc",
+          "in": 22.08,
+          "out": 23.62,
+          "position": [
+            540.136,
+            1284.938,
             0
           ],
           "scale": [
@@ -239,14 +572,14 @@
           ]
         },
         {
-          "stackIndex": 31,
-          "masterName": "Before Bed",
-          "text": "is watching me",
-          "in": 9.1,
-          "out": 9.83,
+          "stackIndex": 30,
+          "masterName": "is really important",
+          "text": "to maintain",
+          "in": 22.68,
+          "out": 23.62,
           "position": [
             542.569,
-            1378,
+            1338,
             0
           ],
           "scale": [
@@ -258,18 +591,18 @@
       ]
     },
     {
-      "id": "caption_06",
-      "in": 9.83,
-      "out": 11.94,
+      "id": "caption_011",
+      "in": 23.62,
+      "out": 26.22,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "This time I'm",
-          "in": 9.83,
-          "out": 11.94,
+          "stackIndex": 31,
+          "masterName": "Timing of",
+          "text": "For every",
+          "in": 23.9,
+          "out": 26.22,
           "position": [
-            542.569,
+            548.569,
             1218,
             0
           ],
@@ -282,11 +615,400 @@
         {
           "stackIndex": 32,
           "masterName": "Perfect Sleep",
-          "text": "consistent",
-          "in": 10.76,
-          "out": 11.94,
+          "text": "feature",
+          "in": 25.46,
+          "out": 26.22,
+          "position": [
+            540.865,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 33,
+          "masterName": "Before Bed",
+          "text": "you develop",
+          "in": 24.54,
+          "out": 26.22,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_012",
+      "in": 26.22,
+      "out": 28.57,
+      "elements": [
+        {
+          "stackIndex": 34,
+          "masterName": "Timing of",
+          "text": "Track completion",
+          "in": 26.42,
+          "out": 28.57,
+          "position": [
+            532.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 35,
+          "masterName": "Perfect Sleep",
+          "text": "progress",
+          "in": 27.26,
+          "out": 28.57,
+          "position": [
+            540.518,
+            1284.938,
+            0
+          ],
+          "scale": [
+            162.3,
+            162.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 36,
+          "masterName": "is really important",
+          "text": "all in one place",
+          "in": 28.12,
+          "out": 28.57,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_013",
+      "in": 28.57,
+      "out": 30.06,
+      "elements": [
+        {
+          "stackIndex": 37,
+          "masterName": "What\u2019s the",
+          "text": "Maintain everything",
+          "in": 28.68,
+          "out": 30.06,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 38,
+          "masterName": "Perfect Sleep",
+          "text": "one place",
+          "in": 29.12,
+          "out": 30.06,
+          "position": [
+            540.136,
+            1284.938,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_014",
+      "in": 30.06,
+      "out": 33.7,
+      "elements": [
+        {
+          "stackIndex": 39,
+          "masterName": "Timing of",
+          "text": "Any new agent",
+          "in": 30.38,
+          "out": 33.7,
+          "position": [
+            532.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 40,
+          "masterName": "Perfect Sleep",
+          "text": "document",
+          "in": 32.42,
+          "out": 33.7,
+          "position": [
+            540.865,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 41,
+          "masterName": "is really important",
+          "text": "can read and start",
+          "in": 32.9,
+          "out": 33.7,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_015",
+      "in": 33.7,
+      "out": 37.56,
+      "elements": [
+        {
+          "stackIndex": 42,
+          "masterName": "Timing of",
+          "text": "Why I say this",
+          "in": 33.78,
+          "out": 37.56,
+          "position": [
+            536.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 43,
+          "masterName": "Perfect Sleep",
+          "text": "one session",
+          "in": 35.22,
+          "out": 37.56,
           "position": [
             542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 44,
+          "masterName": "Before Bed",
+          "text": "has many goals",
+          "in": 36.04,
+          "out": 37.56,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_016",
+      "in": 37.56,
+      "out": 40.54,
+      "elements": [
+        {
+          "stackIndex": 45,
+          "masterName": "What\u2019s the",
+          "text": "Then your",
+          "in": 37.6,
+          "out": 40.54,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 46,
+          "masterName": "Perfect Sleep",
+          "text": "token cost",
+          "in": 37.6,
+          "out": 40.54,
+          "position": [
+            540.518,
+            1284.938,
+            0
+          ],
+          "scale": [
+            162.3,
+            162.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 47,
+          "masterName": "is really important",
+          "text": "rises and limit ends",
+          "in": 39.3,
+          "out": 40.54,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_017",
+      "in": 40.54,
+      "out": 43.6,
+      "elements": [
+        {
+          "stackIndex": 48,
+          "masterName": "Timing of",
+          "text": "At the same time",
+          "in": 40.54,
+          "out": 43.6,
+          "position": [
+            532.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 49,
+          "masterName": "Perfect Sleep",
+          "text": "model performance",
+          "in": 41.5,
+          "out": 43.6,
+          "position": [
+            540.865,
+            1284.938,
+            0
+          ],
+          "scale": [
+            155,
+            155,
+            100
+          ]
+        },
+        {
+          "stackIndex": 50,
+          "masterName": "Before Bed",
+          "text": "drops hard",
+          "in": 42.64,
+          "out": 43.6,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_018",
+      "in": 43.6,
+      "out": 47.5,
+      "elements": [
+        {
+          "stackIndex": 51,
+          "masterName": "Timing of",
+          "text": "After each",
+          "in": 43.82,
+          "out": 47.5,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 52,
+          "masterName": "Perfect Sleep",
+          "text": "goal feature",
+          "in": 44.08,
+          "out": 47.5,
+          "position": [
+            540.136,
             1284.938,
             0
           ],
@@ -297,14 +1019,14 @@
           ]
         },
         {
-          "stackIndex": 31,
-          "masterName": "Before Bed",
-          "text": "going to be",
-          "in": 10.9,
-          "out": 11.94,
+          "stackIndex": 53,
+          "masterName": "is really important",
+          "text": "clear compact",
+          "in": 46.08,
+          "out": 47.5,
           "position": [
             542.569,
-            1378,
+            1338,
             0
           ],
           "scale": [
@@ -316,18 +1038,18 @@
       ]
     },
     {
-      "id": "caption_07",
-      "in": 11.94,
-      "out": 13.76,
+      "id": "caption_019",
+      "in": 47.5,
+      "out": 49.76,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "I'm not going to",
-          "in": 11.94,
-          "out": 13.76,
+          "stackIndex": 54,
+          "masterName": "What\u2019s the",
+          "text": "Second tip",
+          "in": 47.62,
+          "out": 49.76,
           "position": [
-            542.569,
+            536.569,
             1218,
             0
           ],
@@ -338,113 +1060,14 @@
           ]
         },
         {
-          "stackIndex": 2,
-          "masterName": "30,000ft",
-          "text": "care",
-          "in": 12.56,
-          "out": 13.76,
-          "position": [
-            544.865,
-            1284.327,
-            0
-          ],
-          "scale": [
-            266,
-            266,
-            100
-          ]
-        },
-        {
-          "stackIndex": 12,
-          "masterName": "Before Bed",
-          "text": "about anyone",
-          "in": 12.98,
-          "out": 13.76,
-          "position": [
-            542.569,
-            1372,
-            0
-          ],
-          "scale": [
-            87.9,
-            87.9,
-            100
-          ]
-        }
-      ]
-    },
-    {
-      "id": "caption_08",
-      "in": 13.76,
-      "out": 16.5,
-      "elements": [
-        {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "I'm going to post",
-          "in": 13.76,
-          "out": 16.5,
-          "position": [
-            542.569,
-            1218,
-            0
-          ],
-          "scale": [
-            109,
-            109,
-            100
-          ]
-        },
-        {
-          "stackIndex": 7,
+          "stackIndex": 55,
           "masterName": "Perfect Sleep",
-          "text": "what I'm learning",
-          "in": 14.7,
-          "out": 16.5,
+          "text": "sub agents",
+          "in": 48.38,
+          "out": 49.76,
           "position": [
-            544.763,
-            1308.504,
-            0
-          ],
-          "scale": [
-            155,
-            155,
-            100
-          ]
-        }
-      ]
-    },
-    {
-      "id": "caption_09",
-      "in": 16.5,
-      "out": 19.26,
-      "elements": [
-        {
-          "stackIndex": 4,
-          "masterName": "What’s the",
-          "text": "What I'm",
-          "in": 16.5,
-          "out": 19.26,
-          "position": [
-            542.098,
-            1218,
-            0
-          ],
-          "scale": [
-            109,
-            109,
-            100
-          ]
-        },
-        {
-          "stackIndex": 11,
-          "masterName": "Resting Heart Rate",
-          "text": "going through",
-          "in": 17.72,
-          "out": 19.26,
-          "position": [
-            543.865,
-            1285.227,
+            540.865,
+            1284.938,
             0
           ],
           "scale": [
@@ -454,72 +1077,14 @@
           ]
         },
         {
-          "stackIndex": 31,
+          "stackIndex": 56,
           "masterName": "Before Bed",
-          "text": "and everything",
-          "in": 18.46,
-          "out": 19.26,
+          "text": "or agent teams",
+          "in": 49,
+          "out": 49.76,
           "position": [
             542.569,
-            1378,
-            0
-          ],
-          "scale": [
-            60,
-            60,
-            100
-          ]
-        }
-      ]
-    },
-    {
-      "id": "caption_10",
-      "in": 19.26,
-      "out": 21.36,
-      "elements": [
-        {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "If you're a",
-          "in": 19.26,
-          "out": 21.36,
-          "position": [
-            542.569,
-            1218,
-            0
-          ],
-          "scale": [
-            109,
-            109,
-            100
-          ]
-        },
-        {
-          "stackIndex": 25,
-          "masterName": "Perfect Sleep",
-          "text": "student",
-          "in": 19.84,
-          "out": 21.36,
-          "position": [
-            543.136,
-            1284.157,
-            0
-          ],
-          "scale": [
-            206.8,
-            206.8,
-            100
-          ]
-        },
-        {
-          "stackIndex": 12,
-          "masterName": "Before Bed",
-          "text": "or working professional",
-          "in": 20.34,
-          "out": 21.36,
-          "position": [
-            542.569,
-            1372,
+            1338,
             0
           ],
           "scale": [
@@ -531,18 +1096,18 @@
       ]
     },
     {
-      "id": "caption_11",
-      "in": 21.36,
-      "out": 23.22,
+      "id": "caption_020",
+      "in": 49.76,
+      "out": 53.64,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "If you want to",
-          "in": 21.36,
-          "out": 23.22,
+          "stackIndex": 57,
+          "masterName": "Timing of",
+          "text": "For features like this",
+          "in": 49.76,
+          "out": 53.64,
           "position": [
-            542.569,
+            532.569,
             1218,
             0
           ],
@@ -553,37 +1118,54 @@
           ]
         },
         {
-          "stackIndex": 26,
-          "masterName": "Resting Heart Rate",
-          "text": "learn about AI",
-          "in": 22.1,
-          "out": 23.22,
+          "stackIndex": 58,
+          "masterName": "Perfect Sleep",
+          "text": "long context",
+          "in": 52.6,
+          "out": 53.64,
           "position": [
-            541.518,
-            1308.407,
+            540.518,
+            1284.938,
             0
           ],
           "scale": [
-            169,
-            169,
+            162.3,
+            162.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 59,
+          "masterName": "is really important",
+          "text": "won't build",
+          "in": 51.7,
+          "out": 53.64,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
             100
           ]
         }
       ]
     },
     {
-      "id": "caption_12",
-      "in": 23.22,
-      "out": 25.38,
+      "id": "caption_021",
+      "in": 53.64,
+      "out": 57.52,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "do follow because",
-          "in": 23.22,
-          "out": 25.38,
+          "stackIndex": 60,
+          "masterName": "Timing of",
+          "text": "Each one runs",
+          "in": 54.36,
+          "out": 57.52,
           "position": [
-            542.569,
+            548.569,
             1218,
             0
           ],
@@ -594,14 +1176,130 @@
           ]
         },
         {
-          "stackIndex": 7,
+          "stackIndex": 61,
           "masterName": "Perfect Sleep",
-          "text": "my expertise",
-          "in": 24.56,
-          "out": 25.38,
+          "text": "separate",
+          "in": 55.68,
+          "out": 57.52,
           "position": [
-            544.763,
-            1308.504,
+            542.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 62,
+          "masterName": "Before Bed",
+          "text": "own session",
+          "in": 56.14,
+          "out": 57.52,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_022",
+      "in": 57.52,
+      "out": 59.39,
+      "elements": [
+        {
+          "stackIndex": 63,
+          "masterName": "What\u2019s the",
+          "text": "Your model",
+          "in": 57.52,
+          "out": 59.39,
+          "position": [
+            536.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 64,
+          "masterName": "Perfect Sleep",
+          "text": "performance",
+          "in": 58.22,
+          "out": 59.39,
+          "position": [
+            540.865,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 65,
+          "masterName": "is really important",
+          "text": "stays the same",
+          "in": 58.76,
+          "out": 59.39,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_023",
+      "in": 59.39,
+      "out": 61.7,
+      "elements": [
+        {
+          "stackIndex": 66,
+          "masterName": "Timing of",
+          "text": "Across every",
+          "in": 59.64,
+          "out": 61.7,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 67,
+          "masterName": "Perfect Sleep",
+          "text": "feature",
+          "in": 59.8,
+          "out": 61.7,
+          "position": [
+            540.136,
+            1284.938,
             0
           ],
           "scale": [
@@ -609,22 +1307,39 @@
             179.3,
             100
           ]
+        },
+        {
+          "stackIndex": 68,
+          "masterName": "Before Bed",
+          "text": "you develop",
+          "in": 60.06,
+          "out": 61.7,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
         }
       ]
     },
     {
-      "id": "caption_13",
-      "in": 25.38,
-      "out": 26.92,
+      "id": "caption_024",
+      "in": 61.7,
+      "out": 64.58,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "Let's see",
-          "in": 25.38,
-          "out": 26.92,
+          "stackIndex": 69,
+          "masterName": "Timing of",
+          "text": "There are",
+          "in": 61.78,
+          "out": 64.58,
           "position": [
-            542.569,
+            532.569,
             1218,
             0
           ],
@@ -635,37 +1350,54 @@
           ]
         },
         {
-          "stackIndex": 11,
-          "masterName": "Resting Heart Rate",
-          "text": "where it goes",
-          "in": 25.98,
-          "out": 26.92,
+          "stackIndex": 70,
+          "masterName": "Perfect Sleep",
+          "text": "more skills",
+          "in": 62.42,
+          "out": 64.58,
           "position": [
-            543.865,
-            1308.227,
+            540.518,
+            1284.938,
             0
           ],
           "scale": [
-            169,
-            169,
+            162.3,
+            162.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 71,
+          "masterName": "is really important",
+          "text": "like this",
+          "in": 63.62,
+          "out": 64.58,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
             100
           ]
         }
       ]
     },
     {
-      "id": "caption_14",
-      "in": 26.92,
-      "out": 28.12,
+      "id": "caption_025",
+      "in": 64.58,
+      "out": 66.6,
       "elements": [
         {
-          "stackIndex": 13,
-          "masterName": "Lower Your",
-          "text": "where it goes",
-          "in": 26.92,
-          "out": 28.12,
+          "stackIndex": 72,
+          "masterName": "What\u2019s the",
+          "text": "They consume",
+          "in": 64.58,
+          "out": 66.6,
           "position": [
-            542.569,
+            548.569,
             1218,
             0
           ],
@@ -676,32 +1408,354 @@
           ]
         },
         {
-          "stackIndex": 3,
-          "masterName": "view on",
-          "text": "See you",
-          "in": 27.06,
-          "out": 28.12,
+          "stackIndex": 73,
+          "masterName": "FOOD",
+          "text": "tokens",
+          "in": 65.52,
+          "out": 66.6,
           "position": [
-            540.696,
-            1308.033,
+            540.143,
+            1284.938,
             0
           ],
           "scale": [
-            101,
-            101,
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 74,
+          "masterName": "Before Bed",
+          "text": "much lower",
+          "in": 65.92,
+          "out": 66.6,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_026",
+      "in": 66.6,
+      "out": 68.85,
+      "elements": [
+        {
+          "stackIndex": 75,
+          "masterName": "Timing of",
+          "text": "Your work",
+          "in": 66.6,
+          "out": 68.85,
+          "position": [
+            536.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 76,
+          "masterName": "Perfect Sleep",
+          "text": "workflow",
+          "in": 67.98,
+          "out": 68.85,
+          "position": [
+            540.136,
+            1284.938,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 77,
+          "masterName": "is really important",
+          "text": "keeps running",
+          "in": 68.34,
+          "out": 68.85,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_027",
+      "in": 68.85,
+      "out": 72.49,
+      "elements": [
+        {
+          "stackIndex": 78,
+          "masterName": "Timing of",
+          "text": "Use this",
+          "in": 68.92,
+          "out": 72.49,
+          "position": [
+            532.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 79,
+          "masterName": "Perfect Sleep",
+          "text": "cloud limit",
+          "in": 69.96,
+          "out": 72.49,
+          "position": [
+            540.865,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 80,
+          "masterName": "is really important",
+          "text": "without wasting it",
+          "in": 70.6,
+          "out": 72.49,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_028",
+      "in": 72.49,
+      "out": 75.15,
+      "elements": [
+        {
+          "stackIndex": 81,
+          "masterName": "What\u2019s the",
+          "text": "Model",
+          "in": 72.68,
+          "out": 75.15,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 82,
+          "masterName": "Perfect Sleep",
+          "text": "performance",
+          "in": 73.44,
+          "out": 75.15,
+          "position": [
+            540.518,
+            1284.938,
+            0
+          ],
+          "scale": [
+            162.3,
+            162.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 83,
+          "masterName": "Before Bed",
+          "text": "stays usable",
+          "in": 74.04,
+          "out": 75.15,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_029",
+      "in": 75.15,
+      "out": 78.26,
+      "elements": [
+        {
+          "stackIndex": 84,
+          "masterName": "Timing of",
+          "text": "Need info",
+          "in": 75.24,
+          "out": 78.26,
+          "position": [
+            536.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 85,
+          "masterName": "FOOD",
+          "text": "limit",
+          "in": 76.8,
+          "out": 78.26,
+          "position": [
+            540.143,
+            1284.938,
+            0
+          ],
+          "scale": [
+            169,
+            169,
+            100
+          ]
+        },
+        {
+          "stackIndex": 86,
+          "masterName": "is really important",
+          "text": "comment that word",
+          "in": 77.16,
+          "out": 78.26,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            60,
+            60,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_030",
+      "in": 78.26,
+      "out": 80.47,
+      "elements": [
+        {
+          "stackIndex": 87,
+          "masterName": "Timing of",
+          "text": "I'll send",
+          "in": 78.26,
+          "out": 80.47,
+          "position": [
+            548.569,
+            1218,
+            0
+          ],
+          "scale": [
+            109,
+            109,
+            100
+          ]
+        },
+        {
+          "stackIndex": 88,
+          "masterName": "Perfect Sleep",
+          "text": "detailed doc",
+          "in": 78.66,
+          "out": 80.47,
+          "position": [
+            540.136,
+            1284.938,
+            0
+          ],
+          "scale": [
+            179.3,
+            179.3,
+            100
+          ]
+        },
+        {
+          "stackIndex": 89,
+          "masterName": "Before Bed",
+          "text": "directly to you",
+          "in": 79.28,
+          "out": 80.47,
+          "position": [
+            542.569,
+            1338,
+            0
+          ],
+          "scale": [
+            87.9,
+            87.9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caption_031",
+      "in": 80.47,
+      "out": 81.67,
+      "elements": [
+        {
+          "stackIndex": 90,
+          "masterName": "Timing of",
+          "text": "Thanks bye now",
+          "in": 80.56,
+          "out": 81.67,
+          "position": [
+            542.569,
+            1284.938,
+            0
+          ],
+          "scale": [
+            109,
+            109,
             100
           ]
         }
       ]
     }
-  ],
-  "video": {
-    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-09T03-34-14/comp_preview.aif",
-    "srcWidth": 1080,
-    "srcHeight": 1920,
-    "width": 1080,
-    "height": 1920,
-    "fps": 29.97,
-    "duration": 119.987
-  }
+  ]
 }

@@ -4,25 +4,25 @@
   "height": 3840,
   "fps": 25,
   "video": {
-    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-08T14-12-19/comp_preview.mp4",
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-29T04-59-29/comp_preview.aif",
     "srcWidth": 1080,
     "srcHeight": 1920,
     "width": 2160,
     "height": 3840,
     "fps": 29.97,
-    "duration": 41.375
+    "duration": 116.984
   },
   "pages": [
     {
       "id": 1,
-      "sourceLayer": "hi guys      I am ashfaq jalal",
-      "in": 0.06,
-      "out": 1.7,
-      "start": 0.06,
-      "revealStart": 0.06,
-      "revealEnd": 1.34,
+      "sourceLayer": "now I am going into              fourth year",
+      "in": 0.08,
+      "out": 2.22,
+      "start": 0.08,
+      "revealStart": 0.08,
+      "revealEnd": 1.72,
       "position": [
-        585.2,
+        575.23,
         2228,
         0
       ],
@@ -30,12 +30,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "hi guys\n      I am ",
+          "text": "now I am going into\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "ashfaq jalal",
+          "text": "             ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "fourth year",
           "size": 200,
           "leading": 158
         }
@@ -43,14 +48,14 @@
     },
     {
       "id": 2,
-      "sourceLayer": "graduate of      YMF cohort one",
-      "in": 1.7,
-      "out": 3.94,
-      "start": 1.7,
-      "revealStart": 1.7,
-      "revealEnd": 3.34,
+      "sourceLayer": "in my                fourth year",
+      "in": 2.22,
+      "out": 4.12,
+      "start": 2.22,
+      "revealStart": 2.22,
+      "revealEnd": 3.7,
       "position": [
-        650,
+        629.02,
         2228,
         0
       ],
@@ -58,32 +63,32 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "graduate of\n      ",
+          "text": "in my\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "YMF",
-          "size": 200,
-          "leading": 158
+          "text": "               ",
+          "size": 100,
+          "leading": 108
         },
         {
-          "text": " cohort one",
-          "size": 100,
+          "text": "fourth year",
+          "size": 200,
           "leading": 158
         }
       ]
     },
     {
       "id": 3,
-      "sourceLayer": "why YMF      worked for me",
-      "in": 3.94,
-      "out": 5.1,
-      "start": 3.94,
-      "revealStart": 3.94,
-      "revealEnd": 4.84,
+      "sourceLayer": "I want it to be",
+      "in": 4.12,
+      "out": 5.44,
+      "start": 4.12,
+      "revealStart": 4.12,
+      "revealEnd": 5.15,
       "position": [
-        690,
+        694.57,
         2228,
         0
       ],
@@ -91,32 +96,22 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "why ",
+          "text": "I want it to be",
           "size": 100,
           "leading": 108
-        },
-        {
-          "text": "YMF\n",
-          "size": 200,
-          "leading": 108
-        },
-        {
-          "text": "      worked for me",
-          "size": 100,
-          "leading": 126
         }
       ]
     },
     {
       "id": 4,
-      "sourceLayer": "what was perfect      for YMF",
-      "in": 5.1,
-      "out": 7.01,
-      "start": 5.1,
-      "revealStart": 5.1,
-      "revealEnd": 6.59,
+      "sourceLayer": "full of unforgettable                 experiences",
+      "in": 5.44,
+      "out": 7.4,
+      "start": 5.44,
+      "revealStart": 5.44,
+      "revealEnd": 6.97,
       "position": [
-        610,
+        543.423,
         2228,
         0
       ],
@@ -124,37 +119,32 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "what was ",
+          "text": "full of unforgettable\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "perfect\n",
-          "size": 200,
+          "text": "                ",
+          "size": 100,
           "leading": 108
         },
         {
-          "text": "      for ",
-          "size": 100,
-          "leading": 126
-        },
-        {
-          "text": "YMF",
+          "text": "experiences",
           "size": 200,
-          "leading": 176
+          "leading": 158
         }
       ]
     },
     {
       "id": 5,
-      "sourceLayer": "I really love      this part",
-      "in": 7.01,
-      "out": 9.08,
-      "start": 7.01,
-      "revealStart": 7.01,
-      "revealEnd": 8.62,
+      "sourceLayer": "I tried to start             content creation",
+      "in": 7.4,
+      "out": 9.76,
+      "start": 7.4,
+      "revealStart": 7.4,
+      "revealEnd": 9.04,
       "position": [
-        600,
+        577.445,
         2228,
         0
       ],
@@ -162,32 +152,27 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "I really ",
+          "text": "I tried to start\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "love\n",
-          "size": 200,
-          "leading": 108
-        },
-        {
-          "text": "      this part",
+          "text": "            content creation",
           "size": 100,
-          "leading": 126
+          "leading": 108
         }
       ]
     },
     {
       "id": 6,
-      "sourceLayer": "one of the only      programs in india",
-      "in": 9.08,
-      "out": 11.42,
-      "start": 9.08,
-      "revealStart": 9.08,
-      "revealEnd": 10.72,
+      "sourceLayer": "in between I                  stopped posting",
+      "in": 9.76,
+      "out": 11.14,
+      "start": 9.76,
+      "revealStart": 9.76,
+      "revealEnd": 10.84,
       "position": [
-        545,
+        550.28,
         2228,
         0
       ],
@@ -195,12 +180,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "one of the only\n      ",
+          "text": "in between I\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "programs in india",
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "stopped posting",
           "size": 200,
           "leading": 158
         }
@@ -208,14 +198,14 @@
     },
     {
       "id": 7,
-      "sourceLayer": "which actually focus      on the curriculum",
-      "in": 11.42,
-      "out": 13.68,
-      "start": 11.42,
-      "revealStart": 11.42,
-      "revealEnd": 13.06,
+      "sourceLayer": "but today I am starting                again",
+      "in": 11.14,
+      "out": 13.28,
+      "start": 11.14,
+      "revealStart": 11.14,
+      "revealEnd": 12.78,
       "position": [
-        550,
+        586.255,
         2228,
         0
       ],
@@ -223,12 +213,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "which actually focus\n      on the ",
+          "text": "but today I am starting\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "curriculum",
+          "text": "               ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "again",
           "size": 200,
           "leading": 158
         }
@@ -236,14 +231,14 @@
     },
     {
       "id": 8,
-      "sourceLayer": "what they want      to teach",
-      "in": 13.68,
-      "out": 14.71,
-      "start": 13.68,
-      "revealStart": 13.68,
-      "revealEnd": 14.48,
+      "sourceLayer": "why I am doing this",
+      "in": 13.28,
+      "out": 14.74,
+      "start": 13.28,
+      "revealStart": 13.28,
+      "revealEnd": 14.42,
       "position": [
-        696,
+        595.56,
         2228,
         0
       ],
@@ -251,27 +246,27 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "what they want\n      to ",
+          "text": "why I am\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "teach",
-          "size": 200,
-          "leading": 158
+          "text": "           doing this",
+          "size": 100,
+          "leading": 108
         }
       ]
     },
     {
       "id": 9,
-      "sourceLayer": "or their goal",
-      "in": 14.71,
-      "out": 16,
-      "start": 14.71,
-      "revealStart": 14.71,
-      "revealEnd": 15.72,
+      "sourceLayer": "if you ask me",
+      "in": 14.74,
+      "out": 16.14,
+      "start": 14.74,
+      "revealStart": 14.74,
+      "revealEnd": 15.83,
       "position": [
-        720,
+        742.16,
         2228,
         0
       ],
@@ -279,7 +274,7 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "or their goal",
+          "text": "if you ask me",
           "size": 100,
           "leading": 108
         }
@@ -287,14 +282,14 @@
     },
     {
       "id": 10,
-      "sourceLayer": "train cohort members",
-      "in": 16,
-      "out": 17.68,
-      "start": 16,
-      "revealStart": 16,
-      "revealEnd": 17.31,
+      "sourceLayer": "I come from                 a village",
+      "in": 16.14,
+      "out": 18.45,
+      "start": 16.14,
+      "revealStart": 16.14,
+      "revealEnd": 17.78,
       "position": [
-        704,
+        629.02,
         2228,
         0
       ],
@@ -302,27 +297,32 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "train",
-          "size": 200,
+          "text": "I come from\n",
+          "size": 100,
           "leading": 108
         },
         {
-          "text": " cohort members",
+          "text": "                ",
           "size": 100,
           "leading": 108
+        },
+        {
+          "text": "a village",
+          "size": 200,
+          "leading": 158
         }
       ]
     },
     {
       "id": 11,
-      "sourceLayer": "in terms of      entrepreneurship",
-      "in": 17.68,
-      "out": 18.86,
-      "start": 17.68,
-      "revealStart": 17.68,
-      "revealEnd": 18.6,
+      "sourceLayer": "after one year I                  discontinued college",
+      "in": 18.45,
+      "out": 20.56,
+      "start": 18.45,
+      "revealStart": 18.45,
+      "revealEnd": 20.09,
       "position": [
-        610,
+        527.18,
         2228,
         0
       ],
@@ -330,12 +330,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "in terms of\n      ",
+          "text": "after one year I\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "entrepreneurship",
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "discontinued college",
           "size": 200,
           "leading": 158
         }
@@ -343,14 +348,14 @@
     },
     {
       "id": 12,
-      "sourceLayer": "almost every      other program",
-      "in": 18.86,
-      "out": 20.38,
-      "start": 18.86,
-      "revealStart": 18.86,
-      "revealEnd": 20.05,
+      "sourceLayer": "then joined                 another college",
+      "in": 20.56,
+      "out": 22.04,
+      "start": 20.56,
+      "revealStart": 20.56,
+      "revealEnd": 21.71,
       "position": [
-        548,
+        596.07,
         2228,
         0
       ],
@@ -358,12 +363,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "almost every\n      ",
+          "text": "then joined\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "other program",
+          "text": "                ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "another college",
           "size": 200,
           "leading": 158
         }
@@ -371,14 +381,14 @@
     },
     {
       "id": 13,
-      "sourceLayer": "other programs      focus there",
-      "in": 20.38,
-      "out": 21.32,
-      "start": 20.38,
-      "revealStart": 20.38,
-      "revealEnd": 21.11,
+      "sourceLayer": "from there                 a startup",
+      "in": 22.04,
+      "out": 23.44,
+      "start": 22.04,
+      "revealStart": 22.04,
+      "revealEnd": 23.13,
       "position": [
-        710,
+        694.57,
         2228,
         0
       ],
@@ -386,12 +396,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "other programs\n      ",
+          "text": "from there\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "focus there",
+          "text": "                ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "a startup",
           "size": 200,
           "leading": 158
         }
@@ -399,14 +414,14 @@
     },
     {
       "id": 14,
-      "sourceLayer": "lets just talk about      product market fit",
-      "in": 21.32,
-      "out": 23.26,
-      "start": 21.32,
-      "revealStart": 21.32,
-      "revealEnd": 22.83,
+      "sourceLayer": "I worked as                  founding engineer",
+      "in": 23.44,
+      "out": 25.22,
+      "start": 23.44,
+      "revealStart": 23.44,
+      "revealEnd": 24.83,
       "position": [
-        530,
+        575.23,
         2228,
         0
       ],
@@ -414,12 +429,17 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "lets just talk about\n      ",
+          "text": "I worked as\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "product market fit",
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "founding engineer",
           "size": 200,
           "leading": 158
         }
@@ -427,14 +447,476 @@
     },
     {
       "id": 15,
-      "sourceLayer": "and market size",
-      "in": 23.26,
-      "out": 24.02,
-      "start": 23.26,
-      "revealStart": 23.26,
-      "revealEnd": 23.85,
+      "sourceLayer": "then head of                 engineering role",
+      "in": 25.28,
+      "out": 27.72,
+      "start": 25.28,
+      "revealStart": 25.28,
+      "revealEnd": 26.86,
       "position": [
-        650,
+        603.805,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "then head of\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "engineering role",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sourceLayer": "today Indias biggest               VC funded company",
+      "in": 27.72,
+      "out": 30.06,
+      "start": 27.72,
+      "revealStart": 27.72,
+      "revealEnd": 29.36,
+      "position": [
+        543.423,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "today Indias biggest\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "              ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "VC funded company",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sourceLayer": "its partners                  selected me",
+      "in": 30.06,
+      "out": 32.47,
+      "start": 30.06,
+      "revealStart": 30.06,
+      "revealEnd": 31.7,
+      "position": [
+        629.02,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "its partners\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "selected me",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sourceLayer": "for entrepreneurship                  training",
+      "in": 32.49,
+      "out": 34.93,
+      "start": 32.49,
+      "revealStart": 32.49,
+      "revealEnd": 34.11,
+      "position": [
+        577.445,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "for entrepreneurship\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "training",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sourceLayer": "not just that I am building                  my own product",
+      "in": 35.5,
+      "out": 37.94,
+      "start": 35.5,
+      "revealStart": 35.5,
+      "revealEnd": 37.14,
+      "position": [
+        527.18,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "not just that\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "             I am building\n",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "                  ",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "my own product",
+          "size": 200,
+          "leading": 176
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "sourceLayer": "all of this",
+      "in": 37.94,
+      "out": 39.31,
+      "start": 37.94,
+      "revealStart": 37.94,
+      "revealEnd": 39.01,
+      "position": [
+        771.93,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "all of this",
+          "size": 100,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "sourceLayer": "will be useful                  for people                  like me",
+      "in": 39.82,
+      "out": 42.26,
+      "start": 39.82,
+      "revealStart": 39.82,
+      "revealEnd": 41.46,
+      "position": [
+        550.28,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "will be ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "useful\n",
+          "size": 200,
+          "leading": 108
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "for people\n",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 126
+        },
+        {
+          "text": "like me",
+          "size": 200,
+          "leading": 176
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "sourceLayer": "so today",
+      "in": 42.26,
+      "out": 43.28,
+      "start": 42.26,
+      "revealStart": 42.26,
+      "revealEnd": 43.06,
+      "position": [
+        801.8,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "so today",
+          "size": 100,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "sourceLayer": "I challenge                  myself",
+      "in": 43.28,
+      "out": 45.3,
+      "start": 43.28,
+      "revealStart": 43.28,
+      "revealEnd": 44.86,
+      "position": [
+        694.57,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "I challenge\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "myself",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sourceLayer": "let it be public             or within me",
+      "in": 45.3,
+      "out": 47.18,
+      "start": 45.3,
+      "revealStart": 45.3,
+      "revealEnd": 46.77,
+      "position": [
+        595.56,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "let it be ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "public\n",
+          "size": 200,
+          "leading": 108
+        },
+        {
+          "text": "            ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "or within me",
+          "size": 100,
+          "leading": 126
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sourceLayer": "whether it is                 posting videos",
+      "in": 47.18,
+      "out": 48.98,
+      "start": 47.18,
+      "revealStart": 47.18,
+      "revealEnd": 48.58,
+      "position": [
+        586.255,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "whether it is\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "posting videos",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "sourceLayer": "taking this                  product live",
+      "in": 48.98,
+      "out": 50.6,
+      "start": 48.98,
+      "revealStart": 48.98,
+      "revealEnd": 50.24,
+      "position": [
+        596.07,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "taking this\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "product live",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "sourceLayer": "and getting                  customers",
+      "in": 50.6,
+      "out": 52.18,
+      "start": 50.6,
+      "revealStart": 50.6,
+      "revealEnd": 51.83,
+      "position": [
+        694.57,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "and getting\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "customers",
+          "size": 200,
+          "leading": 158
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "sourceLayer": "I will record                 all of it",
+      "in": 52.18,
+      "out": 53.39,
+      "start": 52.18,
+      "revealStart": 52.18,
+      "revealEnd": 53.12,
+      "position": [
+        603.805,
+        2228,
+        0
+      ],
+      "baseSize": 100,
+      "baseLeading": 108,
+      "runs": [
+        {
+          "text": "I will record\n",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "                all of it",
+          "size": 100,
+          "leading": 108
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "sourceLayer": "and post it",
+      "in": 53.39,
+      "out": 54.79,
+      "start": 53.39,
+      "revealStart": 53.39,
+      "revealEnd": 54.48,
+      "position": [
+        766.07,
         2228,
         0
       ],
@@ -447,22 +929,22 @@
           "leading": 108
         },
         {
-          "text": "market size",
+          "text": "post it",
           "size": 200,
           "leading": 108
         }
       ]
     },
     {
-      "id": 16,
-      "sourceLayer": "but this actually taught      different things",
-      "in": 24.02,
-      "out": 25.94,
-      "start": 24.02,
-      "revealStart": 24.02,
-      "revealEnd": 25.52,
+      "id": 30,
+      "sourceLayer": "you can see",
+      "in": 54.79,
+      "out": 55.92,
+      "start": 54.79,
+      "revealStart": 54.79,
+      "revealEnd": 55.67,
       "position": [
-        550,
+        801.8,
         2228,
         0
       ],
@@ -470,27 +952,22 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "but this actually taught\n      ",
+          "text": "you can see",
           "size": 100,
           "leading": 108
-        },
-        {
-          "text": "different things",
-          "size": 200,
-          "leading": 158
         }
       ]
     },
     {
-      "id": 17,
-      "sourceLayer": "detachment of oneself      from the startup",
-      "in": 25.94,
-      "out": 27.88,
-      "start": 25.94,
-      "revealStart": 25.94,
-      "revealEnd": 27.45,
+      "id": 31,
+      "sourceLayer": "a guy before                 fourth year",
+      "in": 55.92,
+      "out": 57.4,
+      "start": 55.92,
+      "revealStart": 55.92,
+      "revealEnd": 57.07,
       "position": [
-        570,
+        629.02,
         2228,
         0
       ],
@@ -498,55 +975,32 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "detachment of oneself\n      from the ",
+          "text": "a guy before\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "startup",
-          "size": 200,
-          "leading": 158
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "sourceLayer": "the emotional      aspects",
-      "in": 27.88,
-      "out": 29.16,
-      "start": 27.88,
-      "revealStart": 27.88,
-      "revealEnd": 28.88,
-      "position": [
-        680,
-        2228,
-        0
-      ],
-      "baseSize": 100,
-      "baseLeading": 108,
-      "runs": [
-        {
-          "text": "the emotional\n      ",
+          "text": "                ",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "aspects",
+          "text": "fourth year",
           "size": 200,
           "leading": 158
         }
       ]
     },
     {
-      "id": 19,
-      "sourceLayer": "how do you act      in a situation",
-      "in": 29.16,
-      "out": 30.88,
-      "start": 29.16,
-      "revealStart": 29.16,
-      "revealEnd": 30.5,
+      "id": 32,
+      "sourceLayer": "did this                  much",
+      "in": 57.4,
+      "out": 58.46,
+      "start": 57.4,
+      "revealStart": 57.4,
+      "revealEnd": 58.23,
       "position": [
-        560,
+        742.16,
         2228,
         0
       ],
@@ -554,27 +1008,32 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "how do you act\n      in a ",
+          "text": "did this\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "situation",
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "much",
           "size": 200,
           "leading": 158
         }
       ]
     },
     {
-      "id": 20,
-      "sourceLayer": "when government is      coming in",
-      "in": 30.88,
-      "out": 32.18,
-      "start": 30.88,
-      "revealStart": 30.88,
-      "revealEnd": 31.89,
+      "id": 33,
+      "sourceLayer": "and what all                  he will do",
+      "in": 58.46,
+      "out": 60.04,
+      "start": 58.46,
+      "revealStart": 58.46,
+      "revealEnd": 59.69,
       "position": [
-        640,
+        603.805,
         2228,
         0
       ],
@@ -582,27 +1041,32 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "when government is\n      ",
+          "text": "and what all\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "coming in",
+          "text": "                 ",
+          "size": 100,
+          "leading": 108
+        },
+        {
+          "text": "he will do",
           "size": 200,
           "leading": 158
         }
       ]
     },
     {
-      "id": 21,
-      "sourceLayer": "you want to do      crisis management",
-      "in": 32.18,
-      "out": 33.97,
-      "start": 32.18,
-      "revealStart": 32.18,
-      "revealEnd": 33.58,
+      "id": 34,
+      "sourceLayer": "if you want                 to watch that",
+      "in": 60.04,
+      "out": 61.76,
+      "start": 60.04,
+      "revealStart": 60.04,
+      "revealEnd": 61.38,
       "position": [
-        560,
+        596.07,
         2228,
         0
       ],
@@ -610,152 +1074,35 @@
       "baseLeading": 108,
       "runs": [
         {
-          "text": "you want to do\n      ",
+          "text": "if you want\n",
           "size": 100,
           "leading": 108
         },
         {
-          "text": "crisis management",
-          "size": 200,
-          "leading": 158
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "sourceLayer": "so there are      these aspects",
-      "in": 33.97,
-      "out": 35.62,
-      "start": 33.97,
-      "revealStart": 33.97,
-      "revealEnd": 35.26,
-      "position": [
-        680,
-        2228,
-        0
-      ],
-      "baseSize": 100,
-      "baseLeading": 108,
-      "runs": [
-        {
-          "text": "so there are\n      these ",
+          "text": "                to watch that",
           "size": 100,
-          "leading": 108
-        },
-        {
-          "text": "aspects",
-          "size": 200,
-          "leading": 158
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "sourceLayer": "which you might get      only in YMF",
-      "in": 35.62,
-      "out": 37.6,
-      "start": 35.62,
-      "revealStart": 35.62,
-      "revealEnd": 37.16,
-      "position": [
-        580,
-        2228,
-        0
-      ],
-      "baseSize": 100,
-      "baseLeading": 108,
-      "runs": [
-        {
-          "text": "which you might get\n      only in ",
-          "size": 100,
-          "leading": 108
-        },
-        {
-          "text": "YMF",
-          "size": 200,
-          "leading": 158
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "sourceLayer": "not anywhere else",
-      "in": 37.6,
-      "out": 38.6,
-      "start": 37.6,
-      "revealStart": 37.6,
-      "revealEnd": 38.38,
-      "position": [
-        640,
-        2228,
-        0
-      ],
-      "baseSize": 100,
-      "baseLeading": 108,
-      "runs": [
-        {
-          "text": "not ",
-          "size": 100,
-          "leading": 108
-        },
-        {
-          "text": "anywhere else",
-          "size": 200,
           "leading": 108
         }
       ]
     },
     {
-      "id": 25,
-      "sourceLayer": "thats one thing      I would vote",
-      "in": 38.6,
-      "out": 40.67,
-      "start": 38.6,
-      "revealStart": 38.6,
-      "revealEnd": 40.21,
+      "id": 35,
+      "sourceLayer": "follow along",
+      "in": 61.76,
+      "out": 62.52,
+      "start": 61.76,
+      "revealStart": 61.76,
+      "revealEnd": 62.24,
       "position": [
-        615,
+        771.93,
         2228,
         0
       ],
-      "baseSize": 100,
+      "baseSize": 200,
       "baseLeading": 108,
       "runs": [
         {
-          "text": "thats one thing\n      I would ",
-          "size": 100,
-          "leading": 108
-        },
-        {
-          "text": "vote",
-          "size": 200,
-          "leading": 158
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "sourceLayer": "vote YMF",
-      "in": 40.67,
-      "out": 41.375,
-      "start": 40.67,
-      "revealStart": 40.67,
-      "revealEnd": 41.22,
-      "position": [
-        760,
-        2228,
-        0
-      ],
-      "baseSize": 100,
-      "baseLeading": 108,
-      "runs": [
-        {
-          "text": "vote ",
-          "size": 100,
-          "leading": 108
-        },
-        {
-          "text": "YMF",
+          "text": "follow along",
           "size": 200,
           "leading": 108
         }

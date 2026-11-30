@@ -1,0 +1,887 @@
+{
+  "schema": "kineticTextPages.v1",
+  "notes": "Elements with preserveText=true copy the original scanned source layer and do not rewrite its TextDocument, preserving original inline runs/effects. Text fields are still present for validation/composer reference. English captions are translated from the Tamil-English voiceover and kept punchy for the kinetic typography template.",
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-08-05T07-57-55/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 75.943
+  },
+  "srcComp": "Comp 1",
+  "pages": [
+    {
+      "id": "p00_years_passed",
+      "in": 0.08,
+      "out": 1.4,
+      "elements": [
+        {
+          "master": "Attention ",
+          "text": "Hey —\nthree or four years passed.",
+          "in": 0.08,
+          "out": 1.4
+        }
+      ]
+    },
+    {
+      "id": "p01_how_huge",
+      "in": 1.4,
+      "out": 3.2,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "is expensive",
+          "text": "But look how\n*huge* this is now.",
+          "in": 1.4,
+          "out": 3.2,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02_used_in_war",
+      "in": 3.2,
+      "out": 5.88,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "America is using it\nin *war*.",
+          "in": 3.2,
+          "out": 5.88,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p03_if_someone_thinks",
+      "in": 5.88,
+      "out": 7.14,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Your audience  spends",
+          "text": "Today, if someone\njust thinks of it,",
+          "in": 5.88,
+          "out": 7.14,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p04_million_dollar_company",
+      "in": 7.14,
+      "out": 8.24,
+      "elements": [
+        {
+          "master": "30",
+          "text": "*million-dollar*\ncompany",
+          "in": 7.14,
+          "out": 8.24
+        }
+      ]
+    },
+    {
+      "id": "p05_can_be_created",
+      "in": 8.24,
+      "out": 10.12,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "can be created.\nThat’s how *big* it is.",
+          "in": 8.24,
+          "out": 10.12,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p06_technology_evolution",
+      "in": 10.12,
+      "out": 12.82,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "leading",
+          "text": "But alongside it,\na *technology evolution* is happening.",
+          "in": 10.12,
+          "out": 12.82,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p07_no_one_noticed",
+      "in": 12.82,
+      "out": 14.15,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "???",
+          "text": "And none of us\n*noticed* it.",
+          "in": 12.82,
+          "out": 14.15,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p08_ai_coined",
+      "in": 14.15,
+      "out": 17.05,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "30",
+          "text": "In 1955,\nthe word *AI* was coined.",
+          "in": 14.15,
+          "out": 17.05,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p09_research_started",
+      "in": 17.05,
+      "out": 18.86,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "A lot of\n*research* went into it.",
+          "in": 17.05,
+          "out": 18.86,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10_people_studied",
+      "in": 18.86,
+      "out": 19.91,
+      "elements": [
+        {
+          "master": "Aren't louder.",
+          "text": "People studied it\n*deeply*.",
+          "in": 18.86,
+          "out": 19.91
+        }
+      ]
+    },
+    {
+      "id": "p11_how_to_build",
+      "in": 19.91,
+      "out": 22.48,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "???",
+          "text": "They asked,\nhow do we *build* it?",
+          "in": 19.91,
+          "out": 22.48,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p12_institutes_invested",
+      "in": 22.48,
+      "out": 25.7,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "Institutes invested\ntime and *effort*.",
+          "in": 22.48,
+          "out": 25.7,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13_from_1950s",
+      "in": 25.7,
+      "out": 27.44,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "30",
+          "text": "From the 1950s,\nit kept *evolving*.",
+          "in": 25.7,
+          "out": 27.44,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p14_powerful_intelligence",
+      "in": 27.44,
+      "out": 30.28,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "Today, we use it as\n*powerful intelligence*.",
+          "in": 27.44,
+          "out": 30.28,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p15_another_technology",
+      "in": 30.28,
+      "out": 32.7,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Because clarity isn't an advantage ",
+          "text": "Another technology\nwas developing with it:",
+          "in": 30.28,
+          "out": 32.7,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p16_robot_punch",
+      "in": 32.7,
+      "out": 33.1,
+      "elements": [
+        {
+          "master": "market.",
+          "text": "*Robot.*",
+          "in": 32.7,
+          "out": 33.1
+        }
+      ]
+    },
+    {
+      "id": "p17_stanford_1966",
+      "in": 33.1,
+      "out": 34.77,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "30",
+          "text": "In 1966,\n*Stanford*",
+          "in": 33.1,
+          "out": 34.77,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p18_first_robot",
+      "in": 34.77,
+      "out": 36.34,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "introduced the\n*first robot*.",
+          "in": 34.77,
+          "out": 36.34,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p19_push_pull",
+      "in": 36.34,
+      "out": 38.81,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Your audience  spends",
+          "text": "It could push\nor pull an object.",
+          "in": 36.34,
+          "out": 38.81,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p20_google_powerful",
+      "in": 38.81,
+      "out": 41.46,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "Today, Google introduced\na *powerful*",
+          "in": 38.81,
+          "out": 41.46,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p21_robot_brain",
+      "in": 41.46,
+      "out": 43.34,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "leading",
+          "text": "intelligent\n*robot brain*.",
+          "in": 41.46,
+          "out": 43.34,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p22_google_robots_never_did",
+      "in": 43.34,
+      "out": 47.15,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Because clarity isn't an advantage ",
+          "text": "It’s doing what Google robots\ncouldn’t do before.",
+          "in": 43.34,
+          "out": 47.15,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p23_earlier_desk",
+      "in": 47.15,
+      "out": 49.54,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Your audience  spends",
+          "text": "Earlier, a Google robot\nsat at a desk.",
+          "in": 47.15,
+          "out": 49.54,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p24_identify_pick",
+      "in": 49.54,
+      "out": 51.82,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "It identified objects\nand picked them up.",
+          "in": 49.54,
+          "out": 51.82,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p25_just_a_hand",
+      "in": 51.82,
+      "out": 53.63,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Aren't louder.",
+          "text": "With just\n*a hand*.",
+          "in": 51.82,
+          "out": 53.63,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p26_installed_brain",
+      "in": 53.63,
+      "out": 55.8,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "Now, the installed\n*brain*",
+          "in": 53.63,
+          "out": 55.8,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p27_control_body",
+      "in": 55.8,
+      "out": 58.78,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "leading",
+          "text": "can control any\nbody part.",
+          "in": 55.8,
+          "out": 58.78,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p28_pick_clean",
+      "in": 58.78,
+      "out": 60.43,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "Pick things up.\nClean the *kitchen*.",
+          "in": 58.78,
+          "out": 60.43,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p29_calendar",
+      "in": 60.43,
+      "out": 61.68,
+      "elements": [
+        {
+          "master": "30",
+          "text": "*Google Calendar*",
+          "in": 60.43,
+          "out": 61.68
+        }
+      ]
+    },
+    {
+      "id": "p30_ready_for_you",
+      "in": 61.68,
+      "out": 63.98,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "It sees what’s needed\nand gets it ready.",
+          "in": 61.68,
+          "out": 63.98,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p31_doing_many_things",
+      "in": 63.98,
+      "out": 65.9,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Because clarity isn't an advantage ",
+          "text": "Now it has started doing\nso many things.",
+          "in": 63.98,
+          "out": 65.9,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p32_chitti_wait",
+      "in": 65.9,
+      "out": 67.96,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "market.",
+          "text": "I’m waiting for\n*Chitti* from the movie.",
+          "in": 65.9,
+          "out": 67.96,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p33_excited",
+      "in": 67.96,
+      "out": 68.9,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "Aren't louder.",
+          "text": "That honestly\n*excites* me.",
+          "in": 67.96,
+          "out": 68.9,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p34_what_do_you_think",
+      "in": 68.9,
+      "out": 70.32,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": "???",
+          "text": "What do you think\nabout this?",
+          "in": 68.9,
+          "out": 70.32,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p35_comments",
+      "in": 70.32,
+      "out": 75.943,
+      "scrim": {
+        "color": [
+          0,
+          0,
+          0
+        ],
+        "opacity": 35
+      },
+      "elements": [
+        {
+          "master": " It's leverage.",
+          "text": "Tell me\nin the *comments*.",
+          "in": 70.32,
+          "out": 75.943,
+          "fill": [
+            0.063,
+            0.647,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+run,provider,endpoint,query,cost_usd,notes
+pain_broll_time,tikhub,reddit_search,"adding b-roll takes forever",0.0015,post/RELEVANCE
+pain_find_broll,tikhub,reddit_search,"where to find b-roll footage",0.0015,post/RELEVANCE
+pain_broll_tedious,tikhub,reddit_search,"b-roll editing tedious time consuming",0.0015,post/RELEVANCE
+pain_reels_hours,tikhub,reddit_search,"editing reels takes hours",0.0015,post/RELEVANCE
+dem_auto_broll,tikhub,reddit_search,"automatically add b-roll",0.0015,post/RELEVANCE
+dem_ai_broll,tikhub,reddit_search,"AI b-roll",0.0015,post/RELEVANCE
+dem_broll_gen,tikhub,reddit_search,"b-roll generator",0.0015,post/RELEVANCE
+comp_opusclip,tikhub,reddit_search,"Opus Clip",0.0015,post/RELEVANCE
+comp_submagic,tikhub,reddit_search,"Submagic",0.0015,post/RELEVANCE
+comp_captions,tikhub,reddit_search,"Captions ai app",0.0015,post/RELEVANCE
+comp_worth,tikhub,reddit_search,"AI video editing tool worth it",0.0015,post/RELEVANCE
+icp_faceless,tikhub,reddit_search,"faceless channel video editor",0.0015,post/RELEVANCE
+icp_hire_editor,tikhub,reddit_search,"hire editor short form reels",0.0015,post/RELEVANCE
+wtp_editor_cost,tikhub,reddit_search,"how much pay video editor per video",0.0015,post/RELEVANCE
+price_worth_tool,tikhub,reddit_search,"is opus clip worth the money",0.0015,post/RELEVANCE
+price_submagic,tikhub,reddit_search,"submagic worth it price per month",0.0015,post/RELEVANCE
+diff_ai_generic,tikhub,reddit_search,"AI b-roll looks generic stock overused",0.0015,post/RELEVANCE
+icp_clipper,tikhub,reddit_search,"clipping shorts faceless passive income tool",0.0015,post/RELEVANCE
+wtp_comments,tikhub,reddit_search,"would you pay for automatic b-roll tool",0.0015,TOP/post
+comp_auto_tool,tikhub,reddit_search,"automatic b-roll tool",0.0015,TOP/post
+reach_creator,tikhub,reddit_search,"content creator",0.0015,post/community
+reach_shortform,tikhub,reddit_search,"short form video",0.0015,post/community
+x_autobroll,blockrun,x_search,"automatically add b-roll",0.01045,tweet
+x_opusalt,blockrun,x_search,"opus clip alternative",0.01045,tweet
+x_aibroll,blockrun,x_search,"AI b-roll",0.01045,tweet
+x_faceless,blockrun,x_search,"faceless youtube automation tool",0.01045,tweet
+x_opusalt,tikhub,twitter_search,"opus clip alternative",0.0015,Top
+x_aibroll,tikhub,twitter_search,"AI b-roll tool",0.0015,Top
+x_autobroll,tikhub,twitter_search,"automatically add b-roll to video",0.0015,Top
+x_faceless,tikhub,twitter_search,"faceless youtube shorts automation",0.0015,Top

@@ -1,0 +1,3368 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1uebuzl",
+                      "createdAt": "2026-06-24T12:16:10.035000+0000",
+                      "editedAt": "2026-06-26T15:39:57.089000+0000",
+                      "postTitle": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                      "url": "https://www.reddit.com/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+                      "content": {
+                        "markdown": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\n\nFiller b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather than the closest thing Shutterstock has. The other place it earns its keep is previz, I can show a client a rough moving concept before we commit to a shoot day, and that has saved me reshoots on more than a few projects this year.\n\nWhere it falls apart is people doing specific things. Still looks uncanny, still a time sink when a client asks for it anyway. The other failure mode is continuity across a sequence, each generated clip is essentially its own world and matching them takes more effort than I expected going in.\n\nMy setup is unremarkable. If I need a quick texture or object move I usually just generate it on [seedancev2.ai](https://seedancev2.ai) and drop it into Resolve like any other source file. It is a source, not a workflow takeover.\n\nThe fear take I disagree with is that this replaces editors. The judgement of what goes where, the rhythm, the client management, none of that is in the tool. What it mostly replaces is a stock footage subscription and some reshoot risk.\n\nStill keeping my stock account though. Generated clips fail more often than people admit and sometimes you just need the shot now.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Filler b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather than the closest thing Shutterstock has. The other place it earns its keep is previz, I can show a client a rough moving concept before we commit to a shoot day, and that has saved me reshoots on more than a few projects this year.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Where it falls apart is people doing specific things. Still looks uncanny, still a time sink when a client asks for it anyway. The other failure mode is continuity across a sequence, each generated clip is essentially its own world and matching them takes more effort than I expected going in.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"My setup is unremarkable. If I need a quick texture or object move I usually just generate it on \"},{\"e\":\"link\",\"t\":\"seedancev2.ai\",\"u\":\"https://seedancev2.ai\"},{\"e\":\"text\",\"t\":\" and drop it into Resolve like any other source file. It is a source, not a workflow takeover.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The fear take I disagree with is that this replaces editors. The judgement of what goes where, the rhythm, the client management, none of that is in the tool. What it mostly replaces is a stock footage subscription and some reshoot risk.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Still keeping my stock account though. Generated clips fail more often than people admit and sometimes you just need the shot now.\"}],\"e\":\"par\"}]}",
+                        "html": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\nFiller b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather than the closest thing Shutterstock has. The other place it earns its keep is previz, I can show a client a rough moving concept before we commit to a shoot day, and that has saved me reshoots on more than a few projects this year.\nWhere it falls apart is people doing specific things. Still looks uncanny, still a time sink when a client asks for it anyway. The other failure mode is continuity across a sequence, each generated clip is essentially its own world and matching them takes more effort than I expected going in.\nMy setup is unremarkable. If I need a quick texture or object move I usually just generate it on seedancev2.ai and drop it into Resolve like any other source file. It is a source, not a workflow takeover.\nThe fear take I disagree with is that this replaces editors. The judgement of what goes where, the rhythm, the client management, none of that is in the tool. What it mostly replaces is a stock footage subscription and some reshoot risk.\nStill keeping my stock account though. Generated clips fail more often than people admit and sometimes you just need the shot now.",
+                        "preview": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread. Filler b roll nobody is going"
+                      },
+                      "domain": "self.VideoEditing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 4,
+                      "flair": {
+                        "type": "text",
+                        "text": "Workflow",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "6f8b72ba-6bb7-11ef-abf5-6a0586d51ce2",
+                          "isEditable": false,
+                          "backgroundColor": "#5E38C7"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_249vakt35n",
+                        "name": "NewVeterinarian5384",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "prefixedName": "r/VideoEditing",
+                        "isQuarantined": false,
+                        "title": "Video Editing (non professionals)",
+                        "type": "PUBLIC",
+                        "subscribersCount": 519935,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri0h/styles/communityIcon_fqy1rqv5p2m11.png?width=64&frame=1&auto=webp&s=25aad25d4eb116c56359980aec1f637e81fcdfdf",
+                          "primaryColor": "#373C3F",
+                          "legacyPrimaryColor": "#94E044"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+                        "expiresAt": "2026-07-21T09:45:21.411012+0000"
+                      },
+                      "upvoteRatio": 0.25,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uebuzl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_g5l1w8",
+                        "name": "u_NewVeterinarian5384",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uebuzl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1uebuzl",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri0h",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditing"
+                        },
+                        "profile": {
+                          "id": "t2_249vakt35n",
+                          "name": "NewVeterinarian5384"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1sb7f3j",
+                      "createdAt": "2026-04-03T08:02:33.101000+0000",
+                      "postTitle": "How are you handling AI B-roll generation for marketing videos?",
+                      "url": "https://www.reddit.com/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+                      "content": {
+                        "markdown": "Curious how everyone’s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a “three-tool stack”: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It *works*, but the constant context switching is brutal. Every switch means export → import → find the right version → hunt for the insert point… and suddenly a promo that should take 2 hours turns into a half-day project.\n\nThe biggest headache is custom B-roll. You generate a clip in Tool A, download it, drop it into the editor, realize the aspect ratio is wrong, go back, regenerate… you know the loop.\n\nWe eventually moved to a more integrated setup where B-roll generation happens inside the editor (we’re using Vizard AI, which has AI asset generation built into the editing workflow). The difference is real: when you request B-roll, it lands straight on the timeline. That’s easily 3–4 steps saved per asset. And a typical marketing edit has 15–20 inserts, so you’re not saving minutes—you’re saving hours.\n\nThat said, trade-offs are real. Standalone generators like Kling/Veo can give you more creative control and tighter quality control. If you’re doing a high-end brand film, that flexibility matters. But for standardized marketing content and social edits, an integrated workflow is faster *and* “good enough” quality-wise.\n\nHow are you all doing it? Multi-tool stack, or leaning into an all-in-one setup? Would love to hear real workflows.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[2,297,5]],\"t\":\"Curious how everyone\\u2019s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a \\u201cthree-tool stack\\u201d: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It works, but the constant context switching is brutal. Every switch means export \\u2192 import \\u2192 find the right version \\u2192 hunt for the insert point\\u2026 and suddenly a promo that should take 2 hours turns into a half-day project.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The biggest headache is custom B-roll. You generate a clip in Tool A, download it, drop it into the editor, realize the aspect ratio is wrong, go back, regenerate\\u2026 you know the loop.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"We eventually moved to a more integrated setup where B-roll generation happens inside the editor (we\\u2019re using Vizard AI, which has AI asset generation built into the editing workflow). The difference is real: when you request B-roll, it lands straight on the timeline. That\\u2019s easily 3\\u20134 steps saved per asset. And a typical marketing edit has 15\\u201320 inserts, so you\\u2019re not saving minutes\\u2014you\\u2019re saving hours.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[2,288,3]],\"t\":\"That said, trade-offs are real. Standalone generators like Kling/Veo can give you more creative control and tighter quality control. If you\\u2019re doing a high-end brand film, that flexibility matters. But for standardized marketing content and social edits, an integrated workflow is faster and \\u201cgood enough\\u201d quality-wise.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How are you all doing it? Multi-tool stack, or leaning into an all-in-one setup? Would love to hear real workflows.\"}],\"e\":\"par\"}]}",
+                        "html": "Curious how everyone’s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a “three-tool stack”: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It works, but the constant context switching is brutal. Every switch means export → import → find the right version → hunt for the insert point… and suddenly a promo that should take 2 hours turns into a half-day project.\nThe biggest headache is custom B-roll. You generate a clip in Tool A, download it, drop it into the editor, realize the aspect ratio is wrong, go back, regenerate… you know the loop.\nWe eventually moved to a more integrated setup where B-roll generation happens inside the editor (we’re using Vizard AI, which has AI asset generation built into the editing workflow). The difference is real: when you request B-roll, it lands straight on the timeline. That’s easily 3–4 steps saved per asset. And a typical marketing edit has 15–20 inserts, so you’re not saving minutes—you’re saving hours.\nThat said, trade-offs are real. Standalone generators like Kling/Veo can give you more creative control and tighter quality control. If you’re doing a high-end brand film, that flexibility matters. But for standardized marketing content and social edits, an integrated workflow is faster and “good enough” quality-wise.\nHow are you all doing it? Multi-tool stack, or leaning into an all-in-one setup? Would love to hear real workflows.",
+                        "preview": "Curious how everyone’s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a “three-tool stack”: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It wor"
+                      },
+                      "domain": "self.AskMarketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 16,
+                      "flair": {
+                        "type": "text",
+                        "text": "Question",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "709e2aea-7462-11ea-9e95-0efd4a7ae6e7",
+                          "isEditable": false,
+                          "backgroundColor": "#94E044"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_d6d1ime4",
+                        "name": "PrestigiousPear8223",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/ec3eb66e-cb30-42cc-a998-cab9273bc4e5-headshot.png?auto=webp&s=65142e48e79632b89b9e13e03803df43cb36d5f2",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/ec3eb66e-cb30-42cc-a998-cab9273bc4e5-headshot.png?width=50&height=50&auto=webp&s=c8a5828dcb3b5262acf8ad888ca295d219265a27",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/ec3eb66e-cb30-42cc-a998-cab9273bc4e5.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2vqfw",
+                        "name": "AskMarketing",
+                        "prefixedName": "r/AskMarketing",
+                        "isQuarantined": false,
+                        "title": "Ask your marketing questions here.",
+                        "type": "PUBLIC",
+                        "subscribersCount": 156952,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2vqfw/styles/communityIcon_v31urp88x5pd1.png?width=64&frame=1&auto=webp&s=bca0a3ac4973f574378f64cd099e5817ffeb0683",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2vqfw/styles/bannerBackgroundImage_eltch2uz7zte1.png?frame=1&auto=webp&s=12f04ff25dc18107ad7a142402c4e4a631cd4418"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+                        "expiresAt": "2026-07-21T09:45:21.411026+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2vqfw",
+                        "name": "AskMarketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1sb7f3j",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_7kdc0z",
+                        "name": "u_PrestigiousPear8223",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1sb7f3j",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1sb7f3j",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How are you handling AI B-roll generation for marketing videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2vqfw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AskMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_d6d1ime4",
+                              "name": "PrestigiousPear8223"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1sb7f3j",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How are you handling AI B-roll generation for marketing videos?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2vqfw",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "AskMarketing"
+                        },
+                        "profile": {
+                          "id": "t2_d6d1ime4",
+                          "name": "PrestigiousPear8223"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1rfpb35",
+                      "createdAt": "2026-02-26T22:55:33.152000+0000",
+                      "editedAt": "2026-02-26T23:00:31.949000+0000",
+                      "postTitle": "built an AI that generates B-roll from your script – honest feedback from editors?",
+                      "url": "https://v.redd.it/jbrf8up65xlg1",
+                      "content": {
+                        "markdown": "not a video editor. had to edit a video for a project and got completely stuck on B-roll. kept searching stock sites, finding something close but not quite right, downloading, trying it, going back to search again.\n\nat some point i just thought - the script already says exactly what's being talked about, why can't something just generate the right footage automatically?\n\nso i built compledio. you upload audio/video, it figures out what each section is about and generates matching B-roll clips. also built a Premiere Pro plugin so if you edit in PPro you can do it without leaving the timeline.\n\ndemo in the video. genuinely curious if B-roll hunting is painful for actual editors or if i'm just bad at it lol",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"not a video editor. had to edit a video for a project and got completely stuck on B-roll. kept searching stock sites, finding something close but not quite right, downloading, trying it, going back to search again.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"at some point i just thought - the script already says exactly what's being talked about, why can't something just generate the right footage automatically?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"so i built compledio. you upload audio/video, it figures out what each section is about and generates matching B-roll clips. also built a Premiere Pro plugin so if you edit in PPro you can do it without leaving the timeline.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"demo in the video. genuinely curious if B-roll hunting is painful for actual editors or if i'm just bad at it lol\"}],\"e\":\"par\"}]}",
+                        "html": "not a video editor. had to edit a video for a project and got completely stuck on B-roll. kept searching stock sites, finding something close but not quite right, downloading, trying it, going back to search again.\nat some point i just thought - the script already says exactly what's being talked about, why can't something just generate the right footage automatically?\nso i built compledio. you upload audio/video, it figures out what each section is about and generates matching B-roll clips. also built a Premiere Pro plugin so if you edit in PPro you can do it without leaving the timeline.\ndemo in the video. genuinely curious if B-roll hunting is painful for actual editors or if i'm just bad at it lol",
+                        "preview": "not a video editor. had to edit a video for a project and got completely stuck on B-roll. kept searching stock sites, finding something close but not quite right, downloading, trying it, going back to search again. at some point i just thought - the script already says exactly what's being talked ab"
+                      },
+                      "domain": "v.redd.it",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 10,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "b8c97ebc-c5e0-11ea-bd23-0e74daa43ab1",
+                          "isEditable": false,
+                          "backgroundColor": "#46D160"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_7rr7xnst",
+                        "name": "AviKing711",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=140&height=79&format=jpg&auto=webp&s=406cea7b606067d8c0c8561b4d7b76a6d4f69f79",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 79
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?format=pjpg&auto=webp&s=6b4bd35f5fb900fae3129c3aef13a084fbef6e81",
+                            "dimensions": {
+                              "width": 2548,
+                              "height": 1440
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=108&format=pjpg&auto=webp&s=36c17af96ef89503eb15a29329b2ad073544a9c8",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 61
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=216&format=pjpg&auto=webp&s=b5df180e4aad21d9416fea9e40fb4f536b09f2e4",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 122
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=320&format=pjpg&auto=webp&s=cefe6859fdcac9dc836f85f64d60fa25b8460197",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 180
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=640&format=pjpg&auto=webp&s=dc6d66d1f698f0c4e652c60f9386f257ab410f48",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 361
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=960&format=pjpg&auto=webp&s=f12a79dc769d9fe88edc5ea9ef89aa8b4785c76b",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 542
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/NHQycjR6cDY1eGxnMfrUnuTLDZfKl-YAIy2cop2lZouFWmPlg47pB8aktMQX.png?width=1080&format=pjpg&auto=webp&s=cd2163b31647330f6dbb799a27c1b50206cbcd08",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 610
+                            }
+                          }
+                        },
+                        "streaming": {
+                          "hlsUrl": "https://v.redd.it/jbrf8up65xlg1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201121%2CNTE2NjE4MzgzNzJhMTNlMzU5ZTI4ZTE1ZDZiMThiMGZmZTNkZDlhODNjM2RlY2ZkOGRkOGUxMGYxYjRlMTE4OQ%3D%3D",
+                          "dashUrl": "https://v.redd.it/jbrf8up65xlg1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201121%2CMzU3M2FlZmI5ZTAwZDhhYjM4NGNmOTI1NDMyNDRhODQ0ZWZjMTE3ODA4NjdjNmIzMWRhOGVkZTFmZmMyYzk5MA%3D%3D",
+                          "scrubberMediaUrl": "https://v.redd.it/jbrf8up65xlg1/CMAF_96.mp4",
+                          "dimensions": {
+                            "width": 1912,
+                            "height": 1080
+                          },
+                          "duration": 74,
+                          "isGif": false
+                        },
+                        "typeHint": "VIDEO",
+                        "download": {
+                          "url": "https://packaged-media.redd.it/jbrf8up65xlg1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1784624400&s=dfee3ef68ad5c002246f94bcac2ead2f63be0fe7"
+                        }
+                      },
+                      "permalink": "/r/VideoEditors/comments/1rfpb35/built_an_ai_that_generates_broll_from_your_script/",
+                      "isSelfPost": false,
+                      "postHint": "HOSTED_VIDEO",
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71642,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://v.redd.it/jbrf8up65xlg1",
+                        "expiresAt": "2026-07-21T09:45:21.410910+0000"
+                      },
+                      "upvoteRatio": 0.5,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rfpb35",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "built an AI that generates B-roll from your script – honest feedback from editors?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_7rr7xnst",
+                              "name": "AviKing711"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rfpb35",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rfpb35",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "built an AI that generates B-roll from your script – honest feedback from editors?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_7rr7xnst",
+                              "name": "AviKing711"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_483r8i",
+                        "name": "u_AviKing711",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rfpb35",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "built an AI that generates B-roll from your script – honest feedback from editors?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_7rr7xnst",
+                              "name": "AviKing711"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rfpb35",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1rfpb35",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "built an AI that generates B-roll from your script – honest feedback from editors?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_7rr7xnst",
+                              "name": "AviKing711"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1rfpb35",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "built an AI that generates B-roll from your script – honest feedback from editors?",
+                          "type": "VIDEO"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_7rr7xnst",
+                          "name": "AviKing711"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1r8ro27",
+                      "createdAt": "2026-02-19T06:18:18.204000+0000",
+                      "postTitle": "What B Roll Tools Do You Use?",
+                      "url": "https://www.reddit.com/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+                      "content": {
+                        "markdown": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.  \n\nI think I’ve outgrown it and I find the cost excessive.  I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.  \n\nWhat are your preferences out there and why.\n\nTIA",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.\\u00a0\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I think I\\u2019ve outgrown it and I find the cost excessive.\\u00a0\\u00a0I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.\\u00a0\\u00a0\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What are your preferences out there and why.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"TIA\"}],\"e\":\"par\"}]}",
+                        "html": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.  \nI think I’ve outgrown it and I find the cost excessive.  I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.  \nWhat are your preferences out there and why.\nTIA",
+                        "preview": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April. I think I’ve outgrown it and I find the cost excessive. I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitab"
+                      },
+                      "domain": "self.aitubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 9,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECHNICAL QUESTION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECHNICAL QUESTION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "8233c42c-4dec-11f0-9528-7257b961fe9b",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_172qyro0mi",
+                        "name": "RetireWithoutBorders",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_fvqovz/styles/profileIcon_s0y1imhjvg4h1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=3f108809afb36641940bd9043d90dc83c518ec26",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_fvqovz/styles/profileIcon_s0y1imhjvg4h1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b5d7307dea0e222dbecc24a549ed7ced2abc74e1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "prefixedName": "r/aitubers",
+                        "isQuarantined": false,
+                        "title": "AITubers - The Premiere AI Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 25821,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_8lopsj/styles/communityIcon_8uxr26izi28f1.png?width=64&frame=1&auto=webp&s=8b5badb1241b3d1fc2fbe3c9d56a341c36997bde",
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_8lopsj/styles/bannerBackgroundImage_6tjdm7bz728f1.png?frame=1&auto=webp&s=cd997f65e17a370a1ebf2a1f84eb440d6c0c13ef"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+                        "expiresAt": "2026-07-21T09:45:21.411285+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_8lopsj",
+                        "name": "aitubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1r8ro27",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_fvqovz",
+                        "name": "u_RetireWithoutBorders",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1r8ro27",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1r8ro27",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What B Roll Tools Do You Use?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_8lopsj",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "aitubers"
+                            },
+                            "profile": {
+                              "id": "t2_172qyro0mi",
+                              "name": "RetireWithoutBorders"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1r8ro27",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "What B Roll Tools Do You Use?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_8lopsj",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "aitubers"
+                        },
+                        "profile": {
+                          "id": "t2_172qyro0mi",
+                          "name": "RetireWithoutBorders"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1tsskpz",
+                      "createdAt": "2026-05-31T11:19:10.939000+0000",
+                      "postTitle": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+                      "url": "https://www.reddit.com/r/videography/comments/1tsskpz/honest_verdict_on_aigenerated_broll_for_corporate/",
+                      "content": {
+                        "markdown": "[](https://www.reddit.com/r/VideoEditing/?f=flair_name%3A%22Production%20Q%22)I recently found myself in a situation where I missed an establishing shot during a corporate shoot.\n\nThe funny thing is, I actually have a really good still photo of the location, just not the video shot I wanted.\n\nA client suggested using AI to animate or generate the missing B-roll, and I'm a bit torn.\n\nPart of me thinks it's a practical solution for a simple corporate video. Another part of me feels weird about replacing footage I didn't capture, even if it's just an establishing shot.\n\nSo I'm curious:\n\nHave any of you used AI-generated B-roll in client work?\n\nIf you had a strong photo but no video, would you animate the photo? generate a shot with AI? go back and film it? just live without it?\n\nAnd practically speaking, how long does it take these days to get something usable and believable?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"link\",\"t\":\"\",\"u\":\"https://www.reddit.com/r/VideoEditing/?f=flair_name%3A%22Production%20Q%22\"},{\"e\":\"text\",\"t\":\"I recently found myself in a situation where I missed an establishing shot during a corporate shoot.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The funny thing is, I actually have a really good still photo of the location, just not the video shot I wanted.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"A client suggested using AI to animate or generate the missing B-roll, and I'm a bit torn.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Part of me thinks it's a practical solution for a simple corporate video. Another part of me feels weird about replacing footage I didn't capture, even if it's just an establishing shot.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"So I'm curious:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Have any of you used AI-generated B-roll in client work?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you had a strong photo but no video, would you animate the photo? generate a shot with AI? go back and film it? just live without it?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"And practically speaking, how long does it take these days to get something usable and believable?\"}],\"e\":\"par\"}]}",
+                        "html": "I recently found myself in a situation where I missed an establishing shot during a corporate shoot.\nThe funny thing is, I actually have a really good still photo of the location, just not the video shot I wanted.\nA client suggested using AI to animate or generate the missing B-roll, and I'm a bit torn.\nPart of me thinks it's a practical solution for a simple corporate video. Another part of me feels weird about replacing footage I didn't capture, even if it's just an establishing shot.\nSo I'm curious:\nHave any of you used AI-generated B-roll in client work?\nIf you had a strong photo but no video, would you animate the photo? generate a shot with AI? go back and film it? just live without it?\nAnd practically speaking, how long does it take these days to get something usable and believable?",
+                        "preview": "I recently found myself in a situation where I missed an establishing shot during a corporate shoot. The funny thing is, I actually have a really good still photo of the location, just not the video shot I wanted. A client suggested using AI to animate or generate the missing B-roll, and I'm a bit t"
+                      },
+                      "domain": "self.videography",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 8,
+                      "flair": {
+                        "type": "text",
+                        "text": "Post-Production Help and Information",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "92498102-320f-11ea-a237-0eaec5cdce89",
+                          "isEditable": false,
+                          "backgroundColor": "#FF66AC"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_26tb6mx463",
+                        "name": "Alilexplo108",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_gg925h/styles/profileIcon_ubey8wagp0kg1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=8d358b75c06fa00e4950db0d3959a4f4ab438443",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_gg925h/styles/profileIcon_ubey8wagp0kg1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=1cdb261caa592e112b26d5dbcc0729c2dd775efa",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/videography/comments/1tsskpz/honest_verdict_on_aigenerated_broll_for_corporate/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "prefixedName": "r/videography",
+                        "isQuarantined": false,
+                        "title": "Videography",
+                        "type": "PUBLIC",
+                        "subscribersCount": 449580,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qwgz/styles/communityIcon_ai25di8tmqd21.png?width=64&frame=1&auto=webp&s=16410d66a1fb9bf767342e8c420fe9b2e5a0d130",
+                          "primaryColor": "#CC1F07"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/videography/comments/1tsskpz/honest_verdict_on_aigenerated_broll_for_corporate/",
+                        "expiresAt": "2026-07-21T09:45:21.411133+0000"
+                      },
+                      "upvoteRatio": 0.2,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tsskpz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_26tb6mx463",
+                              "name": "Alilexplo108"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1tsskpz",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tsskpz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_26tb6mx463",
+                              "name": "Alilexplo108"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_gg925h",
+                        "name": "u_Alilexplo108",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tsskpz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_26tb6mx463",
+                              "name": "Alilexplo108"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1tsskpz",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tsskpz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_26tb6mx463",
+                              "name": "Alilexplo108"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1tsskpz",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qwgz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "videography"
+                        },
+                        "profile": {
+                          "id": "t2_26tb6mx463",
+                          "name": "Alilexplo108"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1s70k3q",
+                      "createdAt": "2026-03-29T17:02:10.597000+0000",
+                      "postTitle": "ai generated b roll is saving me so much time on client projects",
+                      "url": "https://www.reddit.com/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+                      "content": {
+                        "markdown": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\n\nwhat i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate it into something that actually looks intentional rather than like a cheap effect. has anyone else integrated this into a professional workflow or is it still mostly a hobbyist thing for this community.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"what i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate it into something that actually looks intentional rather than like a cheap effect. has anyone else integrated this into a professional workflow or is it still mostly a hobbyist thing for this community.\"}],\"e\":\"par\"}]}",
+                        "html": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\nwhat i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate it into something that actually looks intentional rather than like a cheap effect. has anyone else integrated this into a professional workflow or is it still mostly a hobbyist thing for this community.",
+                        "preview": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrati"
+                      },
+                      "domain": "self.Filmmakers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 7,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Discussion",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "0746f8ac-07b6-11e4-bcf6-12313b0e9a90",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_22xbe6456y",
+                        "name": "Specific-Monitor-283",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_g07utr/styles/profileIcon_3fe7poil94og1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=ca5c0c86536541e5d06840666c9cdea20046a85a",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_g07utr/styles/profileIcon_3fe7poil94og1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=230a803ea3f78147b07133a7452a8fe3dab84168",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2r1ip",
+                        "name": "Filmmakers",
+                        "prefixedName": "r/Filmmakers",
+                        "isQuarantined": false,
+                        "title": "Filmmakers",
+                        "type": "PUBLIC",
+                        "subscribersCount": 3064401,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "primaryColor": "#000000",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2r1ip/styles/bannerBackgroundImage_irasu8vepuh01.png?frame=1&auto=webp&s=bc09652efd074ee341ec62d674cfedfad1e02b3e",
+                          "legacyPrimaryColor": "#0DD3BB"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+                        "expiresAt": "2026-07-21T09:45:21.411220+0000"
+                      },
+                      "upvoteRatio": 0.13043478260869565,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2r1ip",
+                        "name": "Filmmakers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1s70k3q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_g07utr",
+                        "name": "u_Specific-Monitor-283",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1s70k3q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1s70k3q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "ai generated b roll is saving me so much time on client projects",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2r1ip",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Filmmakers"
+                            },
+                            "profile": {
+                              "id": "t2_22xbe6456y",
+                              "name": "Specific-Monitor-283"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1s70k3q",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "ai generated b roll is saving me so much time on client projects",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2r1ip",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "Filmmakers"
+                        },
+                        "profile": {
+                          "id": "t2_22xbe6456y",
+                          "name": "Specific-Monitor-283"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1qgfb6k",
+                      "createdAt": "2026-01-18T17:54:55.837000+0000",
+                      "postTitle": "What is b-roll in AI video? Can AI generate b-roll for my video?",
+                      "url": "https://www.reddit.com/r/AI_UGC_Marketing/comments/1qgfb6k/what_is_broll_in_ai_video_can_ai_generate_broll/",
+                      "content": {
+                        "markdown": "I’m pretty new to video editing and AI tools, so sorry if this is a basic question. The term B-roll is mentioned in videos, but I don’t really understand what it means. From what I can tell, it seems like extra footage that gets added on top of the main video.\n\nAlso, I wanted to ask, can AI actually generate B-roll based on what I need?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m pretty new to video editing and AI tools, so sorry if this is a basic question. The term B-roll is mentioned in videos, but I don\\u2019t really understand what it means. From what I can tell, it seems like extra footage that gets added on top of the main video.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Also, I wanted to ask, can AI actually generate B-roll based on what I need?\"}],\"e\":\"par\"}]}",
+                        "html": "I’m pretty new to video editing and AI tools, so sorry if this is a basic question. The term B-roll is mentioned in videos, but I don’t really understand what it means. From what I can tell, it seems like extra footage that gets added on top of the main video.\nAlso, I wanted to ask, can AI actually generate B-roll based on what I need?",
+                        "preview": "I’m pretty new to video editing and AI tools, so sorry if this is a basic question. The term B-roll is mentioned in videos, but I don’t really understand what it means. From what I can tell, it seems like extra footage that gets added on top of the main video. Also, I wanted to ask, can AI actually "
+                      },
+                      "domain": "self.AI_UGC_Marketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 7,
+                      "commentCount": 19,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "f2d4a318-302d-11f0-b0ce-3e86822ba2ed",
+                          "isEditable": false,
+                          "backgroundColor": "#DADADA"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_a4kjgpiq",
+                        "name": "Kiran_c7"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/AI_UGC_Marketing/comments/1qgfb6k/what_is_broll_in_ai_video_can_ai_generate_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_efi9f4",
+                        "name": "AI_UGC_Marketing",
+                        "prefixedName": "r/AI_UGC_Marketing",
+                        "isQuarantined": false,
+                        "title": "AI_UGC_Marketing",
+                        "type": "PUBLIC",
+                        "subscribersCount": 21250,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "primaryColor": "#0DAAF2"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/AI_UGC_Marketing/comments/1qgfb6k/what_is_broll_in_ai_video_can_ai_generate_broll/",
+                        "expiresAt": "2026-07-21T09:45:21.410920+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_efi9f4",
+                        "name": "AI_UGC_Marketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qgfb6k",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What is b-roll in AI video? Can AI generate b-roll for my video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_efi9f4",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AI_UGC_Marketing"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1qgfb6k",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qgfb6k",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What is b-roll in AI video? Can AI generate b-roll for my video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_efi9f4",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AI_UGC_Marketing"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1qgfb6k",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "AI b-roll",
+                              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qgfb6k",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "What is b-roll in AI video? Can AI generate b-roll for my video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_efi9f4",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AI_UGC_Marketing"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "AI b-roll",
+                          "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1qgfb6k",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "What is b-roll in AI video? Can AI generate b-roll for my video?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_efi9f4",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "AI_UGC_Marketing"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "AI b-roll",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "AI b-roll",
+                        "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI b-roll",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI b-roll",
+                      "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI b-roll",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI b-roll",
+                      "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI b-roll",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI b-roll",
+                      "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "AI b-roll",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "AI b-roll",
+                      "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "AI b-roll",
+              "queryID": "09376a70-c88f-4f16-ae2b-2620bd31e979"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

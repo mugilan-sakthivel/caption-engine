@@ -25,8 +25,12 @@ function costLine() {
 }
 function log(s, m) { console.log(`[${s}] ${m}`); }
 function sh(cmd, opts = {}) { return execSync(cmd, { encoding: "utf8", maxBuffer: 64e6, ...opts }); }
+// Run a .jsx in AE via INLINE DoScript (read+eval), NOT DoScriptFile — DoScriptFile is
+// gated by AE's "Allow Scripts to Write Files and Access Network" preference and fails
+// silently (0-byte outputs) when it's off. #includes are inlined so eval() is self-contained.
 function ae(script) {
-  return sh(`osascript -e 'with timeout of 900 seconds' -e 'tell application "${AE_APP}" to DoScriptFile "${script}"' -e 'end timeout'`);
+  const loader = `$.evalFile("${script}");`.replace(/"/g, '\\"');
+  return sh(`osascript -e 'with timeout of 900 seconds' -e 'tell application "${AE_APP}" to DoScript "${loader}"' -e 'end timeout'`);
 }
 function readCR(p) { return fs.readFileSync(p, "utf8").replace(/\r/g, "\n"); }
 
@@ -201,21 +205,22 @@ for (let iter = 1; iter <= MAX_ITERS; iter++) {
     if (v < worst.v) worst = { n, v };
   }
   const wt = (worst.n / 25).toFixed(2);
-  sh(`ffmpeg -y -v error -ss ${wt} -i "${gtMov}" -frames:v 1 -vf scale=540:960 "${path.join(DIR, `worst_gt_i${iter}.png`)}"`);
-  sh(`ffmpeg -y -v error -ss ${wt} -i "${recMov}" -frames:v 1 -vf scale=540:960 "${path.join(DIR, `worst_rec_i${iter}.png`)}"`);
+  sh(`ffmpeg -y -v error -ss ${wt} -i "${gtMov}" -frames:v 1 "${path.join(DIR, `worst_gt_i${iter}.png`)}"` + " 2>/dev/null || true");
+  sh(`ffmpeg -y -v error -ss ${wt} -i "${recMov}" -frames:v 1 "${path.join(DIR, `worst_rec_i${iter}.png`)}"` + " 2>/dev/null || true");
   report.iterations.push({ iter, result: "compared", meanSSIM: mean, worstFrame: { time: wt, ssim: worst.v } });
 
   if (mean >= THRESHOLD) { passed = true; report.finalSSIM = mean; break; }
 
   log("iterate", "below threshold — sending diff evidence back to the model");
-  messages.push({ role: "assistant", content: res.text }, {
-    role: "user",
-    content: [
-      { type: "text", text: `Recreation scored mean SSIM ${mean} (need ${THRESHOLD}). Worst frame at t=${wt}s scored ${worst.v}. First image = ORIGINAL, second = YOUR recreation at that moment. Diagnose the differences (layout? sizes? timing? easing? missing animator behavior?) and fix. Re-output all three blocks completely.` },
-      { type: "image", image: fs.readFileSync(path.join(DIR, `worst_gt_i${iter}.png`)) },
-      { type: "image", image: fs.readFileSync(path.join(DIR, `worst_rec_i${iter}.png`)) },
-    ],
-  });
+  const feedbackContent = [
+    { type: "text", text: `Recreation scored mean SSIM ${mean} (need ${THRESHOLD}). Worst frame at t=${wt}s scored ${worst.v}. First image = ORIGINAL, second = YOUR recreation at that moment. Diagnose the differences (layout? sizes? timing? easing? missing animator behavior?) and fix. Re-output all three blocks completely.` },
+  ];
+  // attach images only if they exist
+  const gtPng = path.join(DIR, `worst_gt_i${iter}.png`);
+  const recPng = path.join(DIR, `worst_rec_i${iter}.png`);
+  if (fs.existsSync(gtPng) && fs.statSync(gtPng).size > 0) feedbackContent.push({ type: "image", image: fs.readFileSync(gtPng) });
+  if (fs.existsSync(recPng) && fs.statSync(recPng).size > 0) feedbackContent.push({ type: "image", image: fs.readFileSync(recPng) });
+  messages.push({ role: "assistant", content: res.text }, { role: "user", content: feedbackContent });
 }
 
 report.passed = passed;

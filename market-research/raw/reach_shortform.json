@@ -1,0 +1,135 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "error"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "COMMUNITY"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "ctaButtonText": "调整你的搜索",
+                  "explanation": "请仔细检查拼写或尝试不同的关键词",
+                  "icon": "EMPTY",
+                  "message": "嗯...我们找不到“short form video”的任何结果"
+                },
+                "behaviors": {
+                  "cta": {
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "COMMUNITY",
+                          "query": "short form video",
+                          "queryID": "6a7116d4-12ad-410c-90fa-a0f785895149"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "reason": "empty"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "click",
+                          "noun": "search_bar",
+                          "trigger": "CLICK"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "COMMUNITY",
+                      "query": "short form video",
+                      "queryID": "6a7116d4-12ad-410c-90fa-a0f785895149"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "reason": "empty"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "view",
+                      "noun": "no_results",
+                      "trigger": "VIEW"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": false,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZXJyb3JcIjpcIjBcIn0ifQ=="
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "COMMUNITY",
+              "query": "short form video",
+              "queryID": "6a7116d4-12ad-410c-90fa-a0f785895149"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          }
+        }
+      }
+    }
+  }
+}

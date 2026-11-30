@@ -1,0 +1,3528 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1owaojw",
+                      "createdAt": "2025-11-13T19:37:25.338000+0000",
+                      "postTitle": "How much do you guys make as video editors?",
+                      "url": "https://www.reddit.com/r/VideoEditors/comments/1owaojw/how_much_do_you_guys_make_as_video_editors/",
+                      "content": {
+                        "markdown": "If you don’t mind me asking and you feel comfortable sharing your salary here it would be much appreciated, I am a beginner video editor and I want to know how far can video editing get me, what are some realistic salaries and stuff like that, Let me know!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"If you don\\u2019t mind me asking and you feel comfortable sharing your salary here it would be much appreciated, I am a beginner video editor and I want to know how far can video editing get me, what are some realistic salaries and stuff like that, Let me know!\"}],\"e\":\"par\"}]}",
+                        "html": "If you don’t mind me asking and you feel comfortable sharing your salary here it would be much appreciated, I am a beginner video editor and I want to know how far can video editing get me, what are some realistic salaries and stuff like that, Let me know!",
+                        "preview": "If you don’t mind me asking and you feel comfortable sharing your salary here it would be much appreciated, I am a beginner video editor and I want to know how far can video editing get me, what are some realistic salaries and stuff like that, Let me know!"
+                      },
+                      "domain": "self.VideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 34,
+                      "commentCount": 111,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "bfe53380-c5e0-11ea-bd23-0e74daa43ab1",
+                          "isEditable": false,
+                          "backgroundColor": "#7193FF"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_11u2kppxrg",
+                        "name": "Mysterious_Cell5461",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/18b64f4b-aacc-4385-8109-01357bc1db11-headshot.png?auto=webp&s=cda5490df83d7d2348c6df73e2fa7de31e35df39",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/18b64f4b-aacc-4385-8109-01357bc1db11-headshot.png?width=50&height=50&auto=webp&s=76cea976550ff56bf1f62a7178f146397e537cc9",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/18b64f4b-aacc-4385-8109-01357bc1db11.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors/comments/1owaojw/how_much_do_you_guys_make_as_video_editors/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71642,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors/comments/1owaojw/how_much_do_you_guys_make_as_video_editors/",
+                        "expiresAt": "2026-07-21T09:46:02.484651+0000"
+                      },
+                      "upvoteRatio": 0.8541666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1owaojw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you guys make as video editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_11u2kppxrg",
+                              "name": "Mysterious_Cell5461"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1owaojw",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1owaojw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you guys make as video editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_11u2kppxrg",
+                              "name": "Mysterious_Cell5461"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_bob8s7",
+                        "name": "u_Mysterious_Cell5461",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1owaojw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you guys make as video editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_11u2kppxrg",
+                              "name": "Mysterious_Cell5461"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1owaojw",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1owaojw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you guys make as video editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_11u2kppxrg",
+                              "name": "Mysterious_Cell5461"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1owaojw",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How much do you guys make as video editors?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_11u2kppxrg",
+                          "name": "Mysterious_Cell5461"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1ui5ez3",
+                      "createdAt": "2026-06-28T18:53:29.294000+0000",
+                      "postTitle": "How much do you pay your editors?",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1ui5ez3/how_much_do_you_pay_your_editors/",
+                      "content": {
+                        "markdown": "Hey, I wanted to ask how much I should be paying editors. Currently, We post weekly shorts and monthly videos. The videos are around 10-15 minutes. \n\nI create the scripts, and do the voiceover. After cleaning and tightening the audio, I send a B-roll with the Script, music request, and editing files to the editors.\n\nI’m planning to hire editors, and was told $75 per short and $250 per long term video was the sweet spot. Is this over or under average pay? ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hey, I wanted to ask how much I should be paying editors. Currently, We post weekly shorts and monthly videos. The videos are around 10-15 minutes.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I create the scripts, and do the voiceover. After cleaning and tightening the audio, I send a B-roll with the Script, music request, and editing files to the editors.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m planning to hire editors, and was told $75 per short and $250 per long term video was the sweet spot. Is this over or under average pay?\"}],\"e\":\"par\"}]}",
+                        "html": "Hey, I wanted to ask how much I should be paying editors. Currently, We post weekly shorts and monthly videos. The videos are around 10-15 minutes. \nI create the scripts, and do the voiceover. After cleaning and tightening the audio, I send a B-roll with the Script, music request, and editing files to the editors.\nI’m planning to hire editors, and was told $75 per short and $250 per long term video was the sweet spot. Is this over or under average pay?",
+                        "preview": "Hey, I wanted to ask how much I should be paying editors. Currently, We post weekly shorts and monthly videos. The videos are around 10-15 minutes. I create the scripts, and do the voiceover. After cleaning and tightening the audio, I send a B-roll with the Script, music request, and editing files t"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 43,
+                      "commentCount": 86,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "CONTENT TALK",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"CONTENT TALK\"}]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "e4bab63c-4df6-11e6-8f62-0e81bf422d7b",
+                          "isEditable": false,
+                          "backgroundColor": "#E1BEE7"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_8iqf8jvy",
+                        "name": "That-Information6104",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1ui5ez3/how_much_do_you_pay_your_editors/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707557,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1ui5ez3/how_much_do_you_pay_your_editors/",
+                        "expiresAt": "2026-07-21T09:46:02.484662+0000"
+                      },
+                      "upvoteRatio": 0.9387755102040817,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1ui5ez3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you pay your editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_8iqf8jvy",
+                              "name": "That-Information6104"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1ui5ez3",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1ui5ez3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you pay your editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_8iqf8jvy",
+                              "name": "That-Information6104"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_39r2wv",
+                        "name": "u_That-Information6104",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1ui5ez3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you pay your editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_8iqf8jvy",
+                              "name": "That-Information6104"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1ui5ez3",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1ui5ez3",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much do you pay your editors?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_8iqf8jvy",
+                              "name": "That-Information6104"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1ui5ez3",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How much do you pay your editors?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_8iqf8jvy",
+                          "name": "That-Information6104"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1um7nq6",
+                      "createdAt": "2026-07-03T07:27:56.083000+0000",
+                      "postTitle": "How much are you paying your current video editor?",
+                      "url": "https://www.reddit.com/r/PartneredYoutube/comments/1um7nq6/how_much_are_you_paying_your_current_video_editor/",
+                      "content": {
+                        "markdown": "Do you pay on a monthly basis? Or is it per video/gig?\n\nIs it a combined package like thumbnail+shorts+editing, or just editing?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Do you pay on a monthly basis? Or is it per video/gig?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Is it a combined package like thumbnail+shorts+editing, or just editing?\"}],\"e\":\"par\"}]}",
+                        "html": "Do you pay on a monthly basis? Or is it per video/gig?\nIs it a combined package like thumbnail+shorts+editing, or just editing?",
+                        "preview": "Do you pay on a monthly basis? Or is it per video/gig? Is it a combined package like thumbnail+shorts+editing, or just editing?"
+                      },
+                      "domain": "self.PartneredYoutube",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 8,
+                      "commentCount": 40,
+                      "authorInfo": {
+                        "id": "t2_225eh41d8x",
+                        "name": "serialcakehunter",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/1dc7d467-1352-4839-9d48-9c67805e82e9-headshot.png?auto=webp&s=52b2eeff9f5b3aeac877f3d71524e4985ea08567",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/1dc7d467-1352-4839-9d48-9c67805e82e9-headshot.png?width=50&height=50&auto=webp&s=aeed8c560cc6e93c929fab5f954684e70ecb3e6e",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/1dc7d467-1352-4839-9d48-9c67805e82e9.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/PartneredYoutube/comments/1um7nq6/how_much_are_you_paying_your_current_video_editor/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2uysl",
+                        "name": "PartneredYoutube",
+                        "prefixedName": "r/PartneredYoutube",
+                        "isQuarantined": false,
+                        "title": "Partnered YouTube Content Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 180869,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2uysl/styles/communityIcon_wk98ck09bcz51.png?width=64&frame=1&auto=webp&s=5bc671cdaeccce26c9bd865a565c4bfd8a6f588c",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/i0JZsbkQNEanOymsQTc9PqWBUeM1fJy3xKN5TlsiSnM.png"
+                          },
+                          "primaryColor": "#EA0027",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/PartneredYoutube/comments/1um7nq6/how_much_are_you_paying_your_current_video_editor/",
+                        "expiresAt": "2026-07-21T09:46:02.484578+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2uysl",
+                        "name": "PartneredYoutube",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1um7nq6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much are you paying your current video editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2uysl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PartneredYoutube"
+                            },
+                            "profile": {
+                              "id": "t2_225eh41d8x",
+                              "name": "serialcakehunter"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1um7nq6",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1um7nq6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much are you paying your current video editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2uysl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PartneredYoutube"
+                            },
+                            "profile": {
+                              "id": "t2_225eh41d8x",
+                              "name": "serialcakehunter"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_fx0ych",
+                        "name": "u_serialcakehunter",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1um7nq6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much are you paying your current video editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2uysl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PartneredYoutube"
+                            },
+                            "profile": {
+                              "id": "t2_225eh41d8x",
+                              "name": "serialcakehunter"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1um7nq6",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1um7nq6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much are you paying your current video editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2uysl",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PartneredYoutube"
+                            },
+                            "profile": {
+                              "id": "t2_225eh41d8x",
+                              "name": "serialcakehunter"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1um7nq6",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How much are you paying your current video editor?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2uysl",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "PartneredYoutube"
+                        },
+                        "profile": {
+                          "id": "t2_225eh41d8x",
+                          "name": "serialcakehunter"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1soa9b9",
+                      "createdAt": "2026-04-17T19:02:28.471000+0000",
+                      "postTitle": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+                      "url": "https://www.reddit.com/r/smallbusiness/comments/1soa9b9/i_hired_a_video_editor_at_2500_per_month_how_much/",
+                      "content": {
+                        "markdown": "Please help me to understand the paying structure",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Please help me to understand the paying structure\"}],\"e\":\"par\"}]}",
+                        "html": "Please help me to understand the paying structure",
+                        "preview": "Please help me to understand the paying structure"
+                      },
+                      "domain": "self.smallbusiness",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 4,
+                      "commentCount": 21,
+                      "authorInfo": {
+                        "id": "t2_166ogg",
+                        "name": "digitaltarun",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/ef2496fc-934a-4a21-86a4-cf453ab42d53-headshot.png?auto=webp&s=a37510d2839cfad7398c14f7890ead6a5a2c4a99",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/ef2496fc-934a-4a21-86a4-cf453ab42d53-headshot.png?width=50&height=50&auto=webp&s=e7479cce2e748485842897c73251d75f0452f6d1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/ef2496fc-934a-4a21-86a4-cf453ab42d53.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/smallbusiness/comments/1soa9b9/i_hired_a_video_editor_at_2500_per_month_how_much/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qr34",
+                        "name": "smallbusiness",
+                        "prefixedName": "r/smallbusiness",
+                        "isQuarantined": false,
+                        "title": "smallbusiness: Questions about starting, owning and growing a small business",
+                        "type": "PUBLIC",
+                        "subscribersCount": 2505325,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/smallbusiness/comments/1soa9b9/i_hired_a_video_editor_at_2500_per_month_how_much/",
+                        "expiresAt": "2026-07-21T09:46:02.484646+0000"
+                      },
+                      "upvoteRatio": 0.8333333333333334,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qr34",
+                        "name": "smallbusiness",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1soa9b9",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qr34",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "smallbusiness"
+                            },
+                            "profile": {
+                              "id": "t2_166ogg",
+                              "name": "digitaltarun"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1soa9b9",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1soa9b9",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qr34",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "smallbusiness"
+                            },
+                            "profile": {
+                              "id": "t2_166ogg",
+                              "name": "digitaltarun"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_177zo9",
+                        "name": "u_digitaltarun",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1soa9b9",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qr34",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "smallbusiness"
+                            },
+                            "profile": {
+                              "id": "t2_166ogg",
+                              "name": "digitaltarun"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1soa9b9",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1soa9b9",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qr34",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "smallbusiness"
+                            },
+                            "profile": {
+                              "id": "t2_166ogg",
+                              "name": "digitaltarun"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1soa9b9",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qr34",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "smallbusiness"
+                        },
+                        "profile": {
+                          "id": "t2_166ogg",
+                          "name": "digitaltarun"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1ovkhti",
+                      "createdAt": "2025-11-12T23:00:52.533000+0000",
+                      "postTitle": "New to editing…how much should I charge?",
+                      "url": "https://www.reddit.com/r/VideoEditors/comments/1ovkhti/new_to_editinghow_much_should_i_charge/",
+                      "content": {
+                        "markdown": "I have always edited videos for just myself so I have no idea where to begin in terms of my price. I would love some ideas of where to start! \n\nAbout my project: I am creating a highlight video for a youth football team to show at their end of year banquet. This included going through film from 9 full football games and clipping the highlights, professional photos from each of the 9 games, and a couple funny moments. I am using iMovie for piecing the clips from the games together and then using  Canva Pro for the photos and polishing it up (music, titles, other creative pieces). However I was only given 4 days to put it all together. In the end the video is going to be about 8-10 minutes long.\n\nAny suggestions of a good range to charge? Thanks!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I have always edited videos for just myself so I have no idea where to begin in terms of my price. I would love some ideas of where to start!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"About my project: I am creating a highlight video for a youth football team to show at their end of year banquet. This included going through film from 9 full football games and clipping the highlights, professional photos from each of the 9 games, and a couple funny moments. I am using iMovie for piecing the clips from the games together and then using  Canva Pro for the photos and polishing it up (music, titles, other creative pieces). However I was only given 4 days to put it all together. In the end the video is going to be about 8-10 minutes long.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Any suggestions of a good range to charge? Thanks!\"}],\"e\":\"par\"}]}",
+                        "html": "I have always edited videos for just myself so I have no idea where to begin in terms of my price. I would love some ideas of where to start! \nAbout my project: I am creating a highlight video for a youth football team to show at their end of year banquet. This included going through film from 9 full football games and clipping the highlights, professional photos from each of the 9 games, and a couple funny moments. I am using iMovie for piecing the clips from the games together and then using  Canva Pro for the photos and polishing it up (music, titles, other creative pieces). However I was only given 4 days to put it all together. In the end the video is going to be about 8-10 minutes long.\nAny suggestions of a good range to charge? Thanks!",
+                        "preview": "I have always edited videos for just myself so I have no idea where to begin in terms of my price. I would love some ideas of where to start! About my project: I am creating a highlight video for a youth football team to show at their end of year banquet. This included going through film from 9 full"
+                      },
+                      "domain": "self.VideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 8,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "b8c97ebc-c5e0-11ea-bd23-0e74daa43ab1",
+                          "isEditable": false,
+                          "backgroundColor": "#46D160"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1avocl2nfk",
+                        "name": "Secret_Yesterday_679",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/6d2b7ce2-9817-49d3-9fa3-2041a5bebae7-headshot.png?auto=webp&s=b14974787d9faebd704ecbf00af094f2cb09f3c1",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/6d2b7ce2-9817-49d3-9fa3-2041a5bebae7-headshot.png?width=50&height=50&auto=webp&s=41ba2252f063fc5e7fce435601411e09d868be81",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/6d2b7ce2-9817-49d3-9fa3-2041a5bebae7.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors/comments/1ovkhti/new_to_editinghow_much_should_i_charge/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71642,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors/comments/1ovkhti/new_to_editinghow_much_should_i_charge/",
+                        "expiresAt": "2026-07-21T09:46:02.484667+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ovkhti",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New to editing…how much should I charge?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1avocl2nfk",
+                              "name": "Secret_Yesterday_679"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1ovkhti",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ovkhti",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New to editing…how much should I charge?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1avocl2nfk",
+                              "name": "Secret_Yesterday_679"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_cofadx",
+                        "name": "u_Secret_Yesterday_679",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ovkhti",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New to editing…how much should I charge?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1avocl2nfk",
+                              "name": "Secret_Yesterday_679"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1ovkhti",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ovkhti",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New to editing…how much should I charge?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_1avocl2nfk",
+                              "name": "Secret_Yesterday_679"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1ovkhti",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "New to editing…how much should I charge?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_1avocl2nfk",
+                          "name": "Secret_Yesterday_679"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uta9hg",
+                      "createdAt": "2026-07-11T04:36:51.401000+0000",
+                      "postTitle": "How much should I pay a basic editor?",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1uta9hg/how_much_should_i_pay_a_basic_editor/",
+                      "content": {
+                        "markdown": "Hey everyone, \n\nI am somewhat new to YouTube and I am enjoying sharing my information but I am super busy and editing takes me forever. \n\nHow much would an editor cost to do basic stuff like pacing, zooms, a few graph visualization, etc? For context I am a self-help channel (finance, productivity, career development, etc) and I utilize data and a Christian lens.\n\nThanks!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hey everyone,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I am somewhat new to YouTube and I am enjoying sharing my information but I am super busy and editing takes me forever.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How much would an editor cost to do basic stuff like pacing, zooms, a few graph visualization, etc? For context I am a self-help channel (finance, productivity, career development, etc) and I utilize data and a Christian lens.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Thanks!\"}],\"e\":\"par\"}]}",
+                        "html": "Hey everyone, \nI am somewhat new to YouTube and I am enjoying sharing my information but I am super busy and editing takes me forever. \nHow much would an editor cost to do basic stuff like pacing, zooms, a few graph visualization, etc? For context I am a self-help channel (finance, productivity, career development, etc) and I utilize data and a Christian lens.\nThanks!",
+                        "preview": "Hey everyone, I am somewhat new to YouTube and I am enjoying sharing my information but I am super busy and editing takes me forever. How much would an editor cost to do basic stuff like pacing, zooms, a few graph visualization, etc? For context I am a self-help channel (finance, productivity, caree"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 8,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "DISCUSSION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"DISCUSSION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "355cb0ac-4610-11e6-a543-0e2dce434799",
+                          "isEditable": false,
+                          "backgroundColor": "#595757"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1solazgq1q",
+                        "name": "TurnoverMountain8498",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1uta9hg/how_much_should_i_pay_a_basic_editor/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707557,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1uta9hg/how_much_should_i_pay_a_basic_editor/",
+                        "expiresAt": "2026-07-21T09:46:02.484632+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uta9hg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much should I pay a basic editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_1solazgq1q",
+                              "name": "TurnoverMountain8498"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uta9hg",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uta9hg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much should I pay a basic editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_1solazgq1q",
+                              "name": "TurnoverMountain8498"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_etwhog",
+                        "name": "u_TurnoverMountain8498",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uta9hg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much should I pay a basic editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_1solazgq1q",
+                              "name": "TurnoverMountain8498"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uta9hg",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uta9hg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much should I pay a basic editor?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_1solazgq1q",
+                              "name": "TurnoverMountain8498"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1uta9hg",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How much should I pay a basic editor?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_1solazgq1q",
+                          "name": "TurnoverMountain8498"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1maa3dp",
+                      "createdAt": "2025-07-27T01:38:38.141000+0000",
+                      "postTitle": "How much would I get paid as a video editor?",
+                      "url": "https://v.redd.it/rjvx49bhlbff1",
+                      "content": {
+                        "markdown": "**How much would I get paid as a video editor?**\n\nMy instagram: [instagram.com/i3laags](http://instagram.com/i3laags)",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,44]],\"t\":\"How much would I get paid as a video editor?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"My instagram: \"},{\"e\":\"link\",\"t\":\"instagram.com/i3laags\",\"u\":\"http://instagram.com/i3laags\"}],\"e\":\"par\"}]}",
+                        "html": "How much would I get paid as a video editor?\nMy instagram: instagram.com/i3laags",
+                        "preview": "How much would I get paid as a video editor? My instagram: instagram.com/i3laags"
+                      },
+                      "domain": "v.redd.it",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 34,
+                      "authorInfo": {
+                        "id": "t2_1u3jglhc62",
+                        "name": "StrainGlittering2428",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": true,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=140&height=78&crop=140%3A78%2Csmart&format=jpg&v=enabled&lthumb=true&s=72e3c3ee6fe840bf4abcd1356586c80d852fa998",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 78
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?format=pjpg&auto=webp&s=6d1fbb57f1801dd62aaf5b3a6c84e650a2a882ce",
+                            "dimensions": {
+                              "width": 1920,
+                              "height": 1080
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=108&format=pjpg&auto=webp&s=a15fc9917c797ba4e89f0d850b90342c9e22b5c3",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 60
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=216&format=pjpg&auto=webp&s=866e12c382c7fb66535d2106cc027315f2e4745a",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 121
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=320&format=pjpg&auto=webp&s=cc767198eccfe40b7a806d9d4897cbcabbd1914f",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 180
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=640&format=pjpg&auto=webp&s=bc6c318d4d98ceb91cc47043813b98dad36b3526",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 360
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=960&format=pjpg&auto=webp&s=4cd0d6fd71414b1857bd07f949b9f309b70db524",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 540
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/cTF4cDBiYmhsYmZmMQXaG5t2jIuP_NPRETE9WvuAYuBcd5DX86M66f6Tfzgn.png?width=1080&format=pjpg&auto=webp&s=110b04efa494e71660f21b2be5fef57e77fd7a6a",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 607
+                            }
+                          }
+                        },
+                        "streaming": {
+                          "hlsUrl": "https://v.redd.it/rjvx49bhlbff1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201162%2COTY3M2JlMDA2YmY5ZjZhYmYzMzhkYWQ4NWRlZTZkMDY3YzIxZmIyZGM4M2E1MDVlZDBlNzNlZmQxNmVmZTBmOQ%3D%3D",
+                          "dashUrl": "https://v.redd.it/rjvx49bhlbff1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201162%2CYzQ1OGRjOTkxNzc1OGY5OWNlMDJkYzU1NGZhMWNiZThkODJjZGNhOTkyYmYwYThlZTE4MjZiY2NkMzlmNWY0ZQ%3D%3D",
+                          "scrubberMediaUrl": "https://v.redd.it/rjvx49bhlbff1/DASH_96.mp4",
+                          "dimensions": {
+                            "width": 1920,
+                            "height": 1080
+                          },
+                          "duration": 15,
+                          "isGif": false
+                        },
+                        "packagedMedia": {
+                          "muxedMp4s": {
+                            "low": {
+                              "url": "https://packaged-media.redd.it/rjvx49bhlbff1/muxed-low.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=3a0a537a97c7a2fe405ff34e96302a7286ecc103"
+                            },
+                            "medium": {
+                              "url": "https://packaged-media.redd.it/rjvx49bhlbff1/muxed-medium.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=cef2e01c7009b3e83e86abf8cf65e76f197835a2"
+                            },
+                            "high": {
+                              "url": "https://packaged-media.redd.it/rjvx49bhlbff1/muxed-high.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=390b362e322169d5ee2e0fef2071a6d571ceedec"
+                            },
+                            "highest": {
+                              "url": "https://packaged-media.redd.it/rjvx49bhlbff1/muxed.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=852c6f12066e075dd8d8c0d72ad8955ef8c7600e"
+                            },
+                            "recommended": {
+                              "url": "https://packaged-media.redd.it/rjvx49bhlbff1/muxed-medium.mp4?m=DASHPlaylist.mpd&c=wh_ben_en&var=sgpssan&v=1&e=1784613600&s=cef2e01c7009b3e83e86abf8cf65e76f197835a2"
+                            }
+                          }
+                        },
+                        "typeHint": "VIDEO",
+                        "download": {
+                          "url": "https://packaged-media.redd.it/rjvx49bhlbff1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1784624400&s=0851b025b8849261d0d33ef061f035dfc2248c30"
+                        }
+                      },
+                      "permalink": "/r/filmmaking/comments/1maa3dp/how_much_would_i_get_paid_as_a_video_editor/",
+                      "isSelfPost": false,
+                      "postHint": "HOSTED_VIDEO",
+                      "subreddit": {
+                        "id": "t5_2qrk2",
+                        "name": "filmmaking",
+                        "prefixedName": "r/filmmaking",
+                        "isQuarantined": false,
+                        "title": "Filmmakers! Welcome Home.",
+                        "type": "PUBLIC",
+                        "subscribersCount": 50298,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qrk2/styles/communityIcon_uzhowhc8f7sb1.jpg?width=64&frame=1&auto=webp&s=63abcaa99de24d6b4b8166ef5c6b165a3338b66a",
+                          "primaryColor": "#FFB000",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2qrk2/styles/bannerBackgroundImage_8s82pqe7b8sb1.jpg?frame=1&auto=webp&format=pjpg&s=ffe92a22a9275b3fbec6f6ac3d771988948a8da4"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://v.redd.it/rjvx49bhlbff1",
+                        "expiresAt": "2026-07-21T09:46:02.484651+0000"
+                      },
+                      "upvoteRatio": 0.25,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qrk2",
+                        "name": "filmmaking",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1maa3dp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much would I get paid as a video editor?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qrk2",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "filmmaking"
+                            },
+                            "profile": {
+                              "id": "t2_1u3jglhc62",
+                              "name": "StrainGlittering2428"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1maa3dp",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1maa3dp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much would I get paid as a video editor?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qrk2",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "filmmaking"
+                            },
+                            "profile": {
+                              "id": "t2_1u3jglhc62",
+                              "name": "StrainGlittering2428"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_ezsdl1",
+                        "name": "u_StrainGlittering2428",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1maa3dp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much would I get paid as a video editor?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qrk2",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "filmmaking"
+                            },
+                            "profile": {
+                              "id": "t2_1u3jglhc62",
+                              "name": "StrainGlittering2428"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1maa3dp",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "how much pay video editor per video",
+                              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1maa3dp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How much would I get paid as a video editor?",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qrk2",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "filmmaking"
+                            },
+                            "profile": {
+                              "id": "t2_1u3jglhc62",
+                              "name": "StrainGlittering2428"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "how much pay video editor per video",
+                          "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1maa3dp",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How much would I get paid as a video editor?",
+                          "type": "VIDEO"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qrk2",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "filmmaking"
+                        },
+                        "profile": {
+                          "id": "t2_1u3jglhc62",
+                          "name": "StrainGlittering2428"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "how much pay video editor per video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "how much pay video editor per video",
+                        "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "all",
+                  "text": "全部",
+                  "isSelected": false
+                },
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "id": "all",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "all",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "how much pay video editor per video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "how much pay video editor per video",
+                      "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "all"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "how much pay video editor per video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "how much pay video editor per video",
+                      "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "how much pay video editor per video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "how much pay video editor per video",
+                      "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "how much pay video editor per video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "how much pay video editor per video",
+                      "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "how much pay video editor per video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "how much pay video editor per video",
+                      "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "how much pay video editor per video",
+              "queryID": "cee6b722-1b6e-42ae-bba3-e3fccee564f8"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

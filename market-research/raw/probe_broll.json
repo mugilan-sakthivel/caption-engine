@@ -1,0 +1,3573 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1trzpig",
+                      "createdAt": "2026-05-30T13:16:16.731000+0000",
+                      "postTitle": "How do you structure B-roll so it actually makes sense?",
+                      "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                      "content": {
+                        "markdown": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.  \nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.  \nDo you have a mental framework or formula you use when editing?  \nFor example:  \nDo you think in terms of wide → medium → close?\n\nStory beats?\n\nMovement matching?\n\nMusic first, footage second?\n\nLocation → details → people?\n\nI'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.  \nWhat goes through your mind when deciding:  \nWhich shot comes first?\n\nWhich shot comes next?\n\nHow do you know when a sequence is finished?\n\nCurious to hear how more experienced filmmakers think about this.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"I can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you have a mental framework or formula you use when editing?\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"For example:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you think in terms of wide \\u2192 medium \\u2192 close?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Story beats?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Movement matching?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Music first, footage second?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Location \\u2192 details \\u2192 people?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"What goes through your mind when deciding:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Which shot comes first?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Which shot comes next?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How do you know when a sequence is finished?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious to hear how more experienced filmmakers think about this.\"}],\"e\":\"par\"}]}",
+                        "html": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.\nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.\nDo you have a mental framework or formula you use when editing?\nFor example:\nDo you think in terms of wide → medium → close?\nStory beats?\nMovement matching?\nMusic first, footage second?\nLocation → details → people?\nI'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.\nWhat goes through your mind when deciding:\nWhich shot comes first?\nWhich shot comes next?\nHow do you know when a sequence is finished?\nCurious to hear how more experienced filmmakers think about this.",
+                        "preview": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck. I can make individual shots look nice, but turning a collection of clips into a s"
+                      },
+                      "domain": "self.videography",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 10,
+                      "commentCount": 23,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion / Other",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "478b2ef8-19c3-11eb-9fa3-0e9e45af8083",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_13gdwx",
+                        "name": "AndyD89",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_dktb4/styles/profileIcon_snoo76fdb77e-b8f0-4857-80f8-87f4e517e279-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fdf89e3c1698429a0b509240f1afdc2b69586492",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_dktb4/styles/profileIcon_snoo76fdb77e-b8f0-4857-80f8-87f4e517e279-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=bd0047663bab40c5018828094c070eea650c1aed",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/76fdb77e-b8f0-4857-80f8-87f4e517e279.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "prefixedName": "r/videography",
+                        "isQuarantined": false,
+                        "title": "Videography",
+                        "type": "PUBLIC",
+                        "subscribersCount": 449580,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qwgz/styles/communityIcon_ai25di8tmqd21.png?width=64&frame=1&auto=webp&s=16410d66a1fb9bf767342e8c420fe9b2e5a0d130",
+                          "primaryColor": "#CC1F07"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                        "expiresAt": "2026-07-21T09:43:53.785829+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1trzpig",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_dktb4",
+                        "name": "u_AndyD89",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1trzpig",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1trzpig",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How do you structure B-roll so it actually makes sense?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qwgz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "videography"
+                        },
+                        "profile": {
+                          "id": "t2_13gdwx",
+                          "name": "AndyD89"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1up5g61",
+                      "createdAt": "2026-07-06T18:15:26.238000+0000",
+                      "postTitle": "Finding B-roll for faceless long-form content",
+                      "url": "https://www.reddit.com/r/davinciresolve/comments/1up5g61/finding_broll_for_faceless_longform_content/",
+                      "content": {
+                        "markdown": "Guys, I need help with this one question.\n\nHow do you find the right B-roll for faceless long-form videos? I've spent entirely all day looking for the right B-roll for my videos, and I can't seem to finda any.\n\nAnybody please? I'm a beginner video editor, and I'm trying to build my portfolio. ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Guys, I need help with this one question.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How do you find the right B-roll for faceless long-form videos? I've spent entirely all day looking for the right B-roll for my videos, and I can't seem to finda any.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Anybody please? I'm a beginner video editor, and I'm trying to build my portfolio.\"}],\"e\":\"par\"}]}",
+                        "html": "Guys, I need help with this one question.\nHow do you find the right B-roll for faceless long-form videos? I've spent entirely all day looking for the right B-roll for my videos, and I can't seem to finda any.\nAnybody please? I'm a beginner video editor, and I'm trying to build my portfolio.",
+                        "preview": "Guys, I need help with this one question. How do you find the right B-roll for faceless long-form videos? I've spent entirely all day looking for the right B-roll for my videos, and I can't seem to finda any. Anybody please? I'm a beginner video editor, and I'm trying to build my portfolio."
+                      },
+                      "domain": "self.davinciresolve",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 11,
+                      "commentCount": 18,
+                      "flair": {
+                        "type": "text",
+                        "text": "Help | Beginner",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "bf1d1ee6-ccc8-11eb-8f87-0e52630c25ef",
+                          "isEditable": false,
+                          "backgroundColor": "#FFD635"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_20bntnd4xm",
+                        "name": "Correct-Leather6622",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/davinciresolve/comments/1up5g61/finding_broll_for_faceless_longform_content/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222570,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/davinciresolve/comments/1up5g61/finding_broll_for_faceless_longform_content/",
+                        "expiresAt": "2026-07-21T09:43:53.785911+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1up5g61",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Finding B-roll for faceless long-form content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_20bntnd4xm",
+                              "name": "Correct-Leather6622"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1up5g61",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1up5g61",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Finding B-roll for faceless long-form content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_20bntnd4xm",
+                              "name": "Correct-Leather6622"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_gbrr5d",
+                        "name": "u_Correct-Leather6622",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1up5g61",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Finding B-roll for faceless long-form content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_20bntnd4xm",
+                              "name": "Correct-Leather6622"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1up5g61",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1up5g61",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Finding B-roll for faceless long-form content",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_20bntnd4xm",
+                              "name": "Correct-Leather6622"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1up5g61",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Finding B-roll for faceless long-form content",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_20bntnd4xm",
+                          "name": "Correct-Leather6622"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1s3ehx5",
+                      "createdAt": "2026-03-25T15:48:16.227000+0000",
+                      "postTitle": "How do you usually add B-roll when editing in Premiere Pro?",
+                      "url": "https://www.reddit.com/r/VideoEditors/comments/1s3ehx5/how_do_you_usually_add_broll_when_editing_in/",
+                      "content": {
+                        "markdown": "When I was editing my videos, the thing that frustrated me most was constantly alt-tabbing between Premiere and stock footage websites.  \n  \nIt completely broke my focus. I’d be in the middle of a cut, alt-tab to find some B-roll, then have to get back into the zone once I returned to the timeline.  \n  \nAfter talking with other editors, I realized I definitely wasn’t the only one dealing with this. That constant friction just to grab a simple shot keeps coming up a lot.  \n  \nI’m working on a plugin around this problem, so I’m genuinely trying to understand how others deal with it.  \n  \nIf you could have any stock / media library directly inside Premiere, what would you want?  \n  \nSome ideas I’ve heard so far:  \n  \n\\- Envato    \n\\- Motion Array    \n\\- Artgrid    \n\\- Giphy for quick GIF reactions    \n  \nCurious what editors here actually use the most for B-roll. What would make your workflow easier?\n\n# ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"When I was editing my videos, the thing that frustrated me most was constantly alt-tabbing between Premiere and stock footage websites.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It completely broke my focus. I\\u2019d be in the middle of a cut, alt-tab to find some B-roll, then have to get back into the zone once I returned to the timeline.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"After talking with other editors, I realized I definitely wasn\\u2019t the only one dealing with this. That constant friction just to grab a simple shot keeps coming up a lot.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m working on a plugin around this problem, so I\\u2019m genuinely trying to understand how others deal with it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you could have any stock / media library directly inside Premiere, what would you want?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Some ideas I\\u2019ve heard so far:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"- Envato\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"- Motion Array\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"- Artgrid\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"- Giphy for quick GIF reactions\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious what editors here actually use the most for B-roll. What would make your workflow easier?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"raw\",\"t\":\"\"}],\"e\":\"h\",\"l\":1}]}",
+                        "html": "When I was editing my videos, the thing that frustrated me most was constantly alt-tabbing between Premiere and stock footage websites.  \nIt completely broke my focus. I’d be in the middle of a cut, alt-tab to find some B-roll, then have to get back into the zone once I returned to the timeline.  \nAfter talking with other editors, I realized I definitely wasn’t the only one dealing with this. That constant friction just to grab a simple shot keeps coming up a lot.  \nI’m working on a plugin around this problem, so I’m genuinely trying to understand how others deal with it.  \nIf you could have any stock / media library directly inside Premiere, what would you want?  \nSome ideas I’ve heard so far:  \n- Envato\n- Motion Array\n- Artgrid\n- Giphy for quick GIF reactions    \nCurious what editors here actually use the most for B-roll. What would make your workflow easier?",
+                        "preview": "When I was editing my videos, the thing that frustrated me most was constantly alt-tabbing between Premiere and stock footage websites. It completely broke my focus. I’d be in the middle of a cut, alt-tab to find some B-roll, then have to get back into the zone once I returned to the timeline. After"
+                      },
+                      "domain": "self.VideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 6,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "b8c97ebc-c5e0-11ea-bd23-0e74daa43ab1",
+                          "isEditable": false,
+                          "backgroundColor": "#46D160"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_8712wit9",
+                        "name": "AutoCut",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/0c7d40d1-e1bf-4426-a5a0-7fa93eec8610-headshot.png?auto=webp&s=30ca4aef1cabc9b304507d00834e3a39249cf898",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/0c7d40d1-e1bf-4426-a5a0-7fa93eec8610-headshot.png?width=50&height=50&auto=webp&s=8161f969865d99eaff58a620bb33f1d2462e954f",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/0c7d40d1-e1bf-4426-a5a0-7fa93eec8610.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors/comments/1s3ehx5/how_do_you_usually_add_broll_when_editing_in/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71641,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors/comments/1s3ehx5/how_do_you_usually_add_broll_when_editing_in/",
+                        "expiresAt": "2026-07-21T09:43:53.785878+0000"
+                      },
+                      "upvoteRatio": 0.6666666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1s3ehx5",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually add B-roll when editing in Premiere Pro?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_8712wit9",
+                              "name": "AutoCut"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1s3ehx5",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1s3ehx5",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually add B-roll when editing in Premiere Pro?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_8712wit9",
+                              "name": "AutoCut"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_3z52s6",
+                        "name": "u_AutoCut",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1s3ehx5",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually add B-roll when editing in Premiere Pro?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_8712wit9",
+                              "name": "AutoCut"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1s3ehx5",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1s3ehx5",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually add B-roll when editing in Premiere Pro?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_8712wit9",
+                              "name": "AutoCut"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1s3ehx5",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How do you usually add B-roll when editing in Premiere Pro?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_8712wit9",
+                          "name": "AutoCut"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1q0o6de",
+                      "createdAt": "2025-12-31T21:42:03.207000+0000",
+                      "editedAt": "2026-01-01T00:20:29.053000+0000",
+                      "postTitle": "I made an automatic B-Roll footage Generator!",
+                      "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "content": {
+                        "markdown": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\n\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\n\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\n\n[https://github.com/eshaan-mehta/B-Roller](https://github.com/eshaan-mehta/B-Roller)\n\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: [https://clipabit.streamlit.app](https://clipabit.streamlit.app)\n\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\n\n![video](szq4zp15smag1)\n\n",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Here's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://github.com/eshaan-mehta/B-Roller\",\"u\":\"https://github.com/eshaan-mehta/B-Roller\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"BTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: \"},{\"e\":\"link\",\"t\":\"https://clipabit.streamlit.app\",\"u\":\"https://clipabit.streamlit.app\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\"}],\"e\":\"par\"},{\"e\":\"video\",\"id\":\"szq4zp15smag1\"}]}",
+                        "html": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\nhttps://github.com/eshaan-mehta/B-Roller\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: https://clipabit.streamlit.app\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!",
+                        "richtextMedia": [
+                          {
+                            "id": "szq4zp15smag1",
+                            "mimetype": "video/quicktime",
+                            "width": 1920,
+                            "height": 1080,
+                            "dashUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201033%2CYjdjNGI3NGMwYWFjYmI0ZTgwYTViMmUyYWIxZDZiODc2MDZjNmI3MmEwMGJhMzY0YmNkZDU3NTc4N2M3YWYzMA%3D%3D",
+                            "hlsUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201033%2CNTEzZmE2MzNlNThlNmNmNTg3YjQ0NGU1MGRlZTUwNmE1NDVmNWE0YmNjM2MxNzM5NGEwMGZkNGM3Yzc4N2FhYQ%3D%3D"
+                          }
+                        ],
+                        "preview": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve) Here's how the script works: When you run the script, it opens a new window. You select clips from your medi"
+                      },
+                      "domain": "self.davinciresolve",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 118,
+                      "commentCount": 44,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback | Share Your Work",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "8468a78a-27ae-11eb-9f73-0e0481edaa81",
+                          "isEditable": false,
+                          "backgroundColor": "#DADADA"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_14400wz8zk",
+                        "name": "One-Technology-1371",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?auto=webp&s=2ccf0b888731d71fd340220aa14518ac0ed1a3e7",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?width=50&height=50&auto=webp&s=755fdd6bf2ca5656017e2f9eb9c3193143e70004",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=140&height=70&auto=webp&s=7109a2831fc0ad1934202f5362747436667c7351",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 70
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?auto=webp&s=7c5d14f6e02573d3437b1b44001366f496369a7e",
+                            "dimensions": {
+                              "width": 1200,
+                              "height": 600
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=108&auto=webp&s=d0a88faabca4932bca25d09a53b58e33414ee24b",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 54
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=216&auto=webp&s=eb0f655238ca8676bfb73f737362825b63318892",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 108
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=320&auto=webp&s=481b55e42d84648e894508ce3ba2c01fdd1cc686",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 160
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=640&auto=webp&s=8ae18cd004d253004b01bcfdad2975f32a77c8e1",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 320
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=960&auto=webp&s=cd18b9a639b614359151cbe4d1afd66b5a98a083",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 480
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=1080&auto=webp&s=f9330c452b099a82909c14128c5be6dda079375b",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 540
+                            }
+                          }
+                        }
+                      },
+                      "permalink": "/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "isSelfPost": true,
+                      "postHint": "SELF",
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222570,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                        "expiresAt": "2026-07-21T09:43:53.785857+0000"
+                      },
+                      "upvoteRatio": 0.9338235294117647,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_bwwqdh",
+                        "name": "u_One-Technology-1371",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1q0o6de",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I made an automatic B-Roll footage Generator!",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_14400wz8zk",
+                          "name": "One-Technology-1371"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1svjlnv",
+                      "createdAt": "2026-04-25T18:18:14.578000+0000",
+                      "postTitle": "How to generate b-roll",
+                      "url": "https://www.reddit.com/r/content_marketing/comments/1svjlnv/how_to_generate_broll/",
+                      "content": {
+                        "markdown": "I would like to hear from content creators that post multiple times a day on how they schedule, set up, and make enough b-roll. \n\nI want to start posting multiple times a day for my business and can't figure out how to generate that much content without it ruining your quality of life (ie: every time you try to do something you have to film it), or enjoy the videos you make (ie: not having to get hair and make up done every time), or have brilliant things to talk about every time (ie: this topic is actually worth filming)\n\n  \nI am currently doing studio time which is working great, I just need to mix it up a bit with more \"yap\" style videos or POV videos. \n\n  \nSome questions I have:   \nDo you have multiple tripods set up at all times around your house? Do you have the the suction cup iPhone case? Do you have a tripod in your car? Do you schedule one 8 hour day a week and do 10 outfit changes and just \"act\" all day? What does it realistically look like as a professional content creator.....",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I would like to hear from content creators that post multiple times a day on how they schedule, set up, and make enough b-roll.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I want to start posting multiple times a day for my business and can't figure out how to generate that much content without it ruining your quality of life (ie: every time you try to do something you have to film it), or enjoy the videos you make (ie: not having to get hair and make up done every time), or have brilliant things to talk about every time (ie: this topic is actually worth filming)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I am currently doing studio time which is working great, I just need to mix it up a bit with more \\\"yap\\\" style videos or POV videos.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Some questions I have:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you have multiple tripods set up at all times around your house? Do you have the the suction cup iPhone case? Do you have a tripod in your car? Do you schedule one 8 hour day a week and do 10 outfit changes and just \\\"act\\\" all day? What does it realistically look like as a professional content creator.....\"}],\"e\":\"par\"}]}",
+                        "html": "I would like to hear from content creators that post multiple times a day on how they schedule, set up, and make enough b-roll. \nI want to start posting multiple times a day for my business and can't figure out how to generate that much content without it ruining your quality of life (ie: every time you try to do something you have to film it), or enjoy the videos you make (ie: not having to get hair and make up done every time), or have brilliant things to talk about every time (ie: this topic is actually worth filming)\nI am currently doing studio time which is working great, I just need to mix it up a bit with more \"yap\" style videos or POV videos. \nSome questions I have:\nDo you have multiple tripods set up at all times around your house? Do you have the the suction cup iPhone case? Do you have a tripod in your car? Do you schedule one 8 hour day a week and do 10 outfit changes and just \"act\" all day? What does it realistically look like as a professional content creator.....",
+                        "preview": "I would like to hear from content creators that post multiple times a day on how they schedule, set up, and make enough b-roll. I want to start posting multiple times a day for my business and can't figure out how to generate that much content without it ruining your quality of life (ie: every time "
+                      },
+                      "domain": "self.content_marketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 7,
+                      "commentCount": 10,
+                      "flair": {
+                        "type": "text",
+                        "text": "Question",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "426c7500-2ccd-11ef-b9c6-0e148c2240a3",
+                          "isEditable": false,
+                          "backgroundColor": "#94E044"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_gmzmjao80",
+                        "name": "Current-Holiday8836",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_ewvuhv/styles/profileIcon_ll2vyljs6fcf1.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c4d48954d0f7d62ce748cb8bb6b433ccc589e9f6",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_ewvuhv/styles/profileIcon_ll2vyljs6fcf1.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=99f134a43c135c2412281cd9d69caa57b5f8458e",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/content_marketing/comments/1svjlnv/how_to_generate_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2zbx8",
+                        "name": "content_marketing",
+                        "prefixedName": "r/content_marketing",
+                        "isQuarantined": false,
+                        "title": "Content Marketing",
+                        "type": "PUBLIC",
+                        "subscribersCount": 196600,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2zbx8/styles/communityIcon_ssxyrz51k47d1.png?width=64&frame=1&auto=webp&s=9df639ec99041b2f85e69b8876d18268910dedff",
+                          "primaryColor": "#014980",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2zbx8/styles/bannerBackgroundImage_1qyboic18zte1.png?frame=1&auto=webp&s=e8f5518c4e04b2b077119128a15785334a534a92"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/content_marketing/comments/1svjlnv/how_to_generate_broll/",
+                        "expiresAt": "2026-07-21T09:43:53.785914+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2zbx8",
+                        "name": "content_marketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1svjlnv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to generate b-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2zbx8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "content_marketing"
+                            },
+                            "profile": {
+                              "id": "t2_gmzmjao80",
+                              "name": "Current-Holiday8836"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1svjlnv",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1svjlnv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to generate b-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2zbx8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "content_marketing"
+                            },
+                            "profile": {
+                              "id": "t2_gmzmjao80",
+                              "name": "Current-Holiday8836"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_ewvuhv",
+                        "name": "u_Current-Holiday8836",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1svjlnv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to generate b-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2zbx8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "content_marketing"
+                            },
+                            "profile": {
+                              "id": "t2_gmzmjao80",
+                              "name": "Current-Holiday8836"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1svjlnv",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1svjlnv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How to generate b-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2zbx8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "content_marketing"
+                            },
+                            "profile": {
+                              "id": "t2_gmzmjao80",
+                              "name": "Current-Holiday8836"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1svjlnv",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How to generate b-roll",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2zbx8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "content_marketing"
+                        },
+                        "profile": {
+                          "id": "t2_gmzmjao80",
+                          "name": "Current-Holiday8836"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1umb93q",
+                      "createdAt": "2026-07-03T10:55:21.573000+0000",
+                      "postTitle": "Apps with auto edit B rolls, zooms",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1umb93q/apps_with_auto_edit_b_rolls_zooms/",
+                      "content": {
+                        "markdown": "Hi everyone, \n\nI'm fairly new to YouTube and I see a lot of these creators have amazing edits in terms of b-rolls, automatic zooms, automatic captions which apply unique effects when they emphasize on a given word or talk about a specific topic.\n\nWhat apps are popular that automate all of this? I'm sure nobody is spending 3 hours on one YouTube video. My content is focused on tech & lifestyle with videos shorter than 5 minutes. How can I automate major parts of this? \n\nI've tried Submagic, Capcut, and Descript but none of them have good auto b-rolls + smooth effects. Would love to hear what you use to make your life easier, appreciate any suggestions or recommendations!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Hi everyone,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'm fairly new to YouTube and I see a lot of these creators have amazing edits in terms of b-rolls, automatic zooms, automatic captions which apply unique effects when they emphasize on a given word or talk about a specific topic.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What apps are popular that automate all of this? I'm sure nobody is spending 3 hours on one YouTube video. My content is focused on tech \\u0026 lifestyle with videos shorter than 5 minutes. How can I automate major parts of this?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I've tried Submagic, Capcut, and Descript but none of them have good auto b-rolls + smooth effects. Would love to hear what you use to make your life easier, appreciate any suggestions or recommendations!\"}],\"e\":\"par\"}]}",
+                        "html": "Hi everyone, \nI'm fairly new to YouTube and I see a lot of these creators have amazing edits in terms of b-rolls, automatic zooms, automatic captions which apply unique effects when they emphasize on a given word or talk about a specific topic.\nWhat apps are popular that automate all of this? I'm sure nobody is spending 3 hours on one YouTube video. My content is focused on tech & lifestyle with videos shorter than 5 minutes. How can I automate major parts of this? \nI've tried Submagic, Capcut, and Descript but none of them have good auto b-rolls + smooth effects. Would love to hear what you use to make your life easier, appreciate any suggestions or recommendations!",
+                        "preview": "Hi everyone, I'm fairly new to YouTube and I see a lot of these creators have amazing edits in terms of b-rolls, automatic zooms, automatic captions which apply unique effects when they emphasize on a given word or talk about a specific topic. What apps are popular that automate all of this? I'm sur"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 8,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECH HELP",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECH HELP\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "5d70ed0c-bb01-11e8-9d6d-0ec68a99b12c",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_jv8rcrkg",
+                        "name": "mytimeisnow40",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1umb93q/apps_with_auto_edit_b_rolls_zooms/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707555,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1umb93q/apps_with_auto_edit_b_rolls_zooms/",
+                        "expiresAt": "2026-07-21T09:43:53.785867+0000"
+                      },
+                      "upvoteRatio": 0.2,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1umb93q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Apps with auto edit B rolls, zooms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_jv8rcrkg",
+                              "name": "mytimeisnow40"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1umb93q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1umb93q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Apps with auto edit B rolls, zooms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_jv8rcrkg",
+                              "name": "mytimeisnow40"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_5vpgd0",
+                        "name": "u_mytimeisnow40",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1umb93q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Apps with auto edit B rolls, zooms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_jv8rcrkg",
+                              "name": "mytimeisnow40"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1umb93q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1umb93q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Apps with auto edit B rolls, zooms",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_jv8rcrkg",
+                              "name": "mytimeisnow40"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1umb93q",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Apps with auto edit B rolls, zooms",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_jv8rcrkg",
+                          "name": "mytimeisnow40"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1r5o07q",
+                      "createdAt": "2026-02-15T19:45:41.392000+0000",
+                      "editedAt": "2026-02-16T02:18:13.263000+0000",
+                      "postTitle": "I made a plugin that automatically Generates a B roll based on the media you imported",
+                      "url": "https://v.redd.it/8yg1zxcjppjg1",
+                      "content": {
+                        "markdown": "I use resolve to make yt shorts, and one of the most time consuming task is creating a b roll even though it is one of the simplist task.\n\nI made a script to automate it. If people find this useful I am thinking about releasing it. but the use case is v niche.\n\nEDIT:  \nOkay here is the github : [https://github.com/ZDPS121/ResolveAutoRoll](https://github.com/ZDPS121/ResolveAutoRoll)\n\nYou might need a little techinal knowledge to install it correctly and I only tested on windows.\n\nEDIT 2: I ADDED some basic upscaling. so gifs can have a little better quality.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I use resolve to make yt shorts, and one of the most time consuming task is creating a b roll even though it is one of the simplist task.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I made a script to automate it. If people find this useful I am thinking about releasing it. but the use case is v niche.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"EDIT:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Okay here is the github : \"},{\"e\":\"link\",\"t\":\"https://github.com/ZDPS121/ResolveAutoRoll\",\"u\":\"https://github.com/ZDPS121/ResolveAutoRoll\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"You might need a little techinal knowledge to install it correctly and I only tested on windows.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"EDIT 2: I ADDED some basic upscaling. so gifs can have a little better quality.\"}],\"e\":\"par\"}]}",
+                        "html": "I use resolve to make yt shorts, and one of the most time consuming task is creating a b roll even though it is one of the simplist task.\nI made a script to automate it. If people find this useful I am thinking about releasing it. but the use case is v niche.\nEDIT:\nOkay here is the github : https://github.com/ZDPS121/ResolveAutoRoll\nYou might need a little techinal knowledge to install it correctly and I only tested on windows.\nEDIT 2: I ADDED some basic upscaling. so gifs can have a little better quality.",
+                        "preview": "I use resolve to make yt shorts, and one of the most time consuming task is creating a b roll even though it is one of the simplist task. I made a script to automate it. If people find this useful I am thinking about releasing it. but the use case is v niche. EDIT: Okay here is the github : https://"
+                      },
+                      "domain": "v.redd.it",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 286,
+                      "commentCount": 38,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "2615ab2c-2d22-11ec-bf67-d6a292223ce1",
+                          "isEditable": false,
+                          "backgroundColor": "#005BA1"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_1gvlh010id",
+                        "name": "SuperSecretDps",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/87c8bd11-bfc6-4b60-8203-3d7a79f0d3bd-headshot.png?auto=webp&s=2a64d77432f9c2b127121d5fc9a670e259bbc945",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/87c8bd11-bfc6-4b60-8203-3d7a79f0d3bd-headshot.png?width=50&height=50&auto=webp&s=31d9ee045564050e6321ab28883856cb82ecc493",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/87c8bd11-bfc6-4b60-8203-3d7a79f0d3bd.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=140&height=78&format=jpg&auto=webp&s=a6b59de0001894b2076d7ad4d758049f30f40649",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 78
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?format=pjpg&auto=webp&s=3ac797c1a909807daa1711c22f905346c53a306e",
+                            "dimensions": {
+                              "width": 1280,
+                              "height": 720
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=108&format=pjpg&auto=webp&s=573214d8ed7f3ed9dc7b948645d19d42931faceb",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 60
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=216&format=pjpg&auto=webp&s=66b611cb7a555d688b96fea6feb2bf09e4565c22",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 121
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=320&format=pjpg&auto=webp&s=b1d46add2fa3c04a61e45485a74be66b5ef4e2f5",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 180
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=640&format=pjpg&auto=webp&s=6d83209b81a87cc493d5e55a2aa910c48d159af2",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 360
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=960&format=pjpg&auto=webp&s=79bbcf2aa907cc923c92da3410846c704a77fc0a",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 540
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/aHRoOXk0ZGpwcGpnMQoCur8UVSlufb_sukwayQ1imqru2oEHqC5N30kBJUsj.png?width=1080&format=pjpg&auto=webp&s=f5bcfa6e413009196f61c93c82fd4b150ddeba7b",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 607
+                            }
+                          }
+                        },
+                        "streaming": {
+                          "hlsUrl": "https://v.redd.it/8yg1zxcjppjg1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201033%2CN2VjMzVkZmM1Mjg5ODMxNTVkM2JmZDIzN2JjZmM1MjI3MDExOTZhMDlmNDgyNjBhYzBjZTExOTFmZGUwMGE0Nw%3D%3D",
+                          "dashUrl": "https://v.redd.it/8yg1zxcjppjg1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201033%2CMzc1NzkzM2Y2NzMwYWI2OGNhZGMxNGJhODM3YjdmYmY1MTBlNjUwNThiN2ExOTk5MGNlZjc5NGM0ZTc3M2RjNA%3D%3D",
+                          "scrubberMediaUrl": "https://v.redd.it/8yg1zxcjppjg1/CMAF_96.mp4",
+                          "dimensions": {
+                            "width": 1280,
+                            "height": 720
+                          },
+                          "duration": 43,
+                          "isGif": false
+                        },
+                        "packagedMedia": {
+                          "muxedMp4s": {
+                            "low": {
+                              "url": "https://packaged-media.redd.it/8yg1zxcjppjg1/muxed-low.mp4?m=DASHPlaylist.mpd&v=1&e=1784613600&s=bae384eca5166d710cff3b38c42d68e1c6fc7aa7"
+                            },
+                            "medium": {
+                              "url": "https://packaged-media.redd.it/8yg1zxcjppjg1/muxed-medium.mp4?m=DASHPlaylist.mpd&v=1&e=1784613600&s=3bd07507e5d447ed371bc2836ab7fdd16dae1e27"
+                            },
+                            "high": {
+                              "url": "https://packaged-media.redd.it/8yg1zxcjppjg1/muxed-high.mp4?m=DASHPlaylist.mpd&v=1&e=1784613600&s=5ab07f600bb0b1e0d907e55f78abc51d788c7919"
+                            },
+                            "highest": {
+                              "url": "https://packaged-media.redd.it/8yg1zxcjppjg1/muxed.mp4?m=DASHPlaylist.mpd&v=1&e=1784613600&s=ca237d1647e42a7ea471583fedb98ef528519c0c"
+                            },
+                            "recommended": {
+                              "url": "https://packaged-media.redd.it/8yg1zxcjppjg1/muxed-medium.mp4?m=DASHPlaylist.mpd&v=1&e=1784613600&s=3bd07507e5d447ed371bc2836ab7fdd16dae1e27"
+                            }
+                          }
+                        },
+                        "typeHint": "VIDEO",
+                        "download": {
+                          "url": "https://packaged-media.redd.it/8yg1zxcjppjg1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1784624400&s=6aed5d50b178402044a923b04fd849afd7c9ca62"
+                        }
+                      },
+                      "permalink": "/r/davinciresolve/comments/1r5o07q/i_made_a_plugin_that_automatically_generates_a_b/",
+                      "isSelfPost": false,
+                      "postHint": "HOSTED_VIDEO",
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222570,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://v.redd.it/8yg1zxcjppjg1",
+                        "expiresAt": "2026-07-21T09:43:53.785828+0000"
+                      },
+                      "upvoteRatio": 0.9583333333333334,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1r5o07q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made a plugin that automatically Generates a B roll based on the media you imported",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_1gvlh010id",
+                              "name": "SuperSecretDps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1r5o07q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1r5o07q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made a plugin that automatically Generates a B roll based on the media you imported",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_1gvlh010id",
+                              "name": "SuperSecretDps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_dboxx7",
+                        "name": "u_SuperSecretDps",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1r5o07q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made a plugin that automatically Generates a B roll based on the media you imported",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_1gvlh010id",
+                              "name": "SuperSecretDps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1r5o07q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll to video",
+                              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1r5o07q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made a plugin that automatically Generates a B roll based on the media you imported",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_1gvlh010id",
+                              "name": "SuperSecretDps"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll to video",
+                          "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1r5o07q",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I made a plugin that automatically Generates a B roll based on the media you imported",
+                          "type": "VIDEO"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_1gvlh010id",
+                          "name": "SuperSecretDps"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll to video",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll to video",
+                        "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll to video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll to video",
+                      "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll to video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll to video",
+                      "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll to video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll to video",
+                      "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll to video",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll to video",
+                      "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "adding b-roll to video",
+              "queryID": "d7d28948-d1f2-4e21-89ff-d652b458a754"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

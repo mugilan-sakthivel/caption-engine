@@ -1,8 +1,0 @@
-{
-  "violations": [
-    "page 3: duration is 0.88s, below the 1.2s minimum page rhythm; it has only one visible text layer and 2 words, below the expected 2-4 layer / minimum ~4-word cluster structure.",
-    "page 15: duration is 0.964s, below the 1.2s minimum page rhythm; it has only one visible text layer and 2 words, below the expected 2-4 layer / minimum ~4-word cluster structure.",
-    "page 15: \"See You\" is treated as standalone gold emphasis, but it is a farewell phrase rather than a punch keyword, measurement, time, or strong concept."
-  ],
-  "pass": false
-}

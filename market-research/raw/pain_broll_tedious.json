@@ -1,0 +1,3305 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1v1s29r",
+                      "createdAt": "2026-07-20T17:29:30.476000+0000",
+                      "postTitle": "Hot take: Most editors are wasting their time.",
+                      "url": "https://www.reddit.com/r/VideoEditors/comments/1v1s29r/hot_take_most_editors_are_wasting_their_time/",
+                      "content": {
+                        "markdown": "What's the point of all these flashy edits?\n\nI've noticed something after watching hundreds of reels across TikTok, Instagram, and YouTube Shorts.\n\nThe vast majority of the ones with millions of views don't rely on crazy motion graphics, endless sound effects, or hyperactive editing.\n\nThey're just... good content.\n\nTake storytellers like Ashleythebaronness. Millions of views. Most of the time it's just a talking head. No fancy B-roll every three seconds. No over-the-top motion graphics. Sometimes not even captions.\n\nThat got me thinking...\n\nAre we, as editors, overestimating how much viewers actually care about editing?\n\nIt seems like storytelling, personality, and the strength of the idea do most of the heavy lifting. If the story is boring, no amount of zooms, whooshes, memes, or sound effects is going to save it.\n\nEven with ads—we're editors, and most of us skip YouTube ads the first chance we get. So who are we really adding all these effects for?\n\nI'm not saying editing doesn't matter. I'm wondering whether we've convinced ourselves that more editing automatically means a better video.\n\nCurious to hear what other editors think. Where's the line between editing that serves the story and editing that's just... showing off?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"What's the point of all these flashy edits?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I've noticed something after watching hundreds of reels across TikTok, Instagram, and YouTube Shorts.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The vast majority of the ones with millions of views don't rely on crazy motion graphics, endless sound effects, or hyperactive editing.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"They're just... good content.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Take storytellers like Ashleythebaronness. Millions of views. Most of the time it's just a talking head. No fancy B-roll every three seconds. No over-the-top motion graphics. Sometimes not even captions.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"That got me thinking...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Are we, as editors, overestimating how much viewers actually care about editing?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It seems like storytelling, personality, and the strength of the idea do most of the heavy lifting. If the story is boring, no amount of zooms, whooshes, memes, or sound effects is going to save it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Even with ads\\u2014we're editors, and most of us skip YouTube ads the first chance we get. So who are we really adding all these effects for?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'm not saying editing doesn't matter. I'm wondering whether we've convinced ourselves that more editing automatically means a better video.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious to hear what other editors think. Where's the line between editing that serves the story and editing that's just... showing off?\"}],\"e\":\"par\"}]}",
+                        "html": "What's the point of all these flashy edits?\nI've noticed something after watching hundreds of reels across TikTok, Instagram, and YouTube Shorts.\nThe vast majority of the ones with millions of views don't rely on crazy motion graphics, endless sound effects, or hyperactive editing.\nThey're just... good content.\nTake storytellers like Ashleythebaronness. Millions of views. Most of the time it's just a talking head. No fancy B-roll every three seconds. No over-the-top motion graphics. Sometimes not even captions.\nThat got me thinking...\nAre we, as editors, overestimating how much viewers actually care about editing?\nIt seems like storytelling, personality, and the strength of the idea do most of the heavy lifting. If the story is boring, no amount of zooms, whooshes, memes, or sound effects is going to save it.\nEven with ads—we're editors, and most of us skip YouTube ads the first chance we get. So who are we really adding all these effects for?\nI'm not saying editing doesn't matter. I'm wondering whether we've convinced ourselves that more editing automatically means a better video.\nCurious to hear what other editors think. Where's the line between editing that serves the story and editing that's just... showing off?",
+                        "preview": "What's the point of all these flashy edits? I've noticed something after watching hundreds of reels across TikTok, Instagram, and YouTube Shorts. The vast majority of the ones with millions of views don't rely on crazy motion graphics, endless sound effects, or hyperactive editing. They're just... g"
+                      },
+                      "domain": "self.VideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 37,
+                      "commentCount": 22,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "bfe53380-c5e0-11ea-bd23-0e74daa43ab1",
+                          "isEditable": false,
+                          "backgroundColor": "#7193FF"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2iu2msomre",
+                        "name": "Ok-Animal1614",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_2.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors/comments/1v1s29r/hot_take_most_editors_are_wasting_their_time/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71642,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors/comments/1v1s29r/hot_take_most_editors_are_wasting_their_time/",
+                        "expiresAt": "2026-07-21T09:45:10.437314+0000"
+                      },
+                      "upvoteRatio": 0.8936170212765957,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1v1s29r",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take: Most editors are wasting their time.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_2iu2msomre",
+                              "name": "Ok-Animal1614"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1v1s29r",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1v1s29r",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take: Most editors are wasting their time.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_2iu2msomre",
+                              "name": "Ok-Animal1614"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_j1vpsp",
+                        "name": "u_Ok-Animal1614",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1v1s29r",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take: Most editors are wasting their time.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_2iu2msomre",
+                              "name": "Ok-Animal1614"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1v1s29r",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1v1s29r",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take: Most editors are wasting their time.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_2iu2msomre",
+                              "name": "Ok-Animal1614"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1v1s29r",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Hot take: Most editors are wasting their time.",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_2iu2msomre",
+                          "name": "Ok-Animal1614"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uebuzl",
+                      "createdAt": "2026-06-24T12:16:10.035000+0000",
+                      "editedAt": "2026-06-26T15:39:57.089000+0000",
+                      "postTitle": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                      "url": "https://www.reddit.com/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+                      "content": {
+                        "markdown": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\n\nFiller b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather than the closest thing Shutterstock has. The other place it earns its keep is previz, I can show a client a rough moving concept before we commit to a shoot day, and that has saved me reshoots on more than a few projects this year.\n\nWhere it falls apart is people doing specific things. Still looks uncanny, still a time sink when a client asks for it anyway. The other failure mode is continuity across a sequence, each generated clip is essentially its own world and matching them takes more effort than I expected going in.\n\nMy setup is unremarkable. If I need a quick texture or object move I usually just generate it on [seedancev2.ai](https://seedancev2.ai) and drop it into Resolve like any other source file. It is a source, not a workflow takeover.\n\nThe fear take I disagree with is that this replaces editors. The judgement of what goes where, the rhythm, the client management, none of that is in the tool. What it mostly replaces is a stock footage subscription and some reshoot risk.\n\nStill keeping my stock account though. Generated clips fail more often than people admit and sometimes you just need the shot now.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Filler b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather than the closest thing Shutterstock has. The other place it earns its keep is previz, I can show a client a rough moving concept before we commit to a shoot day, and that has saved me reshoots on more than a few projects this year.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Where it falls apart is people doing specific things. Still looks uncanny, still a time sink when a client asks for it anyway. The other failure mode is continuity across a sequence, each generated clip is essentially its own world and matching them takes more effort than I expected going in.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"My setup is unremarkable. If I need a quick texture or object move I usually just generate it on \"},{\"e\":\"link\",\"t\":\"seedancev2.ai\",\"u\":\"https://seedancev2.ai\"},{\"e\":\"text\",\"t\":\" and drop it into Resolve like any other source file. It is a source, not a workflow takeover.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The fear take I disagree with is that this replaces editors. The judgement of what goes where, the rhythm, the client management, none of that is in the tool. What it mostly replaces is a stock footage subscription and some reshoot risk.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Still keeping my stock account though. Generated clips fail more often than people admit and sometimes you just need the shot now.\"}],\"e\":\"par\"}]}",
+                        "html": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\nFiller b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather than the closest thing Shutterstock has. The other place it earns its keep is previz, I can show a client a rough moving concept before we commit to a shoot day, and that has saved me reshoots on more than a few projects this year.\nWhere it falls apart is people doing specific things. Still looks uncanny, still a time sink when a client asks for it anyway. The other failure mode is continuity across a sequence, each generated clip is essentially its own world and matching them takes more effort than I expected going in.\nMy setup is unremarkable. If I need a quick texture or object move I usually just generate it on seedancev2.ai and drop it into Resolve like any other source file. It is a source, not a workflow takeover.\nThe fear take I disagree with is that this replaces editors. The judgement of what goes where, the rhythm, the client management, none of that is in the tool. What it mostly replaces is a stock footage subscription and some reshoot risk.\nStill keeping my stock account though. Generated clips fail more often than people admit and sometimes you just need the shot now.",
+                        "preview": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread. Filler b roll nobody is going"
+                      },
+                      "domain": "self.VideoEditing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 4,
+                      "flair": {
+                        "type": "text",
+                        "text": "Workflow",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "6f8b72ba-6bb7-11ef-abf5-6a0586d51ce2",
+                          "isEditable": false,
+                          "backgroundColor": "#5E38C7"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_249vakt35n",
+                        "name": "NewVeterinarian5384",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "prefixedName": "r/VideoEditing",
+                        "isQuarantined": false,
+                        "title": "Video Editing (non professionals)",
+                        "type": "PUBLIC",
+                        "subscribersCount": 519935,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri0h/styles/communityIcon_fqy1rqv5p2m11.png?width=64&frame=1&auto=webp&s=25aad25d4eb116c56359980aec1f637e81fcdfdf",
+                          "primaryColor": "#373C3F",
+                          "legacyPrimaryColor": "#94E044"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+                        "expiresAt": "2026-07-21T09:45:10.437380+0000"
+                      },
+                      "upvoteRatio": 0.25,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uebuzl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_g5l1w8",
+                        "name": "u_NewVeterinarian5384",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uebuzl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1uebuzl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_249vakt35n",
+                              "name": "NewVeterinarian5384"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1uebuzl",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri0h",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditing"
+                        },
+                        "profile": {
+                          "id": "t2_249vakt35n",
+                          "name": "NewVeterinarian5384"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uo9c2w",
+                      "createdAt": "2026-07-05T18:18:55.247000+0000",
+                      "postTitle": "Is anyone else burning out just doing the boring parts of editing?",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1uo9c2w/is_anyone_else_burning_out_just_doing_the_boring/",
+                      "content": {
+                        "markdown": "Honestly, writing and recording is great, but I am losing my mind spending hours doing the exact same manual tasks.\n\nFor me, it’s the endless cycle of editing that doesn't seems to end.\n\nI got so fed up that I actually started cobbling together a basic browser tool for myself where I can just type in what I want and get the edits automatically, but still manually tweak the cuts myself.\n\nHow are you guys surviving the editing grind? Are you just outsourcing it?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Honestly, writing and recording is great, but I am losing my mind spending hours doing the exact same manual tasks.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"For me, it\\u2019s the endless cycle of editing that doesn't seems to end.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I got so fed up that I actually started cobbling together a basic browser tool for myself where I can just type in what I want and get the edits automatically, but still manually tweak the cuts myself.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How are you guys surviving the editing grind? Are you just outsourcing it?\"}],\"e\":\"par\"}]}",
+                        "html": "Honestly, writing and recording is great, but I am losing my mind spending hours doing the exact same manual tasks.\nFor me, it’s the endless cycle of editing that doesn't seems to end.\nI got so fed up that I actually started cobbling together a basic browser tool for myself where I can just type in what I want and get the edits automatically, but still manually tweak the cuts myself.\nHow are you guys surviving the editing grind? Are you just outsourcing it?",
+                        "preview": "Honestly, writing and recording is great, but I am losing my mind spending hours doing the exact same manual tasks. For me, it’s the endless cycle of editing that doesn't seems to end. I got so fed up that I actually started cobbling together a basic browser tool for myself where I can just type in "
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 0,
+                      "commentCount": 21,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "DISCUSSION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"DISCUSSION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "355cb0ac-4610-11e6-a543-0e2dce434799",
+                          "isEditable": false,
+                          "backgroundColor": "#595757"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_29tt9x4v0w",
+                        "name": "Beginning_Tutor_6172",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1uo9c2w/is_anyone_else_burning_out_just_doing_the_boring/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707556,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1uo9c2w/is_anyone_else_burning_out_just_doing_the_boring/",
+                        "expiresAt": "2026-07-21T09:45:10.437452+0000"
+                      },
+                      "upvoteRatio": 0.5,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uo9c2w",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is anyone else burning out just doing the boring parts of editing?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_29tt9x4v0w",
+                              "name": "Beginning_Tutor_6172"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uo9c2w",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uo9c2w",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is anyone else burning out just doing the boring parts of editing?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_29tt9x4v0w",
+                              "name": "Beginning_Tutor_6172"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_gu4nva",
+                        "name": "u_Beginning_Tutor_6172",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uo9c2w",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is anyone else burning out just doing the boring parts of editing?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_29tt9x4v0w",
+                              "name": "Beginning_Tutor_6172"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uo9c2w",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1uo9c2w",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is anyone else burning out just doing the boring parts of editing?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_29tt9x4v0w",
+                              "name": "Beginning_Tutor_6172"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1uo9c2w",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Is anyone else burning out just doing the boring parts of editing?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_29tt9x4v0w",
+                          "name": "Beginning_Tutor_6172"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u9yo4e",
+                      "createdAt": "2026-06-19T10:46:55.580000+0000",
+                      "postTitle": "New job: 14TB of unprocessed b-roll footage",
+                      "url": "https://www.reddit.com/r/davinciresolve/comments/1u9yo4e/new_job_14tb_of_unprocessed_broll_footage/",
+                      "content": {
+                        "markdown": "I’ve started a new job and received a Synology NAS *chock full* of best intentions.\n\nThere are folders named with the date and roughly the event, but the files are almost entirely MXFs and CRMs, so I can’t even quickly preview them. Each event folder is roughly 100GB, with 50-100 clips.\n\nAnd while my computer is speedy, and my SSDs are locked and loaded, doing any work directly on the NAS feels like a recipe for disaster. (Maybe I’m wrong about that.)\n\nThe good news is that from what I can tell, the footage is at least 75% usable… assuming I can one day make sense of it all.\n\nI would really appreciate any advice from the in-house pros, or others who have stumbled into similar File Piles™.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[2,51,10]],\"t\":\"I\\u2019ve started a new job and received a Synology NAS chock full of best intentions.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"There are folders named with the date and roughly the event, but the files are almost entirely MXFs and CRMs, so I can\\u2019t even quickly preview them. Each event folder is roughly 100GB, with 50-100 clips.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"And while my computer is speedy, and my SSDs are locked and loaded, doing any work directly on the NAS feels like a recipe for disaster. (Maybe I\\u2019m wrong about that.)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The good news is that from what I can tell, the footage is at least 75% usable\\u2026 assuming I can one day make sense of it all.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I would really appreciate any advice from the in-house pros, or others who have stumbled into similar File Piles\\u2122.\"}],\"e\":\"par\"}]}",
+                        "html": "I’ve started a new job and received a Synology NAS chock full of best intentions.\nThere are folders named with the date and roughly the event, but the files are almost entirely MXFs and CRMs, so I can’t even quickly preview them. Each event folder is roughly 100GB, with 50-100 clips.\nAnd while my computer is speedy, and my SSDs are locked and loaded, doing any work directly on the NAS feels like a recipe for disaster. (Maybe I’m wrong about that.)\nThe good news is that from what I can tell, the footage is at least 75% usable… assuming I can one day make sense of it all.\nI would really appreciate any advice from the in-house pros, or others who have stumbled into similar File Piles™.",
+                        "preview": "I’ve started a new job and received a Synology NAS chock full of best intentions. There are folders named with the date and roughly the event, but the files are almost entirely MXFs and CRMs, so I can’t even quickly preview them. Each event folder is roughly 100GB, with 50-100 clips. And while my co"
+                      },
+                      "domain": "self.davinciresolve",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 89,
+                      "commentCount": 47,
+                      "flair": {
+                        "type": "text",
+                        "text": "Help",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "efe25a78-85a2-11ea-b485-0e2ff3bada3f",
+                          "isEditable": false,
+                          "backgroundColor": "#FFD635"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_voslk7mo",
+                        "name": "Express_Tax1008",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/davinciresolve/comments/1u9yo4e/new_job_14tb_of_unprocessed_broll_footage/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222570,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/davinciresolve/comments/1u9yo4e/new_job_14tb_of_unprocessed_broll_footage/",
+                        "expiresAt": "2026-07-21T09:45:10.437615+0000"
+                      },
+                      "upvoteRatio": 0.989010989010989,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u9yo4e",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New job: 14TB of unprocessed b-roll footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_voslk7mo",
+                              "name": "Express_Tax1008"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u9yo4e",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u9yo4e",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New job: 14TB of unprocessed b-roll footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_voslk7mo",
+                              "name": "Express_Tax1008"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_7tgym7",
+                        "name": "u_Express_Tax1008",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u9yo4e",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New job: 14TB of unprocessed b-roll footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_voslk7mo",
+                              "name": "Express_Tax1008"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u9yo4e",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1u9yo4e",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "New job: 14TB of unprocessed b-roll footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_voslk7mo",
+                              "name": "Express_Tax1008"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1u9yo4e",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "New job: 14TB of unprocessed b-roll footage",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_voslk7mo",
+                          "name": "Express_Tax1008"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1tuts7q",
+                      "createdAt": "2026-06-02T15:08:33.815000+0000",
+                      "postTitle": "Has anyone else stopped overshooting B-roll?",
+                      "url": "https://www.reddit.com/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+                      "content": {
+                        "markdown": "When I started, I thought more footage was always better.\n\nNow I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\n\nDid anyone else go through that transition, or do you still prefer capturing as much as possible?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"When I started, I thought more footage was always better.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Now I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Did anyone else go through that transition, or do you still prefer capturing as much as possible?\"}],\"e\":\"par\"}]}",
+                        "html": "When I started, I thought more footage was always better.\nNow I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\nDid anyone else go through that transition, or do you still prefer capturing as much as possible?",
+                        "preview": "When I started, I thought more footage was always better. Now I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits. Did anyone else go through that transition, or do you still prefer capturing as much as possible?"
+                      },
+                      "domain": "self.videography",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 29,
+                      "commentCount": 15,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion / Other",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "478b2ef8-19c3-11eb-9fa3-0e9e45af8083",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_27q7yn1fd0",
+                        "name": "SomaSuryagniLochana",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "prefixedName": "r/videography",
+                        "isQuarantined": false,
+                        "title": "Videography",
+                        "type": "PUBLIC",
+                        "subscribersCount": 449580,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qwgz/styles/communityIcon_ai25di8tmqd21.png?width=64&frame=1&auto=webp&s=16410d66a1fb9bf767342e8c420fe9b2e5a0d130",
+                          "primaryColor": "#CC1F07"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+                        "expiresAt": "2026-07-21T09:45:10.437559+0000"
+                      },
+                      "upvoteRatio": 0.9393939393939394,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1tuts7q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_gk35rk",
+                        "name": "u_SomaSuryagniLochana",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1tuts7q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1tuts7q",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Has anyone else stopped overshooting B-roll?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qwgz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "videography"
+                        },
+                        "profile": {
+                          "id": "t2_27q7yn1fd0",
+                          "name": "SomaSuryagniLochana"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1trzpig",
+                      "createdAt": "2026-05-30T13:16:16.731000+0000",
+                      "postTitle": "How do you structure B-roll so it actually makes sense?",
+                      "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                      "content": {
+                        "markdown": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.  \nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.  \nDo you have a mental framework or formula you use when editing?  \nFor example:  \nDo you think in terms of wide → medium → close?\n\nStory beats?\n\nMovement matching?\n\nMusic first, footage second?\n\nLocation → details → people?\n\nI'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.  \nWhat goes through your mind when deciding:  \nWhich shot comes first?\n\nWhich shot comes next?\n\nHow do you know when a sequence is finished?\n\nCurious to hear how more experienced filmmakers think about this.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"I can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you have a mental framework or formula you use when editing?\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"For example:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you think in terms of wide \\u2192 medium \\u2192 close?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Story beats?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Movement matching?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Music first, footage second?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Location \\u2192 details \\u2192 people?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"What goes through your mind when deciding:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Which shot comes first?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Which shot comes next?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How do you know when a sequence is finished?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious to hear how more experienced filmmakers think about this.\"}],\"e\":\"par\"}]}",
+                        "html": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.\nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.\nDo you have a mental framework or formula you use when editing?\nFor example:\nDo you think in terms of wide → medium → close?\nStory beats?\nMovement matching?\nMusic first, footage second?\nLocation → details → people?\nI'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.\nWhat goes through your mind when deciding:\nWhich shot comes first?\nWhich shot comes next?\nHow do you know when a sequence is finished?\nCurious to hear how more experienced filmmakers think about this.",
+                        "preview": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck. I can make individual shots look nice, but turning a collection of clips into a s"
+                      },
+                      "domain": "self.videography",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 10,
+                      "commentCount": 23,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion / Other",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "478b2ef8-19c3-11eb-9fa3-0e9e45af8083",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_13gdwx",
+                        "name": "AndyD89",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_dktb4/styles/profileIcon_snoo76fdb77e-b8f0-4857-80f8-87f4e517e279-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fdf89e3c1698429a0b509240f1afdc2b69586492",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_dktb4/styles/profileIcon_snoo76fdb77e-b8f0-4857-80f8-87f4e517e279-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=bd0047663bab40c5018828094c070eea650c1aed",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/76fdb77e-b8f0-4857-80f8-87f4e517e279.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "prefixedName": "r/videography",
+                        "isQuarantined": false,
+                        "title": "Videography",
+                        "type": "PUBLIC",
+                        "subscribersCount": 449580,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qwgz/styles/communityIcon_ai25di8tmqd21.png?width=64&frame=1&auto=webp&s=16410d66a1fb9bf767342e8c420fe9b2e5a0d130",
+                          "primaryColor": "#CC1F07"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                        "expiresAt": "2026-07-21T09:45:10.437517+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1trzpig",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_dktb4",
+                        "name": "u_AndyD89",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1trzpig",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1trzpig",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How do you structure B-roll so it actually makes sense?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qwgz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "videography"
+                        },
+                        "profile": {
+                          "id": "t2_13gdwx",
+                          "name": "AndyD89"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1ntr5vz",
+                      "createdAt": "2025-09-29T19:15:46.993000+0000",
+                      "postTitle": "Is B-roll becoming overused on YouTube?",
+                      "url": "https://www.reddit.com/r/VideoEditors/comments/1ntr5vz/is_broll_becoming_overused_on_youtube/",
+                      "content": {
+                        "markdown": "I’ve noticed some creators fill every gap with stock footage or random visuals, and it almost feels distracting. On the other hand, a well-placed B-roll clip can add a ton of context. Do you think B-roll is becoming overused, or is it still essential for good pacing?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve noticed some creators fill every gap with stock footage or random visuals, and it almost feels distracting. On the other hand, a well-placed B-roll clip can add a ton of context. Do you think B-roll is becoming overused, or is it still essential for good pacing?\"}],\"e\":\"par\"}]}",
+                        "html": "I’ve noticed some creators fill every gap with stock footage or random visuals, and it almost feels distracting. On the other hand, a well-placed B-roll clip can add a ton of context. Do you think B-roll is becoming overused, or is it still essential for good pacing?",
+                        "preview": "I’ve noticed some creators fill every gap with stock footage or random visuals, and it almost feels distracting. On the other hand, a well-placed B-roll clip can add a ton of context. Do you think B-roll is becoming overused, or is it still essential for good pacing?"
+                      },
+                      "domain": "self.VideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 25,
+                      "commentCount": 17,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "bfe53380-c5e0-11ea-bd23-0e74daa43ab1",
+                          "isEditable": false,
+                          "backgroundColor": "#7193FF"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_0",
+                        "name": "[deleted]"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors/comments/1ntr5vz/is_broll_becoming_overused_on_youtube/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71642,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors/comments/1ntr5vz/is_broll_becoming_overused_on_youtube/",
+                        "expiresAt": "2026-07-21T09:45:10.437527+0000"
+                      },
+                      "upvoteRatio": 0.8378378378378378,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1ntr5vz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is B-roll becoming overused on YouTube?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1ntr5vz",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1ntr5vz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is B-roll becoming overused on YouTube?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1ntr5vz",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "b-roll editing tedious time consuming",
+                              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1ntr5vz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is B-roll becoming overused on YouTube?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "b-roll editing tedious time consuming",
+                          "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1ntr5vz",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Is B-roll becoming overused on YouTube?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "b-roll editing tedious time consuming",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "b-roll editing tedious time consuming",
+                        "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "b-roll editing tedious time consuming",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "b-roll editing tedious time consuming",
+                      "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "b-roll editing tedious time consuming",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "b-roll editing tedious time consuming",
+                      "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "b-roll editing tedious time consuming",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "b-roll editing tedious time consuming",
+                      "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "b-roll editing tedious time consuming",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "b-roll editing tedious time consuming",
+                      "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "b-roll editing tedious time consuming",
+              "queryID": "1747a248-bdd0-4133-aa01-1bc133f4c59f"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

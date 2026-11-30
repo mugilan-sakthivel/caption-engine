@@ -1,0 +1,18 @@
+{
+  "mode": "inplace",
+  "pagesPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/attention/video_pages.json",
+  "srcComp": "CE_TEMPLATE_Comp 1",
+  "masterLayer": null,
+  "outComp": "CE_CAPTIONS",
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-08-05T07-57-55/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 75.943
+  },
+  "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/attention/assembler_video.log",
+  "saveAs": null
+}

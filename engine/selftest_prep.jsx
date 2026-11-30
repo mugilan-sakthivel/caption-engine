@@ -3,7 +3,7 @@
 // Opens the AEP, duplicates the caption comp, strips all NON-TEXT layers (icons,
 // footage, precomps) so ground truth = captions only, adds a black bg, saves.
 var PARAMS = (function () {
-    var f = new File($.fileName.replace(/selftest_prep\.jsx$/, "prep_params.json"));
+    var f = new File("/Users/mugilansakthivel/Developer/learning/caption-engine/engine/prep_params.json");
     f.open("r"); var d = eval("(" + f.read() + ")"); f.close(); return d;
 })();
 var L = [];
@@ -12,11 +12,18 @@ try {
     app.beginSuppressDialogs();
     try { app.open(new File(PARAMS.aep)); } catch (eO) {}
     app.endSuppressDialogs(false);
-    var src = null;
-    for (var i = 1; i <= app.project.numItems; i++) {
-        var it = app.project.item(i);
-        if (it instanceof CompItem && it.name === PARAMS.comp) { src = it; break; }
+    function findComp(items, name) {
+        for (var i = 1; i <= items.length; i++) {
+            var it = items[i];
+            if (it instanceof CompItem && it.name === name) return it;
+            if (it instanceof FolderItem) {
+                var found = findComp(it.items, name);
+                if (found) return found;
+            }
+        }
+        return null;
     }
+    var src = findComp(app.project.items, PARAMS.comp);
     if (!src) throw new Error("comp not found: " + PARAMS.comp);
     // remove stale GT from earlier runs
     for (var d2 = app.project.numItems; d2 >= 1; d2--) {

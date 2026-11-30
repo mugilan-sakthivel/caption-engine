@@ -5,7 +5,7 @@
 // layers: per-character size/color runs, animator tree, leading, justification.
 
 var PARAMS = (function () {
-    var f = new File($.fileName.replace(/scan_template\.jsx$/, "scan_params.json"));
+    var f = new File("/Users/mugilansakthivel/Developer/learning/caption-engine/engine/scan_params.json");
     f.open("r"); var d = eval("(" + f.read() + ")"); f.close(); return d;
 })();
 var L = [];
@@ -52,16 +52,37 @@ function dumpGroup(prop, indent, depth) {
     } catch (e) { log(pad + "(err " + e + ")"); }
 }
 try {
+    // save the current project if it's unsaved, so nothing is lost
+    var savedPath = "";
+    try {
+        if (app.project.file && app.project.dirty) {
+            app.project.save();
+            savedPath = " (saved in-place)";
+        } else if (!app.project.file && app.project.numItems > 0) {
+            // untitled with content — rescue it
+            var rescue = new File(Folder.desktop.fsName + "/Caption Engine Rescue.aep");
+            app.project.save(rescue);
+            savedPath = " -> " + rescue.fsName;
+        }
+    } catch (eS) { savedPath = " (save failed: " + eS.toString() + ")"; }
+    if (savedPath) log("RESCUE " + savedPath);
     try { app.project.close(CloseOptions.DO_NOT_SAVE_CHANGES); } catch (eC) {}
     app.beginSuppressDialogs();
     try { app.open(new File(PARAMS.aep)); } catch (eO) {}
     app.endSuppressDialogs(false);
 
-    var comp = null;
-    for (var i = 1; i <= app.project.numItems; i++) {
-        var it = app.project.item(i);
-        if (it instanceof CompItem && it.name === PARAMS.comp) { comp = it; break; }
+    function findComp(items, name) {
+        for (var i = 1; i <= items.length; i++) {
+            var it = items[i];
+            if (it instanceof CompItem && it.name === name) return it;
+            if (it instanceof FolderItem) {
+                var found = findComp(it.items, name);
+                if (found) return found;
+            }
+        }
+        return null;
     }
+    var comp = findComp(app.project.items, PARAMS.comp);
     if (!comp) throw new Error("comp not found: " + PARAMS.comp);
     log("COMP \"" + comp.name + "\" " + comp.width + "x" + comp.height + " @" + comp.frameRate.toFixed(2) +
         " dur=" + comp.duration.toFixed(2) + " motionBlur=" + comp.motionBlur + " bg=" + fmt(comp.bgColor));
@@ -86,31 +107,48 @@ try {
         for (var n = 0; n < names.length; n++) { try { dumpKeys(tf.property(names[n]), tf.property(names[n]).name); } catch (eT) {} }
 
         if (isText) {
+            try {
             var st = ly.property("ADBE Text Properties").property("ADBE Text Document");
             var td = st.value;
             log("  text=\"" + td.text.replace(/[\r\n]/g, "\\n") + "\"");
             var just = "?"; try { just = td.justification; } catch (eJ) {}
             var lead = "?"; try { lead = Math.round(td.leading); } catch (eL) {}
             var trk = "?"; try { trk = td.tracking; } catch (eK) {}
-            log("  base: font=" + td.font + " size=" + Math.round(td.fontSize) + " fill=" + fmt(td.fillColor) +
+            var hasFillProp = false; try { hasFillProp = td.applyFill; } catch (eAF) {}
+            var fill = hasFillProp ? "(has fill)" : "(no fill)";
+            if (hasFillProp) { try { fill += " " + fmt(td.fillColor); } catch (eF2) { fill += " (color err)"; } }
+            log("  base: font=" + td.font + " size=" + Math.round(td.fontSize) + " fill=" + fill +
                 " just=" + just + " leading=" + lead + " tracking=" + trk);
-            // per-character runs (inline emphasis detection)
-            var runs = [], curKey = "", runStart = 0, txt = td.text;
-            for (var c = 0; c < txt.length; c++) {
-                var key = "";
+            // per-character runs (inline emphasis detection) — moved to function so
+            // ExtendScript's fatal text-property errors (no-fill crashes) stay contained
+            function safeCharRuns(td2, txt2) {
                 try {
-                    var cr = td.characterRange(c, c + 1);
-                    var ld = "?";
-                    try { ld = cr.autoLeading ? "auto" : Math.round(cr.leading); } catch (eLd) {}
-                    key = Math.round(cr.fontSize) + "|" + fmt(cr.fillColor) + "|" + cr.font + "|ld=" + ld;
-                } catch (eCR) { break; }
-                if (key !== curKey) {
-                    if (curKey) runs.push(curKey + " :: \"" + txt.substring(runStart, c).replace(/[\r\n]/g, "\\n") + "\"");
-                    curKey = key; runStart = c;
-                }
+                    var r2 = [], ck = "", rs = 0;
+                    for (var c2 = 0; c2 < txt2.length; c2++) {
+                        var k2 = "";
+                        try {
+                            var cr = td2.characterRange(c2, c2 + 1);
+                            var ld2 = "?";
+                            try { ld2 = cr.autoLeading ? "auto" : Math.round(cr.leading); } catch (e1) {}
+                            var fs2 = "?";
+                            try { fs2 = fmt(cr.fillColor); } catch (e2) { fs2 = "(no-fill)"; }
+                            k2 = Math.round(cr.fontSize) + "|" + fs2 + "|" + cr.font + "|ld=" + ld2;
+                        } catch (e3) { break; }
+                        if (k2 !== ck) {
+                            if (ck) r2.push(ck + " :: \"" + txt2.substring(rs, c2).replace(/[\r\n]/g, "\\n") + "\"");
+                            ck = k2; rs = c2;
+                        }
+                    }
+                    if (ck) r2.push(ck + " :: \"" + txt2.substring(rs).replace(/[\r\n]/g, "\\n") + "\"");
+                    return r2;
+                } catch (eF) { return null; }
             }
-            if (curKey) runs.push(curKey + " :: \"" + txt.substring(runStart).replace(/[\r\n]/g, "\\n") + "\"");
-            for (var r = 0; r < runs.length; r++) log("  RUN " + runs[r]);
+            var safeRuns = safeCharRuns(td, txt);
+            if (safeRuns) {
+                for (var r = 0; r < safeRuns.length; r++) log("  RUN " + safeRuns[r]);
+            } else {
+                log("  (per-char runs skipped — no fill or unreadable)");
+            }
             // animators
             try {
                 var an = ly.property("ADBE Text Properties").property("ADBE Text Animators");
@@ -128,6 +166,7 @@ try {
                     " effectivePos=[" + Math.round(pv[0] - av[0]) + "," + Math.round(pv[1] - av[1]) + "]" +
                     " blockCenterX=" + Math.round(pv[0] + rect.left + rect.width / 2));
             } catch (eG) {}
+            } catch (eTextSection) { log("  (text parse skipped: " + eTextSection.toString() + ")"); }
         }
         // effects
         try {

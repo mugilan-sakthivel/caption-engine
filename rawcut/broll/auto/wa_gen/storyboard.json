@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "t0": 0,
+  "t1": 5,
+  "what": "A cinematic job-interview rejection: a candidate across a desk gets the head-shake 'no', stands and walks out dejected \u2014 the sting of being turned down. Real movie scene, faces and body language carrying the rejection.",
+  "layout": "hook-split",
+  "must_be_real": true,
+  "queries": [
+   "job interview rejection scene movie",
+   "candidate rejected walks out office scene"
+  ]
+ },
+ {
+  "i": 1,
+  "t0": 7.2,
+  "t1": 10.5,
+  "what": "Real footage of Jan Koum and Brian Acton, the actual WhatsApp founders \u2014 an interview clip or archival shot of the two men. Slow push-in if the source is a still photo to give it motion.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "Jan Koum Brian Acton interview footage",
+   "WhatsApp founders documentary scene"
+  ]
+ },
+ {
+  "i": 2,
+  "t0": 13.1,
+  "t1": 16,
+  "what": "A rejection landing: a screen-recording of a 'We regret to inform you / not moving forward' rejection email scrolling in, or the Facebook HQ thumbs-up sign \u2014 the door closing on them.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "job rejection email screen recording",
+   "Facebook headquarters sign entrance footage"
+  ]
+ },
+ {
+  "i": 3,
+  "t0": 20,
+  "t1": 23.4,
+  "what": "Two founders building late at night \u2014 hunched over laptops in a dim room, code and focus, the startup grind moment. Cinematic, moving, driven.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "startup founders coding late night scene",
+   "two men building app laptop cinematic b roll"
+  ]
+ },
+ {
+  "i": 4,
+  "t0": 28.4,
+  "t1": 31.6,
+  "what": "A phone screen-recording of an app absolutely drowning in ads \u2014 full-screen popup, banner, an interstitial the user frantically taps the X on while more keep appearing. Annoying, chaotic.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "mobile app full of ads popup screen recording",
+   "annoying app ads spam phone screen recording"
+  ]
+ },
+ {
+  "i": 5,
+  "t0": 37.8,
+  "t1": 41.5,
+  "what": "A real screen-recording of WhatsApp's phone-number signup actually happening \u2014 typing the number, the OTP verifying, chats appearing. The whole 'just a phone number' login in motion.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "WhatsApp phone number signup screen recording",
+   "WhatsApp setup verify number OTP screen recording"
+  ]
+ },
+ {
+  "i": 6,
+  "t0": 48.6,
+  "t1": 52.2,
+  "what": "End-to-end encryption in motion: a padlock animation sealing a chat, or a WhatsApp conversation with the yellow 'Messages are end-to-end encrypted' banner appearing as a message sends and locks.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "end to end encryption lock animation motion graphics",
+   "WhatsApp end to end encrypted message screen recording"
+  ]
+ },
+ {
+  "i": 7,
+  "t0": 60,
+  "t1": 63.5,
+  "what": "The real 2014 news moment: 'Facebook to acquire WhatsApp for $19 billion' headline slamming in on a news broadcast or ticker, with motion/zoom. The world reacting to the deal.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "Facebook acquires WhatsApp 19 billion news broadcast footage",
+   "WhatsApp acquisition 2014 news report footage"
+  ]
+ },
+ {
+  "i": 8,
+  "t0": 70.5,
+  "t1": 74,
+  "what": "A cinematic triumph beat for 'ahead of 95%' \u2014 a lone figure cresting a summit at sunrise / arms raised, or an athlete breaking away from the pack ahead of everyone. Motion, victory, momentum.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "runner ahead of pack finish line cinematic footage",
+   "person reaching mountain summit sunrise cinematic"
+  ]
+ },
+ {
+  "i": 9,
+  "t0": 79.8,
+  "t1": 83,
+  "what": "A focused, controlled moment for 'focus on what you can control' \u2014 an athlete or artist in deep, calm concentration locking in before the moment (a shooter steadying aim, a fighter breathing, hands settling). Intense, deliberate.",
+  "layout": "center-card",
+  "must_be_real": true,
+  "queries": [
+   "athlete deep focus concentration cinematic slow motion",
+   "person locking in focused before moment film scene"
+  ]
+ }
+]

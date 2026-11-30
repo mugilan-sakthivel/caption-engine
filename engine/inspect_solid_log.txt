@@ -1,0 +1,1 @@
+comp 1080x1920idx 12 SOLID 'Dark Blue Solid 1' 1080x1920 color(0.00,0.00,0.00) in 14.35-16.42 pos [540,960,0] scale [100,100,100] above='85b0b7c9-2b9a-4500-9a26-de0d0f2ad92e_1456x1243.jpg' below='vidssave.com Bharuch Viral Video_ Stampede-Like Situation During Walk-In-Interview At a Hotel _ #bharuch 1080P.mp4'

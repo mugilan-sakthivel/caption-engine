@@ -1,0 +1,172 @@
+{
+  "identity": {
+    "templateName": "Kinetic SF Pro / Garamond green-black typography",
+    "comp": { "width": 1080, "height": 1920, "fps": 60, "nativeDuration": 26.35, "motionBlur": true },
+    "fonts": {
+      "primary": "SFProDisplay-Medium",
+      "secondary": "SFProDisplay-Regular",
+      "emphasisItalic": "AppleGaramond-Italic",
+      "boldQuestion": "SFProDisplay-Bold"
+    },
+    "sizes": {
+      "baseTextDocumentSize": 122,
+      "largeTextDocumentSize": 150,
+      "commonLayerScalePct": [70, 81, 107, 119, 164],
+      "notedScaledLook": "The design usually keeps TextDocument sizes at 122 or 150 and changes layer Scale for hierarchy."
+    },
+    "colors": {
+      "black": [0, 0, 0],
+      "darkGray": [0.212, 0.212, 0.212],
+      "green": [0.063, 0.647, 0],
+      "moneyGreen": [0, 0.671, 0.032]
+    },
+    "justification": 7415,
+    "leading": { "documentLeading122": 146, "documentLeading150": 180, "autoLeadingObserved": true },
+    "tracking": { "common": -14, "regularSmall": 10, "garamondItalic": -28 },
+    "effectsPresent": ["text animator wipe/sweep", "Deep Glow on punch/green layers", "Gaussian Blur on ghost/background text", "BOUNCr overshoot on some pop layers"],
+    "blendModes": { "normal": 5212 },
+    "copyPolicy": "Always copy a source text layer by name from Comp 1. Do not recreate effects or animators."
+  },
+  "motion": {
+    "primaryMechanism": "animator-sweep",
+    "animatorSweep": {
+      "basedOnObserved": ["characters", "words"],
+      "characterSweepOffset": [-100, 100],
+      "wordSweepOffset": [-100, 100],
+      "shape": 2,
+      "smoothness": 100,
+      "easeHigh": -50,
+      "easeLow": 100,
+      "typicalEase": { "inInfluence": 17, "outInfluence": 17 },
+      "durationRule": "sweepDuration = clamp(pageDuration * 0.75, 0.65, 1.75); for very short punch words use clamp(pageDuration * 0.65, 0.18, 0.75)"
+    },
+    "secondaryMechanisms": {
+      "transformKeys": "Several sections are moved by null/camera-style transform keys with long deceleration: arriving key usually inInfluence 100; launches often outInfluence 33.",
+      "opacityPops": "Money signs and punch transitions use fast opacity out keys with speed around -333 to -1147 and influence 17.",
+      "scalePops": "Aux/precomp pop layers scale 0 to 100 in about 0.15-0.18s with overshoot effect."
+    },
+    "exit": "Mostly hard page cuts or parent/null/camera slides; some layers fade/opacity-pop out near page end.",
+    "motionBlur": true
+  },
+  "layout": {
+    "alignment": "centered or kinetic camera-world centered; not a stable lower-third",
+    "anchorCoordinates": {
+      "mainPunchZone": [540, 960],
+      "openingTextZone": "around y=960 with visible block near lower half after anchor/scale",
+      "greenCascadeZone": "large green single-word lockup centered by parent/null around y=960",
+      "finalSignatureZone": "near y=891-1009 parent slide"
+    },
+    "maxWidth": 980,
+    "rowSpacing": "Derived from measured sourceRect height and layer Scale; do not use fixed row spacing for new content.",
+    "indentPattern": "Manual line breaks are intentional; big/secondary phrases may split into two centered lines. No paragraph left indent system.",
+    "organicJitter": "Block centers wander by tens of pixels due to camera/null moves; exact repetition is not required for new content, but keep center within ±35 px unless matching source pages."
+  },
+  "rhythm": {
+    "pageDurationStats": {
+      "min": 0.15,
+      "shortPunch": [0.15, 0.45],
+      "typical": [0.9, 1.85],
+      "longKineticSection": [3.0, 7.45]
+    },
+    "wordsPerPage": {
+      "observedRange": [1, 10],
+      "typicalCaptionPhrase": [2, 6],
+      "wordCascade": "one word per layer, rapid succession"
+    },
+    "backToBack": "Many text beats overlap inside long kinetic sections; page sections are mostly continuous with no intentional empty gaps."
+  },
+  "emphasis": {
+    "mechanism": "color/font/layer-scale emphasis, not inline size changes",
+    "magnitudeRatio": "Layer Scale varies strongly; TextDocument size generally remains 122 or 150.",
+    "rate": "Frequent: green words and italic Garamond are used for semantic punch.",
+    "shapes": ["green SF Pro word", "green AppleGaramond-Italic word/run", "large single punch word", "blurred gray ghost paragraph"],
+    "kindsOfWords": ["expensive", "spends", "market", "leverage", "money symbols", "question marks"],
+    "emphasisSemantics": {
+      "emphasizedOriginal": ["expensive", "spends", "The", "brands", "leading", "the", "market.", "$", "???"],
+      "nonEmphasizedOriginal": ["Attention", "Your audience", "Trying to understand", "Is a second", "Because clarity isn't an advantage", "Aren't louder.", "It's leverage."],
+      "rule": "Emphasize economic/attention/punch concepts and reveal words with green or italic-green treatment."
+    }
+  },
+  "aux": {
+    "icons": {
+      "observed": ["user.png", "LOGO DFX.jpg", "Pre-comp 2 variants", "ChatGPT Image PNG variants"],
+      "placement": "Topic graphics surround kinetic text, especially opening audience/attention sections.",
+      "rate": "High in original motion-graphics sequence, but self-test captions exclude icon/aux layers."
+    }
+  },
+  "backdrops": {
+    "observed": [
+      { "name": "Solid", "type": "full-comp gradient", "effect": "4-Color Gradient", "in": 0, "out": 26.35, "role": "primary background/contrast" },
+      { "name": "Shape Layer 1", "type": "blurred dark/green streak", "effect": "Fast Box Blur radius 220", "role": "opening contrast/accent" },
+      { "name": "Adjustment Layer", "type": "transition blur/exposure", "role": "scene transition", "enabled": "one observed enabled at 6.767-7.100, one disabled at 1.150-1.500" }
+    ],
+    "videoModeRule": "Because original captions are black/green over a designed dark-to-light gradient, video mode must add a subtle black scrim behind captions when source footage is not guaranteed to be dark.",
+    "scrimDefault": { "color": [0, 0, 0], "opacity": 35 }
+  },
+  "composition": {
+    "pages": {
+      "wordsPerPageRange": [1, 10],
+      "durationRange": [0.15, 7.45],
+      "backToBackOrGapped": "Back-to-back/overlapped kinetic beats; avoid silent gaps."
+    },
+    "lines": {
+      "linesPerPageDistribution": "Single-line punch words and two-line centered phrases dominate; long ghost paragraph may be two lines.",
+      "wordsPerLineDistribution": "1 punch word alone; 2-3 words per main line; long explanatory ghost text may carry 4-6 words per line.",
+      "standaloneRule": "Standalone lines are allowed for punch words, numbers, symbols, or question marks; do not leave filler words alone unless reproducing the green word cascade."
+    },
+    "emphasis": {
+      "rate": "Usually 1 emphasized semantic beat per phrase, or every word in a rapid green cascade.",
+      "countPerPage": "0-1 in normal phrase pages; multiple in cascade/graphic sections.",
+      "positionInLockup": "Emphasis may be the second phrase in a horizontal pair, the final word in a cascade, or the large central punch."
+    },
+    "textPolicy": {
+      "casing": "Sentence case; preserve acronyms/initialisms uppercase by standard convention.",
+      "punctuationObserved": ["periods", "apostrophes", "question marks", "dollar signs"],
+      "translationStyle": "Natural sentence case; do not force all-caps."
+    },
+    "leadingByContext": {
+      "base122": "Use 146/auto for 122-size text layers.",
+      "base150": "Use 180/auto for 150-size text layers.",
+      "conditionalRule": "Only use 180 leading for 150-size two-line lockups; 146 for 122-size layers. Do not apply a bumped leading globally."
+    },
+    "colorVariants": [
+      { "fill": [0, 0, 0], "luma": 0, "role": "primary text on light/gradient-designed background; requires backdrop/scrim on bright video" },
+      { "fill": [0.212, 0.212, 0.212], "luma": 54, "role": "blurred ghost/background explanatory text; always secondary" },
+      { "fill": [0.063, 0.647, 0], "luma": 104, "role": "green emphasis/punch word; needs dark or neutral backdrop for saturation contrast" },
+      { "fill": [0, 0.671, 0.032], "luma": 103, "role": "money symbol emphasis" }
+    ],
+    "never": [
+      "Never rebuild text effects from scratch.",
+      "Never use all-caps for ordinary prose.",
+      "Never use per-character size emphasis; observed emphasis is color/font/scale-layer based.",
+      "Never allow black text directly over uncontrolled bright/detailed footage without a scrim/backdrop.",
+      "Never create long lower-third subtitles; this is a kinetic typography lockup."
+    ],
+    "confidence": "Medium-low as a reusable caption template because source is a complex motion-graphics composition, not a conventional repeated caption system.",
+    "knownGaps": [
+      { "gap": "No ordinary long video-mode paragraph beyond the observed ghost text.", "default": "Wrap to two centered lines, shrink conservatively, never overflow." },
+      { "gap": "No acronyms observed.", "default": "Keep AI/CEO/USA uppercase by standard English convention." },
+      { "gap": "No non-English scripts observed.", "default": "Use source casing, preserve punctuation, fit measured width." },
+      { "gap": "No numerals except 30 and money symbols observed.", "default": "Use SFProDisplay-Medium black/green according to semantic emphasis." },
+      { "gap": "Original relies on camera/null moves for some offscreen kinetic sections.", "default": "Video mode simplifies to copied text layers with sweep and centered layout rather than recreating full camera choreography." }
+    ]
+  },
+  "speechCoupling": {
+    "available": false,
+    "note": "No spoken-word transcript with word timestamps was provided, so exact lead/lag law cannot be derived. Conservative default: page in aligns to first spoken word, reveal ends near last spoken word, hold 80-250 ms when possible."
+  },
+  "sequencePatterns": {
+    "observed": [
+      "Opening economic hook with black text plus green emphasis and money symbols.",
+      "Audience/attention explanatory phrase with large lockup and blurred gray duplicate.",
+      "Question/understanding beat with large question marks.",
+      "Second-count beat with numeric counter.",
+      "Rapid green word cascade.",
+      "Italic contrast punch: Aren't louder.",
+      "Clarifying statement: Because clarity isn't an advantage / It's leverage.",
+      "Final logo/signature."
+    ],
+    "rule": "Alternate dense explanatory beats with short punch beats; end with a concise punch/signature."
+  },
+  "extrapolation": "Unobserved long/crowded content: shrink conservatively with CE.measure, wrap to an extra centered row if needed, log WARN, never overflow."
+}

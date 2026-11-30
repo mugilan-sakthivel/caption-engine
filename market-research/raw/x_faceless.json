@@ -1,0 +1,2615 @@
+{
+  "status": "ok",
+  "timeline": [
+    {
+      "type": "tweet",
+      "tweet_id": "2077159884160655681",
+      "screen_name": "tryahdd",
+      "bookmarks": 440,
+      "favorites": 292,
+      "created_at": "Tue Jul 14 22:34:42 +0000 2026",
+      "text": "Easiest way to Print with Youtube Shorts in 2026... (commentary videos) https://t.co/WQWiWVZBdW",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        71
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 12,
+      "conversation_id": "2077159884160655681",
+      "retweets": 57,
+      "views": "12346",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/WQWiWVZBdW",
+            "expanded_url": "https://x.com/tryahdd/status/2077159884160655681/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2077158676717096961",
+            "indices": [
+              72,
+              95
+            ],
+            "media_key": "13_2077158676717096961",
+            "media_results": {
+              "result": {
+                "media_key": "13_2077158676717096961"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077158676717096961/img/t4SFs9q_uVC4ImES.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "sizes": {
+              "large": {
+                "h": 720,
+                "resize": "fit",
+                "w": 1280
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/WQWiWVZBdW",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 792966,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2077158676717096961/pl/zS3YpNq4necjcq6v.m3u8?tag=28"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2077158676717096961/vid/avc1/480x270/p6W7Q-AptdyEH9FR.mp4?tag=28"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2077158676717096961/vid/avc1/640x360/ER72tNvDktKj99fB.mp4?tag=28"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2077158676717096961/vid/avc1/1280x720/I0qNXpNwJKB5W7Az.mp4?tag=28"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "tryahdd",
+        "name": "Tryahd",
+        "created_at": "Sun Dec 17 19:12:18 +0000 2023",
+        "description": "☬TRILLIONAIRE CIRCLE☬ || YouTube Genius👾:@WeAreGlitchy Ai specialist. HIGGS-T0LWT",
+        "rest_id": "1736464181451190273",
+        "followers_count": 16421,
+        "favourites_count": 10416,
+        "avatar": "https://pbs.twimg.com/profile_images/1910416672076214273/-0vKPX-i_normal.jpg",
+        "url": "https://snapchat.com/t/ywthnd53",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1736464181451190273/1746212778",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 82,
+        "location": "Snapchat 👉🏼 "
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077158676717096961/img/t4SFs9q_uVC4ImES.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077158676717096961/pl/zS3YpNq4necjcq6v.m3u8?tag=28"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077158676717096961/vid/avc1/480x270/p6W7Q-AptdyEH9FR.mp4?tag=28"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077158676717096961/vid/avc1/640x360/ER72tNvDktKj99fB.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077158676717096961/vid/avc1/1280x720/I0qNXpNwJKB5W7Az.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 792966,
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "id": "2077158676717096961"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077489598029037796",
+      "screen_name": "Nekt_0",
+      "bookmarks": 45,
+      "favorites": 61,
+      "created_at": "Wed Jul 15 20:24:52 +0000 2026",
+      "text": "1.5M SHORTS VIEWS PAID $29, WHILE THE SAME ATTENTION IN THE RIGHT NICHE CAN BE SOLD AS $500+ PER 100K VIEWS\n\n00:01 he shows the part nobody puts in the thumbnail: millions of Shorts views can still pay almost nothing if the niche is cheap, the audience is random, and the monetization layer is weak.\n\nthe smarter play is not “make more Shorts.” it is picking topics where the audience is worth something before the AI starts generating anything. history, sports, dogs, one-person business, faceless education, the categories where attention can actually turn into revenue.\n\nAI only compresses production. script, images, scenes, voice, edit, all of that can now be assembled in minutes, but it does not fix a bad market.\n\nthe $29 example is the warning. views are not money. cheap views just make the dashboard look busy while the account earns like a rounding error.\n\n$500 per 100k views is not magic either. it needs better audience intent, better packaging, stronger retention, cleaner rights, and a channel that YouTube can actually monetize.\n\nthis stops being a Shorts hack and starts looking like media arbitrage.\n\nthe tool makes content cheaper. the niche decides whether the views are worth anything.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        271
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 25,
+      "conversation_id": "2077489598029037796",
+      "retweets": 5,
+      "views": "4082",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [
+          {
+            "indices": [
+              109,
+              114
+            ],
+            "seconds": 1,
+            "text": "00:01"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Nekt_0",
+        "name": "Nekt0",
+        "created_at": "Sat Apr 25 11:08:49 +0000 2020",
+        "description": "ai builder and polymarket traider  | @BasedBot best bot for trading",
+        "rest_id": "1254004383500636160",
+        "followers_count": 3276,
+        "favourites_count": 22946,
+        "avatar": "https://pbs.twimg.com/profile_images/2002401434550050819/xCX1ixGV_normal.jpg",
+        "url": "https://t.me/nekt0alphacalls",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1254004383500636160/1765916446",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 419,
+        "location": "Degen City"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077489546128687104/img/gj6YLauSzYTpz3DG.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077489546128687104/pl/pttNcykIZs-ijOP5.m3u8?tag=28&v=ae0"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077489546128687104/vid/avc1/320x568/wvIC0FNg_sTyBm56.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077489546128687104/vid/avc1/480x852/SBwSaSIq7viRVdvk.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077489546128687104/vid/avc1/576x1024/dUi2hePUDQgTcBp0.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 54613,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2077489546128687104"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2077380992424132622",
+        "bookmarks": 31,
+        "created_at": "Wed Jul 15 13:13:19 +0000 2026",
+        "favorites": 24,
+        "text": "https://t.co/WceMwJXD7d",
+        "lang": "zxx",
+        "views": "25403",
+        "quotes": 4,
+        "replies": 2,
+        "retweets": 5,
+        "conversation_id": "2077380992424132622",
+        "author": {
+          "rest_id": "1214245254217363457",
+          "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+          "name": "Kiyoro",
+          "screen_name": "0xKiyoro",
+          "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079427038562091337",
+      "screen_name": "v_nefodov",
+      "bookmarks": 0,
+      "favorites": 1,
+      "created_at": "Tue Jul 21 04:43:34 +0000 2026",
+      "text": "TURNING ANY PRODUCT PAGE INTO AN AI-GENERATED UGC VIDEO\n\nHe filmed his own laptop and showed the whole thing in 35 seconds.\n\n1. Step one, he finds a product page. A collagen cream, 19.50, sitting in a normal online store. \n2. Step two, he copies the address bar. \n3. Step three, he pastes it into a generator and clicks once.\n\nThe tool reads the listing on its own. It pulls the product images, the name, the claims, the packaging. Then it builds a person around it. Real looking skin, window light, a bedroom, a natural voice, and the jar sitting in her hand at exactly the right angle like she just picked it up off her shelf.\n\nHere is why store owners pay for this instead of hiring people. Ad creatives burn out fast. A store needs new angles every week or the numbers drop. Hiring creators means samples, shipping, fees and waiting. He charges 400 a month for ten fresh videos and delivers them in a day. Twenty five stores on that plan is 10k, and his cost per video is a couple of dollars of compute.\n\nPause at 0:02 and look at the store page. Then look at the clip he generated from it. Same jar. Same pink. Same texture on the lid. Nothing about it was ever in a room with a camera.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 0,
+      "conversation_id": "2079427038562091337",
+      "retweets": 1,
+      "views": "10",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [
+          {
+            "indices": [
+              1018,
+              1022
+            ],
+            "seconds": 2,
+            "text": "0:02"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "v_nefodov",
+        "name": "NefodOff",
+        "created_at": "Sat May 29 08:32:41 +0000 2021",
+        "description": "🤖 AI Agents • Automation • Workflows\n💎 Finding Alpha in AI & Emerging Tech\n📢 AI Tools, Experiments & Insights",
+        "rest_id": "1398557848385298436",
+        "followers_count": 842,
+        "favourites_count": 7094,
+        "avatar": "https://pbs.twimg.com/profile_images/2062599564591263744/PDHZ7w0u_normal.jpg",
+        "url": "https://t.me/dbibas",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1398557848385298436/1740700176",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 342,
+        "location": "Poland"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079426051441057792/img/jujHzbQm5zzuxGIH.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079426051441057792/pl/0iiV3Sog_y9Wx7Ah.m3u8?tag=29"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079426051441057792/vid/avc1/320x568/qtfCeNaheUeOw56S.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079426051441057792/vid/avc1/480x852/U09sWE5jfNHcui9G.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079426051441057792/vid/avc1/576x1024/pF3h7cUUG15wne0C.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 35500,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2079426051441057792"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2056314092600660054",
+        "bookmarks": 1165,
+        "created_at": "Mon May 18 10:00:58 +0000 2026",
+        "favorites": 349,
+        "text": "https://t.co/BLc4MNU5uD",
+        "lang": "zxx",
+        "views": "1542753",
+        "quotes": 44,
+        "replies": 42,
+        "retweets": 28,
+        "conversation_id": "2056314092600660054",
+        "author": {
+          "rest_id": "1842518207892267008",
+          "created_at": "Sat Oct 05 10:52:37 +0000 2024",
+          "name": "Insomnia",
+          "screen_name": "insomnia_vip",
+          "avatar": "https://pbs.twimg.com/profile_images/1970230208960610304/-kqZLC2D_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078483101118800276",
+      "screen_name": "tryahdd",
+      "bookmarks": 838,
+      "favorites": 535,
+      "created_at": "Sat Jul 18 14:12:42 +0000 2026",
+      "text": "How to use Claude Code (Free) to scale Faceless Youtube Faster $42k/month https://t.co/4a83Ocjm0B",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        73
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 157,
+      "conversation_id": "2078483101118800276",
+      "retweets": 126,
+      "views": "20762",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/4a83Ocjm0B",
+            "expanded_url": "https://x.com/tryahdd/status/2078483101118800276/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2078480495893946369",
+            "indices": [
+              74,
+              97
+            ],
+            "media_key": "13_2078480495893946369",
+            "media_results": {
+              "result": {
+                "media_key": "13_2078480495893946369"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078480495893946369/img/1P-QBR9flM--xMzW.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "sizes": {
+              "large": {
+                "h": 720,
+                "resize": "fit",
+                "w": 1280
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/4a83Ocjm0B",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 700800,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2078480495893946369/pl/dSJS-p-JzoAnoLO0.m3u8?tag=29&v=255"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078480495893946369/vid/avc1/480x270/1fgSRD61JpXFy6bR.mp4?tag=29"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078480495893946369/vid/avc1/640x360/uGjvoOShxVXGIrog.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078480495893946369/vid/avc1/1280x720/d7clVvgrC-qkkL6d.mp4?tag=29"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "tryahdd",
+        "name": "Tryahd",
+        "created_at": "Sun Dec 17 19:12:18 +0000 2023",
+        "description": "☬TRILLIONAIRE CIRCLE☬ || YouTube Genius👾:@WeAreGlitchy Ai specialist. HIGGS-T0LWT",
+        "rest_id": "1736464181451190273",
+        "followers_count": 16421,
+        "favourites_count": 10416,
+        "avatar": "https://pbs.twimg.com/profile_images/1910416672076214273/-0vKPX-i_normal.jpg",
+        "url": "https://snapchat.com/t/ywthnd53",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1736464181451190273/1746212778",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 82,
+        "location": "Snapchat 👉🏼 "
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078480495893946369/img/1P-QBR9flM--xMzW.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078480495893946369/pl/dSJS-p-JzoAnoLO0.m3u8?tag=29&v=255"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078480495893946369/vid/avc1/480x270/1fgSRD61JpXFy6bR.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078480495893946369/vid/avc1/640x360/uGjvoOShxVXGIrog.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078480495893946369/vid/avc1/1280x720/d7clVvgrC-qkkL6d.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 700800,
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "id": "2078480495893946369"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078050485315997862",
+      "screen_name": "0xkerazcity",
+      "bookmarks": 6,
+      "favorites": 65,
+      "created_at": "Fri Jul 17 09:33:38 +0000 2026",
+      "text": "A faceless GTA 6 channel could become a real business before GTA 6 even launches.\n\nAI writes the scripts.\n\nAI edits the videos.\n\nShorts bring the views.\n\nThe strategy isn't hidden anymore.\n\nThe opportunity comes from starting before everyone else.\n\nBy launch day, early creators could already have hundreds of videos, an established audience, and thousands of dollars in monthly revenue.\n\nMost people will keep watching tutorials.\n\nA much smaller group will already own the attention.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 7,
+      "conversation_id": "2078050485315997862",
+      "retweets": 6,
+      "views": "5619",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "0xkerazcity",
+        "name": "kerazcity",
+        "created_at": "Mon Jun 01 21:19:37 +0000 2026",
+        "description": "ai + trading\n\npoints | views | opinios - dyor",
+        "rest_id": "2061554471071633408",
+        "followers_count": 315,
+        "favourites_count": 1139,
+        "avatar": "https://pbs.twimg.com/profile_images/2061561385918648320/ZlC94KSY_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/2061554471071633408/1780349512",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 69,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078050458975813632/img/JgahymnRTDSSH9H1.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078050458975813632/pl/65z2Fqv6jA_yD5QI.m3u8?tag=29&v=cfc"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078050458975813632/vid/avc1/320x568/ExtgkANO7xTfisHS.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078050458975813632/vid/avc1/480x852/bqffV0Es3MoznB89.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078050458975813632/vid/avc1/720x1280/vH5o3Jb--UBaIpvc.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 41633,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2078050458975813632"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2076592514039968157",
+        "bookmarks": 18,
+        "created_at": "Mon Jul 13 09:00:11 +0000 2026",
+        "favorites": 32,
+        "text": "https://t.co/jaex5Me075",
+        "lang": "zxx",
+        "views": "53903",
+        "quotes": 4,
+        "replies": 13,
+        "retweets": 4,
+        "conversation_id": "2076592514039968157",
+        "author": {
+          "rest_id": "2061554471071633408",
+          "created_at": "Mon Jun 01 21:19:37 +0000 2026",
+          "name": "kerazcity",
+          "screen_name": "0xkerazcity",
+          "avatar": "https://pbs.twimg.com/profile_images/2061561385918648320/ZlC94KSY_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078238330689298744",
+      "screen_name": "iamveektoria_",
+      "bookmarks": 1162,
+      "favorites": 768,
+      "created_at": "Fri Jul 17 22:00:04 +0000 2026",
+      "text": "FULL STEP-BY-STEP GUIDE\n\nHow to use Claude Code to create and automate a faceless YouTube channel.\n\nI started just 7 days ago. People are making a lot of money doing this.\n\nThis is your sign to start. Lock in! https://t.co/ZfMmPmX20z",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        233
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 5,
+      "replies": 16,
+      "conversation_id": "2078238330689298744",
+      "retweets": 161,
+      "views": "29643",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "result": {
+                    "__typename": "User",
+                    "affiliates_highlighted_label": [],
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/1978179923471708160/kBdzDfMH_normal.jpg"
+                    },
+                    "core": {
+                      "created_at": "Tue Nov 07 13:12:46 +0000 2017",
+                      "name": "Iseunife The First",
+                      "screen_name": "Shawnife"
+                    },
+                    "dm_permissions": {
+                      "can_dm": true
+                    },
+                    "follow_request_sent": false,
+                    "has_graduated_access": true,
+                    "id": "VXNlcjo5Mjc4ODY1NDY5MDQxOTA5NzY=",
+                    "is_blue_verified": true,
+                    "legacy": {
+                      "default_profile": true,
+                      "default_profile_image": false,
+                      "description": "Founder @TheAIColonyRD @FutureStacked @CareerImpactNow • Al Consultant • Tech Creator • KCL • MUFC • Travel • Business? DM/ 📥 hello@iseunife.com",
+                      "entities": {
+                        "description": [],
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "theaicolony.com",
+                              "expanded_url": "https://www.theaicolony.com",
+                              "indices": [
+                                0,
+                                23
+                              ],
+                              "url": "https://t.co/uVljrFpRRh"
+                            }
+                          ]
+                        }
+                      },
+                      "fast_followers_count": 0,
+                      "favourites_count": 163900,
+                      "follow_request_sent": false,
+                      "followers_count": 162873,
+                      "friends_count": 9890,
+                      "has_custom_timelines": true,
+                      "is_translator": false,
+                      "listed_count": 299,
+                      "media_count": 1922,
+                      "needs_phone_verification": false,
+                      "normal_followers_count": 162873,
+                      "notifications": false,
+                      "pinned_tweet_ids_str": [
+                        "1735578622583312611"
+                      ],
+                      "possibly_sensitive": false,
+                      "profile_banner_url": "https://pbs.twimg.com/profile_banners/927886546904190976/1618303202",
+                      "profile_interstitial_type": "",
+                      "statuses_count": 70180,
+                      "time_zone": "",
+                      "translator_type": "none",
+                      "url": "https://t.co/uVljrFpRRh",
+                      "utc_offset": 0,
+                      "want_retweets": false,
+                      "withheld_description": "",
+                      "withheld_scope": ""
+                    },
+                    "location": {
+                      "location": "Lagos - New York - Manchester"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": true
+                    },
+                    "parody_commentary_fan_label": "None",
+                    "privacy": {
+                      "protected": false
+                    },
+                    "professional": {
+                      "category": [
+                        {
+                          "icon_name": "IconBriefcaseStroke",
+                          "id": 933,
+                          "name": "Media Personality"
+                        }
+                      ],
+                      "professional_type": "Creator",
+                      "rest_id": "1558253577717649408"
+                    },
+                    "profile_bio": {
+                      "description": "Founder @TheAIColonyRD @FutureStacked @CareerImpactNow • Al Consultant • Tech Creator • KCL • MUFC • Travel • Business? DM/ 📥 hello@iseunife.com"
+                    },
+                    "profile_description_language": "en",
+                    "profile_image_shape": "Circle",
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "live_following": false,
+                      "muting": false
+                    },
+                    "rest_id": "927886546904190976",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "verification": {
+                      "verified": false
+                    }
+                  }
+                }
+              }
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/ZfMmPmX20z",
+            "expanded_url": "https://x.com/Shawnife/status/2078044050528010294/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2078042364053000192",
+            "indices": [
+              210,
+              233
+            ],
+            "media_key": "13_2078042364053000192",
+            "media_results": {
+              "result": {
+                "media_key": "13_2078042364053000192"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078042364053000192/img/uNXyygFEaJKY-I-b.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "resize": "fit",
+                "w": 1920
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "source_status_id_str": "2078044050528010294",
+            "source_user_id_str": "927886546904190976",
+            "type": "video",
+            "url": "https://t.co/ZfMmPmX20z",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 810003,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2078042364053000192/pl/C1ID9k3nA2e10oPe.m3u8?tag=29"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/480x270/SEeyyowcMiK4X0VS.mp4?tag=29"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/640x360/Xxsd7anpanWz6YCL.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/1280x720/Y8MK68qPA0jkKBzQ.mp4?tag=29"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/1920x1080/8SBalbdcta5BEIYn.mp4?tag=29"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "iamveektoria_",
+        "name": "Iamveektoria.base.eth 🙂‍↔️🌳 ✠",
+        "created_at": "Wed Dec 13 17:21:02 +0000 2023",
+        "description": "Web3 | AI | Finance | KOL\nSharing opportunities & insights on markets, tech & life\nFounder: @growthinweb3 @therealbasetv",
+        "rest_id": "1734986618543509505",
+        "followers_count": 30118,
+        "favourites_count": 75047,
+        "avatar": "https://pbs.twimg.com/profile_images/1789974777240719361/IZAOi2BQ_normal.jpg",
+        "url": "https://linktr.ee/iamveektoria_",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1734986618543509505/1776327971",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 3572,
+        "location": "United Kingdom"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078042364053000192/img/uNXyygFEaJKY-I-b.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078042364053000192/pl/C1ID9k3nA2e10oPe.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/480x270/SEeyyowcMiK4X0VS.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/640x360/Xxsd7anpanWz6YCL.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/1280x720/Y8MK68qPA0jkKBzQ.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078042364053000192/vid/avc1/1920x1080/8SBalbdcta5BEIYn.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 810003,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "id": "2078042364053000192"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078416469977629151",
+      "screen_name": "0xKiyoro",
+      "bookmarks": 63,
+      "favorites": 64,
+      "created_at": "Sat Jul 18 09:47:56 +0000 2026",
+      "text": "A 22-year-old made $21,159 in 28 days by turning ChatGPT stories into faceless Shorts\n\nHe opened the comments under his biggest video and found strangers saying they were crying.\n\nThen he opened YouTube Studio.\n\n7.2M views.\n\n$2,203.14 from one Short.\n\nNobody in the comments knew the entire story had started inside ChatGPT.\n\nHe gives it one emotional idea, asks for a one-minute script and has it divide the story into scenes. AI generates the visuals, captions create the pacing and the finished video goes onto a channel where his face never appears.\n\nHe repeated that process until the channel reached 60.7M views in 28 days and $21,159.18 in estimated revenue.\n\nViewers came for the story.\n\nThe system turned their reaction into a content library.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 6,
+      "conversation_id": "2078416469977629151",
+      "retweets": 14,
+      "views": "4142",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "0xKiyoro",
+        "name": "Kiyoro",
+        "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+        "description": "Alpha hunter🥷",
+        "rest_id": "1214245254217363457",
+        "followers_count": 6119,
+        "favourites_count": 7222,
+        "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+        "url": "https://t.me/KiyoroAlpha",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1214245254217363457/1738618083",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 240,
+        "location": "👉"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078416431440433152/img/EjQEBOApicZo7Kem.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078416431440433152/pl/sgQ621uwhzibuiiE.m3u8?tag=29&v=dce"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078416431440433152/vid/avc1/320x568/UCOcOKAIRyFZHk71.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078416431440433152/vid/avc1/480x852/kvsZwoONRRx1k6bJ.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078416431440433152/vid/avc1/720x1280/FOxIkVhX7k0btFBB.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 56066,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2078416431440433152"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2061700552422195234",
+        "bookmarks": 2519,
+        "created_at": "Tue Jun 02 06:44:50 +0000 2026",
+        "favorites": 788,
+        "text": "https://t.co/p27zuGuqnV",
+        "lang": "zxx",
+        "views": "2588614",
+        "quotes": 59,
+        "replies": 28,
+        "retweets": 108,
+        "conversation_id": "2061700552422195234",
+        "author": {
+          "rest_id": "1746505318714986496",
+          "created_at": "Sun Jan 14 12:11:39 +0000 2024",
+          "name": "Woody",
+          "screen_name": "woody_research",
+          "avatar": "https://pbs.twimg.com/profile_images/1749390914919804928/zqPiskJl_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079305624161222863",
+      "screen_name": "zerqfer",
+      "bookmarks": 101,
+      "favorites": 68,
+      "created_at": "Mon Jul 20 20:41:07 +0000 2026",
+      "text": "THE EASIEST WAY TO MAKE MONEY ON THE INTERNET RIGHT NOW. SHE IS MASS PRODUCING YOUTUBE SHORTS WITH A SINGLE APP AND NO CAMERA.\n\nMost people think making money on YouTube requires a ring light, a microphone, and hours of editing. They are stuck in 2021.\n\nShe doesn't own a camera. She uses an app called Cantina.\n\nShe opens the app on her phone. She selects an AI character. She types a completely absurd prompt: \"Run on a treadmill with banana in hand.\"\n\nA few minutes later, the app spits out a fully rendered, high-quality video of exactly that. It's weird, it's engaging, and it's perfectly formatted for a YouTube Short.\n\nShe downloads it and posts it everywhere. TikTok, Instagram Reels, YouTube Shorts.\n\nShe doesn't film. She doesn't edit. She just thinks of weird scenarios, types a sentence, and lets the AI do the work.\n\nYouTube pays up to $5,000 for a million views. She is producing infinite content for free, from her couch, while applying her makeup.\n\nThe traditional creator economy is obsessed with building a personal brand. The ghost economy is obsessed with volume.\n\nA traditional YouTuber spends three hours filming and editing a single vlog. She spends ten seconds typing a prompt and collects the AdSense check.\n\nMost people will watch her video and call it lazy. A few will open a new tab.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 3,
+      "conversation_id": "2079305624161222863",
+      "retweets": 4,
+      "views": "6216",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "zerqfer",
+        "name": "ZER",
+        "created_at": "Sat Feb 12 13:33:59 +0000 2022",
+        "description": "Prediction Markets | Vibe Coding | Prompt Engineering | @zscdao Member",
+        "rest_id": "1492492110490218497",
+        "followers_count": 8332,
+        "favourites_count": 15901,
+        "avatar": "https://pbs.twimg.com/profile_images/1982383082821873664/ukdlAZC7_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1492492110490218497/1761774800",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 947,
+        "location": "dm for collab"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079305496599691264/img/wsHwVS9e7FuOdqJX.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079305496599691264/pl/cPLoMNG-61OKFQlA.m3u8?tag=29&v=623"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079305496599691264/vid/avc1/320x568/xO64Fgb4Y4P_Ms8D.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079305496599691264/vid/avc1/480x852/_j8WWhLnnGCLNmdA.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079305496599691264/vid/avc1/576x1024/b70eKOI75nRPOBsC.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 19966,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2079305496599691264"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2074817683539820589",
+        "bookmarks": 1287,
+        "created_at": "Wed Jul 08 11:27:38 +0000 2026",
+        "favorites": 327,
+        "text": "https://t.co/YJZFX4QER0",
+        "lang": "zxx",
+        "views": "3404656",
+        "quotes": 19,
+        "replies": 15,
+        "retweets": 40,
+        "conversation_id": "2074817683539820589",
+        "author": {
+          "rest_id": "1492492110490218497",
+          "created_at": "Sat Feb 12 13:33:59 +0000 2022",
+          "name": "ZER",
+          "screen_name": "zerqfer",
+          "avatar": "https://pbs.twimg.com/profile_images/1982383082821873664/ukdlAZC7_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077382821707210950",
+      "screen_name": "HeyAmit_",
+      "bookmarks": 940,
+      "favorites": 700,
+      "created_at": "Wed Jul 15 13:20:35 +0000 2026",
+      "text": "This guy literally explains how to make $30k with Faceless Youtube in 2026.\nhttps://t.co/pufkDxDeI1",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        99
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 1,
+      "replies": 23,
+      "conversation_id": "2077382821707210950",
+      "retweets": 154,
+      "views": "43088",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "result": {
+                    "__typename": "User",
+                    "affiliates_highlighted_label": [],
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/2061879833882152960/OMzGwsy3_normal.jpg"
+                    },
+                    "core": {
+                      "created_at": "Mon Feb 13 23:26:12 +0000 2023",
+                      "name": "Samer Carter",
+                      "screen_name": "ytSamCarter"
+                    },
+                    "dm_permissions": {
+                      "can_dm": true
+                    },
+                    "follow_request_sent": false,
+                    "has_graduated_access": true,
+                    "id": "VXNlcjoxNjI1Mjc1MTMxMjczNTcyMzUz",
+                    "is_blue_verified": true,
+                    "legacy": {
+                      "default_profile": true,
+                      "default_profile_image": false,
+                      "description": "Youtube Automator / Crypto nerd",
+                      "entities": {
+                        "description": []
+                      },
+                      "fast_followers_count": 0,
+                      "favourites_count": 950,
+                      "follow_request_sent": false,
+                      "followers_count": 3973,
+                      "friends_count": 189,
+                      "has_custom_timelines": false,
+                      "is_translator": false,
+                      "listed_count": 14,
+                      "media_count": 174,
+                      "needs_phone_verification": false,
+                      "normal_followers_count": 3973,
+                      "notifications": false,
+                      "possibly_sensitive": false,
+                      "profile_banner_url": "",
+                      "profile_interstitial_type": "",
+                      "statuses_count": 876,
+                      "time_zone": "",
+                      "translator_type": "none",
+                      "url": "",
+                      "utc_offset": 0,
+                      "want_retweets": false,
+                      "withheld_description": "",
+                      "withheld_scope": ""
+                    },
+                    "location": {
+                      "location": "Germany"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": true
+                    },
+                    "parody_commentary_fan_label": "None",
+                    "privacy": {
+                      "protected": false
+                    },
+                    "profile_bio": {
+                      "description": "Youtube Automator / Crypto nerd"
+                    },
+                    "profile_image_shape": "Circle",
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "live_following": false,
+                      "muting": false
+                    },
+                    "rest_id": "1625275131273572353",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "verification": {
+                      "verified": false
+                    }
+                  }
+                }
+              }
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/pufkDxDeI1",
+            "expanded_url": "https://x.com/SamerAlzouabi/status/2023364338489405945/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2023359940988186624",
+            "indices": [
+              76,
+              99
+            ],
+            "media_key": "13_2023359940988186624",
+            "media_results": {
+              "result": {
+                "media_key": "13_2023359940988186624"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2023359940988186624/img/EvFaoVJIk9f24_Ma.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "resize": "fit",
+                "w": 1920
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "source_status_id_str": "2023364338489405945",
+            "source_user_id_str": "1625275131273572353",
+            "type": "video",
+            "url": "https://t.co/pufkDxDeI1",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 2137424,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2023359940988186624/pl/1pBo2xw4uGh4YcQT.m3u8?tag=21&v=55b"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/480x270/jIFkD0olS9yc2Xx1.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/640x360/K4mYm2uVqf0CYvWM.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/1280x720/HXiHmaVUumsNGWwL.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/1920x1080/iJOZB7jZzv54NJ3J.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "HeyAmit_",
+        "name": "Amit",
+        "created_at": "Wed May 01 14:09:44 +0000 2024",
+        "description": "Sharing insights on AI, business, and productivity. Helping brands launch, market, and scale AI products. DM for paid collabs 📩 ayscalex@gmail.com",
+        "rest_id": "1785672865431343104",
+        "followers_count": 86058,
+        "favourites_count": 51151,
+        "avatar": "https://pbs.twimg.com/profile_images/1819754332826537984/v2wuRiV0_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/1785672865431343104/1784454873",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 381,
+        "location": "DM for Collaboration"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2023359940988186624/img/EvFaoVJIk9f24_Ma.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2023359940988186624/pl/1pBo2xw4uGh4YcQT.m3u8?tag=21&v=55b"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/480x270/jIFkD0olS9yc2Xx1.mp4?tag=21"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/640x360/K4mYm2uVqf0CYvWM.mp4?tag=21"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/1280x720/HXiHmaVUumsNGWwL.mp4?tag=21"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2023359940988186624/vid/avc1/1920x1080/iJOZB7jZzv54NJ3J.mp4?tag=21"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 2137424,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "id": "2023359940988186624"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077096916278714455",
+      "screen_name": "sulfurscales",
+      "bookmarks": 330,
+      "favorites": 175,
+      "created_at": "Tue Jul 14 18:24:30 +0000 2026",
+      "text": "how to CRACK the tiktok algorithm in 2026...\n\nthe algorithm in 2026 is not judging your account. it's judging your first 500 views. everyone overthinks this. \n\nhere's the actual method to crack it:\n\nevery video starts from ZERO. doesn't matter if your last one hit 1M or your account has 200k followers. tiktok takes the new post, runs it through content moderation first, THEN drops it to a small cold test pool. that pool isn't random. it's people who already watch your exact niche, because tiktok's whole goal is keeping people on the app, so it shows your video to the people most likely to sit through it.\n\nthen it reads 4 signals, in this order of weight:\n\ncompletion rate (did they finish it)\nrewatches (did they loop it)\nshares (did they send it to someone)\nvelocity (how FAST all of that came in)\n\nclear the wave, it pushes ~5x bigger. clear that, 5x again. it keeps expanding until the numbers drop below the bar for that wave, then it stops. that's it. that's \"going viral.\" it's just a video that kept clearing waves. nothing mystical.\n\nthe part that breaks people's brains: this resets EVERY post. tiktok is not youtube shorts. on youtube the channel carries momentum. on tiktok the VIDEO carries itself. your last banger does not pre-load the next one. all followers do is get you shown FIRST in the test pool, which is a head start, not a guarantee. every video still earns its reach from scratch.\n\nnow the myths that waste your time:\n\n\"warm up a new account by scrolling for 2-3 days before posting.\" MYTH. tiktok has said this directly, there is no warm-up requirement. the only real device-level flag is ban evasion, and that only triggers if your device/IP is tied to a previously banned account. clean device = post day one, no penalty.\n\n\"posting too much hurts the algorithm.\" also wrong. there is no volume throttle on your account. LOW volume is the real risk. every post is a fresh roll at the test pool. fewer posts = fewer rolls = fewer chances to hit a wave that clears. the accounts that grow fast post 1-3x a day, not once a week.\n\n\"you need trending audio to go viral.\" no. trending audio helps discovery marginally but a strong hook on a silent slideshow will beat a weak video on the #1 sound every time. the sound doesn't save a bad first 2 seconds.\n\nwhat ACTUALLY moves it:\n\nthe first 2 seconds are the whole game. that IS your completion rate. weak hook, the test pool bounces, the video dies in wave 1 and never recovers. front-load the payoff, cut the intro, no \"hey guys.\"\n\nshares > likes, by a lot. a like is passive, it barely registers. a share tells tiktok \"spread this\" and it's the single signal that widens the wave hardest. build for the share: a take people want to send to someone, a \"wait what\" fact, a screenshot-able line.\n\nvelocity beats total. 200 views in the first hour tells the algo more than 2,000 over a week. post when your specific audience is actually awake, check your analytics, don't guess \"peak times.\"\n\nthe format is disposable, the system isn't. 90% of your posts will die under 5,000 views, most under 300. that's not failure, that's the model working. you're not making one perfect video, you're feeding the test pool enough clean shots that a few clear all the waves. 10 accounts x 2 posts a day = 20 rolls daily. one hits 500k and pays for the other 19.\n\nand if monetization is the goal: creator rewards in 2026 is 10k followers + 100k views in the last 30 days, ROLLING (a viral month 6 months ago counts for nothing). only videos 60 SECONDS or longer earn a cent. and you have to be based in an eligible country to even apply: US, UK, germany, france, japan, korea, brazil, a few others. pakistan, india, most of MENA are not on the list. so \"target US for higher RPM\" isn't just a payout tip, geo is a hard gate on whether the program exists for you at all.\n\nstop trying to game it. feed it clean videos with a killer first 2 seconds and let the test pool do the sorting. the algo is dumber and more fair than people think.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 0,
+      "replies": 15,
+      "conversation_id": "2077096916278714455",
+      "retweets": 19,
+      "views": "43010",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "sulfurscales",
+        "name": "Sulfur",
+        "created_at": "Wed Mar 30 02:02:51 +0000 2011",
+        "description": "affiliates, organic marketing and ai agencies.",
+        "rest_id": "274277038",
+        "followers_count": 12164,
+        "favourites_count": 673,
+        "avatar": "https://pbs.twimg.com/profile_images/2050650423673954305/znlbEBw9_normal.jpg",
+        "url": "https://t.me/sulfurscales",
+        "cover_image": "https://pbs.twimg.com/profile_banners/274277038/1777748507",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 125,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077096817188077568/img/g38LQQ9kvIX9HNBv.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/pl/7wt9QlmXJUWNLOjq.m3u8?tag=28&v=cfc"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/320x692/URzjNA42Cv2xzB1V.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/480x1038/ZSw164_HcaznvNhG.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/720x1558/KMeFg64hdDceXDb2.mp4?tag=28"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077096817188077568/vid/avc1/1170x2532/S7VRk_kwj0uqQt9N.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              195,
+              422
+            ],
+            "duration": 10886,
+            "original_info": {
+              "focus_rects": [],
+              "height": 2532,
+              "width": 1170
+            },
+            "id": "2077096817188077568"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2073427511023972648",
+        "bookmarks": 1060,
+        "created_at": "Sat Jul 04 15:23:35 +0000 2026",
+        "favorites": 694,
+        "text": "https://t.co/g8m6E1vIX9",
+        "lang": "zxx",
+        "views": "191536",
+        "quotes": 5,
+        "replies": 36,
+        "retweets": 39,
+        "conversation_id": "2073427511023972648",
+        "author": {
+          "rest_id": "79748446",
+          "created_at": "Sun Oct 04 15:02:14 +0000 2009",
+          "name": "Mufasa",
+          "screen_name": "mufvza",
+          "avatar": "https://pbs.twimg.com/profile_images/2057674935552942080/VaquAvR9_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078056332855218577",
+      "screen_name": "0xKiyoro",
+      "bookmarks": 24,
+      "favorites": 44,
+      "created_at": "Fri Jul 17 09:56:52 +0000 2026",
+      "text": "Claude + World Cup just became a one-tab YouTube studio worth $6K a month\n\nNo camera, editing team or second AI platform open in another tab.\n\nConnect Higgsfield to Claude through MCP and the same model that writes the prompt can now generate the finished football clip inside the chat.\n\nThe setup:\n\n> Open Claude and go to Settings → Connectors\n> Add https://t.co/vZhYgnZewp\n> Claude receives Generate Image and Generate Video tools\n> Describe the World Cup scene and tell it to run the generation\n\n“FIFA World Cup Final, packed stadium under bright floodlights.”\n\nClaude expands that sentence into a cinematic prompt, sends it to Higgsfield and returns a realistic six-second clip generated at Kling 3.0-level.\n\nOne person can turn matches, players and viral narratives into original YouTube Shorts while the attention is still moving, building a World Cup channel generating $2,000 to $6,000 a month.\n\nThe important shift is not the video quality.\n\nClaude no longer tells you how to make the content. It ships the content itself.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 8,
+      "conversation_id": "2078056332855218577",
+      "retweets": 11,
+      "views": "3550",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [
+          {
+            "display_url": "mcp.higgsfield.ai/mcp",
+            "expanded_url": "https://mcp.higgsfield.ai/mcp",
+            "indices": [
+              352,
+              375
+            ],
+            "url": "https://t.co/vZhYgnZewp"
+          }
+        ],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "0xKiyoro",
+        "name": "Kiyoro",
+        "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+        "description": "Alpha hunter🥷",
+        "rest_id": "1214245254217363457",
+        "followers_count": 6119,
+        "favourites_count": 7222,
+        "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+        "url": "https://t.me/KiyoroAlpha",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1214245254217363457/1738618083",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 240,
+        "location": "👉"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078056265117224960/img/6pe7KrBXEMzUgcu6.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078056265117224960/pl/rh2PFc0irj9iUQ8_.m3u8?tag=29&v=be6"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078056265117224960/vid/avc1/320x568/axp1x6ALeuO707v5.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078056265117224960/vid/avc1/480x852/Ga1STECqb3HBLyMh.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078056265117224960/vid/avc1/576x1024/uFwYf9tDQRlr6f21.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 53707,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2078056265117224960"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2077380992424132622",
+        "bookmarks": 31,
+        "created_at": "Wed Jul 15 13:13:19 +0000 2026",
+        "favorites": 24,
+        "text": "https://t.co/WceMwJXD7d",
+        "lang": "zxx",
+        "views": "25403",
+        "quotes": 4,
+        "replies": 2,
+        "retweets": 5,
+        "conversation_id": "2077380992424132622",
+        "author": {
+          "rest_id": "1214245254217363457",
+          "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+          "name": "Kiyoro",
+          "screen_name": "0xKiyoro",
+          "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2078546012474372597",
+      "screen_name": "S0N_IA",
+      "bookmarks": 486,
+      "favorites": 489,
+      "created_at": "Sat Jul 18 18:22:41 +0000 2026",
+      "text": "1.5M VISUALIZACIONES DE SHORTS PAGADAS CON $29, MIENTRAS QUE LA MISMA ATENCIÓN EN EL NICHO ADECUADO PUEDE VENDERSE COMO $500+ POR 100K VISUALIZACIONES\n\n00:01 él muestra la parte que nadie incluye en la miniatura: millones de visualizaciones de Shorts aún pueden pagar casi nada si el nicho es barato, la audiencia es aleatoria y la capa de monetización es débil.\n\nel movimiento más inteligente no es “hacer más Shorts”. se trata de elegir temas donde la audiencia valga algo antes de que la IA empiece a generar nada. historia, deportes, perros, negocio de una sola persona, educación sin rostro, las categorías donde la atención puede realmente convertirse en ingresos.\n\nla IA solo comprime la producción. guion, imágenes, escenas, voz, edición, todo eso ahora se puede ensamblar en minutos, pero no arregla un mercado malo.\n\nel ejemplo de $29 es la advertencia. las visualizaciones no son dinero. las visualizaciones baratas solo hacen que el panel se vea ocupado mientras la cuenta gana como un error de redondeo.\n\n$500 por 100k visualizaciones tampoco es magia. necesita una intención de audiencia mejor, un empaquetado mejor, una retención más fuerte, derechos más limpios y un canal que YouTube pueda realmente monetizar.\n\nesto deja de ser un truco de Shorts y empieza a parecer arbitraje de medios.\n\nla herramienta hace que el contenido sea más barato. el nicho decide si las visualizaciones valen algo.",
+      "lang": "es",
+      "display_text_range": [
+        0,
+        280
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 1,
+      "replies": 14,
+      "conversation_id": "2078546012474372597",
+      "retweets": 77,
+      "views": "33484",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [
+          {
+            "indices": [
+              152,
+              157
+            ],
+            "seconds": 1,
+            "text": "00:01"
+          }
+        ],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "S0N_IA",
+        "name": "SONIA",
+        "created_at": "Mon Jan 23 08:55:25 +0000 2023",
+        "description": "helping brands and creators master virality with automated systems | @humalikeai | @aiscwork",
+        "rest_id": "1617445852783542272",
+        "followers_count": 25281,
+        "favourites_count": 14499,
+        "avatar": "https://pbs.twimg.com/profile_images/2073547315353092096/5ypSvW6r_normal.jpg",
+        "url": "http://aiscwork.com",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1617445852783542272/1779049428",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 1048,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2078545977300893696/img/lw-610R6efjpr2Sf.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2078545977300893696/pl/L0lJyjHeeHN0XVSc.m3u8?tag=29&v=fed"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078545977300893696/vid/avc1/320x568/6bNyaT1itfYZToK9.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078545977300893696/vid/avc1/480x852/UT8Z0uVtzlaUhVa5.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2078545977300893696/vid/avc1/576x1024/VV3xDOw438fkomBP.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 54633,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1024,
+              "width": 576
+            },
+            "id": "2078545977300893696"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2067697544826609886",
+        "bookmarks": 2946,
+        "created_at": "Thu Jun 18 19:54:45 +0000 2026",
+        "favorites": 921,
+        "text": "https://t.co/l8bqw2c820",
+        "lang": "zxx",
+        "views": "4724970",
+        "quotes": 16,
+        "replies": 11,
+        "retweets": 114,
+        "conversation_id": "2067697544826609886",
+        "author": {
+          "rest_id": "1617445852783542272",
+          "created_at": "Mon Jan 23 08:55:25 +0000 2023",
+          "name": "SONIA",
+          "screen_name": "S0N_IA",
+          "avatar": "https://pbs.twimg.com/profile_images/2073547315353092096/5ypSvW6r_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2079393713126773119",
+      "screen_name": "corbin_braun",
+      "bookmarks": 5,
+      "favorites": 11,
+      "created_at": "Tue Jul 21 02:31:09 +0000 2026",
+      "text": "what you are about to witness was science fiction 1 year ago.\n\nbut\n\nAI Image models have evolved so much, that it makes any design possible in seconds.\n\n10 videos dragged in. \n\n10 Shorts thumbnails out. \n\nThat's it, that's the future of YouTube design. https://t.co/ixvpSEMm8l",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        252
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 1,
+      "conversation_id": "2079393713126773119",
+      "retweets": 1,
+      "views": "1169",
+      "entities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.x.com/ixvpSEMm8l",
+            "expanded_url": "https://x.com/corbin_braun/status/2079393713126773119/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2079393411778723841",
+            "indices": [
+              253,
+              276
+            ],
+            "media_key": "13_2079393411778723841",
+            "media_results": {
+              "result": {
+                "media_key": "13_2079393411778723841"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079393411778723841/img/yxvHXUO1HJ3mPfiH.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 2160,
+              "width": 3840
+            },
+            "sizes": {
+              "large": {
+                "h": 1152,
+                "resize": "fit",
+                "w": 2048
+              },
+              "medium": {
+                "h": 675,
+                "resize": "fit",
+                "w": 1200
+              },
+              "small": {
+                "h": 383,
+                "resize": "fit",
+                "w": 680
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/ixvpSEMm8l",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 34701,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2079393411778723841/pl/aodeOFay6_mvmJs3.m3u8?tag=29"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/480x270/Z-lmDWiOmzQT540L.mp4?tag=29"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/640x360/F58tp1gzlKdwjl-3.mp4?tag=29"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/1280x720/iZ6MAA8KLXP7RvOQ.mp4?tag=29"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/1920x1080/IQJnMAKrn9buZEgl.mp4?tag=29"
+                },
+                {
+                  "bitrate": 25128000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/3840x2160/u8Gix82aQk0MlefL.mp4?tag=29"
+                }
+              ]
+            }
+          }
+        ],
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "corbin_braun",
+        "name": "corbin",
+        "created_at": "Tue Nov 22 05:28:44 +0000 2022",
+        "description": "founder of @thumioapp · yt 177K · in my next obsession rabbit hole",
+        "rest_id": "1594925779778871296",
+        "followers_count": 58801,
+        "favourites_count": 3185,
+        "avatar": "https://pbs.twimg.com/profile_images/2063678893928960000/eG1YFJBR_normal.jpg",
+        "url": "https://linktr.ee/corbin_brown",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1594925779778871296/1780854365",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 144,
+        "location": "san francisco"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2079393411778723841/img/yxvHXUO1HJ3mPfiH.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2079393411778723841/pl/aodeOFay6_mvmJs3.m3u8?tag=29"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/480x270/Z-lmDWiOmzQT540L.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/640x360/F58tp1gzlKdwjl-3.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/1280x720/iZ6MAA8KLXP7RvOQ.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/1920x1080/IQJnMAKrn9buZEgl.mp4?tag=29"
+              },
+              {
+                "bitrate": 25128000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2079393411778723841/vid/avc1/3840x2160/u8Gix82aQk0MlefL.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 34701,
+            "original_info": {
+              "focus_rects": [],
+              "height": 2160,
+              "width": 3840
+            },
+            "id": "2079393411778723841"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077999188994838625",
+      "screen_name": "0xKiyoro",
+      "bookmarks": 44,
+      "favorites": 45,
+      "created_at": "Fri Jul 17 06:09:48 +0000 2026",
+      "text": "World Cup confusion made this faceless YouTube channel $1,800 in 10 days\n\n358K views came from one video that took five minutes to assemble.\n\nThe workflow is almost unfair: ChatGPT finds the question, Claude turns it into a script, Google Flow generates the scenes, ElevenLabs adds the voice and CapCut applies the cinematic finish.\n\nNo filming, expensive software or editing team.\n\nThe World Cup format just changed for the first time since 1998, so millions of casual viewers are searching for the same explanations at the same time.\n\nOne question becomes one video. The comments reveal the next question. The winning format gets repeated while demand is still rising.\n\nThe AI pipeline costs nothing.\n\nThe timing is what produced the $1,800.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 1,
+      "conversation_id": "2077999188994838625",
+      "retweets": 8,
+      "views": "3670",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "0xKiyoro",
+        "name": "Kiyoro",
+        "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+        "description": "Alpha hunter🥷",
+        "rest_id": "1214245254217363457",
+        "followers_count": 6119,
+        "favourites_count": 7222,
+        "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+        "url": "https://t.me/KiyoroAlpha",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1214245254217363457/1738618083",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 240,
+        "location": "👉"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077999099488403456/img/hTv6vGSE8EOaXBS2.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077999099488403456/pl/77KS25kl0iZryAja.m3u8?tag=29&v=6f1"
+              },
+              {
+                "bitrate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077999099488403456/vid/avc1/480x270/gzv1yGUu2W9n-Izm.mp4?tag=29"
+              },
+              {
+                "bitrate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077999099488403456/vid/avc1/640x360/aEY13RxChzodbM-s.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077999099488403456/vid/avc1/1280x720/r4X9uLspciwZgspB.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077999099488403456/vid/avc1/1920x1080/lyTDwYLvagiqxIU5.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              16,
+              9
+            ],
+            "duration": 171293,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "id": "2077999099488403456"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2077380992424132622",
+        "bookmarks": 31,
+        "created_at": "Wed Jul 15 13:13:19 +0000 2026",
+        "favorites": 24,
+        "text": "https://t.co/WceMwJXD7d",
+        "lang": "zxx",
+        "views": "25403",
+        "quotes": 4,
+        "replies": 2,
+        "retweets": 5,
+        "conversation_id": "2077380992424132622",
+        "author": {
+          "rest_id": "1214245254217363457",
+          "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+          "name": "Kiyoro",
+          "screen_name": "0xKiyoro",
+          "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077738760142217381",
+      "screen_name": "insomnia_vip",
+      "bookmarks": 40,
+      "favorites": 58,
+      "created_at": "Thu Jul 16 12:54:57 +0000 2026",
+      "text": "SOME OF THE BIGGEST YOUTUBE CHANNELS NOW HAVE FEWER EMPLOYEES THAN YOU WOULD EXPECT\n\nThe entire production pipeline from scripting and animation to voiceovers captions and editing can now be handled by AI which makes launching a faceless channel dramatically faster than it was just a few years ago\n\nThe people making the most money are usually not creating one perfect video they are building systems that can consistently publish content while they focus on finding ideas that audiences actually want to watch\n\nYouTube has always rewarded consistency and AI is making consistency cheaper faster and easier to scale than ever before\n\nThe next successful channel might look more like a workflow than a production team",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 17,
+      "conversation_id": "2077738760142217381",
+      "retweets": 2,
+      "views": "2456",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "insomnia_vip",
+        "name": "Insomnia",
+        "created_at": "Sat Oct 05 10:52:37 +0000 2024",
+        "description": "Money no buy happy - but yacht pull up anyway\n\nAmbassador @glider__ • @cyfrin • @EverValueCoin\n\nBeliever in @Polymarket",
+        "rest_id": "1842518207892267008",
+        "followers_count": 3599,
+        "favourites_count": 40983,
+        "avatar": "https://pbs.twimg.com/profile_images/1970230208960610304/-kqZLC2D_normal.jpg",
+        "url": "https://link3.to/F3vKbgEK",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1842518207892267008/1758574463",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 687,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077737341960007680/img/BeT4sCfzphzP52YS.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077737341960007680/pl/cv8g89vEYhcxsTVE.m3u8?tag=29&v=d10"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077737341960007680/vid/avc1/320x568/uEXHMRGqNzK5LZ3o.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077737341960007680/vid/avc1/480x852/dimecMzF9CsMTvgu.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077737341960007680/vid/avc1/720x1280/2e0ZBxRsuLdbtQGJ.mp4?tag=29"
+              },
+              {
+                "bitrate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077737341960007680/vid/avc1/1440x2560/3O1-03ibwccFuUkG.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 27933,
+            "original_info": {
+              "focus_rects": [],
+              "height": 2560,
+              "width": 1440
+            },
+            "id": "2077737341960007680"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2074468964105703845",
+        "bookmarks": 79,
+        "created_at": "Tue Jul 07 12:21:57 +0000 2026",
+        "favorites": 112,
+        "text": "https://t.co/dDBswiiS0f",
+        "lang": "zxx",
+        "views": "98824",
+        "quotes": 12,
+        "replies": 30,
+        "retweets": 2,
+        "conversation_id": "2074468964105703845",
+        "author": {
+          "rest_id": "1562895622348234753",
+          "created_at": "Thu Aug 25 20:12:23 +0000 2022",
+          "name": "ALEXYZ",
+          "screen_name": "Alexvx_nft",
+          "avatar": "https://pbs.twimg.com/profile_images/2007248682807066624/wytu083L_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2067389383280631942",
+      "screen_name": "PenguinWeb3",
+      "bookmarks": 30,
+      "favorites": 66,
+      "created_at": "Wed Jun 17 23:30:13 +0000 2026",
+      "text": "A FACELESS YOUTUBE CHANNEL CAN TURN INTO $5K/MONTH WITHOUT EVER SHOWING YOUR FACE\n\nA guy goes from working seven days a week to selling the idea of freedom through a workflow\n\nNo studio. No personal brand in the classic sense. No need to sit in front of a camera trying to become the next creator\n\nJust a faceless channel, AI-generated shorts, a repeatable content flow, and a comment section full of people asking for the same automation setup\n\nThat is where this connects perfectly with the new LARP economy.\nThe flex is not always a Lamborghini anymore\n\nSometimes the flex is \"I escaped work with a faceless AI channel\" The lifestyle becomes the proof, the workflow becomes the product, and the audience starts DMing because they want the same system\n\nAI makes the whole thing cheaper to run, it can write scripts, generate shorts, test hooks, package the workflow, answer comments, build a lead magnet, and keep the funnel alive while the creator sells the dream in public\n\nCheck article about how to automate larp videos below",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"https://typefully.com/\" rel=\"nofollow\">Typefully</a>",
+      "quotes": 0,
+      "replies": 18,
+      "conversation_id": "2067389383280631942",
+      "retweets": 5,
+      "views": "4674",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "PenguinWeb3",
+        "name": "Penguin",
+        "created_at": "Sun Feb 19 20:09:56 +0000 2023",
+        "description": "Crypto Narratives, DeFi, Shitposting, Penguin’s always here to help 🐧",
+        "rest_id": "1627400067240935426",
+        "followers_count": 21027,
+        "favourites_count": 102633,
+        "avatar": "https://pbs.twimg.com/profile_images/2011160713918640128/ML8hgldq_normal.jpg",
+        "url": "https://t.me/penguincrypt0",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1627400067240935426/1768333042",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 2049,
+        "location": "Commuinity →"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2067389329341878272/img/mFUzhqB3I6MTvSis.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2067389329341878272/pl/gFgLsLyLK6RpYqeL.m3u8?tag=14&v=372"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2067389329341878272/vid/avc1/320x568/RC-u1s60GNClzJFD.mp4?tag=14"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2067389329341878272/vid/avc1/480x852/mUXeBJwDpJfKTZ38.mp4?tag=14"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2067389329341878272/vid/avc1/720x1280/bNvAaMf8ODvN2LQF.mp4?tag=14"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 47200,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2067389329341878272"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2067182568877765033",
+        "bookmarks": 89,
+        "created_at": "Wed Jun 17 09:48:25 +0000 2026",
+        "favorites": 84,
+        "text": "https://t.co/YyBG1d5Yd7",
+        "lang": "zxx",
+        "views": "101536",
+        "quotes": 24,
+        "replies": 14,
+        "retweets": 7,
+        "conversation_id": "2067182568877765033",
+        "author": {
+          "rest_id": "1627400067240935426",
+          "created_at": "Sun Feb 19 20:09:56 +0000 2023",
+          "name": "Penguin",
+          "screen_name": "PenguinWeb3",
+          "avatar": "https://pbs.twimg.com/profile_images/2011160713918640128/ML8hgldq_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077855825876353473",
+      "screen_name": "facelesscanup",
+      "bookmarks": 238,
+      "favorites": 214,
+      "created_at": "Thu Jul 16 20:40:08 +0000 2026",
+      "text": "My faceless youtube starter pack for 2026\n\nNiche research → Nex Lev\nVideo ideation → 1of10\nScripting → Claude Opus 4.8\nVoiceover → ElevenLabs\nEditing → CapCut\nThumbnails → Canva or 1of10\nFreelancers → Upwork\nSEO → VidIQ\nAnalytics → YouTube Studio\n\nTotal cost to get started:\n• freelancers < $500/month\n• softwares ~$100/month\n\nPotential return from one profitable channel?\n\n10k-30k a month In 3-6 months\n\nThe tools exist.\nThe opportunity exists.\nThe only missing piece is you getting started.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        265
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 8,
+      "conversation_id": "2077855825876353473",
+      "retweets": 18,
+      "views": "7919",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "facelesscanup",
+        "name": "Devon Canup",
+        "created_at": "Tue Feb 10 17:42:48 +0000 2026",
+        "description": "I've helped 1,200+ students monetize their channels. Jump on my free Masterclass to learn exactly how I generated $3M+. No gatekeeping!",
+        "rest_id": "2021278599350042624",
+        "followers_count": 3474,
+        "favourites_count": 1404,
+        "avatar": "https://pbs.twimg.com/profile_images/2021278933656973312/IIKPxfJJ_normal.jpg",
+        "url": "https://www.thefacelesscreator.com/faceless-masterclass?sl=adax",
+        "cover_image": "https://pbs.twimg.com/profile_banners/2021278599350042624/1780940114",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 66,
+        "location": "Register for Masterclass 🤘"
+      },
+      "media": {
+        "photo": [
+          {
+            "media_url_https": "https://pbs.twimg.com/media/HNYGJFvXcAAinqo.jpg",
+            "id": "2077855031307497472",
+            "sizes": {
+              "h": 658,
+              "w": 956
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077805314750210262",
+      "screen_name": "Voiceofhindus",
+      "bookmarks": 17,
+      "favorites": 93,
+      "created_at": "Thu Jul 16 17:19:25 +0000 2026",
+      "text": "Watch at your own risk 🚨\n\nZakir Naik, pre workout, gym, fitness, bodybuilding, powerlifting, weightlifting, exercise, training, workout, muscles, strength, stamina, endurance, energy, caffeine, creatine, nitric oxide, pump, focus, motivation, discipline, transformation, protein, supplements, cardio, hypertrophy, athletics, performance, recovery, lifting, deadlift, squat, bench press, dumbbells, barbells, PR, gains, shredded, bulk, cut, physique, aesthetics, coach, athlete, wellness, health, satire, parody, sarcasm, meme, memes, comedy, humor, funny, joke, viral, trending, reels, shorts, edit, montage, clip, reaction, commentary, roast, internet, social media, Instagram, YouTube, TikTok, Facebook, X, Twitter, entertainment, spoof, template, sound, audio, dialogue, voiceover, cinematic, cinematic edit, background music, BGM, remix, phonk, sigma, giga chad, alpha, brainrot, trolling, iconic, legendary, unexpected, absurd, relatable, influencer, creator, audience, engagement, algorithm, recommendation, explore, discover, views, likes, shares, comments, subscribers, followers, content, upload, creator economy, pop culture, trending topic, viral format, comedy sketch, gym culture, desi humor, South Asia, internet culture, reaction face, facial expression, motivational speech, confidence, intensity, powerhouse, beast mode, hardcore, dedication, consistency, hustle, ambition, grind, discipline mindset, no excuses, fitness journey, transformation video, comedy edit, meme template, viral clip, entertainment video, laugh, hilarious, comic, fun, peak performance, daily workout, lifting session, training day, gym motivation, edit audio, sound effect, cinematic reel, storytelling, creator tools, engagement boost, discover page",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"http://twitter.com/download/android\" rel=\"nofollow\">Twitter for Android</a>",
+      "quotes": 1,
+      "replies": 8,
+      "conversation_id": "2077805314750210262",
+      "retweets": 25,
+      "views": "7541",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "Voiceofhindus",
+        "name": "Voice of Hindus",
+        "created_at": "Sat Dec 24 05:24:19 +0000 2016",
+        "description": "We make India talk!",
+        "rest_id": "812529315095216128",
+        "followers_count": 200505,
+        "favourites_count": 131252,
+        "avatar": "https://pbs.twimg.com/profile_images/1654152542211964928/i1-iFZBO_normal.jpg",
+        "url": null,
+        "cover_image": "https://pbs.twimg.com/profile_banners/812529315095216128/1661509412",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 421,
+        "location": "New Delhi"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077805297599709184/img/--ZJ5WdC1469y59G.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077805297599709184/pl/OcP7i3XcLzTKiB91.m3u8?tag=29&v=cfc"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077805297599709184/vid/avc1/320x568/mtkD0E9sYEwG6pse.mp4?tag=29"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077805297599709184/vid/avc1/480x852/YRxs2xu9jXQgFobX.mp4?tag=29"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077805297599709184/vid/avc1/720x1280/X7XvHA6vBkaHL68x.mp4?tag=29"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 19110,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2077805297599709184"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2066809817327337530",
+      "screen_name": "gippp69",
+      "bookmarks": 108,
+      "favorites": 148,
+      "created_at": "Tue Jun 16 09:07:14 +0000 2026",
+      "text": "A 19-YEAR-OLD GUY SHOWED $1.76M IN SALES FROM YOUTUBE AUTOMATION. CLAUDE FABLE 5 CAN NOW BUILD THE VIDEO MACHINE BEHIND IT\n\nhe posted a faceless youtube dashboard with 4.87m views, 455.8k watch hours and 10.9k orders. not a random “ai side hustle” screenshot. a content system turning automated videos into traffic, leads and sales\n\nthe hard part was never uploading to youtube. the hard part was doing it every week: scripts, voiceovers, b-roll, cuts, captions, titles, thumbnails and shorts without spending 8 hours per video\n\nfable 5 changes the math. it can take 17 raw takes, read every transcript, choose the strongest delivery, write the edit list, generate captions and prepare a finished cut without premiere, davinci or capcut\n\nthe stack is simple: fable 5 for decisions, whisper for timestamps, ffmpeg for cuts, remotion for animated titles, elevenlabs for voice and higgsfield for visuals. one person becomes the whole production desk\n\nat 3 videos a week, this turns youtube automation from a messy side hustle into a repeatable pipeline. adsense comes first, then sponsors, then digital products built around the same workflow\n\nthe next youtube winners will not be the people buying faceless channel courses. it will be the people using agents to run the channel before everyone else realizes the editor became software",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        276
+      ],
+      "source": "<a href=\"http://twitter.com/download/iphone\" rel=\"nofollow\">Twitter for iPhone</a>",
+      "quotes": 1,
+      "replies": 46,
+      "conversation_id": "2066809817327337530",
+      "retweets": 10,
+      "views": "11444",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "gippp69",
+        "name": "Gipp 🦅",
+        "created_at": "Fri May 02 16:48:51 +0000 2025",
+        "description": "18 / ai workflows print money / vibe coding / dm open",
+        "rest_id": "1918346924463202304",
+        "followers_count": 8006,
+        "favourites_count": 55347,
+        "avatar": "https://pbs.twimg.com/profile_images/2027054297456750592/GyRDR4PD_normal.jpg",
+        "url": "https://t.me/GipArcAI",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1918346924463202304/1772218951",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 407,
+        "location": "AI"
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2066809141394382848/img/ACoD7L4a8Y4SwlFq.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2066809141394382848/pl/WuLgkLX9S7PSkIQo.m3u8?tag=28&v=657"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2066809141394382848/vid/avc1/320x568/Hj8_VgJSDiI2f7Dg.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2066809141394382848/vid/avc1/480x852/iat-4LMbHwHLlIwk.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2066809141394382848/vid/avc1/720x1280/7C8BQKE0ZasqEcEn.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 79931,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2066809141394382848"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2065796036015063341",
+        "bookmarks": 409,
+        "created_at": "Sat Jun 13 13:58:50 +0000 2026",
+        "favorites": 148,
+        "text": "https://t.co/nmNwaTlmEe",
+        "lang": "zxx",
+        "views": "338686",
+        "quotes": 34,
+        "replies": 28,
+        "retweets": 12,
+        "conversation_id": "2065796036015063341",
+        "author": {
+          "rest_id": "1677820368751403008",
+          "created_at": "Sat Jul 08 23:22:12 +0000 2023",
+          "name": "Shadow Nick",
+          "screen_name": "doublenickk",
+          "avatar": "https://pbs.twimg.com/profile_images/1842562391172644864/mpz7b-q8_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    },
+    {
+      "type": "tweet",
+      "tweet_id": "2077392690723885549",
+      "screen_name": "RetroChainer",
+      "bookmarks": 28,
+      "favorites": 64,
+      "created_at": "Wed Jul 15 13:59:48 +0000 2026",
+      "text": "PEOPLE THINK RIPPING WORLD CUP CLIPS IS THE $10K/MONTH PLAY. IT'S THE ONE THAT GETS YOU DEMONETIZED.\n\nthat clip in your feed: download world cup goals, run them through an ai caption remover, repost as your own. looks like free money for five days.\n\nhere's what nobody shows you. youtube scans every upload through content id. reused footage gets claimed, tracked\n\nor the rights holder just takes the ad revenue. and channels built on repetitive reused clips get denied monetization outright.\n\nthe clipping tool was never the business. the original layer is: your research, script, narration, tactics, graphics.\n\nthe play that survives the final: pick one lane and build an original football channel. new-fan explainers (what's offside, how added time works)\n\nplayer and country stories, or a tactical newsroom. no match footage needed. diagrams, stats, licensed images, your own voice.\n\nthe stack: claude runs the newsroom. one match becomes a verified research brief → one 8-minute breakdown + 5-8 shorts + five titles + thumbnails + an x post. \n\nresearch once, publish everywhere, turn the strongest reaction into tomorrow's video.\n\nthe honest math: $10k isn't five days of clips. at a ~$4 rpm (an assumption, not a promise) that's roughly 2.5m views a month. 300k views is about $1,200. it's a library that keeps earning after the trophy is lifted, not one viral short.\n\nthe uncomfortable part: the world cup doesn't hand you money. it hands you five days of borrowed attention. the channel you build with it is the asset. the clip farm is a demonetized dead end.\n\nno ripped footage, no caption-remover hack, no reused-content channel.\n\nsave this before the final, then build the thing that outlives it.",
+      "lang": "en",
+      "display_text_range": [
+        0,
+        279
+      ],
+      "source": "<a href=\"https://mobile.twitter.com\" rel=\"nofollow\">Twitter Web App</a>",
+      "quotes": 0,
+      "replies": 11,
+      "conversation_id": "2077392690723885549",
+      "retweets": 7,
+      "views": "4732",
+      "entities": {
+        "hashtags": [],
+        "symbols": [],
+        "timestamps": [],
+        "urls": [],
+        "user_mentions": []
+      },
+      "user_info": {
+        "screen_name": "RetroChainer",
+        "name": "RetroChainer",
+        "created_at": "Mon Mar 31 15:33:37 +0000 2025",
+        "description": "Prediction markets | Content creator | Researcher\n \nAll in @Polymarket",
+        "rest_id": "1906731538529820672",
+        "followers_count": 4062,
+        "favourites_count": 23330,
+        "avatar": "https://pbs.twimg.com/profile_images/2019493465285881856/tEJlNgNZ_normal.jpg",
+        "url": "http://polymarket.com/?r=RetroChainer",
+        "cover_image": "https://pbs.twimg.com/profile_banners/1906731538529820672/1770319810",
+        "verified_type": null,
+        "verified": true,
+        "friends_count": 260,
+        "location": ""
+      },
+      "media": {
+        "video": [
+          {
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2077391169625985024/img/KM1xhvXoyvavypd0.jpg",
+            "variants": [
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2077391169625985024/pl/jGkt-pe12ibJpXmH.m3u8?tag=28&v=96a"
+              },
+              {
+                "bitrate": 632000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077391169625985024/vid/avc1/320x568/YaAZHIT-VHOlQ-Sa.mp4?tag=28"
+              },
+              {
+                "bitrate": 950000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077391169625985024/vid/avc1/480x852/Lnx-GwDhBWblsrgs.mp4?tag=28"
+              },
+              {
+                "bitrate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2077391169625985024/vid/avc1/720x1280/81BQ7URMn43cBOmS.mp4?tag=28"
+              }
+            ],
+            "aspect_ratio": [
+              9,
+              16
+            ],
+            "duration": 16834,
+            "original_info": {
+              "focus_rects": [],
+              "height": 1280,
+              "width": 720
+            },
+            "id": "2077391169625985024"
+          }
+        ]
+      },
+      "quoted": {
+        "tweet_id": "2077380992424132622",
+        "bookmarks": 31,
+        "created_at": "Wed Jul 15 13:13:19 +0000 2026",
+        "favorites": 24,
+        "text": "https://t.co/WceMwJXD7d",
+        "lang": "zxx",
+        "views": "25403",
+        "quotes": 4,
+        "replies": 2,
+        "retweets": 5,
+        "conversation_id": "2077380992424132622",
+        "author": {
+          "rest_id": "1214245254217363457",
+          "created_at": "Mon Jan 06 18:00:10 +0000 2020",
+          "name": "Kiyoro",
+          "screen_name": "0xKiyoro",
+          "avatar": "https://pbs.twimg.com/profile_images/1886527034257534976/gPioSjjr_normal.jpg",
+          "blue_verified": true
+        },
+        "media": []
+      }
+    }
+  ],
+  "next_cursor": "DAACCgACHNudsNBAJxAKAAMc252w0D_Y8AgABAAAAAILAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRYzFHR2xUWmNSN1J6Ym05L1IxZ0ZKSEs3SWxCUVdBRG9jMjMyUW94b1JmeHpVdWNoTEZ3RGtITmg2bGZMVzhmVWMxMkxBTTFZaE9CelRqZWpORm1GQkhOTlVvL0xhSUZjYzFGaXJmbHRneGh6WVFWNUIxcUdVSE5YWTdOSWE0TlljMVp4azNsWmdwUnpXaVVDdmxsQmhITmE5T1ljV0VaRWNzTmV3eXRzZ2hoeldCdDFiMWdIQkhOc3RjdE9hQU04YzFyZm9DcGFRcGh6WUJNUjhWb0hmCAAGAAAAAAgABwAAAAAMAAgKAAEcrsiUFBYAOgAAAA",
+  "prev_cursor": "DAACCgACHNudsNBAJxAKAAMc252w0D_Y8AgABAAAAAELAAUAAADwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJRYzFHR2xUWmNSN1J6Ym05L1IxZ0ZKSEs3SWxCUVdBRG9jMjMyUW94b1JmeHpVdWNoTEZ3RGtITmg2bGZMVzhmVWMxMkxBTTFZaE9CelRqZWpORm1GQkhOTlVvL0xhSUZjYzFGaXJmbHRneGh6WVFWNUIxcUdVSE5YWTdOSWE0TlljMVp4azNsWmdwUnpXaVVDdmxsQmhITmE5T1ljV0VaRWNzTmV3eXRzZ2hoeldCdDFiMWdIQkhOc3RjdE9hQU04YzFyZm9DcGFRcGh6WUJNUjhWb0hmCAAGAAAAAAgABwAAAAAMAAgKAAEcrsiUFBYAOgAAAA"
+}

@@ -1,0 +1,682 @@
+[
+ {
+  "beat": {
+   "i": 0,
+   "t0": 0,
+   "t1": 5,
+   "what": "A cinematic job-interview rejection: a candidate across a desk gets the head-shake 'no', stands and walks out dejected \u2014 the sting of being turned down. Real movie scene, faces and body language carrying the rejection.",
+   "layout": "hook-split",
+   "must_be_real": true,
+   "queries": [
+    "job interview rejection scene movie",
+    "candidate rejected walks out office scene"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "XUhsNIeIgpY",
+    "title": "InterView - Attitude is everything - Film By Nithesh",
+    "start": 178.93,
+    "end": 182.52,
+    "dur": 3.59,
+    "motion": 5.739,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/job_interview_rejection_scene_movie/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/job_interview_rejection_scene_movie/cand00.jpg",
+    "query": "job interview rejection scene movie",
+    "desc": "This is a short, slightly shaky real-life video clip featuring a man standing indoors, likely in an office or home setting. There\u2019s minimal motion \u2014 the man is mostly stationary, with slight hand movements and a subtle shift in stance \u2014 suggesting a casual, unscripted moment. His face is clearly visible, showing a neutral to slightly serious expression, with direct eye contact toward the camera. He\u2019s wearing a white shirt, dark patterned vest, and jeans, holding a mug with partially visible text (\u201cAnt\u201d or \u201cAntih\u201d \u2014 likely \u201cAntih\u201d as in \u201cAntih\u201d or \u201cAntih\u201d \u2014 possibly a brand or slogan). The background includes a wooden door and a light green wall with a power outlet. The lighting is flat and ambient, consistent with real footage, not a staged movie scene or static screenshot. There\u2019s no dramatic motion or cinematic effect \u2014 it\u2019s a straightforward, unedited, real-world capture.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "XUhsNIeIgpY",
+    "title": "InterView - Attitude is everything - Film By Nithesh",
+    "start": 167.17,
+    "end": 171.8,
+    "dur": 4.63,
+    "motion": 4.829,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/job_interview_rejection_scene_movie/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/job_interview_rejection_scene_movie/cand01.jpg",
+    "query": "job interview rejection scene movie",
+    "desc": "This is a short, slightly shaky, real-life footage clip with motion blur, suggesting handheld filming. A hand is holding a black mug with the white text \u201cAttitude is Everything\u201d \u2014 the mug is in motion, being lifted or turned slightly, causing the text to blur. Behind the mug, a man in a white shirt and patterned tie is partially visible, but his face is obscured by the mug\u2019s movement and blur. His expression is not clearly visible. The scene appears to be a real, candid shot \u2014 likely a promotional or lifestyle video \u2014 with natural lighting and shallow depth of field, giving it a documentary or social media aesthetic rather than a polished movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "ns91qkOBUPU",
+    "title": "Jimothy  - The Office US",
+    "start": 13.14,
+    "end": 16.64,
+    "dur": 3.5,
+    "motion": 4.433,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/candidate_rejected_walks_out_office_scen/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/candidate_rejected_walks_out_office_scen/cand00.jpg",
+    "query": "candidate rejected walks out office scene",
+    "desc": "This is a dynamic, motion-blurred shot from a TV show, likely \u201cThe Office,\u201d capturing a character (Kate Flannery, played by Ellie Kemper) walking through an office hallway. The motion blur suggests a quick pan or dolly movement, emphasizing the character\u2019s movement forward. The main subject is a woman in a business suit, mid-stride, with a neutral to slightly smiling expression visible, though the blur slightly obscures fine details. A \u201cNO SMOKING\u201d sign is prominently visible on the wall to the left, and a lower-third graphic displays the character\u2019s name and actor. The scene has a documentary-style, real-world office feel, consistent with a sitcom, not a movie or static screenshot. The motion blur and natural lighting suggest real footage, likely from a filmed episode.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "XUhsNIeIgpY",
+    "title": "InterView - Attitude is everything - Film By Nithesh",
+    "start": 204.62,
+    "end": 208.12,
+    "dur": 3.5,
+    "motion": 1.889,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/job_interview_rejection_scene_movie/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat00/job_interview_rejection_scene_movie/cand02.jpg",
+    "query": "job interview rejection scene movie",
+    "desc": "This is real footage, likely from a dynamic, handheld-style video. There\u2019s significant motion: a man in a vest and white shirt is bending forward, pushing a dark blue office chair across a light wood conference table. His face is clearly visible \u2014 he\u2019s looking directly at the camera with a focused, slightly stern or intense expression. The shot is low-angle and slightly blurred, suggesting movement and a handheld camera. No text or headlines are visible. The setting appears to be a real office or meeting room with a whiteboard in the background. The motion is fluid and purposeful, suggesting a scene in progress rather than a static shot or scripted movie moment.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 1,
+   "t0": 7.2,
+   "t1": 10.5,
+   "what": "Real footage of Jan Koum and Brian Acton, the actual WhatsApp founders \u2014 an interview clip or archival shot of the two men. Slow push-in if the source is a still photo to give it motion.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "Jan Koum Brian Acton interview footage",
+    "WhatsApp founders documentary scene"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "udwmWw2dAsA",
+    "title": "Inspiring story behind whatsapp sucess jon koum and brain Acton ( co founder of ",
+    "start": 24.4,
+    "end": 28.73,
+    "dur": 4.33,
+    "motion": 3.844,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/WhatsApp_founders_documentary_scene/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/WhatsApp_founders_documentary_scene/cand00.jpg",
+    "query": "WhatsApp founders documentary scene",
+    "desc": "This is a dynamic, real-life video clip, likely a candid home video or short documentary-style footage, not a movie scene or static screenshot. The main subject is a baby, who is the focal point, with a wide, joyful, open-mouthed smile and expressive eyes, clearly looking at a man (partially visible on the right) who is holding and interacting with the baby. There\u2019s significant motion \u2014 the baby is slightly bouncing or shifting in the man\u2019s arms, and the man\u2019s head is tilted toward the baby, suggesting a playful, affectionate interaction. The baby\u2019s face is highly visible and expressive, with clear features like dark, slightly messy hair and bright eyes. There is no text or headline on screen \u2014 only a small \u201cITS ENTERTAINMENT\u201d watermark in the bottom right corner. The footage looks like authentic, unedited real footage, capturing a spontaneous, warm moment between a parent and child.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "8dLoRznDjdU",
+    "title": "Business Unusual, August 27th, 2020 | Brian Acton",
+    "start": 43.08,
+    "end": 46.45,
+    "dur": 3.37,
+    "motion": 3.485,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/Jan_Koum_Brian_Acton_interview_footage/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/Jan_Koum_Brian_Acton_interview_footage/cand00.jpg",
+    "query": "Jan Koum Brian Acton interview footage",
+    "desc": "This is a short, dynamic video clip that appears to be real footage, likely from a news segment or social media video, given the \u201cLinkedIn News\u201d and \u201cGetty Images\u201d watermarks. The scene is a warm, slightly blurred indoor shot of a woman and a young child (likely a mother and daughter) in a kitchen or dining area. The woman, wearing a grey t-shirt, is leaning over the child who\u2019s in a blue shirt and laughing or smiling broadly \u2014 suggesting a playful or joyful moment. There\u2019s motion in the frame \u2014 the child\u2019s head is moving, and the woman\u2019s hands are gesturing as if helping or guiding the child. The background is slightly out of focus, emphasizing the interaction. The camera is handheld or moving slightly, giving a candid, real-life feel. A text overlay at the bottom reads \u201cToday\u2019s top stories,\u201d suggesting this is a news or social media highlight. No human faces are clearly visible in a static or posed way \u2014 they are captured mid-moment, with expressions clearly visible (the child laughing, the woman smiling). The scene looks like real footage \u2014 not a movie scene or static screenshot \u2014 with natural lighting and motion suggesting a spontaneous",
+    "desc_ok": true
+   },
+   {
+    "video_id": "8dLoRznDjdU",
+    "title": "Business Unusual, August 27th, 2020 | Brian Acton",
+    "start": 121.92,
+    "end": 126.79,
+    "dur": 4.87,
+    "motion": 3.107,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/Jan_Koum_Brian_Acton_interview_footage/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/Jan_Koum_Brian_Acton_interview_footage/cand01.jpg",
+    "query": "Jan Koum Brian Acton interview footage",
+    "desc": "This is a static screenshot of a smartphone screen showing a LinkedIn messaging interface with a contact named \u201cRaine Adamu.\u201d The screen displays a conversation with multiple green message bubbles containing the text \u201cWhat better place than here? What better time than now?\u201d The interface includes a profile picture, contact info, and options to \u201cBLOCK,\u201d \u201cDELETE,\u201d or \u201cACCEPT.\u201d No motion or animation is present; it\u2019s a still image. The text \u201cLinkedIn News\u201d appears in the top-right corner, suggesting it\u2019s a news or editorial screenshot. There are no human faces or expressions visible. The image looks like a real screenshot from a video, not a movie scene or animated footage.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "8dLoRznDjdU",
+    "title": "Business Unusual, August 27th, 2020 | Brian Acton",
+    "start": 51.55,
+    "end": 56.46,
+    "dur": 4.91,
+    "motion": 3.044,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/Jan_Koum_Brian_Acton_interview_footage/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat01/Jan_Koum_Brian_Acton_interview_footage/cand02.jpg",
+    "query": "Jan Koum Brian Acton interview footage",
+    "desc": "This is a short, real-world video clip, likely a stock or news footage shot, showing a family scene at a cluttered dining table. There is minimal motion \u2014 the camera is static, but slight movement occurs as people shift slightly or glance around. The main subject is a woman with long dark hair and glasses, wearing earphones, seated at the table with a laptop and phone, appearing focused and slightly distracted. She\u2019s looking down at her phone, with a neutral or mildly preoccupied expression. A young girl in a pink shirt is seated to her left, also focused on a laptop or book, with her back to the camera. The scene is cluttered with papers, notebooks, and a green mug. Text overlays appear in the top right (\u201cLinkedIn News\u201d) and bottom left (\u201cToday\u2019s top stories\u201d), suggesting it\u2019s a news or media segment. The lighting is natural and the environment looks like a lived-in home, not a staged movie scene or static screenshot \u2014 it\u2019s authentic, real footage with a documentary or newsroom feel.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 2,
+   "t0": 13.1,
+   "t1": 16,
+   "what": "A rejection landing: a screen-recording of a 'We regret to inform you / not moving forward' rejection email scrolling in, or the Facebook HQ thumbs-up sign \u2014 the door closing on them.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "job rejection email screen recording",
+    "Facebook headquarters sign entrance footage"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "Z-pT0XDYvDM",
+    "title": "Inside Google's Massive Headquarters",
+    "start": 166.93,
+    "end": 168.9,
+    "dur": 1.97,
+    "motion": 5.789,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/Facebook_headquarters_sign_entrance_foot/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/Facebook_headquarters_sign_entrance_foot/cand00.jpg",
+    "query": "Facebook headquarters sign entrance footage",
+    "desc": "This is real footage, likely a handheld or slightly shaky shot from a public outdoor space, possibly a tech company\u2019s campus or a themed park. There\u2019s moderate motion \u2014 the camera pans slightly to the right, revealing a large, stylized Android mascot (green, with a candy-filled transparent torso) standing beside a smaller one. A person in a dark jacket walks in the background, and a child\u2019s hand briefly appears in the foreground holding a white object (perhaps a phone or toy). The scene is bright and sunny, with a gravel ground and modern buildings in the background. No human face or expression is clearly visible \u2014 only the back of a person\u2019s head and a child\u2019s hand. No text or headlines appear on screen. The motion is natural and unscripted, suggesting authentic real-world footage.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "Z-pT0XDYvDM",
+    "title": "Inside Google's Massive Headquarters",
+    "start": 209.38,
+    "end": 213.81,
+    "dur": 4.43,
+    "motion": 5.23,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/Facebook_headquarters_sign_entrance_foot/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/Facebook_headquarters_sign_entrance_foot/cand01.jpg",
+    "query": "Facebook headquarters sign entrance footage",
+    "desc": "This is a dynamic aerial drone shot, panning slowly across a modern campus with numerous buildings featuring extensive solar panel arrays on their roofs. The camera moves smoothly from left to right, revealing the layout of the complex, including parking lots, walkways, and green spaces. There is no discernible human face or expression visible; the focus is entirely on the architecture and the environment. No text or headlines appear on screen. The footage is clearly real-world aerial photography, not a movie scene or screenshot, with natural lighting and realistic textures and shadows. The motion is continuous and fluid, emphasizing the scale and design of the solar-powered campus.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "Z-pT0XDYvDM",
+    "title": "Inside Google's Massive Headquarters",
+    "start": 13.88,
+    "end": 18.59,
+    "dur": 4.71,
+    "motion": 4.858,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/Facebook_headquarters_sign_entrance_foot/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/Facebook_headquarters_sign_entrance_foot/cand02.jpg",
+    "query": "Facebook headquarters sign entrance footage",
+    "desc": "This is a dynamic, low-angle drone shot of a modern architectural complex under a clear blue sky. The camera moves forward along a paved pathway, smoothly gliding past curved, glass-and-steel buildings with minimalist design. There\u2019s minimal human presence \u2014 a few people are visible in the distance, but no faces are clearly discernible. No text or headlines appear on screen. The footage looks like authentic real-world drone footage, not a movie scene or static screenshot, with natural lighting and motion that suggests a cinematic aerial tour. The movement is fluid and continuous, emphasizing the architecture\u2019s sleek lines and the surrounding landscaped walkways.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "_zkmdg5iWKE",
+    "title": "How to ACE Your Recruiter Phone Screen Interview (Prep Fast, Answer Smart, Win t",
+    "start": 66.4,
+    "end": 70.37,
+    "dur": 3.97,
+    "motion": 1.849,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/job_rejection_email_screen_recording/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat02/job_rejection_email_screen_recording/cand00.jpg",
+    "query": "job rejection email screen recording",
+    "desc": "This is a dynamic, real-time video clip, likely from a vlog or instructional video. The main subject is a young man with glasses and a white polo shirt, speaking directly to the camera with subtle facial expressions and slight hand gestures \u2014 his mouth moves as he speaks, and his gaze remains fixed on the viewer. There\u2019s minimal motion in the background, which appears to be a modern indoor setting with soft lighting and a blurred environment, suggesting a stable, handheld or webcam shot. The video has a split-screen layout: on the left, a black background with white text reading \u201cBefore The Call: Mindset & Intro,\u201d which remains static throughout the clip. The overall look is authentic, unpolished, and clearly real footage \u2014 not a movie scene or static screenshot \u2014 with natural lighting and slight camera movement or shake consistent with a personal video recording.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 3,
+   "t0": 20,
+   "t1": 23.4,
+   "what": "Two founders building late at night \u2014 hunched over laptops in a dim room, code and focus, the startup grind moment. Cinematic, moving, driven.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "startup founders coding late night scene",
+    "two men building app laptop cinematic b roll"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "LxoPF_ppN_g",
+    "title": "Late Night Grind Building My Startup 100xSolutions.in | Life After IITian Tag (L",
+    "start": 170.5,
+    "end": 173.6,
+    "dur": 3.1,
+    "motion": 5.69,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/startup_founders_coding_late_night_scene/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/startup_founders_coding_late_night_scene/cand00.jpg",
+    "query": "startup founders coding late night scene",
+    "desc": "This is real, handheld footage with noticeable motion blur and shaky camera movement, capturing a person\u2019s hands in the act of pouring a dark liquid\u2014likely soda\u2014from a bottle into a yellow and red snack box. The scene is set on a white, wrinkled surface, possibly a bed or table, with crumpled snack wrappers and a yellow box visible. There is no visible face or expression, as the camera focuses solely on the hands and objects. No text or clear headliners are legible on screen. The video has the authentic, unpolished feel of a casual, real-life vlog or social media clip, not a scripted movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "LxoPF_ppN_g",
+    "title": "Late Night Grind Building My Startup 100xSolutions.in | Life After IITian Tag (L",
+    "start": 158.73,
+    "end": 162.17,
+    "dur": 3.44,
+    "motion": 5.651,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/startup_founders_coding_late_night_scene/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/startup_founders_coding_late_night_scene/cand01.jpg",
+    "query": "startup founders coding late night scene",
+    "desc": "This is real, handheld footage with noticeable motion blur and shaky camera movement, suggesting a casual, unscripted moment. A hand holds a smartphone displaying a dark-themed screen with text and icons (including \u201c2:01\u201d and \u201cFBEU\u201d \u2014 likely a music or streaming app), while the background shows a crumpled white fabric (perhaps a bedsheet) and a yellow-and-white patterned object, possibly a snack bag or packaging. There is no visible face or expression of a person \u2014 only the hand and phone are in focus. The text on the phone screen is partially legible but not clear enough to be read in detail. The scene has a documentary or vlog feel, not staged or cinematic, with natural lighting and spontaneous movement.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "LxoPF_ppN_g",
+    "title": "Late Night Grind Building My Startup 100xSolutions.in | Life After IITian Tag (L",
+    "start": 197.03,
+    "end": 201.13,
+    "dur": 4.1,
+    "motion": 5.045,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/startup_founders_coding_late_night_scene/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/startup_founders_coding_late_night_scene/cand02.jpg",
+    "query": "startup founders coding late night scene",
+    "desc": "This is a dynamic, real-time video clip from a social media platform (likely YouTube Shorts) showing a live or recently recorded interview. The main subject is a man in a white shirt holding a small black device (possibly a camera or phone) and gesturing toward another man in a black shirt with \u201c2929\u201d on his sleeve. The man in black is seated, and the interviewer appears to be asking him a question \u2014 the on-screen text reads \u201c57 years old today\u201d and \u201cIf me and you died tomorrow,\u201d indicating a humorous or dramatic moment. The background is a green wall with a \u201cBuckhead\u201d sign, suggesting a location in Atlanta. There\u2019s minimal motion \u2014 the camera is mostly static, capturing the two men in a medium shot \u2014 but the interviewer\u2019s hand gestures and the slight head movement of the interviewee suggest live interaction. A human face is partially visible on the man in black, but it\u2019s not clearly detailed due to angle and lighting. The text on screen is prominent and includes the channel name \u201cSchool of Hard Knocks,\u201d the video title \u201cAsking Atlanta Billionaires How They Got Rich!\u201d, and social media engagement metrics. The",
+    "desc_ok": true
+   },
+   {
+    "video_id": "SR__amDl1c8",
+    "title": "2 AM COFFEE - A short film | Sony FX3 | 4K",
+    "start": 39.71,
+    "end": 42.54,
+    "dur": 2.83,
+    "motion": 4.305,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/two_men_building_app_laptop_cinematic_b_/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat03/two_men_building_app_laptop_cinematic_b_/cand00.jpg",
+    "query": "two men building app laptop cinematic b roll",
+    "desc": "This is a dynamic, real-time shot of a person walking briskly through a brightly lit supermarket aisle, likely a movie scene. The camera follows the subject from a side profile as they move forward, with motion blur indicating speed and a handheld or tracking shot. The subject is a young man with dark hair, wearing a brown jacket, and his face is partially visible in profile \u2014 neutral or focused expression, not clearly emotive. Heavy motion blur dominates the foreground and background, with shelves, refrigerated sections, and signage blurred due to the movement. Text is visible on overhead signs: \u201cbeer,\u201d \u201cICE COLD,\u201d \u201cGET OUR ICE COLD COORS LIGHT HERE!\u201d, and \u201cCoca-Cola\u201d branding on a red cart in the foreground. The lighting is artificial, fluorescent, and the environment is a realistic supermarket with product displays and coolers. It looks like real footage, possibly from a cinematic production, not a static screenshot or stylized animation.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 4,
+   "t0": 28.4,
+   "t1": 31.6,
+   "what": "A phone screen-recording of an app absolutely drowning in ads \u2014 full-screen popup, banner, an interstitial the user frantically taps the X on while more keep appearing. Annoying, chaotic.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "mobile app full of ads popup screen recording",
+    "annoying app ads spam phone screen recording"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "bN_e8O4pEVQ",
+    "title": "How To Stop Ads On Android Phone [Easy Method] Tamil!",
+    "start": 55.43,
+    "end": 60.43,
+    "dur": 5.0,
+    "motion": 8.039,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/mobile_app_full_of_ads_popup_screen_reco/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/mobile_app_full_of_ads_popup_screen_reco/cand00.jpg",
+    "query": "mobile app full of ads popup screen recording",
+    "desc": "This is a static, high-quality screenshot-style image, not a video clip with motion. There is no movement or animation \u2014 the frame shows a laptop and a smartphone, both displaying the Google homepage, with no changes or transitions. The main subject is the Google homepage interface across two devices, emphasizing cross-platform consistency. No human faces or expressions are visible. The text includes the \u201cGoogle\u201d logo and the search bar, with no dynamic headlines or changing text. The image looks like a professional, clean promotional screenshot or a static graphic used for a product demonstration, not real footage or a movie scene.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "bN_e8O4pEVQ",
+    "title": "How To Stop Ads On Android Phone [Easy Method] Tamil!",
+    "start": 143.93,
+    "end": 148.4,
+    "dur": 4.47,
+    "motion": 3.838,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/mobile_app_full_of_ads_popup_screen_reco/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/mobile_app_full_of_ads_popup_screen_reco/cand01.jpg",
+    "query": "mobile app full of ads popup screen recording",
+    "desc": "This is a dynamic, real-time video clip of a smartphone screen held in a hand, showing an app uninstalls confirmation dialog. The phone\u2019s screen is in focus, displaying a pop-up warning: \u201cUninstall now? Uninstalling will remove all app data.\u201d with \u201cOK\u201d and \u201cCancel\u201d buttons. The background is blurred, revealing a dimly lit room with green and red ambient lighting, suggesting a real-world environment. The phone is slightly tilted and handheld, with subtle motion blur indicating a handheld shot. There is no human face visible \u2014 only a hand holding the device. The text on screen is crisp and legible, including \u201cNotifications,\u201d \u201cBattery saver,\u201d and \u201cMIUI Battery saver.\u201d The video looks like authentic real footage, not a static screenshot or movie scene, with natural handheld camera movement and ambient lighting.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "bN_e8O4pEVQ",
+    "title": "How To Stop Ads On Android Phone [Easy Method] Tamil!",
+    "start": 87.6,
+    "end": 91.83,
+    "dur": 4.23,
+    "motion": 3.824,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/mobile_app_full_of_ads_popup_screen_reco/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/mobile_app_full_of_ads_popup_screen_reco/cand02.jpg",
+    "query": "mobile app full of ads popup screen recording",
+    "desc": "This is a dynamic, real-world video clip showing a close-up of a person\u2019s hand holding a smartphone. The phone\u2019s screen displays the \u201cSettings\u201d menu, with the user\u2019s finger hovering or tapping near the \u201cNetwork & internet\u201d option \u2014 suggesting interaction or navigation. There\u2019s minimal motion, primarily the slight tilt or swipe of the phone as it\u2019s held, with a shallow depth of field that blurs the background (green and orange ambient lighting, framed pictures). No human face or expression is visible \u2014 only a hand and the device. The text \u201cSettings\u201d and menu items like \u201cNetwork & internet,\u201d \u201cConnected devices,\u201d and \u201cApps\u201d are clearly legible on the screen. The lighting and shallow focus suggest a professional, real-time shot \u2014 likely a tech review or tutorial \u2014 not a static screenshot or cinematic movie scene. It looks like authentic real footage, possibly captured with a smartphone or DSLR.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "L9HoHZVn2bc",
+    "title": "Take Back Your Screen! Remove Annoying Ads in Apps on Your Samsung Galaxy S3 [Ho",
+    "start": 133.87,
+    "end": 137.2,
+    "dur": 3.33,
+    "motion": 0.856,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/annoying_app_ads_spam_phone_screen_recor/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat04/annoying_app_ads_spam_phone_screen_recor/cand00.jpg",
+    "query": "annoying app ads spam phone screen recording",
+    "desc": "This is a static, real-life footage shot of a person\u2019s hand holding a white Samsung smartphone on a wooden surface. The phone\u2019s screen is brightly lit, displaying the Samsung logo and \u201cReimagine Possible\u201d (likely a typo for \u201cRethink Possible\u201d) with a blue circular graphic beneath it. There is minimal motion\u2014only slight hand movement as the phone is held steady. No human face or expression is visible, as the focus is on the hand and phone. The lighting is consistent and natural, suggesting a real-world environment, not a staged movie scene or edited screenshot. The video appears to be a real, unedited clip, possibly from a product review or unboxing.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 5,
+   "t0": 37.8,
+   "t1": 41.5,
+   "what": "A real screen-recording of WhatsApp's phone-number signup actually happening \u2014 typing the number, the OTP verifying, chats appearing. The whole 'just a phone number' login in motion.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "WhatsApp phone number signup screen recording",
+    "WhatsApp setup verify number OTP screen recording"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "nwGrBPrrf58",
+    "title": "WhatsApp Verification Code Problem 2026  | Whatsapp OTP Verification code proble",
+    "start": 53.6,
+    "end": 57.1,
+    "dur": 3.5,
+    "motion": 3.038,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_setup_verify_number_OTP_screen_/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_setup_verify_number_OTP_screen_/cand00.jpg",
+    "query": "WhatsApp setup verify number OTP screen recording",
+    "desc": "This is real, handheld footage with noticeable motion \u2014 a person\u2019s hands are actively interacting with a smartphone screen placed on green grass. The main subject is the phone\u2019s screen, which displays a \u201cVerifying your number\u201d interface with a 6-digit code entry field and a numeric keypad. The user\u2019s fingers are tapping and swiping, suggesting active input or navigation. Text on screen includes \u201cPaste,\u201d \u201cSelect All,\u201d \u201cEnter 6-digit code,\u201d and \u201cDidn\u2019t receive code?\u201d \u2014 all clearly legible. There is no visible human face or expression since the camera focuses on the phone and hands. The video has a natural, unpolished feel, consistent with a real-time user action shot rather than a staged movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "C4STqEB5MDc",
+    "title": "How to Record WhatsApp Video Call With Audio",
+    "start": 3.07,
+    "end": 6.31,
+    "dur": 3.24,
+    "motion": 2.121,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_phone_number_signup_screen_reco/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_phone_number_signup_screen_reco/cand00.jpg",
+    "query": "WhatsApp phone number signup screen recording",
+    "desc": "This is a single, static shot of five friends laughing and socializing around a wooden table outdoors, likely on a rooftop patio, with drinks and a smartphone in front of them. There is minimal motion \u2014 the friends are mostly smiling and looking at the phone, with slight head movements and subtle gestures. The main subjects are the group of friends, with clear, expressive faces: one woman in a pink shirt laughs with her mouth open, another woman in a lavender top leans in with a smile, and a man in the center beams with his hand raised. The text \u201cFamily Members\u201d is overlaid in white, centered on the screen, suggesting a mislabeled or ironic caption. The scene looks like real, candid footage \u2014 natural lighting, authentic expressions, and a slightly grainy, cinematic quality \u2014 not a static screenshot or a movie scene, but a real-life, unscripted moment captured with a handheld or steady cam feel.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "C4STqEB5MDc",
+    "title": "How to Record WhatsApp Video Call With Audio",
+    "start": 0.0,
+    "end": 3.07,
+    "dur": 3.07,
+    "motion": 0.979,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_phone_number_signup_screen_reco/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_phone_number_signup_screen_reco/cand01.jpg",
+    "query": "WhatsApp phone number signup screen recording",
+    "desc": "This is a stylized, composite video frame that looks like a cinematic or promotional clip rather than real footage. The main subject is a woman with blonde hair, wearing a white shirt, looking down at her phone with a focused or concerned expression \u2014 she\u2019s in a dimly lit, blurred background suggesting a caf\u00e9 or restaurant. The motion is minimal; the woman is mostly static, holding her phone. A prominent, animated graphic overlay shows a WhatsApp video call interface with a cartoon avatar of a man (labeled \u201cBON SMITH\u201d) and the text \u201cWith Audio\u201d beneath it \u2014 this is clearly a graphic element, not a real person. The frame includes a camera overlay with a timer (00:00:01:14), a red \u201cREC\u201d indicator, and a battery icon \u2014 suggesting this is a video recording interface, adding to the cinematic feel. The overall look is not a real-life capture but a designed, edited scene, likely for a tutorial or advertisement, with motion minimal and the focus split between the real person and the animated UI. No other text or headlines are visible beyond the WhatsApp interface.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "44Sbe4NpIgA",
+    "title": "How to record Whatsapp Calls | Whatsapp Call Recording",
+    "start": 0.0,
+    "end": 4.2,
+    "dur": 4.2,
+    "motion": 0.96,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_phone_number_signup_screen_reco/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat05/WhatsApp_phone_number_signup_screen_reco/cand02.jpg",
+    "query": "WhatsApp phone number signup screen recording",
+    "desc": "This is a static screenshot, not a video clip, showing a smartphone screen with the WhatsApp app open during an active call. The main subject is the phone\u2019s interface, displaying an ongoing call to \u201cOffice\u201d with a circular user avatar and a call timer at 0:00. The screen is centered on a light blue background, and a small \u201cKnow How\u201d logo appears in the top-right corner. There is no motion, no human face or expression visible, and no dynamic elements \u2014 it\u2019s a single, frozen frame. The text includes \u201cEnd-to-end encrypted,\u201d the contact name \u201cOffice,\u201d and timestamps like \u201c8 September, 11:48.\u201d The visual style is clean, digital, and appears to be a tutorial screenshot rather than real footage or a movie scene.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 6,
+   "t0": 48.6,
+   "t1": 52.2,
+   "what": "End-to-end encryption in motion: a padlock animation sealing a chat, or a WhatsApp conversation with the yellow 'Messages are end-to-end encrypted' banner appearing as a message sends and locks.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "end to end encryption lock animation motion graphics",
+    "WhatsApp end to end encrypted message screen recording"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "Oi3TvVSLgww",
+    "title": "WhatsApp Video Call End-to-end encrypted 2023 | WhatsApp Video Call Screen Shari",
+    "start": 16.8,
+    "end": 20.65,
+    "dur": 3.85,
+    "motion": 1.533,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/WhatsApp_end_to_end_encrypted_message_sc/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/WhatsApp_end_to_end_encrypted_message_sc/cand00.jpg",
+    "query": "WhatsApp end to end encrypted message screen recording",
+    "desc": "This is a dynamic, real-time video clip of a man in a home office or studio setting, likely a tech reviewer or vlogger. He is seated in a black office chair, wearing a striped sweater, and actively gesturing with his hands while holding a blue smartphone \u2014 suggesting he\u2019s explaining or reacting to something on the device. His face is clearly visible, with expressive, animated features \u2014 he\u2019s mid-speech, possibly emphasizing a point or reacting to content on his phone, with his mouth open and eyes focused forward. There\u2019s moderate motion: his hands are in motion (gesturing and holding the phone), and his head and facial expressions shift slightly across frames. The background includes a textured wall with yellow shelving holding plants and tech items, a laptop, and framed certificates \u2014 all static, suggesting a controlled, real-world environment. No text or headlines are visible on screen. The lighting is bright and consistent, and the scene looks like authentic, real-life footage \u2014 not a movie scene or static screenshot \u2014 capturing a natural, live-action moment with subtle camera movement (likely a handheld or tripod shot with slight zoom or pan).",
+    "desc_ok": true
+   },
+   {
+    "video_id": "Oi3TvVSLgww",
+    "title": "WhatsApp Video Call End-to-end encrypted 2023 | WhatsApp Video Call Screen Shari",
+    "start": 11.2,
+    "end": 15.05,
+    "dur": 3.85,
+    "motion": 1.347,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/WhatsApp_end_to_end_encrypted_message_sc/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/WhatsApp_end_to_end_encrypted_message_sc/cand01.jpg",
+    "query": "WhatsApp end to end encrypted message screen recording",
+    "desc": "This is a dynamic, real-time video clip of a man in a medium close-up shot, seated in a black office chair and speaking directly to the camera. He\u2019s holding a blue smartphone in one hand and gesturing with the other, indicating he\u2019s explaining or reviewing something \u2014 likely tech-related given the context of the phone and his setup. His face is clearly visible, showing animated expression \u2014 mouth open mid-sentence, eyes engaged \u2014 suggesting he\u2019s in the middle of a passionate or detailed explanation. There\u2019s minimal motion beyond his hand gestures and slight head movement; the background remains static, with a gray wall, yellow shelving units displaying small plants and tech gadgets, and a desk with a water bottle and laptop. No text or headliners are visible on screen. The lighting is bright and even, consistent with a professional or vlogger setup, and the image quality and composition suggest this is authentic real footage \u2014 likely a tech review or unboxing video \u2014 not a movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "Oi3TvVSLgww",
+    "title": "WhatsApp Video Call End-to-end encrypted 2023 | WhatsApp Video Call Screen Shari",
+    "start": 50.4,
+    "end": 54.25,
+    "dur": 3.85,
+    "motion": 1.271,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/WhatsApp_end_to_end_encrypted_message_sc/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/WhatsApp_end_to_end_encrypted_message_sc/cand02.jpg",
+    "query": "WhatsApp end to end encrypted message screen recording",
+    "desc": "This is a dynamic, real-time video clip, likely from a vlog or tech review, featuring a man in a medium close-up shot. He\u2019s seated in a black office chair, holding a blue smartphone in one hand while gesturing with the other, suggesting he\u2019s explaining or reacting to content on the phone. His face is clearly visible \u2014 he\u2019s mid-speech with expressive eyes and mouth, indicating active engagement. There\u2019s minimal background motion, but the environment \u2014 a desk with a laptop, water bottle, and decorative yellow shelving \u2014 remains static. No text or headlines are visible on screen. The lighting and composition are naturalistic, with a slightly informal, authentic feel, suggesting this is real footage from a live stream or video blog rather than a scripted movie scene or static screenshot. The camera is steady, capturing the subject\u2019s movement and facial expressions clearly.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "DG1uUrNkyzk",
+    "title": "Introducing Ring Video End-to-End Encryption (E2EE) | Smart Home Security",
+    "start": 61.39,
+    "end": 63.81,
+    "dur": 2.42,
+    "motion": 0.258,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/end_to_end_encryption_lock_animation_mot/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat06/end_to_end_encryption_lock_animation_mot/cand00.jpg",
+    "query": "end to end encryption lock animation motion graphics",
+    "desc": "This is a static, stylized promotional graphic for Ring, not a video clip with motion. The frame features a bright blue background with the Ring logo \u2014 \u201cring\u201d in white lowercase letters, with the tagline \u201cAlways home.\u201d beneath it \u2014 centered and unchanging. Behind the logo, a subtle, repeating pattern of minimalist, black-and-white house icons arranged in a circular, tiled layout, with some icons highlighted by light blue circles. There is no movement, no human faces, and no indication of real footage or movie scene \u2014 it\u2019s a clean, animated graphic design, likely a static brand identity shot or a still from a commercial. The overall aesthetic is modern, corporate, and non-dynamic.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 7,
+   "t0": 60,
+   "t1": 63.5,
+   "what": "The real 2014 news moment: 'Facebook to acquire WhatsApp for $19 billion' headline slamming in on a news broadcast or ticker, with motion/zoom. The world reacting to the deal.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "Facebook acquires WhatsApp 19 billion news broadcast footage",
+    "WhatsApp acquisition 2014 news report footage"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "vgoctV4AcNw",
+    "title": "Zuckerberg on WhatsApp acquisition",
+    "start": 105.61,
+    "end": 110.08,
+    "dur": 4.47,
+    "motion": 7.3,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/WhatsApp_acquisition_2014_news_report_fo/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/WhatsApp_acquisition_2014_news_report_fo/cand00.jpg",
+    "query": "WhatsApp acquisition 2014 news report footage",
+    "desc": "This is a static screenshot, not a video clip with motion. The frame shows a close-up of a smartphone, likely an iPhone, with a green border, displaying the WhatsApp chat interface. The screen shows a list of chats with timestamps and contact names like \u201cWhitmans Chat\u201d and \u201cTeam Zissou.\u201d Above the phone, against a dark teal background, the text \u201cSimple. Personal. Real time messaging.\u201d is visible. A watermark \u201cCNNMoney\u201d and \u201cCOURTESY WHATSAPP\u201d appear in the corner. No human face or expression is visible \u2014 the image is entirely focused on the phone\u2019s screen and the accompanying text. There is no motion, no camera movement, and no dynamic elements \u2014 it\u2019s a still image, likely from a promotional or informational video, designed to showcase the WhatsApp app\u2019s interface.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "p8yyNOtJ3kw",
+    "title": "Is WhatsApp, Facebook\u2019s Biggest Acquisition, Paying Off A Decade Later?",
+    "start": 145.02,
+    "end": 147.61,
+    "dur": 2.59,
+    "motion": 3.247,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/WhatsApp_acquisition_2014_news_report_fo/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/WhatsApp_acquisition_2014_news_report_fo/cand01.jpg",
+    "query": "WhatsApp acquisition 2014 news report footage",
+    "desc": "This is a close-up, real-world footage shot by a camera, likely a news segment from CNBC (as indicated by the logo in the top right corner). The main subject is a pair of hands holding and manipulating a rugged, black-cased smartphone \u2014 possibly a device designed for durability or a specific use case \u2014 with fingers swiping or tapping on its screen. There\u2019s subtle motion as the hands adjust the phone\u2019s position, and the screen flickers slightly, suggesting interaction with the device. The shot is dynamic but tightly framed, focusing on the tactile interaction with the phone. No human face or expression is visible \u2014 only the hands and the device. There is no text or headline on screen beyond the CNBC logo, which is a static graphic. The footage looks like authentic, real-time news or documentary-style video, not a movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "p8yyNOtJ3kw",
+    "title": "Is WhatsApp, Facebook\u2019s Biggest Acquisition, Paying Off A Decade Later?",
+    "start": 12.26,
+    "end": 16.52,
+    "dur": 4.26,
+    "motion": 2.813,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/WhatsApp_acquisition_2014_news_report_fo/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/WhatsApp_acquisition_2014_news_report_fo/cand02.jpg",
+    "query": "WhatsApp acquisition 2014 news report footage",
+    "desc": "This is a dynamic, real-world video clip, likely from a CNBC news segment, showing a close-up of a person\u2019s hands interacting with a smartphone. The motion is subtle \u2014 fingers are actively typing on the keyboard, and the screen\u2019s interface (with a messaging app and time-stamped photos) is slightly blurred due to the motion of the phone and fingers. The main subject is the smartphone, with the user\u2019s hands partially visible, wearing a patterned garment. No human face or expression is visible. Two large, bold yellow text overlays dominate the frame: \u201c100 billion+\u201d and \u201c97 billion+\u201d, likely indicating social media engagement metrics. The video looks like authentic real footage, not a movie scene or static screenshot, with natural lighting and motion blur that conveys real-time interaction. The CNBC logo and \u201cSource: Demand Sage\u201d text confirm it\u2019s a news broadcast.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "C_9H_qcukHs",
+    "title": "Facebook pushes mobile with $19-billion WhatsApp acquisition",
+    "start": 17.15,
+    "end": 19.79,
+    "dur": 2.64,
+    "motion": 1.414,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/Facebook_acquires_WhatsApp_19_billion_ne/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat07/Facebook_acquires_WhatsApp_19_billion_ne/cand00.jpg",
+    "query": "Facebook acquires WhatsApp 19 billion news broadcast footage",
+    "desc": "This is a dynamic, real-world video clip, likely from a live product launch or presentation. A man\u2014clearly Mark Zuckerberg\u2014stands on a dimly lit stage with a blue curtain backdrop, gesturing with his hands as he speaks. His face is visible in profile, showing a focused, engaged expression with a slight smile, suggesting he\u2019s in the midst of a passionate delivery. Behind him, a large screen displays a smartphone interface with the WhatsApp logo and text reading \u201cWhatsApp :: Home\u201d and \u201cwhatsapp.com/dl/\u201d, indicating he\u2019s presenting the app. There\u2019s minimal motion\u2014Zuckerberg is slightly shifting his stance and gesturing\u2014but the scene is alive with presentation energy. The video looks like authentic, unedited live footage, not a movie scene or static screenshot, with natural lighting and real-time movement.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 8,
+   "t0": 70.5,
+   "t1": 74,
+   "what": "A cinematic triumph beat for 'ahead of 95%' \u2014 a lone figure cresting a summit at sunrise / arms raised, or an athlete breaking away from the pack ahead of everyone. Motion, victory, momentum.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "runner ahead of pack finish line cinematic footage",
+    "person reaching mountain summit sunrise cinematic"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "m0gxOH2OTn0",
+    "title": "New York City Marathon Inspiration Video",
+    "start": 235.77,
+    "end": 240.01,
+    "dur": 4.24,
+    "motion": 4.883,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/runner_ahead_of_pack_finish_line_cinemat/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/runner_ahead_of_pack_finish_line_cinemat/cand00.jpg",
+    "query": "runner ahead of pack finish line cinematic footage",
+    "desc": "This is real footage, likely from a live-action sports event, capturing a dynamic, fast-moving marathon scene. There is significant motion throughout \u2014 runners are in motion, blurred by the camera\u2019s movement, suggesting a handheld, shaky shot following the action. The main subject is a male runner in a black shirt with a visible race bib (number 7-007, featuring \u201cING\u201d branding), wearing white earbuds; his face is clearly visible, showing a focused, strained expression as he runs. Other runners are blurred in the background, some wearing bright colors and caps. Text on the bib is legible, confirming it\u2019s a real race (ING Amsterdam Marathon). The scene feels authentic and unscripted, with natural lighting and motion blur indicating a real-time, energetic event rather than a staged movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "m0gxOH2OTn0",
+    "title": "New York City Marathon Inspiration Video",
+    "start": 110.91,
+    "end": 114.45,
+    "dur": 3.54,
+    "motion": 4.486,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/runner_ahead_of_pack_finish_line_cinemat/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/runner_ahead_of_pack_finish_line_cinemat/cand01.jpg",
+    "query": "runner ahead of pack finish line cinematic footage",
+    "desc": "This is dynamic, real-world footage captured with a wide-angle, possibly fisheye lens, likely from a head-mounted camera during a marathon or large-scale public event. The scene is in motion \u2014 a crowd of runners and spectators is moving forward across a bridge, with the camera operator walking or running alongside them. There\u2019s a lot of motion blur and movement across the frame, with runners in varied motion and the bridge\u2019s steel structure creating a sense of speed and scale. A woman\u2019s face is clearly visible in the foreground, turned slightly away from the camera, with a neutral or focused expression, suggesting she\u2019s engaged in the event. No text or headlines are visible on screen. The lighting is bright, sunlit, and the background shows a city skyline, reinforcing the real-world, documentary feel of the footage \u2014 it looks like authentic, unscripted real footage rather than a movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "m0gxOH2OTn0",
+    "title": "New York City Marathon Inspiration Video",
+    "start": 214.58,
+    "end": 219.69,
+    "dur": 5.11,
+    "motion": 4.296,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/runner_ahead_of_pack_finish_line_cinemat/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/runner_ahead_of_pack_finish_line_cinemat/cand02.jpg",
+    "query": "runner ahead of pack finish line cinematic footage",
+    "desc": "This is real, dynamic footage of a marathon race, likely captured with a handheld camera during the event. The scene is in motion, with runners in the foreground sprinting forward \u2014 the central figure in a red tank top (with bib #11-565) is clearly the main subject, leaning forward with intense focus. His face is partially visible, showing exertion and determination, though slightly blurred due to motion. To his left and right are other runners, also in motion, with one wearing a blue \"ITALIA\" shirt. The background shows spectators and a blue barrier, slightly out of focus. Multiple text elements are visible: race bib numbers (e.g., 9-010, 11-565, 11-395), the \u201cING\u201d sponsor logo, and \u201cTHE MARATHON\u201d text on the barrier. The image has the authentic, slightly shaky quality of live event footage, not a movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "wINbGTAalxw",
+    "title": "Man On Top Of Snowy Mountain Peak At Sunset Business Achievement Concept Aerial ",
+    "start": 5.5,
+    "end": 9.25,
+    "dur": 3.75,
+    "motion": 3.61,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/person_reaching_mountain_summit_sunrise_/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat08/person_reaching_mountain_summit_sunrise_/cand00.jpg",
+    "query": "person reaching mountain summit sunrise cinematic",
+    "desc": "This is a static, wide-angle aerial shot of a snow-covered mountain peak at sunrise or sunset, with a wooden cross and a lone figure standing atop the rocky summit. There is no discernible motion\u2014no panning, zooming, or movement of the subject or camera\u2014suggesting a still drone shot or stabilized aerial frame. The main subject is the solitary figure and the cross, both stationary against the vast, sunlit mountain range. No human face or expression is visible, as the figure is too distant and backlit. A prominent \u201cCLEVER STOCK\u201d watermark with a circular logo is overlaid in the center, indicating this is a stock video frame, not a cinematic or real footage scene. The lighting and composition suggest a professionally shot, real-world landscape, likely a drone video, but the presence of the watermark and lack of motion imply it\u2019s a stock image or clip, not a dynamic movie scene.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 9,
+   "t0": 79.8,
+   "t1": 83,
+   "what": "A focused, controlled moment for 'focus on what you can control' \u2014 an athlete or artist in deep, calm concentration locking in before the moment (a shooter steadying aim, a fighter breathing, hands settling). Intense, deliberate.",
+   "layout": "center-card",
+   "must_be_real": true,
+   "queries": [
+    "athlete deep focus concentration cinematic slow motion",
+    "person locking in focused before moment film scene"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "dfGYZMXUvnQ",
+    "title": "\"We're a team. One person struggles, we all struggle\" | Coach Carter | CLIP",
+    "start": 191.23,
+    "end": 196.2,
+    "dur": 4.97,
+    "motion": 5.523,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/person_locking_in_focused_before_moment_/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/person_locking_in_focused_before_moment_/cand00.jpg",
+    "query": "person locking in focused before moment film scene",
+    "desc": "This is a dynamic, motion-blurred video clip of a group of men running along a coastal path during twilight. The motion is high-energy and continuous, with runners in mid-stride, creating a sense of speed and movement. The main subject is the group of runners, captured as silhouettes against a vibrant, colorful sky transitioning from pink to blue. No human faces or expressions are clearly visible due to the backlighting and motion blur. The video features a repeating \u201cB\u201d logo in the top-left corner, suggesting it\u2019s from a broadcast or media outlet. The footage looks like real, handheld or action-captured video \u2014 not a static screenshot or polished movie scene \u2014 with natural lighting and motion blur indicating real-time movement. There is no text or headline on screen beyond the logo.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "dfGYZMXUvnQ",
+    "title": "\"We're a team. One person struggles, we all struggle\" | Coach Carter | CLIP",
+    "start": 228.94,
+    "end": 230.73,
+    "dur": 1.79,
+    "motion": 4.555,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/person_locking_in_focused_before_moment_/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/person_locking_in_focused_before_moment_/cand01.jpg",
+    "query": "person locking in focused before moment film scene",
+    "desc": "This is a dynamic, in-motion shot of a high school basketball game inside a gymnasium. The camera follows a player in a white jersey dribbling the ball down the court, with other players in maroon uniforms in pursuit. The motion is fast and fluid, capturing the energy of the game. A player\u2019s face is partially visible in the foreground, blurred by motion, showing focused concentration. The background includes spectators, a referee, and a scoreboard displaying \u201c3:22\u201d and \u201c6\u201d for the home team. A banner reading \u201cThe Ma\u2019Fro Bar\u201d is visible on the wall. The lighting and grain suggest it\u2019s real footage, likely from a documentary or sports film, not a static screenshot or movie scene. The \u201cB\u201d logo in the top-left corner indicates it\u2019s from a broadcast or media outlet.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "dfGYZMXUvnQ",
+    "title": "\"We're a team. One person struggles, we all struggle\" | Coach Carter | CLIP",
+    "start": 207.83,
+    "end": 209.63,
+    "dur": 1.8,
+    "motion": 4.229,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/person_locking_in_focused_before_moment_/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/person_locking_in_focused_before_moment_/cand02.jpg",
+    "query": "person locking in focused before moment film scene",
+    "desc": "This is a dynamic, motion-blurred shot from a video, likely a movie scene or edited clip, capturing two female cheerleaders mid-performance in a gymnasium. The frame is filled with motion\u2014cheerleaders are in mid-air or mid-stretch, their hair and uniforms blurred by rapid movement, suggesting a high-energy routine. The main subjects are the two cheerleaders in the foreground, wearing \u201cDolphins\u201d uniforms; the one on the right has a visible, intense facial expression\u2014mouth open, eyes wide\u2014as if shouting or exerting effort. The background shows a basketball court with a hoop and a crowd, but it\u2019s heavily motion-blurred and out of focus. A small red \u201cB\u201d logo appears in the top-left corner, likely a watermark or branding. There is no clear, static text or headline on screen\u2014only the partial word \u201cDolphins\u201d on their uniforms. The footage looks like real, captured motion (perhaps from a sports or drama film) rather than a static screenshot or CGI, with natural lighting and a gritty, energetic feel typical of a live-action sports or cheerleading scene.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "X47Whg8H1rk",
+    "title": "how to easily enter flow state in 2 minutes.",
+    "start": 26.2,
+    "end": 28.97,
+    "dur": 2.77,
+    "motion": 3.83,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/athlete_deep_focus_concentration_cinemat/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gen/beat09/athlete_deep_focus_concentration_cinemat/cand00.jpg",
+    "query": "athlete deep focus concentration cinematic slow motion",
+    "desc": "This is a dynamic, cinematic shot with motion, likely from a music video or film scene. A hand is seen playing a piano in a dimly lit room, with sunlight streaming through a window, creating a dramatic, high-contrast lighting effect. The camera angle is low and slightly angled, capturing the keys and the player\u2019s hand in motion. The main subject is the pianist\u2019s hand and the piano keys, with the player\u2019s back and shoulders visible but not facing the camera \u2014 no face or expression is visible. A bold yellow text overlay reads \u201c{Mozart} composing for hours,\u201d suggesting a thematic or narrative element. The image has a cinematic feel, with naturalistic lighting and motion blur, indicating real footage rather than a static screenshot or movie scene. The motion is subtle but present \u2014 fingers moving across keys, slight camera drift, and the ambient light shifting \u2014 giving it a live, immersive quality.",
+    "desc_ok": true
+   }
+  ]
+ }
+]

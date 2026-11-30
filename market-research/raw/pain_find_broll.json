@@ -1,0 +1,3532 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1q0o6de",
+                      "createdAt": "2025-12-31T21:42:03.207000+0000",
+                      "editedAt": "2026-01-01T00:20:29.053000+0000",
+                      "postTitle": "I made an automatic B-Roll footage Generator!",
+                      "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "content": {
+                        "markdown": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\n\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\n\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\n\n[https://github.com/eshaan-mehta/B-Roller](https://github.com/eshaan-mehta/B-Roller)\n\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: [https://clipabit.streamlit.app](https://clipabit.streamlit.app)\n\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\n\n![video](szq4zp15smag1)\n\n",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Here's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://github.com/eshaan-mehta/B-Roller\",\"u\":\"https://github.com/eshaan-mehta/B-Roller\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"BTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: \"},{\"e\":\"link\",\"t\":\"https://clipabit.streamlit.app\",\"u\":\"https://clipabit.streamlit.app\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\"}],\"e\":\"par\"},{\"e\":\"video\",\"id\":\"szq4zp15smag1\"}]}",
+                        "html": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\nhttps://github.com/eshaan-mehta/B-Roller\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: https://clipabit.streamlit.app\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!",
+                        "richtextMedia": [
+                          {
+                            "id": "szq4zp15smag1",
+                            "mimetype": "video/quicktime",
+                            "width": 1920,
+                            "height": 1080,
+                            "dashUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201106%2CYjY4N2I0NTk4N2M2NGM1Y2YxOTUyMzcwNDk1OGFiMTVkYTgxZWM5ODQwYzBiMWFkYzNjNDE2NzI0NDc1ZWMwNw%3D%3D",
+                            "hlsUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201106%2CNmJmMmUyODE3NDdjZjllYmRlMDU3YTFlYjBkNGYwZTgwOTdhOWE3ZTRlMTM0ODZiMjkyMDkyMWM5OTdkMzE3ZQ%3D%3D"
+                          }
+                        ],
+                        "preview": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve) Here's how the script works: When you run the script, it opens a new window. You select clips from your medi"
+                      },
+                      "domain": "self.davinciresolve",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 118,
+                      "commentCount": 44,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback | Share Your Work",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "8468a78a-27ae-11eb-9f73-0e0481edaa81",
+                          "isEditable": false,
+                          "backgroundColor": "#DADADA"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_14400wz8zk",
+                        "name": "One-Technology-1371",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?auto=webp&s=2ccf0b888731d71fd340220aa14518ac0ed1a3e7",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?width=50&height=50&auto=webp&s=755fdd6bf2ca5656017e2f9eb9c3193143e70004",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=140&height=70&auto=webp&s=7109a2831fc0ad1934202f5362747436667c7351",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 70
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?auto=webp&s=7c5d14f6e02573d3437b1b44001366f496369a7e",
+                            "dimensions": {
+                              "width": 1200,
+                              "height": 600
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=108&auto=webp&s=d0a88faabca4932bca25d09a53b58e33414ee24b",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 54
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=216&auto=webp&s=eb0f655238ca8676bfb73f737362825b63318892",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 108
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=320&auto=webp&s=481b55e42d84648e894508ce3ba2c01fdd1cc686",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 160
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=640&auto=webp&s=8ae18cd004d253004b01bcfdad2975f32a77c8e1",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 320
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=960&auto=webp&s=cd18b9a639b614359151cbe4d1afd66b5a98a083",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 480
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=1080&auto=webp&s=f9330c452b099a82909c14128c5be6dda079375b",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 540
+                            }
+                          }
+                        }
+                      },
+                      "permalink": "/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "isSelfPost": true,
+                      "postHint": "SELF",
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222570,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                        "expiresAt": "2026-07-21T09:45:06.527856+0000"
+                      },
+                      "upvoteRatio": 0.9338235294117647,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_bwwqdh",
+                        "name": "u_One-Technology-1371",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1q0o6de",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I made an automatic B-Roll footage Generator!",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_14400wz8zk",
+                          "name": "One-Technology-1371"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1osg7wb",
+                      "createdAt": "2025-11-09T10:37:43.725000+0000",
+                      "postTitle": "Where to find B-roll footage for a video essay about a tv show",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1osg7wb/where_to_find_broll_footage_for_a_video_essay/",
+                      "content": {
+                        "markdown": "I have written an script for a video essay about a character from Squid Game. I have done everything except the editing. I really want to use footage from the show, but I don't know where I can download entire episodes or just longer clips for the video. Does anyone know where I can find good quality B-roll with longer clips from tv shows and movies?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I have written an script for a video essay about a character from Squid Game. I have done everything except the editing. I really want to use footage from the show, but I don't know where I can download entire episodes or just longer clips for the video. Does anyone know where I can find good quality B-roll with longer clips from tv shows and movies?\"}],\"e\":\"par\"}]}",
+                        "html": "I have written an script for a video essay about a character from Squid Game. I have done everything except the editing. I really want to use footage from the show, but I don't know where I can download entire episodes or just longer clips for the video. Does anyone know where I can find good quality B-roll with longer clips from tv shows and movies?",
+                        "preview": "I have written an script for a video essay about a character from Squid Game. I have done everything except the editing. I really want to use footage from the show, but I don't know where I can download entire episodes or just longer clips for the video. Does anyone know where I can find good qualit"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 1,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "TECH HELP",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"TECH HELP\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "5d70ed0c-bb01-11e8-9d6d-0ec68a99b12c",
+                          "isEditable": false,
+                          "backgroundColor": "#4285F4"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_rbupfhi",
+                        "name": "Offensivefkmemes",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_ae4xz/styles/profileIcon_snoof552a3b1-0246-4d64-bfac-a41b93c92a8a-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=14087b6256c845fc160d82c85e8f8ed5fa722959",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_ae4xz/styles/profileIcon_snoof552a3b1-0246-4d64-bfac-a41b93c92a8a-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3d64d3176838b7ecc4b538b23d4c99c25e26bd91",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/f552a3b1-0246-4d64-bfac-a41b93c92a8a.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1osg7wb/where_to_find_broll_footage_for_a_video_essay/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707556,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1osg7wb/where_to_find_broll_footage_for_a_video_essay/",
+                        "expiresAt": "2026-07-21T09:45:06.527880+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1osg7wb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where to find B-roll footage for a video essay about a tv show",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_rbupfhi",
+                              "name": "Offensivefkmemes"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1osg7wb",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1osg7wb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where to find B-roll footage for a video essay about a tv show",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_rbupfhi",
+                              "name": "Offensivefkmemes"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_ae4xz",
+                        "name": "u_Offensivefkmemes",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1osg7wb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where to find B-roll footage for a video essay about a tv show",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_rbupfhi",
+                              "name": "Offensivefkmemes"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1osg7wb",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1osg7wb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where to find B-roll footage for a video essay about a tv show",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_rbupfhi",
+                              "name": "Offensivefkmemes"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1osg7wb",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Where to find B-roll footage for a video essay about a tv show",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_rbupfhi",
+                          "name": "Offensivefkmemes"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1qkqtdd",
+                      "createdAt": "2026-01-23T13:28:55.341000+0000",
+                      "postTitle": "How do you usually find short B-Roll clips for your videos?",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1qkqtdd/how_do_you_usually_find_short_broll_clips_for/",
+                      "content": {
+                        "markdown": "I’m curious how other creators handle B-Roll.\n\n\n\nWhen you need short filler clips (background shots, transitions, mood clips, etc.),\n\nwhat do you usually do?\n\n\n\n– Search stock sites?\n\n– Reuse old footage?\n\n– Shoot everything yourself?\n\n– Skip B-Roll entirely?\n\n\n\nFor me, searching stock footage breaks my editing flow a lot,\n\nso I’m wondering if this is a common pain point or just me.\n\n\n\nWould love to hear how you deal with it.\n\n",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m curious how other creators handle B-Roll.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"When you need short filler clips (background shots, transitions, mood clips, etc.),\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"what do you usually do?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\u2013 Search stock sites?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\u2013 Reuse old footage?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\u2013 Shoot everything yourself?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"\\u2013 Skip B-Roll entirely?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"For me, searching stock footage breaks my editing flow a lot,\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"so I\\u2019m wondering if this is a common pain point or just me.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Would love to hear how you deal with it.\"}],\"e\":\"par\"}]}",
+                        "html": "I’m curious how other creators handle B-Roll.\nWhen you need short filler clips (background shots, transitions, mood clips, etc.),\nwhat do you usually do?\n– Search stock sites?\n– Reuse old footage?\n– Shoot everything yourself?\n– Skip B-Roll entirely?\nFor me, searching stock footage breaks my editing flow a lot,\nso I’m wondering if this is a common pain point or just me.\nWould love to hear how you deal with it.",
+                        "preview": "I’m curious how other creators handle B-Roll. When you need short filler clips (background shots, transitions, mood clips, etc.), what do you usually do? – Search stock sites? – Reuse old footage? – Shoot everything yourself? – Skip B-Roll entirely? For me, searching stock footage breaks my editing "
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 16,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "DISCUSSION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"DISCUSSION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "355cb0ac-4610-11e6-a543-0e2dce434799",
+                          "isEditable": false,
+                          "backgroundColor": "#595757"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_11rp20pjrg",
+                        "name": "Specialist-Step-606",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1qkqtdd/how_do_you_usually_find_short_broll_clips_for/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707556,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1qkqtdd/how_do_you_usually_find_short_broll_clips_for/",
+                        "expiresAt": "2026-07-21T09:45:06.527892+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1qkqtdd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually find short B-Roll clips for your videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_11rp20pjrg",
+                              "name": "Specialist-Step-606"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1qkqtdd",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1qkqtdd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually find short B-Roll clips for your videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_11rp20pjrg",
+                              "name": "Specialist-Step-606"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_cyftkw",
+                        "name": "u_Specialist-Step-606",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1qkqtdd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually find short B-Roll clips for your videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_11rp20pjrg",
+                              "name": "Specialist-Step-606"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1qkqtdd",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1qkqtdd",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you usually find short B-Roll clips for your videos?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_11rp20pjrg",
+                              "name": "Specialist-Step-606"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1qkqtdd",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How do you usually find short B-Roll clips for your videos?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_11rp20pjrg",
+                          "name": "Specialist-Step-606"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1p6ju5s",
+                      "createdAt": "2025-11-25T18:13:36.025000+0000",
+                      "postTitle": "Question about B-roll",
+                      "url": "https://www.reddit.com/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+                      "content": {
+                        "markdown": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\n\nIs this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Is this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.\"}],\"e\":\"par\"}]}",
+                        "html": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\nIs this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.",
+                        "preview": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream. Is this legal? Won't th"
+                      },
+                      "domain": "self.VideoEditing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 10,
+                      "flair": {
+                        "type": "text",
+                        "text": "How did they do that?",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "87adee34-44fb-11e8-838d-0e66f0202814",
+                          "isEditable": false,
+                          "backgroundColor": "#FFD635"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2ylig31j",
+                        "name": "thatdutchguy96",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/c7452f4b-25f8-41c2-873a-0968d3d38db9-headshot.png?auto=webp&s=85bd193816b1877e2ace7807a8e6d91b51f937af",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/c7452f4b-25f8-41c2-873a-0968d3d38db9-headshot.png?width=50&height=50&auto=webp&s=ed1277a325b139cc4429e097f898951a77fdb22f",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/c7452f4b-25f8-41c2-873a-0968d3d38db9.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "prefixedName": "r/VideoEditing",
+                        "isQuarantined": false,
+                        "title": "Video Editing (non professionals)",
+                        "type": "PUBLIC",
+                        "subscribersCount": 519935,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri0h/styles/communityIcon_fqy1rqv5p2m11.png?width=64&frame=1&auto=webp&s=25aad25d4eb116c56359980aec1f637e81fcdfdf",
+                          "primaryColor": "#373C3F",
+                          "legacyPrimaryColor": "#94E044"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+                        "expiresAt": "2026-07-21T09:45:06.527895+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1p6ju5s",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_uds1g",
+                        "name": "u_thatdutchguy96",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1p6ju5s",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1p6ju5s",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Question about B-roll",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri0h",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditing"
+                        },
+                        "profile": {
+                          "id": "t2_2ylig31j",
+                          "name": "thatdutchguy96"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1ttxvly",
+                      "createdAt": "2026-06-01T16:41:09.566000+0000",
+                      "editedAt": "2026-06-01T17:14:34.697000+0000",
+                      "postTitle": "Where Do You Get Your B-Roll",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1ttxvly/where_do_you_get_your_broll/",
+                      "content": {
+                        "markdown": "I do movie/tv reviews and the most time consuming part is finding B Roll. Where do you guys get yours from. Is there an app or site that helps you find your specific clips?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I do movie/tv reviews and the most time consuming part is finding B Roll. Where do you guys get yours from. Is there an app or site that helps you find your specific clips?\"}],\"e\":\"par\"}]}",
+                        "html": "I do movie/tv reviews and the most time consuming part is finding B Roll. Where do you guys get yours from. Is there an app or site that helps you find your specific clips?",
+                        "preview": "I do movie/tv reviews and the most time consuming part is finding B Roll. Where do you guys get yours from. Is there an app or site that helps you find your specific clips?"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 6,
+                      "commentCount": 9,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "CONTENT TALK",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"CONTENT TALK\"}]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "e4bab63c-4df6-11e6-8f62-0e81bf422d7b",
+                          "isEditable": false,
+                          "backgroundColor": "#E1BEE7"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2gcluo05",
+                        "name": "jajoum",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_22ui3t/styles/profileIcon_cvxqhjcc5he81.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=be9e893e862f0cf8a3c9861535d1ed0067c65bf1",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_22ui3t/styles/profileIcon_cvxqhjcc5he81.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=deccc7d6c9610939ae5a71566d6bc60e4c7a5dc8",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1ttxvly/where_do_you_get_your_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707556,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1ttxvly/where_do_you_get_your_broll/",
+                        "expiresAt": "2026-07-21T09:45:06.527826+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ttxvly",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where Do You Get Your B-Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2gcluo05",
+                              "name": "jajoum"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1ttxvly",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ttxvly",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where Do You Get Your B-Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2gcluo05",
+                              "name": "jajoum"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_22ui3t",
+                        "name": "u_jajoum",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ttxvly",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where Do You Get Your B-Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2gcluo05",
+                              "name": "jajoum"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1ttxvly",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1ttxvly",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Where Do You Get Your B-Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2gcluo05",
+                              "name": "jajoum"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1ttxvly",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Where Do You Get Your B-Roll",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_2gcluo05",
+                          "name": "jajoum"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1rxt4nz",
+                      "createdAt": "2026-03-19T06:41:25.579000+0000",
+                      "postTitle": "B-Roll/Promotion Footage",
+                      "url": "https://v.redd.it/stlord8p6ypg1",
+                      "content": {
+                        "markdown": "This is one of the videos of SFNO that actually make me very happy, joyous and such. Everything in this footage is energetic and joy. Only thing is that the people in this video don't know what's coming soon.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"This is one of the videos of SFNO that actually make me very happy, joyous and such. Everything in this footage is energetic and joy. Only thing is that the people in this video don't know what's coming soon.\"}],\"e\":\"par\"}]}",
+                        "html": "This is one of the videos of SFNO that actually make me very happy, joyous and such. Everything in this footage is energetic and joy. Only thing is that the people in this video don't know what's coming soon.",
+                        "preview": "This is one of the videos of SFNO that actually make me very happy, joyous and such. Everything in this footage is energetic and joy. Only thing is that the people in this video don't know what's coming soon."
+                      },
+                      "domain": "v.redd.it",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 56,
+                      "commentCount": 5,
+                      "authorInfo": {
+                        "id": "t2_p35jcicld",
+                        "name": "Top_Part_8611",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": true,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e.png?width=140&height=110&format=jpg&auto=webp&s=935d982806d31757b9a9a5af6b029d80a441d242",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 110
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e.png?format=pjpg&auto=webp&s=e6e4b8537d6c4646ee251b8cd43515aa4a0f41bf",
+                            "dimensions": {
+                              "width": 720,
+                              "height": 569
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e.png?width=108&format=pjpg&auto=webp&s=54fc6d7664eb062ae7df231221878d8ffec8ee77",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 85
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e.png?width=216&format=pjpg&auto=webp&s=3a7970b41f43d4f4579c808f09271a29bb39ee37",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 170
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e.png?width=320&format=pjpg&auto=webp&s=607cf02efebf497c43a69843c986899e65d9721d",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 252
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/dnBkdTg0OXA2eXBnMQdWoiE1gecV99NmA1DJVFLUeeG6mB46yZ7dFH_Gir0e.png?width=640&format=pjpg&auto=webp&s=900d3ea75390f582e9d0788b3dc82ff3b5e23281",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 505
+                            }
+                          }
+                        },
+                        "streaming": {
+                          "hlsUrl": "https://v.redd.it/stlord8p6ypg1/HLSPlaylist.m3u8?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201106%2CMWJmNjA3N2I1ZGNkYmZiZDcxYTMwNDE1MDU5ZjcxNWE2NDA3ZDIyMzI3MDRmZTNhM2YyNjRmNjU2NDUwMTMxMQ%3D%3D",
+                          "dashUrl": "https://v.redd.it/stlord8p6ypg1/DASHPlaylist.mpd?f=sd%2CsubsAll%2ChlsSpecOrder&v=1&a=1787201106%2CYmZhNjNkOTVhYTRmNDZmZWFkMDgxOGRkZjRhNDRiM2M2NzRkOWRhOTYyY2U3NTk2NWY3NDU5M2I1OTMwMmVlZg%3D%3D",
+                          "scrubberMediaUrl": "https://v.redd.it/stlord8p6ypg1/CMAF_96.mp4",
+                          "dimensions": {
+                            "width": 910,
+                            "height": 720
+                          },
+                          "duration": 119,
+                          "isGif": false
+                        },
+                        "typeHint": "VIDEO",
+                        "download": {
+                          "url": "https://packaged-media.redd.it/stlord8p6ypg1/dl/m2-res_720p.mp4?m=DASHPlaylist.mpd&v=1&e=1784624400&s=6baa688b8fba10b5a6b28dfe43dc73b406ba7937"
+                        }
+                      },
+                      "permalink": "/r/JazzlandThemePark/comments/1rxt4nz/brollpromotion_footage/",
+                      "isSelfPost": false,
+                      "postHint": "HOSTED_VIDEO",
+                      "subreddit": {
+                        "id": "t5_d04v19",
+                        "name": "JazzlandThemePark",
+                        "prefixedName": "r/JazzlandThemePark",
+                        "isQuarantined": false,
+                        "title": "JazzlandThemePark",
+                        "type": "PUBLIC",
+                        "subscribersCount": 1084,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_d04v19/styles/communityIcon_3rx44ep7fn3e1.png?width=64&frame=1&auto=webp&s=03d63ee7247f23bb920e5f109e608ce8ee55e4fe",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_d04v19/styles/mobileBannerImage_wiaoafuuio3e1.png?frame=1&auto=webp&s=b1f3b7cb81dd6f34cc9b26b6be088768861d8e22"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://v.redd.it/stlord8p6ypg1",
+                        "expiresAt": "2026-07-21T09:45:06.527813+0000"
+                      },
+                      "upvoteRatio": 0.9827586206896551,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_d04v19",
+                        "name": "JazzlandThemePark",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rxt4nz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B-Roll/Promotion Footage",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_d04v19",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JazzlandThemePark"
+                            },
+                            "profile": {
+                              "id": "t2_p35jcicld",
+                              "name": "Top_Part_8611"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rxt4nz",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rxt4nz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B-Roll/Promotion Footage",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_d04v19",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JazzlandThemePark"
+                            },
+                            "profile": {
+                              "id": "t2_p35jcicld",
+                              "name": "Top_Part_8611"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_a9hc7p",
+                        "name": "u_Top_Part_8611",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rxt4nz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B-Roll/Promotion Footage",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_d04v19",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JazzlandThemePark"
+                            },
+                            "profile": {
+                              "id": "t2_p35jcicld",
+                              "name": "Top_Part_8611"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rxt4nz",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1rxt4nz",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B-Roll/Promotion Footage",
+                              "type": "VIDEO"
+                            },
+                            "subreddit": {
+                              "id": "t5_d04v19",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "JazzlandThemePark"
+                            },
+                            "profile": {
+                              "id": "t2_p35jcicld",
+                              "name": "Top_Part_8611"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1rxt4nz",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "B-Roll/Promotion Footage",
+                          "type": "VIDEO"
+                        },
+                        "subreddit": {
+                          "id": "t5_d04v19",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "JazzlandThemePark"
+                        },
+                        "profile": {
+                          "id": "t2_p35jcicld",
+                          "name": "Top_Part_8611"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1nsjpy6",
+                      "createdAt": "2025-09-28T09:09:33.520000+0000",
+                      "postTitle": "Home B-Roll Footage",
+                      "url": "https://www.reddit.com/r/CouplesTherapyShow/comments/1nsjpy6/home_broll_footage/",
+                      "content": {
+                        "markdown": "I’ve done a bunch of search terms on this sub Reddit but can only find stuff about the footage in the office. \n\nDoes anyone know how the home footage is done? I’m not talking guesses. Has anyone actually said? \n\nJust want to know if it’s an actual crew vs. hidden cameras. They seem really unaware of being watched but the cameras move like they’re being operated by someone and not hidden. \n\nThen there’s things like footage in s1 of Lauren getting out of bed and bringing Sam coffee. That would have to be staged if people were let in. Or maybe they have keys? \n\nThere’s also things where they’re out on the street or subway where there’s def cameras but no one seems aware (including others around, although it is New York so ppl likely just don’t care). I assume that’s just like incognito someone with a cell phone camera. \n\nEven the kids getting recorded at home don’t seem to notice! \n\nAnyways. It’s bugging me and I really wanna know!! I would be so self conscious and these folks don’t seem particularly like actors. ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019ve done a bunch of search terms on this sub Reddit but can only find stuff about the footage in the office.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Does anyone know how the home footage is done? I\\u2019m not talking guesses. Has anyone actually said?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Just want to know if it\\u2019s an actual crew vs. hidden cameras. They seem really unaware of being watched but the cameras move like they\\u2019re being operated by someone and not hidden.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Then there\\u2019s things like footage in s1 of Lauren getting out of bed and bringing Sam coffee. That would have to be staged if people were let in. Or maybe they have keys?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"There\\u2019s also things where they\\u2019re out on the street or subway where there\\u2019s def cameras but no one seems aware (including others around, although it is New York so ppl likely just don\\u2019t care). I assume that\\u2019s just like incognito someone with a cell phone camera.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Even the kids getting recorded at home don\\u2019t seem to notice!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Anyways. It\\u2019s bugging me and I really wanna know!! I would be so self conscious and these folks don\\u2019t seem particularly like actors.\"}],\"e\":\"par\"}]}",
+                        "html": "I’ve done a bunch of search terms on this sub Reddit but can only find stuff about the footage in the office. \nDoes anyone know how the home footage is done? I’m not talking guesses. Has anyone actually said? \nJust want to know if it’s an actual crew vs. hidden cameras. They seem really unaware of being watched but the cameras move like they’re being operated by someone and not hidden. \nThen there’s things like footage in s1 of Lauren getting out of bed and bringing Sam coffee. That would have to be staged if people were let in. Or maybe they have keys? \nThere’s also things where they’re out on the street or subway where there’s def cameras but no one seems aware (including others around, although it is New York so ppl likely just don’t care). I assume that’s just like incognito someone with a cell phone camera. \nEven the kids getting recorded at home don’t seem to notice! \nAnyways. It’s bugging me and I really wanna know!! I would be so self conscious and these folks don’t seem particularly like actors.",
+                        "preview": "I’ve done a bunch of search terms on this sub Reddit but can only find stuff about the footage in the office. Does anyone know how the home footage is done? I’m not talking guesses. Has anyone actually said? Just want to know if it’s an actual crew vs. hidden cameras. They seem really unaware of bei"
+                      },
+                      "domain": "self.CouplesTherapyShow",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 29,
+                      "commentCount": 24,
+                      "flair": {
+                        "type": "text",
+                        "text": "DISCUSSION",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "a874d3a6-ed4a-11ed-9b9f-66c6b7cddccb",
+                          "isEditable": false,
+                          "backgroundColor": "#FF66AC"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_me7pct9",
+                        "name": "gogogadgetfemme",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/c7c848be-88ee-475e-8bd8-6396383f872e-headshot.png?auto=webp&s=a7d44a6e5caa852fdb7ee3df6b549ce544eb0ceb",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/c7c848be-88ee-475e-8bd8-6396383f872e-headshot.png?width=50&height=50&auto=webp&s=b426581f0088781afbbaee7199dbd80232f5d084",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/c7c848be-88ee-475e-8bd8-6396383f872e.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/CouplesTherapyShow/comments/1nsjpy6/home_broll_footage/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_24jhrz",
+                        "name": "CouplesTherapyShow",
+                        "prefixedName": "r/CouplesTherapyShow",
+                        "isQuarantined": false,
+                        "title": "CouplesTherapyShow",
+                        "type": "PUBLIC",
+                        "subscribersCount": 32443,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_24jhrz/styles/communityIcon_27bzt2tmbx0h1.jpg?width=64&frame=1&auto=webp&s=c9e1f4579943a7140769d73ca0803aa5894849bb",
+                          "primaryColor": "#F29B9B",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_24jhrz/styles/bannerBackgroundImage_gi7npljmrsue1.jpg?frame=1&auto=webp&format=pjpg&s=b68723e0567dd487c343c448f5fc4432b704963b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/CouplesTherapyShow/comments/1nsjpy6/home_broll_footage/",
+                        "expiresAt": "2026-07-21T09:45:06.527806+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_24jhrz",
+                        "name": "CouplesTherapyShow",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1nsjpy6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Home B-Roll Footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_24jhrz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CouplesTherapyShow"
+                            },
+                            "profile": {
+                              "id": "t2_me7pct9",
+                              "name": "gogogadgetfemme"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1nsjpy6",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1nsjpy6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Home B-Roll Footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_24jhrz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CouplesTherapyShow"
+                            },
+                            "profile": {
+                              "id": "t2_me7pct9",
+                              "name": "gogogadgetfemme"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_ilnob",
+                        "name": "u_gogogadgetfemme",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1nsjpy6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Home B-Roll Footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_24jhrz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CouplesTherapyShow"
+                            },
+                            "profile": {
+                              "id": "t2_me7pct9",
+                              "name": "gogogadgetfemme"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1nsjpy6",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "where to find b-roll footage",
+                              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1nsjpy6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Home B-Roll Footage",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_24jhrz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "CouplesTherapyShow"
+                            },
+                            "profile": {
+                              "id": "t2_me7pct9",
+                              "name": "gogogadgetfemme"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "where to find b-roll footage",
+                          "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1nsjpy6",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Home B-Roll Footage",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_24jhrz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "CouplesTherapyShow"
+                        },
+                        "profile": {
+                          "id": "t2_me7pct9",
+                          "name": "gogogadgetfemme"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "where to find b-roll footage",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "where to find b-roll footage",
+                        "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "where to find b-roll footage",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "where to find b-roll footage",
+                      "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "where to find b-roll footage",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "where to find b-roll footage",
+                      "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "where to find b-roll footage",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "where to find b-roll footage",
+                      "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "where to find b-roll footage",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "where to find b-roll footage",
+                      "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "where to find b-roll footage",
+              "queryID": "3ec9dc77-4d87-49ac-86cd-5a6f32d685f0"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

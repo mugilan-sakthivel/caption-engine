@@ -1,9 +1,0 @@
-{
-  "violations": [
-    "page 5: standalone emphasized word \"everyone\" is not clearly a punch word/number/concept; standalone rule allows only emphasized punch words/numbers.",
-    "page 7: standalone emphasized word \"anyone\" is not clearly a punch word/number/concept; standalone rule allows only emphasized punch words/numbers.",
-    "page 13: emphasis is applied to the filler/trailing phrase \"where it goes\" rather than a semantic punch term.",
-    "page 14: cluster has only 2 words, below the 3-word minimum; has only 1 text line, below the 2-line cluster pattern; duration is 0.964s, below the observed 1.2s minimum; no emphasis element is present."
-  ],
-  "pass": false
-}

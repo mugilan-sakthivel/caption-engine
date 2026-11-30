@@ -1,0 +1,496 @@
+[
+ {
+  "beat": {
+   "i": 0,
+   "t0": 0.1,
+   "t1": 5.2,
+   "layout": "hook-split",
+   "hook_type": "visual",
+   "must_be_real": true,
+   "what": "HOOK: overwhelming job-fair crowd",
+   "feeling": "huge dense crowd of young job seekers packed together waiting desperate",
+   "queries": [
+    "massive job fair crowd students queue india",
+    "huge crowd of job seekers waiting outside"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "cMzCTYlcrVY",
+    "title": "Crowds swarm US job fair",
+    "start": 47.68,
+    "end": 52.04,
+    "dur": 4.36,
+    "motion": 4.348,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/massive_job_fair_crowd_students_queue_in/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/massive_job_fair_crowd_students_queue_in/cand00.jpg",
+    "query": "massive job fair crowd students queue india",
+    "desc": "This is real footage, likely from a documentary or news report, capturing a candid moment in a busy indoor public space, possibly a bank or airport lobby. There is significant motion throughout \u2014 people are walking, turning, and interacting, creating a sense of ambient activity. The main subject is a man in a dark suit, seen from the side and back, who is slightly turned toward the camera with a neutral expression, though his face is not fully visible. His head is slightly tilted, suggesting he\u2019s in mid-conversation or observation. The camera is handheld, giving a shaky, documentary-style feel. There is no text or headline visible on screen. The lighting is fluorescent and flat, typical of institutional interiors, and the image quality suggests it\u2019s from a handheld camera or a low-resolution video source, reinforcing the real-time, unscripted nature of the footage.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.244,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "9GwMixpLSBc",
+    "title": "\ud83d\ude31 Loyola Massive Job Fair Crowd! Would You Wait in This Queue? #JobFair #TamilNa",
+    "start": 66.13,
+    "end": 70.73,
+    "dur": 4.6,
+    "motion": 3.792,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/massive_job_fair_crowd_students_queue_in/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/massive_job_fair_crowd_students_queue_in/cand01.jpg",
+    "query": "massive job fair crowd students queue india",
+    "desc": "This is real footage, likely from a handheld camera at an outdoor event or festival. The scene is in motion, with the camera panning slightly across a bustling area filled with people walking and milling about. The main subject is the crowd and the surrounding environment \u2014 a large, ornate white building with arched windows and balconies, partially obscured by trees and temporary event tents. There\u2019s a lot of motion from pedestrians and the camera\u2019s slight shake. No human faces are clearly visible or in focus; the crowd is too distant or blurred. Some text is visible on banners, including \u201cTHE OBIT\u201d and \u201cTHE STUDIO\u201d, but it\u2019s partially obscured and not legible. The setting looks like a real-world public event \u2014 not a movie scene or static screenshot \u2014 with natural lighting, ambient noise, and spontaneous movement.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.211,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "9GwMixpLSBc",
+    "title": "\ud83d\ude31 Loyola Massive Job Fair Crowd! Would You Wait in This Queue? #JobFair #TamilNa",
+    "start": 54.8,
+    "end": 60.43,
+    "dur": 5.63,
+    "motion": 3.65,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/massive_job_fair_crowd_students_queue_in/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/massive_job_fair_crowd_students_queue_in/cand02.jpg",
+    "query": "massive job fair crowd students queue india",
+    "desc": "This is real footage, likely captured with a handheld camera, showing a dynamic, slightly shaky, high-angle view of a bustling outdoor campus or school courtyard. The motion is continuous and fluid, with people walking, sitting, and congregating in the courtyard below, while the camera pans slightly to the right. The main subject is the crowd of students and staff moving about the space, with some individuals clearly visible \u2014 a man in a blue shirt and a woman in a white top are seen walking on the right, while a group gathers near the center. Faces are partially visible, with one man in the foreground looking toward the camera with a neutral expression, but most faces are obscured or blurred due to motion and angle. There is no discernible text or headline on screen. The scene feels authentic and unscripted, capturing the lively, everyday atmosphere of a school or university campus.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.257,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "L2XfHREa0j0",
+    "title": "Expert Explains the Hidden Crowd Engineering Behind Event Venues | WSJ Pro Perfe",
+    "start": 92.34,
+    "end": 97.68,
+    "dur": 5.34,
+    "motion": 2.914,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/huge_crowd_of_job_seekers_waiting_outsid/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat00/huge_crowd_of_job_seekers_waiting_outsid/cand00.jpg",
+    "query": "huge crowd of job seekers waiting outside",
+    "desc": "This is a static screenshot, not a video clip, showing a printed photograph placed on a blue grid cutting mat. The photo captures a lively outdoor event where several mascots \u2014 including a yellow lion, a blue bear, and a green dinosaur \u2014 are dancing or interacting with a crowd of spectators. The crowd is dense and appears to be cheering or taking photos. In the background, a large screen or stage setup is visible with the word \u201cSOUNDSTAGE\u201d on it. No human faces are clearly visible or in focus, and the image is slightly faded or grainy. There is no motion, as it is a still image. Text on the screen includes \u201cWSJ\u201d in the top right corner, indicating the source is the Wall Street Journal. The overall look is that of a real-life photograph, likely from a public event, not a movie scene or staged production.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.216,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 1,
+   "t0": 7.3,
+   "t1": 12.3,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "stampede at walk-in interview",
+   "feeling": "chaos people falling crushed stampede desperation crowd surge",
+   "queries": [
+    "walk in interview stampede crowd falling",
+    "job fair stampede crush people falling"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "G55ZuGRqcic",
+    "title": "Rollercoaster crash",
+    "start": 4.67,
+    "end": 10.38,
+    "dur": 5.71,
+    "motion": 4.352,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/job_fair_stampede_crush_people_falling/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/job_fair_stampede_crush_people_falling/cand00.jpg",
+    "query": "job fair stampede crush people falling",
+    "desc": "This is shaky, first-person POV footage from a moving amusement park ride \u2014 likely a spinning or swinging ride with green seats and a metal safety bar in the foreground. The camera is in constant motion, capturing the blur of a colorful, multi-colored track (pink and yellow) and a grassy park environment with distant cars and structures. There are no visible human faces or expressions, and no text or headlines appear on screen. The footage looks like authentic, unedited real-life footage, not a movie scene or screenshot, with a sense of chaotic, high-energy motion typical of an amusement park ride.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.232,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "YcGTQPFwdGo",
+    "title": "The Poop Cruise From Hell - Carnival Triumph Fire 2013",
+    "start": 41.32,
+    "end": 45.24,
+    "dur": 3.92,
+    "motion": 4.025,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/job_fair_stampede_crush_people_falling/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/job_fair_stampede_crush_people_falling/cand01.jpg",
+    "query": "job fair stampede crush people falling",
+    "desc": "This is a dynamic, shaky handheld shot of the interior of a Carnival cruise ship, likely the main atrium or central lounge area. The camera pans and tilts slightly, capturing the grand scale of the space: a multi-level atrium with curved balconies, a starry-blue ceiling, and a golden dome. Escalators and a crowd of passengers are visible below, suggesting movement and activity. There\u2019s no clear human face or expression visible \u2014 the focus is on the architecture and ambient motion. The video includes a watermark in the bottom right corner that reads \u201cCarnival Cruisers Only\u201d with a YouTube logo. The footage looks like authentic real-world video \u2014 not a movie scene or static screenshot \u2014 capturing the energy and motion of a live cruise ship environment.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.22,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "YcGTQPFwdGo",
+    "title": "The Poop Cruise From Hell - Carnival Triumph Fire 2013",
+    "start": 220.56,
+    "end": 224.28,
+    "dur": 3.72,
+    "motion": 4.007,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/job_fair_stampede_crush_people_falling/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/job_fair_stampede_crush_people_falling/cand02.jpg",
+    "query": "job fair stampede crush people falling",
+    "desc": "This is real footage, likely from a YouTube video, captured with a handheld or wide-angle camera (possibly a GoPro or similar) that creates a slightly shaky, immersive perspective. There\u2019s minimal motion \u2014 the camera slowly pans forward along a ship\u2019s corridor, revealing people sleeping on the floor under blankets. No significant movement from subjects; they are mostly still. The main subject is the scene of people sleeping in a narrow, dimly lit corridor, suggesting a ship\u2019s lower deck or a temporary shelter. No human faces or expressions are clearly visible \u2014 the individuals are mostly obscured by blankets or viewed from a distance. Text on screen includes the \u201cCruisedaily\u201d logo and YouTube watermark in the bottom right corner. The lighting is artificial and functional, with no cinematic effects, reinforcing the documentary, real-life nature of the footage.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.214,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "dmhAlL0zj8Q",
+    "title": "Stampede-like Chaos At Gujarat Job Interview: Over 1,000 Applicants For Handful ",
+    "start": 22.04,
+    "end": 27.76,
+    "dur": 5.72,
+    "motion": 3.895,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/walk_in_interview_stampede_crowd_falling/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat01/walk_in_interview_stampede_crowd_falling/cand00.jpg",
+    "query": "walk in interview stampede crowd falling",
+    "desc": "This is real, shaky handheld footage from a news broadcast, likely captured during a live or near-live report. The scene is in motion \u2014 a crowd of people is densely packed on a bridge or platform, with a metal railing visibly collapsing or bending under immense pressure. People are scrambling, some are falling or being pulled by the collapse, and there\u2019s chaotic movement as individuals try to escape. The motion is frantic and uncontrolled, with people jostling and moving in all directions. A close-up of a man\u2019s face is visible in the foreground \u2014 he appears to be shouting or reacting in shock, his face partially blurred by motion. The video is overlaid with multiple red text banners from \u201cIndia Today\u201d and \u201cNews Today\u201d that read \u201cRAILING COLLAPSES DUE TO OVERCROWDING\u201d and \u201cSTAMPEDE-LIKE SITUATION IN GUJ\u2019S BHARUCH,\u201d confirming the location and nature of the incident. The footage has a raw, urgent feel, consistent with breaking news coverage of a real-time disaster.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.263,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 3,
+   "t0": 18.7,
+   "t1": 23.8,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "massive job-seeker crowd",
+   "feeling": "enormous dense crowd of unemployed job seekers overwhelming scale",
+   "queries": [
+    "massive unemployment queue india crowd",
+    "thousands apply for few jobs crowd"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "1Njtn2GToW8",
+    "title": "Fighting unemployment: Millions of Indians face layoffs amid shrinking job marke",
+    "start": 85.12,
+    "end": 90.08,
+    "dur": 4.96,
+    "motion": 4.859,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/massive_unemployment_queue_india_crowd/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/massive_unemployment_queue_india_crowd/cand00.jpg",
+    "query": "massive unemployment queue india crowd",
+    "desc": "This is a dynamic, handheld-style video clip of three workers in a construction or industrial setting, likely a workshop or site. There\u2019s significant motion \u2014 the workers are actively handling a piece of material (perhaps a concrete or metal sample) with gloved hands, and the camera shakes slightly, suggesting a live, unscripted shot. The main subjects are the workers\u2019 torsos and hands; their faces are mostly obscured by hard hats and the angle of the shot, so expressions are not visible. A prominent \u201cACCESS ASIA\u201d logo with \u201cFRANCE 24\u201d beneath it appears in the bottom right corner \u2014 a clear indicator of a news or documentary broadcast. The footage looks like authentic, real-world footage \u2014 gritty, unpolished, and capturing a moment of labor \u2014 not a staged movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.226,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "RezXRS8wm1E",
+    "title": "Thousands Crowd Job Fair for Military Veterans",
+    "start": 98.03,
+    "end": 103.27,
+    "dur": 5.24,
+    "motion": 4.663,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/thousands_apply_for_few_jobs_crowd/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/thousands_apply_for_few_jobs_crowd/cand00.jpg",
+    "query": "thousands apply for few jobs crowd",
+    "desc": "This is a dynamic, handheld shot of a real-world event, likely a political or business networking event, with significant motion. The main subject is a man in a suit and tie, smiling broadly as he shakes hands with a woman (left side of frame) while also gesturing with his free hand toward another man (right side of frame). The man on the right is also smiling, suggesting a warm, energetic interaction. The camera is shaky and slightly tilted, capturing the motion of the handshake and the men\u2019s animated gestures. The woman\u2019s face is partially visible and she appears to be smiling. The background shows a blue booth with white text (partially legible as \u201cNew York\u201d or similar), and a chandelier overhead. A red \u201cAP\u201d watermark is visible in the bottom-left corner, indicating it\u2019s a news clip. The lighting is artificial, indoor, and the image quality suggests a real, unscripted moment captured on camera \u2014 not a movie scene or static screenshot. There\u2019s a sense of movement and energy, with people actively engaging in a social or professional exchange.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.232,
+     "clip_match": true,
+     "novelty": true,
+     "mech_pass": true,
+     "failed": []
+    }
+   },
+   {
+    "video_id": "1Njtn2GToW8",
+    "title": "Fighting unemployment: Millions of Indians face layoffs amid shrinking job marke",
+    "start": 152.4,
+    "end": 158.16,
+    "dur": 5.76,
+    "motion": 4.578,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/massive_unemployment_queue_india_crowd/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/massive_unemployment_queue_india_crowd/cand01.jpg",
+    "query": "massive unemployment queue india crowd",
+    "desc": "This is real footage, likely from a documentary or news segment, as indicated by the \u201cAccess Asia\u201d and \u201cFrance 24\u201d logos in the corner. The scene is a slow-moving, handheld-style shot of a narrow urban street in what appears to be a residential area, possibly in India, with a mix of older brick and concrete buildings. There\u2019s moderate motion: a man in a white shirt and dark pants, carrying a backpack, walks across the frame from right to left, while other pedestrians and vehicles (including a few auto-rickshaws) are visible in the background. The camera follows the man slightly, creating a sense of movement and immersion. Human faces are not clearly visible \u2014 the main subject\u2019s face is turned away or partially obscured \u2014 and there\u2019s no close-up of any face or expression. The environment is dynamic but not frantic; it\u2019s a typical street scene with subtle motion from people and vehicles. The lighting suggests daytime, and the overall quality looks like authentic field footage rather than a staged movie scene or static screenshot.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.201,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "1Njtn2GToW8",
+    "title": "Fighting unemployment: Millions of Indians face layoffs amid shrinking job marke",
+    "start": 100.16,
+    "end": 105.2,
+    "dur": 5.04,
+    "motion": 3.971,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/massive_unemployment_queue_india_crowd/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat03/massive_unemployment_queue_india_crowd/cand02.jpg",
+    "query": "massive unemployment queue india crowd",
+    "desc": "This is a dynamic, real-world protest footage, likely captured by a news camera, showing a large group of demonstrators marching in a street. There is significant motion \u2014 people are walking forward, waving flags and banners, and some are raising their arms or holding signs aloft. The main subject is the crowd, with a focus on the front row carrying a large orange banner with blue text in Hindi (\u201c\u0905\u092a\u0928\u093e \u091c\u0940\u0935\u0928 \u092e\u0947\u0902 \u0905\u092a\u0928\u093e \u0938\u0902\u0917\u0920\u0928\u201d \u2014 \u201cYour Life, Your Organization\u201d \u2014 likely a slogan for the BMS union), and several individuals holding smaller signs. Human faces are visible, mostly men, with varied expressions \u2014 some serious, some shouting, one man in the center appears to be leading or speaking. The text on banners includes \u201cBMS\u201d and \u201c\u0936\u094d\u0930\u092e \u0915\u093e\u0928\u0942\u0928 \u092e\u0947\u0902 \u0938\u0941\u0927\u093e\u0930 \u0939\u0948 \u092c\u093e\u0927\u093e\u201d (Improvement in labor law is a barrier), and the \u201cAccess Asia\u201d logo appears in the bottom right, indicating it\u2019s a news broadcast. The footage looks like authentic, real-time news reporting \u2014 not a movie scene",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.207,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 5,
+   "t0": 37.6,
+   "t1": 42.2,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "tense job interview",
+   "feeling": "tense job interview across a desk being questioned nervous candidate",
+   "queries": [
+    "job interview across desk tense scene",
+    "interview panel questioning candidate office"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "UUDKEbX5OQw",
+    "title": "The Pursuit Of Happiness: Job interview",
+    "start": 0.0,
+    "end": 6.36,
+    "dur": 6.36,
+    "motion": 3.637,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat05/job_interview_across_desk_tense_scene/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat05/job_interview_across_desk_tense_scene/cand00.jpg",
+    "query": "job interview across desk tense scene",
+    "desc": "This is a dynamic, medium close-up shot from the 2006 film \u201cThe Pursuit of Happyness,\u201d featuring Will Smith as the main subject. He is in motion, walking through a busy, brightly lit stock exchange floor, with blurred background figures and green digital ticker screens indicating a high-traffic environment. His face is clearly visible, showing a serious, focused, and slightly weary expression as he looks slightly off-camera to his right. There is significant motion blur due to the movement of the camera and subject, suggesting a handheld or tracking shot. The scene is clearly real footage from a movie, not a static screenshot. On-screen text includes the movie title \u201cThe Pursuit of Happyness\u201d in a pink banner at the bottom, along with copyright information for 2006 Columbia Pictures and GH One LLC. The overall impression is one of a tense, action-oriented moment in a high-stakes setting.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.18,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "UUDKEbX5OQw",
+    "title": "The Pursuit Of Happiness: Job interview",
+    "start": 27.56,
+    "end": 31.84,
+    "dur": 4.28,
+    "motion": 3.279,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat05/job_interview_across_desk_tense_scene/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat05/job_interview_across_desk_tense_scene/cand01.jpg",
+    "query": "job interview across desk tense scene",
+    "desc": "This is a dynamic, medium shot from a movie scene, likely from the 2006 film \u201cThe Pursuit of Happyness\u201d (as indicated by the copyright text). The main subject, Will Smith\u2019s character, is in motion \u2014 he\u2019s walking forward and gesturing with his hands while speaking, with a clear, animated, and slightly amused or exasperated facial expression visible. His face is in sharp focus, while the background and foreground figures are blurred, indicating a shallow depth of field and motion. There\u2019s noticeable motion blur from the camera\u2019s movement or the subject\u2019s movement, suggesting a handheld or slightly shaky shot. The scene is set in a modern, well-lit office environment with glass partitions and fluorescent lighting. On-screen text includes a subtitle: \u201cI\u2019ve been sitting there trying to come up with a story,\u201d and a copyright notice at the bottom: \u201c\u00a9 2006 Columbia Pictures Industries, Inc. and GH One LLC. All Rights Reserved.\u201d The Binge Society logo appears in the top-left corner. This is clearly real footage from a cinematic movie, not a static screenshot or edited stock video.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.201,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   },
+   {
+    "video_id": "UUDKEbX5OQw",
+    "title": "The Pursuit Of Happiness: Job interview",
+    "start": 201.68,
+    "end": 206.56,
+    "dur": 4.88,
+    "motion": 1.88,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat05/job_interview_across_desk_tense_scene/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/v1_gated/beat05/job_interview_across_desk_tense_scene/cand02.jpg",
+    "query": "job interview across desk tense scene",
+    "desc": "This is a still frame from a movie scene, likely from \u201cThe Pursuit of Happyness\u201d (2006), showing a tense dialogue between two characters. The main subject is Will Smith\u2019s character, who is facing the camera with a serious, slightly defiant expression, his mouth open mid-sentence as he argues. The other man, seen from the back, is wearing a suit and appears to be listening. The background is slightly blurred, suggesting a shallow depth of field typical of cinematic shots. There is minimal motion \u2014 the frame is static \u2014 with no visible camera movement or character motion. On-screen text includes the dialogue subtitles: \u201c- Listen. There\u2019s no salary. I was not a ware of that.\u201d and \u201cMy circumstances have changed some.\u201d The top left corner features the \u201cBinge Society\u201d logo, and the bottom center displays copyright text for Columbia Pictures and G4 One LLC. The image quality and lighting are consistent with a professionally shot film, not a static screenshot or stock footage \u2014 it\u2019s a real, cinematic moment with clear, naturalistic lighting and facial detail.",
+    "desc_ok": true,
+    "gates": {
+     "shot_clean": true,
+     "motion": true,
+     "_height": 360,
+     "_match": 0.209,
+     "clip_match": false,
+     "novelty": true,
+     "mech_pass": false,
+     "failed": [
+      "clip_match"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 6,
+   "t0": 42.2,
+   "t1": 46.7,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "founder/CEO on podcast",
+   "feeling": "confident wealthy founder ceo speaking into podcast microphone",
+   "queries": [
+    "startup founder podcast interview microphone",
+    "ceo speaking podcast studio mic"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 7,
+   "t0": 46.7,
+   "t1": 56.0,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "focused work at laptop",
+   "feeling": "focused absorbed person working late at laptop satisfied deep work",
+   "queries": [
+    "person focused working on laptop office",
+    "developer working laptop concentrated"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 10,
+   "t0": 84.2,
+   "t1": 94.0,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "serious single-person phone call",
+   "feeling": "serious man alone on a phone call professional tense single person",
+   "queries": [
+    "man serious phone call office scene",
+    "person on important phone call movie scene"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 11,
+   "t0": 94.0,
+   "t1": 98.6,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "online video interview",
+   "feeling": "formal online video interview on a laptop screen job candidate",
+   "queries": [
+    "online video interview laptop formal",
+    "video call job interview laptop"
+   ]
+  },
+  "candidates": []
+ }
+]

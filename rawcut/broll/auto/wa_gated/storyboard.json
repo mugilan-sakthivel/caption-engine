@@ -1,0 +1,14 @@
+[
+ {"i":0,"t0":0,"t1":5,"layout":"hook-split","must_be_real":true,
+  "what":"HOOK — the rejection sting: someone just turned down / walking away defeated from a job",
+  "feeling":"rejection defeat humiliation being turned down walking away dejected head down",
+  "queries":["dejected man walking away after job interview rejection","cinematic job rejection disappointment sad scene","candidate rejected leaving office interview"]},
+ {"i":1,"t0":7.2,"t1":10.5,"layout":"center-card","must_be_real":true,
+  "what":"The two WhatsApp founders Jan Koum and Brian Acton — the real men",
+  "feeling":"Jan Koum and Brian Acton the two WhatsApp founders real men faces interview",
+  "queries":["Jan Koum Brian Acton together","Jan Koum interview WhatsApp founder","Brian Acton WhatsApp founder interview"]},
+ {"i":8,"t0":70.5,"t1":74,"layout":"center-card","must_be_real":true,
+  "what":"Triumph — a runner breaking away ahead of the pack, victory",
+  "feeling":"triumphant runner breaking away ahead of the pack victory momentum winning",
+  "queries":["marathon runner breaking away from pack leading","runner sprinting ahead finish line victory","athlete leading race cinematic triumph"]}
+]

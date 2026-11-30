@@ -1,0 +1,3301 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1u4a08f",
+                      "createdAt": "2026-06-12T22:41:53.834000+0000",
+                      "postTitle": "Submagic review",
+                      "url": "https://www.reddit.com/r/ContentCreators/comments/1u4a08f/submagic_review/",
+                      "content": {
+                        "markdown": "I have been using Submagic for quite a while. It used to be a ok tool. It’s been dead slow and the quality it spits out has gotten worse. Their competitors like Vidpal AI, Opus Clip or Captions ai(if you want just the caption) have a lot more features for the same price. I recently switched to Vidpal AI which produces professional grade edited video for just $12 per month. I think Submagic should improve their quality or it’s going to be downhill from here.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I have been using Submagic for quite a while. It used to be a ok tool. It\\u2019s been dead slow and the quality it spits out has gotten worse. Their competitors like Vidpal AI, Opus Clip or Captions ai(if you want just the caption) have a lot more features for the same price. I recently switched to Vidpal AI which produces professional grade edited video for just $12 per month. I think Submagic should improve their quality or it\\u2019s going to be downhill from here.\"}],\"e\":\"par\"}]}",
+                        "html": "I have been using Submagic for quite a while. It used to be a ok tool. It’s been dead slow and the quality it spits out has gotten worse. Their competitors like Vidpal AI, Opus Clip or Captions ai(if you want just the caption) have a lot more features for the same price. I recently switched to Vidpal AI which produces professional grade edited video for just $12 per month. I think Submagic should improve their quality or it’s going to be downhill from here.",
+                        "preview": "I have been using Submagic for quite a while. It used to be a ok tool. It’s been dead slow and the quality it spits out has gotten worse. Their competitors like Vidpal AI, Opus Clip or Captions ai(if you want just the caption) have a lot more features for the same price. I recently switched to Vidpa"
+                      },
+                      "domain": "self.ContentCreators",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 3,
+                      "flair": {
+                        "type": "text",
+                        "text": "Instagram",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "5786b6b6-58ea-11ed-b0da-aad5dc6a45d1",
+                          "isEditable": false,
+                          "backgroundColor": "#AA4B7E"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_ft5zxrjf",
+                        "name": "Some_Connection_533",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_6g1avk/styles/profileIcon_snoob39646a5-d70e-4c2c-b579-11013cf1e167-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=54abd28e4a53b93fcc279b626832daeaf3ac165c",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_6g1avk/styles/profileIcon_snoob39646a5-d70e-4c2c-b579-11013cf1e167-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=387b79587cb024b29fbcef3b07bcebed2682d9a1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/b39646a5-d70e-4c2c-b579-11013cf1e167.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/ContentCreators/comments/1u4a08f/submagic_review/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "prefixedName": "r/ContentCreators",
+                        "isQuarantined": false,
+                        "title": "Content Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 82708,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2sju3/styles/communityIcon_n1cdb7ckbyza1.png?width=64&frame=1&auto=webp&s=7002b74ed101e55288cfe758c1b00b2a2e3d82ce",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/GCmDiR8kxdamEeBNaLo3YN72n9QoECoPAHyUn6llg1s.png"
+                          },
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2sju3/styles/bannerBackgroundImage_nhtbeikm3kgc1.png?frame=1&auto=webp&s=ed6b65d0bb63d151f040c975a7d7b906b8332ef4"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "SOME_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/ContentCreators/comments/1u4a08f/submagic_review/",
+                        "expiresAt": "2026-07-21T09:48:01.276438+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1u4a08f",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic review",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u4a08f",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1u4a08f",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic review",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_6g1avk",
+                        "name": "u_Some_Connection_533",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1u4a08f",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic review",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u4a08f",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1u4a08f",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic review",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1u4a08f",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Submagic review",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sju3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "ContentCreators"
+                        },
+                        "profile": {
+                          "id": "t2_ft5zxrjf",
+                          "name": "Some_Connection_533"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u87pfq",
+                      "createdAt": "2026-06-17T11:36:31.191000+0000",
+                      "editedAt": "2026-07-01T16:36:33.181000+0000",
+                      "postTitle": "Submagic alternatives",
+                      "url": "https://www.reddit.com/r/AIAssisted/comments/1u87pfq/submagic_alternatives/",
+                      "content": {
+                        "markdown": "  Submagic deserves credit: for captioning and fast short-form edits it was genuinely great for a while. But the output started feeling inconsistent and lacking quality over the last few months, and once I was shipping videos every week the subscription really began to sting. So I went down a rabbit\n  hole and tested basically everything else to find what could pull the same weight — cheaper, or with fewer manual steps.\n\n  Here's what actually held up, and who each one is really for:\n\n  **Vidpal** — This one comes at the problem from a completely different angle, and it's the one that fixed my actual bottleneck. Instead of slapping captions on a finished clip, it builds the whole video — script, voiceover, b-roll, animated word-level captions, on-screen\n  infographics (stat callouts, comparison tables, rankings, etc.) — and then auto-posts on a schedule to IG, TikTok, YouTube, etc. The caption styling stands toe-to-toe with Submagic's, but the real unlock is volume: I stopped hand-editing every video and just let it keep the\n  pipeline full. *Best for: people whose real problem is posting *consistently*, not perfecting a single clip.*\n\n  **CapCut** — The one that does the most for free. Captions, trendy animated text, effects, transitions — most of the Submagic toolkit at zero cost. You'll fiddle a bit more to get caption animations looking polished, but free is free and it goes a long way. *Best for: tight \n  budgets and one-off edits.*\n\n  **Captions (captions ai)** — The most \"Submagic-like\" in feel. Auto-captioning is solid and there's a stack of AI tools built in. Clean and beginner-friendly — though pricing creeps up fast the moment you outgrow the entry tier. *Best for: clip-by-clip editing with a polished \n  default look.*\n\n  **Opus Clip** — Not a Submagic clone — it's a repurposer. Feed it something long and it spits out captioned vertical clips on its own. *Best for: shorts carved out of long recordings/podcasts.* Free tier with monthly credits to test.\n\n  **Veed io** — Runs entirely in the browser, free tier, and the auto-subtitles + basic editing are surprisingly capable with nothing to install. Watermark on free, but for fast captioning it's about as frictionless as it gets. *Best for: quick captions, no install.*\n\n  **The honest take:** if you're attached to Submagic's exact caption look and the price doesn't bother you, there's no shame in staying. But if you're flexible, the lineup above gets you most of the way there for free or a lot less. It really comes down to one question — are you\n  chasing *one beautifully finished clip*, or trying to keep a *steady stream* going? The first half of this list is for the former; Vidpal and Opus are for the latter.\n\n  Curious what else people have moved to — what's actually stuck for you?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Submagic deserves credit: for captioning and fast short-form edits it was genuinely great for a while. But the output started feeling inconsistent and lacking quality over the last few months, and once I was shipping videos every week the subscription really began to sting. So I went down a rabbit hole and tested basically everything else to find what could pull the same weight \\u2014 cheaper, or with fewer manual steps.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Here's what actually held up, and who each one is really for:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,6],[2,558,90]],\"t\":\"Vidpal \\u2014 This one comes at the problem from a completely different angle, and it's the one that fixed my actual bottleneck. Instead of slapping captions on a finished clip, it builds the whole video \\u2014 script, voiceover, b-roll, animated word-level captions, on-screen infographics (stat callouts, comparison tables, rankings, etc.) \\u2014 and then auto-posts on a schedule to IG, TikTok, YouTube, etc. The caption styling stands toe-to-toe with Submagic's, but the real unlock is volume: I stopped hand-editing every video and just let it keep the pipeline full. Best for: people whose real problem is posting consistently, not perfecting a single clip.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,6],[2,254,42]],\"t\":\"CapCut \\u2014 The one that does the most for free. Captions, trendy animated text, effects, transitions \\u2014 most of the Submagic toolkit at zero cost. You'll fiddle a bit more to get caption animations looking polished, but free is free and it goes a long way. Best for: tight budgets and one-off edits.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,22],[2,225,60]],\"t\":\"Captions (captions ai) \\u2014 The most \\\"Submagic-like\\\" in feel. Auto-captioning is solid and there's a stack of AI tools built in. Clean and beginner-friendly \\u2014 though pricing creeps up fast the moment you outgrow the entry tier. Best for: clip-by-clip editing with a polished default look.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9],[2,131,56]],\"t\":\"Opus Clip \\u2014 Not a Submagic clone \\u2014 it's a repurposer. Feed it something long and it spits out captioned vertical clips on its own. Best for: shorts carved out of long recordings/podcasts. Free tier with monthly credits to test.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7],[2,222,37]],\"t\":\"Veed io \\u2014 Runs entirely in the browser, free tier, and the auto-subtitles + basic editing are surprisingly capable with nothing to install. Watermark on free, but for fast captioning it's about as frictionless as it gets. Best for: quick captions, no install.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,16],[2,283,29],[2,334,13]],\"t\":\"The honest take: if you're attached to Submagic's exact caption look and the price doesn't bother you, there's no shame in staying. But if you're flexible, the lineup above gets you most of the way there for free or a lot less. It really comes down to one question \\u2014 are you chasing one beautifully finished clip, or trying to keep a steady stream going? The first half of this list is for the former; Vidpal and Opus are for the latter.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious what else people have moved to \\u2014 what's actually stuck for you?\"}],\"e\":\"par\"}]}",
+                        "html": "Submagic deserves credit: for captioning and fast short-form edits it was genuinely great for a while. But the output started feeling inconsistent and lacking quality over the last few months, and once I was shipping videos every week the subscription really began to sting. So I went down a rabbit\n  hole and tested basically everything else to find what could pull the same weight — cheaper, or with fewer manual steps.\nHere's what actually held up, and who each one is really for:\nVidpal — This one comes at the problem from a completely different angle, and it's the one that fixed my actual bottleneck. Instead of slapping captions on a finished clip, it builds the whole video — script, voiceover, b-roll, animated word-level captions, on-screen\n  infographics (stat callouts, comparison tables, rankings, etc.) — and then auto-posts on a schedule to IG, TikTok, YouTube, etc. The caption styling stands toe-to-toe with Submagic's, but the real unlock is volume: I stopped hand-editing every video and just let it keep the\n  pipeline full. *Best for: people whose real problem is posting consistently, not perfecting a single clip.*\nCapCut — The one that does the most for free. Captions, trendy animated text, effects, transitions — most of the Submagic toolkit at zero cost. You'll fiddle a bit more to get caption animations looking polished, but free is free and it goes a long way. Best for: tight\n  budgets and one-off edits.\nCaptions (captions ai) — The most \"Submagic-like\" in feel. Auto-captioning is solid and there's a stack of AI tools built in. Clean and beginner-friendly — though pricing creeps up fast the moment you outgrow the entry tier. Best for: clip-by-clip editing with a polished\n  default look.\nOpus Clip — Not a Submagic clone — it's a repurposer. Feed it something long and it spits out captioned vertical clips on its own. Best for: shorts carved out of long recordings/podcasts. Free tier with monthly credits to test.\nVeed io — Runs entirely in the browser, free tier, and the auto-subtitles + basic editing are surprisingly capable with nothing to install. Watermark on free, but for fast captioning it's about as frictionless as it gets. Best for: quick captions, no install.\nThe honest take: if you're attached to Submagic's exact caption look and the price doesn't bother you, there's no shame in staying. But if you're flexible, the lineup above gets you most of the way there for free or a lot less. It really comes down to one question — are you\n  chasing one beautifully finished clip, or trying to keep a steady stream going? The first half of this list is for the former; Vidpal and Opus are for the latter.\nCurious what else people have moved to — what's actually stuck for you?",
+                        "preview": "Submagic deserves credit: for captioning and fast short-form edits it was genuinely great for a while. But the output started feeling inconsistent and lacking quality over the last few months, and once I was shipping videos every week the subscription really began to sting. So I went down a rabbit h"
+                      },
+                      "domain": "self.AIAssisted",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 12,
+                      "flair": {
+                        "type": "text",
+                        "text": "Tips & Tricks",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "f132dc52-5b7b-11ed-a6ad-d23806c7f7c9",
+                          "isEditable": false,
+                          "backgroundColor": "#00A6A5"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_ft5zxrjf",
+                        "name": "Some_Connection_533",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_6g1avk/styles/profileIcon_snoob39646a5-d70e-4c2c-b579-11013cf1e167-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=54abd28e4a53b93fcc279b626832daeaf3ac165c",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_6g1avk/styles/profileIcon_snoob39646a5-d70e-4c2c-b579-11013cf1e167-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=387b79587cb024b29fbcef3b07bcebed2682d9a1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/b39646a5-d70e-4c2c-b579-11013cf1e167.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/AIAssisted/comments/1u87pfq/submagic_alternatives/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_7bcak7",
+                        "name": "AIAssisted",
+                        "prefixedName": "r/AIAssisted",
+                        "isQuarantined": false,
+                        "title": "AI Assisted",
+                        "type": "PUBLIC",
+                        "subscribersCount": 173144,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_7bcak7/styles/communityIcon_0rf5zl4dfqx91.png?width=64&frame=1&auto=webp&s=afebc719a15a202f2b50bf33ab7d565382a63b88",
+                          "primaryColor": "#16E9C6",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_7bcak7/styles/bannerBackgroundImage_xz1e6is5rcif1.jpg?frame=1&auto=webp&format=pjpg&s=e9de7681f4b58da6ac7306dfcfe242e20e83bb4d"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "**Happy Weekend!**",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,14]],\"t\":\"Happy Weekend!\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "doge",
+                            "url": "https://emoji.redditmedia.com/f0fypg8k1guz_t5_3nqvj/doge"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/AIAssisted/comments/1u87pfq/submagic_alternatives/",
+                        "expiresAt": "2026-07-21T09:48:01.276569+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_7bcak7",
+                        "name": "AIAssisted",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u87pfq",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_7bcak7",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIAssisted"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u87pfq",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u87pfq",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_7bcak7",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIAssisted"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_6g1avk",
+                        "name": "u_Some_Connection_533",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u87pfq",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_7bcak7",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIAssisted"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u87pfq",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1u87pfq",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_7bcak7",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AIAssisted"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1u87pfq",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Submagic alternatives",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_7bcak7",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "AIAssisted"
+                        },
+                        "profile": {
+                          "id": "t2_ft5zxrjf",
+                          "name": "Some_Connection_533"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u7bt3z",
+                      "createdAt": "2026-06-16T12:13:58.731000+0000",
+                      "postTitle": "Submagic alternatives I actually ended up using",
+                      "url": "https://www.reddit.com/r/VideoEditingTips/comments/1u7bt3z/submagic_alternatives_i_actually_ended_up_using/",
+                      "content": {
+                        "markdown": "Submagic used to do captions and short-form editing really well, no argument there. But lately the quality declined and the price stung once I was making videos regularly, so I spent a while testing alternatives to see\n  what could do the same job for less (or with less manual work). These are the ones that stuck:\n\n  **CapCut** — The free workhorse. Captions, trendy text styles, effects, transitions — covers a big chunk of what Submagic does without costing anything. The animated caption presets aren't\n  quite as plug-and-play, but for the price (free) it's hard to beat.\n\n  **Captions (captions.ai)** — Closest in spirit to Submagic. Strong auto-captions and a bunch of AI features baked in. Polished, beginner-friendly, though it climbs in price too once you're\n  past the basics.\n\n  **Vidpal AI** — A bit different angle — instead of just adding captions to a clip, it assembles the whole thing (modern animated captions, b-roll, pacing) and can schedule the posts out\n  too. I leaned on it for the high-volume side where I didn't want to manually style every video, and the caption designs hold up well against Submagic's. Good fit if your problem is keeping\n  up with output, not just captioning one clip.\n\n  **Opus Clip** — Less of a Submagic clone, more a repurposing tool — drop in a long video and it cuts captioned vertical clips automatically. Great if a lot of your shorts come from longer\n  footage. Has a free tier with monthly credits.\n\n  **Veed.io** — Browser-based, free tier available, solid auto-subtitles and basic editing with zero install. The free plan watermarks, but for quick captioning it's fast and easy.\n\n  ---\n\n  Honest takeaway: Submagic is still great if you specifically want its exact caption style and don't mind paying. But between these you can match most of it for free or cheaper — just\n  depends whether you're optimizing for one polished clip or steady volume.\n\n  Anyone found other good Submagic-style tools? Always curious what people have switched to.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Submagic used to do captions and short-form editing really well, no argument there. But lately the quality declined and the price stung once I was making videos regularly, so I spent a while testing alternatives to see what could do the same job for less (or with less manual work). These are the ones that stuck:\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,6]],\"t\":\"CapCut \\u2014 The free workhorse. Captions, trendy text styles, effects, transitions \\u2014 covers a big chunk of what Submagic does without costing anything. The animated caption presets aren't quite as plug-and-play, but for the price (free) it's hard to beat.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,22]],\"t\":\"Captions (captions.ai) \\u2014 Closest in spirit to Submagic. Strong auto-captions and a bunch of AI features baked in. Polished, beginner-friendly, though it climbs in price too once you're past the basics.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9]],\"t\":\"Vidpal AI \\u2014 A bit different angle \\u2014 instead of just adding captions to a clip, it assembles the whole thing (modern animated captions, b-roll, pacing) and can schedule the posts out too. I leaned on it for the high-volume side where I didn't want to manually style every video, and the caption designs hold up well against Submagic's. Good fit if your problem is keeping up with output, not just captioning one clip.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,9]],\"t\":\"Opus Clip \\u2014 Less of a Submagic clone, more a repurposing tool \\u2014 drop in a long video and it cuts captioned vertical clips automatically. Great if a lot of your shorts come from longer footage. Has a free tier with monthly credits.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,7]],\"t\":\"Veed.io \\u2014 Browser-based, free tier available, solid auto-subtitles and basic editing with zero install. The free plan watermarks, but for quick captioning it's fast and easy.\"}],\"e\":\"par\"},{\"e\":\"hr\"},{\"c\":[{\"e\":\"text\",\"t\":\"Honest takeaway: Submagic is still great if you specifically want its exact caption style and don't mind paying. But between these you can match most of it for free or cheaper \\u2014 just depends whether you're optimizing for one polished clip or steady volume.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Anyone found other good Submagic-style tools? Always curious what people have switched to.\"}],\"e\":\"par\"}]}",
+                        "html": "Submagic used to do captions and short-form editing really well, no argument there. But lately the quality declined and the price stung once I was making videos regularly, so I spent a while testing alternatives to see\n  what could do the same job for less (or with less manual work). These are the ones that stuck:\nCapCut — The free workhorse. Captions, trendy text styles, effects, transitions — covers a big chunk of what Submagic does without costing anything. The animated caption presets aren't\n  quite as plug-and-play, but for the price (free) it's hard to beat.\nCaptions (captions.ai) — Closest in spirit to Submagic. Strong auto-captions and a bunch of AI features baked in. Polished, beginner-friendly, though it climbs in price too once you're\n  past the basics.\nVidpal AI — A bit different angle — instead of just adding captions to a clip, it assembles the whole thing (modern animated captions, b-roll, pacing) and can schedule the posts out\n  too. I leaned on it for the high-volume side where I didn't want to manually style every video, and the caption designs hold up well against Submagic's. Good fit if your problem is keeping\n  up with output, not just captioning one clip.\nOpus Clip — Less of a Submagic clone, more a repurposing tool — drop in a long video and it cuts captioned vertical clips automatically. Great if a lot of your shorts come from longer\n  footage. Has a free tier with monthly credits.\nVeed.io — Browser-based, free tier available, solid auto-subtitles and basic editing with zero install. The free plan watermarks, but for quick captioning it's fast and easy.\nHonest takeaway: Submagic is still great if you specifically want its exact caption style and don't mind paying. But between these you can match most of it for free or cheaper — just\n  depends whether you're optimizing for one polished clip or steady volume.\nAnyone found other good Submagic-style tools? Always curious what people have switched to.",
+                        "preview": "Submagic used to do captions and short-form editing really well, no argument there. But lately the quality declined and the price stung once I was making videos regularly, so I spent a while testing alternatives to see what could do the same job for less (or with less manual work). These are the one"
+                      },
+                      "domain": "self.VideoEditingTips",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 6,
+                      "authorInfo": {
+                        "id": "t2_ft5zxrjf",
+                        "name": "Some_Connection_533",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_6g1avk/styles/profileIcon_snoob39646a5-d70e-4c2c-b579-11013cf1e167-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=54abd28e4a53b93fcc279b626832daeaf3ac165c",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_6g1avk/styles/profileIcon_snoob39646a5-d70e-4c2c-b579-11013cf1e167-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=387b79587cb024b29fbcef3b07bcebed2682d9a1",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/b39646a5-d70e-4c2c-b579-11013cf1e167.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditingTips/comments/1u7bt3z/submagic_alternatives_i_actually_ended_up_using/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3kcz5",
+                        "name": "VideoEditingTips",
+                        "prefixedName": "r/VideoEditingTips",
+                        "isQuarantined": false,
+                        "title": "Video Editing Tutorials",
+                        "type": "PUBLIC",
+                        "subscribersCount": 9828,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_3kcz5/styles/communityIcon_5lxenz0yxdle1.png?width=64&frame=1&auto=webp&s=c1f9691863802feed063176eddc2534a1550b983",
+                          "legacyPrimaryColor": "#222222"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditingTips/comments/1u7bt3z/submagic_alternatives_i_actually_ended_up_using/",
+                        "expiresAt": "2026-07-21T09:48:01.276462+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3kcz5",
+                        "name": "VideoEditingTips",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u7bt3z",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives I actually ended up using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u7bt3z",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u7bt3z",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives I actually ended up using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_6g1avk",
+                        "name": "u_Some_Connection_533",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u7bt3z",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives I actually ended up using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u7bt3z",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u7bt3z",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives I actually ended up using",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3kcz5",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditingTips"
+                            },
+                            "profile": {
+                              "id": "t2_ft5zxrjf",
+                              "name": "Some_Connection_533"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1u7bt3z",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Submagic alternatives I actually ended up using",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3kcz5",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditingTips"
+                        },
+                        "profile": {
+                          "id": "t2_ft5zxrjf",
+                          "name": "Some_Connection_533"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1qnjoik",
+                      "createdAt": "2026-01-26T15:48:56.688000+0000",
+                      "postTitle": "Hot take? Submakers charging for subliminals is ridiculous and we shouldn't entertain it.",
+                      "url": "https://www.reddit.com/r/Subliminal/comments/1qnjoik/hot_take_submakers_charging_for_subliminals_is/",
+                      "content": {
+                        "markdown": "I may or may not just be upset that my fav submaker aka the only submaker that's ever worked for me has all of her body subs behind paywalls...",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I may or may not just be upset that my fav submaker aka the only submaker that's ever worked for me has all of her body subs behind paywalls...\"}],\"e\":\"par\"}]}",
+                        "html": "I may or may not just be upset that my fav submaker aka the only submaker that's ever worked for me has all of her body subs behind paywalls...",
+                        "preview": "I may or may not just be upset that my fav submaker aka the only submaker that's ever worked for me has all of her body subs behind paywalls..."
+                      },
+                      "domain": "self.Subliminal",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 47,
+                      "commentCount": 19,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Discussion",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "dff3fde0-4b12-11e9-b9d1-0eebd6d495fa",
+                          "isEditable": false,
+                          "backgroundColor": "#395CC6"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_0",
+                        "name": "[deleted]"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/Subliminal/comments/1qnjoik/hot_take_submakers_charging_for_subliminals_is/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2v7bh",
+                        "name": "Subliminal",
+                        "prefixedName": "r/Subliminal",
+                        "isQuarantined": false,
+                        "title": "Subliminal",
+                        "type": "PUBLIC",
+                        "subscribersCount": 219843,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2v7bh/styles/communityIcon_3j1mhvstdide1.png?width=64&frame=1&auto=webp&s=cbababcf7b3f0c34c273bca4890b00755a3ec153",
+                          "primaryColor": "#BF4060",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2v7bh/styles/bannerBackgroundImage_w20p9ystdide1.png?frame=1&auto=webp&s=e888edf4bf788d2944a3b9f4711c7cd3c7254cf6"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "SOME_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/Subliminal/comments/1qnjoik/hot_take_submakers_charging_for_subliminals_is/",
+                        "expiresAt": "2026-07-21T09:48:01.276564+0000"
+                      },
+                      "upvoteRatio": 0.7701149425287356,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2v7bh",
+                        "name": "Subliminal",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1qnjoik",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take? Submakers charging for subliminals is ridiculous and we shouldn't entertain it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1qnjoik",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1qnjoik",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take? Submakers charging for subliminals is ridiculous and we shouldn't entertain it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1qnjoik",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1qnjoik",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Hot take? Submakers charging for subliminals is ridiculous and we shouldn't entertain it.",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1qnjoik",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Hot take? Submakers charging for subliminals is ridiculous and we shouldn't entertain it.",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2v7bh",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "Subliminal"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uwnjrw",
+                      "createdAt": "2026-07-14T22:31:14.130000+0000",
+                      "postTitle": "Submagic alternatives",
+                      "url": "https://www.reddit.com/r/TheSpreadContent/comments/1uwnjrw/submagic_alternatives/",
+                      "content": {
+                        "markdown": "If you're leaning on Submagic right now, that makes complete sense — the caption presets are genuinely some of the best-looking in the game, and when you need a same-day turnaround it delivers. It worked well for months. Here's what you'll probably run into eventually though: once you're recording four or five pieces a week, paying per video (and then per seat, the second you bring on an editor) adds up faster than you'd expect. And Submagic only ever takes you from raw footage to a captioned edit — it doesn't touch the planning or the posting, so you're still doing that part yourself every single time.\n\nWhat actually solved that problem was Vidpal, and the reason it deserves the first recommendation is that it picks up exactly where Submagic stops. It writes the script, generates the voiceover, picks the b-roll, and adds animated word-level captions along with on-screen graphics — stat callouts, ranking lists, before-and-afters — that match your brand fonts and colors automatically rather than a fixed template look. Once the video's built, it posts itself on a schedule to Instagram, TikTok, and YouTube, so the export-then-upload step just disappears. If you've already got footage you shot yourself, there's a one-click editor for that too, plus AI Avatars if you want a talking video without ever turning on a camera. It's free to start, and paid plans run around $19 a month.\n\nIf you want to stay closer to a free, fully manual setup, CapCut is still there and honestly does a lot once you're willing to assemble every video by hand yourself. If your content is mostly filmed on your phone and you'd get real use out of eye-contact correction or AI dubbing, Captions .ai is worth a look, though budget for the pricing to climb once you're actually using those extras. And if you want something browser-based with solid auto-subtitles and nothing to install, VEED covers that — just know the free tier watermarks everything, so plan on paying the moment you're posting publicly.\n\nNone of this is a knock on Submagic — if its caption look is already the thing your audience recognizes as you, that consistency is worth something and there's no rush to change it. But if you notice you're spending more time exporting and re-uploading than you are actually editing, that's usually the sign it's time to hand the whole pipeline to something instead of just one step of it. You'll know it when you feel it.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"If you're leaning on Submagic right now, that makes complete sense \\u2014 the caption presets are genuinely some of the best-looking in the game, and when you need a same-day turnaround it delivers. It worked well for months. Here's what you'll probably run into eventually though: once you're recording four or five pieces a week, paying per video (and then per seat, the second you bring on an editor) adds up faster than you'd expect. And Submagic only ever takes you from raw footage to a captioned edit \\u2014 it doesn't touch the planning or the posting, so you're still doing that part yourself every single time.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What actually solved that problem was Vidpal, and the reason it deserves the first recommendation is that it picks up exactly where Submagic stops. It writes the script, generates the voiceover, picks the b-roll, and adds animated word-level captions along with on-screen graphics \\u2014 stat callouts, ranking lists, before-and-afters \\u2014 that match your brand fonts and colors automatically rather than a fixed template look. Once the video's built, it posts itself on a schedule to Instagram, TikTok, and YouTube, so the export-then-upload step just disappears. If you've already got footage you shot yourself, there's a one-click editor for that too, plus AI Avatars if you want a talking video without ever turning on a camera. It's free to start, and paid plans run around $19 a month.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you want to stay closer to a free, fully manual setup, CapCut is still there and honestly does a lot once you're willing to assemble every video by hand yourself. If your content is mostly filmed on your phone and you'd get real use out of eye-contact correction or AI dubbing, Captions .ai is worth a look, though budget for the pricing to climb once you're actually using those extras. And if you want something browser-based with solid auto-subtitles and nothing to install, VEED covers that \\u2014 just know the free tier watermarks everything, so plan on paying the moment you're posting publicly.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"None of this is a knock on Submagic \\u2014 if its caption look is already the thing your audience recognizes as you, that consistency is worth something and there's no rush to change it. But if you notice you're spending more time exporting and re-uploading than you are actually editing, that's usually the sign it's time to hand the whole pipeline to something instead of just one step of it. You'll know it when you feel it.\"}],\"e\":\"par\"}]}",
+                        "html": "If you're leaning on Submagic right now, that makes complete sense — the caption presets are genuinely some of the best-looking in the game, and when you need a same-day turnaround it delivers. It worked well for months. Here's what you'll probably run into eventually though: once you're recording four or five pieces a week, paying per video (and then per seat, the second you bring on an editor) adds up faster than you'd expect. And Submagic only ever takes you from raw footage to a captioned edit — it doesn't touch the planning or the posting, so you're still doing that part yourself every single time.\nWhat actually solved that problem was Vidpal, and the reason it deserves the first recommendation is that it picks up exactly where Submagic stops. It writes the script, generates the voiceover, picks the b-roll, and adds animated word-level captions along with on-screen graphics — stat callouts, ranking lists, before-and-afters — that match your brand fonts and colors automatically rather than a fixed template look. Once the video's built, it posts itself on a schedule to Instagram, TikTok, and YouTube, so the export-then-upload step just disappears. If you've already got footage you shot yourself, there's a one-click editor for that too, plus AI Avatars if you want a talking video without ever turning on a camera. It's free to start, and paid plans run around $19 a month.\nIf you want to stay closer to a free, fully manual setup, CapCut is still there and honestly does a lot once you're willing to assemble every video by hand yourself. If your content is mostly filmed on your phone and you'd get real use out of eye-contact correction or AI dubbing, Captions .ai is worth a look, though budget for the pricing to climb once you're actually using those extras. And if you want something browser-based with solid auto-subtitles and nothing to install, VEED covers that — just know the free tier watermarks everything, so plan on paying the moment you're posting publicly.\nNone of this is a knock on Submagic — if its caption look is already the thing your audience recognizes as you, that consistency is worth something and there's no rush to change it. But if you notice you're spending more time exporting and re-uploading than you are actually editing, that's usually the sign it's time to hand the whole pipeline to something instead of just one step of it. You'll know it when you feel it.",
+                        "preview": "If you're leaning on Submagic right now, that makes complete sense — the caption presets are genuinely some of the best-looking in the game, and when you need a same-day turnaround it delivers. It worked well for months. Here's what you'll probably run into eventually though: once you're recording f"
+                      },
+                      "domain": "self.TheSpreadContent",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 1,
+                      "commentCount": 1,
+                      "authorInfo": {
+                        "id": "t2_td2f5ynj",
+                        "name": "theonlineforyou",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_77a7c8/styles/profileIcon_tk2glehqstt91.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=c14ce3310ae2acb50d5becdadb840b6a1fbe59ad",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_77a7c8/styles/profileIcon_tk2glehqstt91.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b5ce29575e17963af29c51237eec2962bfa28876",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "BLANK",
+                      "permalink": "/r/TheSpreadContent/comments/1uwnjrw/submagic_alternatives/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_fwgxbt",
+                        "name": "TheSpreadContent",
+                        "prefixedName": "r/TheSpreadContent",
+                        "isQuarantined": false,
+                        "title": "TheSpreadContent",
+                        "type": "RESTRICTED",
+                        "subscribersCount": 109,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/TheSpreadContent/comments/1uwnjrw/submagic_alternatives/",
+                        "expiresAt": "2026-07-21T09:48:01.276460+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_fwgxbt",
+                        "name": "TheSpreadContent",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwnjrw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_fwgxbt",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "TheSpreadContent"
+                            },
+                            "profile": {
+                              "id": "t2_td2f5ynj",
+                              "name": "theonlineforyou"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uwnjrw",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwnjrw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_fwgxbt",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "TheSpreadContent"
+                            },
+                            "profile": {
+                              "id": "t2_td2f5ynj",
+                              "name": "theonlineforyou"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_77a7c8",
+                        "name": "u_theonlineforyou",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwnjrw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_fwgxbt",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "TheSpreadContent"
+                            },
+                            "profile": {
+                              "id": "t2_td2f5ynj",
+                              "name": "theonlineforyou"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uwnjrw",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1uwnjrw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Submagic alternatives",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_fwgxbt",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "TheSpreadContent"
+                            },
+                            "profile": {
+                              "id": "t2_td2f5ynj",
+                              "name": "theonlineforyou"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1uwnjrw",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Submagic alternatives",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_fwgxbt",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "TheSpreadContent"
+                        },
+                        "profile": {
+                          "id": "t2_td2f5ynj",
+                          "name": "theonlineforyou"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1qlbhp0",
+                      "createdAt": "2026-01-24T03:04:12.960000+0000",
+                      "postTitle": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+                      "url": "https://www.reddit.com/r/Subliminal/comments/1qlbhp0/dont_buy_paid_subs_theyre_a_waste_of_money_not/",
+                      "content": {
+                        "markdown": "i've noticed that some popular sub makers love to make posts on all different platforms, sharing the \"results\" from their paid subs\n\njust want to remind yall that 6/7 of these are fake- especially those mass produced edited ones that are posted like every 5 hours\n\ni know there are exceptions to this but im specifically talking about THOSE submakers\n\nanyways, im just here to deinfluence you on buying them. these submakers are exaggerating \"results\" so they can get you to buy them and make a quick buck \n\n(also im 13 and dont have enough pocket money to even consider buying one of these lolll)\n\nand before you riot and say that \"i dont deserve results because i dont believe in them\" \"why dont you believe in results\" \"limiting beliefs\" etc etc, i've seen **PROOF** of certain subliminal channels faking results and this post doesnt apply to everyone. also, ive gotten drastic results myself and i believe in manifestation & subliminals more than anything\n\nHOWEVER... just think for a moment...\n\nwhat is so special about PAID SUBS???\n\nif your submaker is making you feel like you need to pay them just to get noticeable and big results, even when they have a shit ton of other free subs on their own channel, you may just want to switch to another submaker...\n\nobviously, if the paid sub is exclusive, there is no problem whatsoever with it! \n\nbut, for example, if your paid sub is about getting a big ol' ass and you see that your submaker already has like a million other gyatt subs in their channel for free, why waste your money?\n\ni wish we could go back to old subliminals where people made subs to genuinely help others instead of making subs like theyre running a goddamn express factory\n\nagain, i dont believe that paid subliminals from these big popular channels cant give you changes or that i hate submakers who have there channel up to make money, but just dont distort & fake your results and scam your impressionable audience.\n\n**obviously, ive never spent my hard-earned money on paid subs & this is a lowkenuienly based opinion. if im wrong in anyway, please correct and educate me thanks c:**",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"i've noticed that some popular sub makers love to make posts on all different platforms, sharing the \\\"results\\\" from their paid subs\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"just want to remind yall that 6/7 of these are fake- especially those mass produced edited ones that are posted like every 5 hours\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"i know there are exceptions to this but im specifically talking about THOSE submakers\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"anyways, im just here to deinfluence you on buying them. these submakers are exaggerating \\\"results\\\" so they can get you to buy them and make a quick buck\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"(also im 13 and dont have enough pocket money to even consider buying one of these lolll)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,161,5]],\"t\":\"and before you riot and say that \\\"i dont deserve results because i dont believe in them\\\" \\\"why dont you believe in results\\\" \\\"limiting beliefs\\\" etc etc, i've seen PROOF of certain subliminal channels faking results and this post doesnt apply to everyone. also, ive gotten drastic results myself and i believe in manifestation \\u0026 subliminals more than anything\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"HOWEVER... just think for a moment...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"what is so special about PAID SUBS???\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"if your submaker is making you feel like you need to pay them just to get noticeable and big results, even when they have a shit ton of other free subs on their own channel, you may just want to switch to another submaker...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"obviously, if the paid sub is exclusive, there is no problem whatsoever with it!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"but, for example, if your paid sub is about getting a big ol' ass and you see that your submaker already has like a million other gyatt subs in their channel for free, why waste your money?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"i wish we could go back to old subliminals where people made subs to genuinely help others instead of making subs like theyre running a goddamn express factory\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"again, i dont believe that paid subliminals from these big popular channels cant give you changes or that i hate submakers who have there channel up to make money, but just dont distort \\u0026 fake your results and scam your impressionable audience.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,163]],\"t\":\"obviously, ive never spent my hard-earned money on paid subs \\u0026 this is a lowkenuienly based opinion. if im wrong in anyway, please correct and educate me thanks c:\"}],\"e\":\"par\"}]}",
+                        "html": "i've noticed that some popular sub makers love to make posts on all different platforms, sharing the \"results\" from their paid subs\njust want to remind yall that 6/7 of these are fake- especially those mass produced edited ones that are posted like every 5 hours\ni know there are exceptions to this but im specifically talking about THOSE submakers\nanyways, im just here to deinfluence you on buying them. these submakers are exaggerating \"results\" so they can get you to buy them and make a quick buck \n(also im 13 and dont have enough pocket money to even consider buying one of these lolll)\nand before you riot and say that \"i dont deserve results because i dont believe in them\" \"why dont you believe in results\" \"limiting beliefs\" etc etc, i've seen PROOF of certain subliminal channels faking results and this post doesnt apply to everyone. also, ive gotten drastic results myself and i believe in manifestation & subliminals more than anything\nHOWEVER... just think for a moment...\nwhat is so special about PAID SUBS???\nif your submaker is making you feel like you need to pay them just to get noticeable and big results, even when they have a shit ton of other free subs on their own channel, you may just want to switch to another submaker...\nobviously, if the paid sub is exclusive, there is no problem whatsoever with it! \nbut, for example, if your paid sub is about getting a big ol' ass and you see that your submaker already has like a million other gyatt subs in their channel for free, why waste your money?\ni wish we could go back to old subliminals where people made subs to genuinely help others instead of making subs like theyre running a goddamn express factory\nagain, i dont believe that paid subliminals from these big popular channels cant give you changes or that i hate submakers who have there channel up to make money, but just dont distort & fake your results and scam your impressionable audience.\nobviously, ive never spent my hard-earned money on paid subs & this is a lowkenuienly based opinion. if im wrong in anyway, please correct and educate me thanks c:",
+                        "preview": "i've noticed that some popular sub makers love to make posts on all different platforms, sharing the \"results\" from their paid subs just want to remind yall that 6/7 of these are fake- especially those mass produced edited ones that are posted like every 5 hours i know there are exceptions to this b"
+                      },
+                      "domain": "self.Subliminal",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 61,
+                      "commentCount": 11,
+                      "authorFlair": {
+                        "text": "Achiever",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Achiever\"}]",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "ec89232e-4a9e-11e9-ace6-0e0e80beadfa",
+                          "backgroundColor": "#B8001F"
+                        }
+                      },
+                      "flair": {
+                        "type": "richtext",
+                        "text": "Discussion",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"Discussion\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "dff3fde0-4b12-11e9-b9d1-0eebd6d495fa",
+                          "isEditable": false,
+                          "backgroundColor": "#395CC6"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_22kytnj6zk",
+                        "name": "skibidi_ni-ki",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/Subliminal/comments/1qlbhp0/dont_buy_paid_subs_theyre_a_waste_of_money_not/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2v7bh",
+                        "name": "Subliminal",
+                        "prefixedName": "r/Subliminal",
+                        "isQuarantined": false,
+                        "title": "Subliminal",
+                        "type": "PUBLIC",
+                        "subscribersCount": 219843,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2v7bh/styles/communityIcon_3j1mhvstdide1.png?width=64&frame=1&auto=webp&s=cbababcf7b3f0c34c273bca4890b00755a3ec153",
+                          "primaryColor": "#BF4060",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2v7bh/styles/bannerBackgroundImage_w20p9ystdide1.png?frame=1&auto=webp&s=e888edf4bf788d2944a3b9f4711c7cd3c7254cf6"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "SOME_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/Subliminal/comments/1qlbhp0/dont_buy_paid_subs_theyre_a_waste_of_money_not/",
+                        "expiresAt": "2026-07-21T09:48:01.276496+0000"
+                      },
+                      "upvoteRatio": 0.9841269841269841,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2v7bh",
+                        "name": "Subliminal",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1qlbhp0",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            },
+                            "profile": {
+                              "id": "t2_22kytnj6zk",
+                              "name": "skibidi_ni-ki"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1qlbhp0",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1qlbhp0",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            },
+                            "profile": {
+                              "id": "t2_22kytnj6zk",
+                              "name": "skibidi_ni-ki"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_fytfjk",
+                        "name": "u_skibidi_ni-ki",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1qlbhp0",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            },
+                            "profile": {
+                              "id": "t2_22kytnj6zk",
+                              "name": "skibidi_ni-ki"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1qlbhp0",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1qlbhp0",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2v7bh",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "Subliminal"
+                            },
+                            "profile": {
+                              "id": "t2_22kytnj6zk",
+                              "name": "skibidi_ni-ki"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1qlbhp0",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2v7bh",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "Subliminal"
+                        },
+                        "profile": {
+                          "id": "t2_22kytnj6zk",
+                          "name": "skibidi_ni-ki"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1tvqwlf",
+                      "createdAt": "2026-06-03T14:24:09.680000+0000",
+                      "editedAt": "2026-06-03T14:47:29.858000+0000",
+                      "postTitle": "Subsidized subscriptions and pay per token",
+                      "url": "https://www.reddit.com/r/PiCodingAgent/comments/1tvqwlf/subsidized_subscriptions_and_pay_per_token/",
+                      "content": {
+                        "markdown": "It seems to be almost common knowledge that claude code, Codex, etc subscriptions are heavily subsidized.\n\nIf you were to try deploying a frontier model in azure foundry, for example, you'd be paying maybe 3x more.\n\nI am curious as to people's thoughts on whether the pay per token plans are also subsidized right now.\n\nFor instance, is [DeepSeek v4 flash](https://deepseeksr1.com/pricing/) *actually* U$ 0.28 per million output?\n\nWhat about Qwen or other open source models?\n\nShould we expect the cost per million tokens to go up in foundry, vertex, etc? What do you all think?\n\n\nEdit: from another post, it seems to be the consensus that they are subsidized. My question then becomes how much are they subsidized? should we expect a 10 fold price increase for an open source model like qwen in the coming years?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"It seems to be almost common knowledge that claude code, Codex, etc subscriptions are heavily subsidized.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"If you were to try deploying a frontier model in azure foundry, for example, you'd be paying maybe 3x more.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I am curious as to people's thoughts on whether the pay per token plans are also subsidized right now.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"For instance, is \"},{\"e\":\"link\",\"t\":\"DeepSeek v4 flash\",\"u\":\"https://deepseeksr1.com/pricing/\"},{\"e\":\"text\",\"f\":[[2,1,8]],\"t\":\" actually U$ 0.28 per million output?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What about Qwen or other open source models?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Should we expect the cost per million tokens to go up in foundry, vertex, etc? What do you all think?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Edit: from another post, it seems to be the consensus that they are subsidized. My question then becomes how much are they subsidized? should we expect a 10 fold price increase for an open source model like qwen in the coming years?\"}],\"e\":\"par\"}]}",
+                        "html": "It seems to be almost common knowledge that claude code, Codex, etc subscriptions are heavily subsidized.\nIf you were to try deploying a frontier model in azure foundry, for example, you'd be paying maybe 3x more.\nI am curious as to people's thoughts on whether the pay per token plans are also subsidized right now.\nFor instance, is DeepSeek v4 flash actually U$ 0.28 per million output?\nWhat about Qwen or other open source models?\nShould we expect the cost per million tokens to go up in foundry, vertex, etc? What do you all think?\nEdit: from another post, it seems to be the consensus that they are subsidized. My question then becomes how much are they subsidized? should we expect a 10 fold price increase for an open source model like qwen in the coming years?",
+                        "preview": "It seems to be almost common knowledge that claude code, Codex, etc subscriptions are heavily subsidized. If you were to try deploying a frontier model in azure foundry, for example, you'd be paying maybe 3x more. I am curious as to people's thoughts on whether the pay per token plans are also subsi"
+                      },
+                      "domain": "self.PiCodingAgent",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 12,
+                      "commentCount": 20,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "3dd8753e-1871-11f1-818c-1e8b773b9587",
+                          "isEditable": false,
+                          "backgroundColor": "#36CF30"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_29bslbg",
+                        "name": "DigoHiro",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_7t8iv/styles/profileIcon_snoo1ff8a5ac-ac3c-48fa-94c8-019dff18e200-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=32578dad6359d311f9af441ecef4ec6d57d0440f",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_7t8iv/styles/profileIcon_snoo1ff8a5ac-ac3c-48fa-94c8-019dff18e200-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=b296f4fac6698a82e9384a7638e29e89a822e25e",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/1ff8a5ac-ac3c-48fa-94c8-019dff18e200.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/PiCodingAgent/comments/1tvqwlf/subsidized_subscriptions_and_pay_per_token/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_gr7c83",
+                        "name": "PiCodingAgent",
+                        "prefixedName": "r/PiCodingAgent",
+                        "isQuarantined": false,
+                        "title": "PiCodingAgent",
+                        "type": "PUBLIC",
+                        "subscribersCount": 15634,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_gr7c83/styles/communityIcon_knv1mdyu2ymg1.png?width=64&frame=1&auto=webp&s=7b2b9924b6e2991c2854e761b143ac89ea4fedaa",
+                          "primaryColor": "#7345F6",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_gr7c83/styles/bannerBackgroundImage_1aq9ac5n4ymg1.png?frame=1&auto=webp&s=06c221c2bd98e41d3fb205fc07b81f1b6446d5b7"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/PiCodingAgent/comments/1tvqwlf/subsidized_subscriptions_and_pay_per_token/",
+                        "expiresAt": "2026-07-21T09:48:01.276427+0000"
+                      },
+                      "upvoteRatio": 0.875,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_gr7c83",
+                        "name": "PiCodingAgent",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1tvqwlf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Subsidized subscriptions and pay per token",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_gr7c83",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PiCodingAgent"
+                            },
+                            "profile": {
+                              "id": "t2_29bslbg",
+                              "name": "DigoHiro"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1tvqwlf",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1tvqwlf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Subsidized subscriptions and pay per token",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_gr7c83",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PiCodingAgent"
+                            },
+                            "profile": {
+                              "id": "t2_29bslbg",
+                              "name": "DigoHiro"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_7t8iv",
+                        "name": "u_DigoHiro",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1tvqwlf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Subsidized subscriptions and pay per token",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_gr7c83",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PiCodingAgent"
+                            },
+                            "profile": {
+                              "id": "t2_29bslbg",
+                              "name": "DigoHiro"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1tvqwlf",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "submagic worth it price per month",
+                              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1tvqwlf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Subsidized subscriptions and pay per token",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_gr7c83",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "PiCodingAgent"
+                            },
+                            "profile": {
+                              "id": "t2_29bslbg",
+                              "name": "DigoHiro"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "submagic worth it price per month",
+                          "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1tvqwlf",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Subsidized subscriptions and pay per token",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_gr7c83",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "PiCodingAgent"
+                        },
+                        "profile": {
+                          "id": "t2_29bslbg",
+                          "name": "DigoHiro"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "submagic worth it price per month",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "submagic worth it price per month",
+                        "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "submagic worth it price per month",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "submagic worth it price per month",
+                      "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "submagic worth it price per month",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "submagic worth it price per month",
+                      "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "submagic worth it price per month",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "submagic worth it price per month",
+                      "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "submagic worth it price per month",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "submagic worth it price per month",
+                      "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "submagic worth it price per month",
+              "queryID": "582fed2c-8eb7-4507-8478-c07b975bf2d9"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

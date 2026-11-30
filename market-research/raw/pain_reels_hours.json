@@ -1,0 +1,3376 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1rxnbzv",
+                      "createdAt": "2026-03-19T01:47:03.383000+0000",
+                      "postTitle": "taking too long to edit reels - is this normal? how can i speed up the process?",
+                      "url": "https://www.reddit.com/r/VideoEditing/comments/1rxnbzv/taking_too_long_to_edit_reels_is_this_normal_how/",
+                      "content": {
+                        "markdown": "i’ve been editing videos for tv and youtube for years, usually 5-10 minute videos that i’d finish within a week at most.\n\nabout 6 months ago i started working with reels/social media content, and it takes so damn long, even though the videos are super short. earlier today it took me 4 hours to edit two 1-minute reels. and by editing i mean everything, organizing footage, finding audio, all of it.\n\nstill, it feels wrong. it shouldn’t take 2 hours to edit a 1-minute video. i’m editing on mobile right now, which probably doesn’t help, but honestly i don’t think switching to pc would suddenly make it that much faster.\n\ni just get really stressed and frustrated editing these short videos. tv content always felt so much easier.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"i\\u2019ve been editing videos for tv and youtube for years, usually 5-10 minute videos that i\\u2019d finish within a week at most.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"about 6 months ago i started working with reels/social media content, and it takes so damn long, even though the videos are super short. earlier today it took me 4 hours to edit two 1-minute reels. and by editing i mean everything, organizing footage, finding audio, all of it.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"still, it feels wrong. it shouldn\\u2019t take 2 hours to edit a 1-minute video. i\\u2019m editing on mobile right now, which probably doesn\\u2019t help, but honestly i don\\u2019t think switching to pc would suddenly make it that much faster.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"i just get really stressed and frustrated editing these short videos. tv content always felt so much easier.\"}],\"e\":\"par\"}]}",
+                        "html": "i’ve been editing videos for tv and youtube for years, usually 5-10 minute videos that i’d finish within a week at most.\nabout 6 months ago i started working with reels/social media content, and it takes so damn long, even though the videos are super short. earlier today it took me 4 hours to edit two 1-minute reels. and by editing i mean everything, organizing footage, finding audio, all of it.\nstill, it feels wrong. it shouldn’t take 2 hours to edit a 1-minute video. i’m editing on mobile right now, which probably doesn’t help, but honestly i don’t think switching to pc would suddenly make it that much faster.\ni just get really stressed and frustrated editing these short videos. tv content always felt so much easier.",
+                        "preview": "i’ve been editing videos for tv and youtube for years, usually 5-10 minute videos that i’d finish within a week at most. about 6 months ago i started working with reels/social media content, and it takes so damn long, even though the videos are super short. earlier today it took me 4 hours to edit t"
+                      },
+                      "domain": "self.VideoEditing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 21,
+                      "flair": {
+                        "type": "text",
+                        "text": "Workflow",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "6f8b72ba-6bb7-11ef-abf5-6a0586d51ce2",
+                          "isEditable": false,
+                          "backgroundColor": "#5E38C7"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_3fpjf20s",
+                        "name": "pennyrose247",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e8880ef0-cfd5-47cd-9d5f-5629e99a3785-headshot.png?auto=webp&s=5781831a2d00644f6b6b7e45b7687e40db2e11d8",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e8880ef0-cfd5-47cd-9d5f-5629e99a3785-headshot.png?width=50&height=50&auto=webp&s=85cfef04799280437592bc3a911543e14ae6f22f",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/e8880ef0-cfd5-47cd-9d5f-5629e99a3785.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditing/comments/1rxnbzv/taking_too_long_to_edit_reels_is_this_normal_how/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "prefixedName": "r/VideoEditing",
+                        "isQuarantined": false,
+                        "title": "Video Editing (non professionals)",
+                        "type": "PUBLIC",
+                        "subscribersCount": 519935,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri0h/styles/communityIcon_fqy1rqv5p2m11.png?width=64&frame=1&auto=webp&s=25aad25d4eb116c56359980aec1f637e81fcdfdf",
+                          "primaryColor": "#373C3F",
+                          "legacyPrimaryColor": "#94E044"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditing/comments/1rxnbzv/taking_too_long_to_edit_reels_is_this_normal_how/",
+                        "expiresAt": "2026-07-21T09:45:13.848314+0000"
+                      },
+                      "upvoteRatio": 0.625,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1rxnbzv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "taking too long to edit reels - is this normal? how can i speed up the process?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_3fpjf20s",
+                              "name": "pennyrose247"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1rxnbzv",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1rxnbzv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "taking too long to edit reels - is this normal? how can i speed up the process?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_3fpjf20s",
+                              "name": "pennyrose247"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_ydqvg",
+                        "name": "u_pennyrose247",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1rxnbzv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "taking too long to edit reels - is this normal? how can i speed up the process?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_3fpjf20s",
+                              "name": "pennyrose247"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1rxnbzv",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1rxnbzv",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "taking too long to edit reels - is this normal? how can i speed up the process?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_3fpjf20s",
+                              "name": "pennyrose247"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1rxnbzv",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "taking too long to edit reels - is this normal? how can i speed up the process?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri0h",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditing"
+                        },
+                        "profile": {
+                          "id": "t2_3fpjf20s",
+                          "name": "pennyrose247"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1n7zfgw",
+                      "createdAt": "2025-09-04T03:21:51.396000+0000",
+                      "postTitle": "Is it normal for editing to take this long?",
+                      "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1n7zfgw/is_it_normal_for_editing_to_take_this_long/",
+                      "content": {
+                        "markdown": "I just started an internship where I’m in charge of their Instagram and honestly, I’m feeling frustrated. Usually, I have to go to their events (like an inauguration or club gathering since they’re a small local newspaper), take pics & videos, post stories, interview at least one person, and then put together a reel or carousel for the same day. Sometimes the events are 2 hours, sometimes 4… but it’s been taking me around 5 hours just to make a reel that’s under a minute.\n\nThey’ve been complaining it takes me too long since other people who went to the events start posting their reels/carousels within 2–3 hours. But I’ve noticed those reels are simpler, just clips and pics put together. Meanwhile, I’m asked to make mine more polished like include interviews, add photos and effects, write a recap caption, sync music, and then repost everything to LinkedIn. Without counting the revisions I have to make it they don’t like something…\n\nWill it always be like this? Do you eventually get faster? I even tried editing during the event, but they didn’t like it because I was missing important footage and arrivals. If you guys have any tips I would really appreciate it!!\n\nI’m just feeling drained and like I’m not doing a good job.\n",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I just started an internship where I\\u2019m in charge of their Instagram and honestly, I\\u2019m feeling frustrated. Usually, I have to go to their events (like an inauguration or club gathering since they\\u2019re a small local newspaper), take pics \\u0026 videos, post stories, interview at least one person, and then put together a reel or carousel for the same day. Sometimes the events are 2 hours, sometimes 4\\u2026 but it\\u2019s been taking me around 5 hours just to make a reel that\\u2019s under a minute.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"They\\u2019ve been complaining it takes me too long since other people who went to the events start posting their reels/carousels within 2\\u20133 hours. But I\\u2019ve noticed those reels are simpler, just clips and pics put together. Meanwhile, I\\u2019m asked to make mine more polished like include interviews, add photos and effects, write a recap caption, sync music, and then repost everything to LinkedIn. Without counting the revisions I have to make it they don\\u2019t like something\\u2026\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Will it always be like this? Do you eventually get faster? I even tried editing during the event, but they didn\\u2019t like it because I was missing important footage and arrivals. If you guys have any tips I would really appreciate it!!\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I\\u2019m just feeling drained and like I\\u2019m not doing a good job.\"}],\"e\":\"par\"}]}",
+                        "html": "I just started an internship where I’m in charge of their Instagram and honestly, I’m feeling frustrated. Usually, I have to go to their events (like an inauguration or club gathering since they’re a small local newspaper), take pics & videos, post stories, interview at least one person, and then put together a reel or carousel for the same day. Sometimes the events are 2 hours, sometimes 4… but it’s been taking me around 5 hours just to make a reel that’s under a minute.\nThey’ve been complaining it takes me too long since other people who went to the events start posting their reels/carousels within 2–3 hours. But I’ve noticed those reels are simpler, just clips and pics put together. Meanwhile, I’m asked to make mine more polished like include interviews, add photos and effects, write a recap caption, sync music, and then repost everything to LinkedIn. Without counting the revisions I have to make it they don’t like something…\nWill it always be like this? Do you eventually get faster? I even tried editing during the event, but they didn’t like it because I was missing important footage and arrivals. If you guys have any tips I would really appreciate it!!\nI’m just feeling drained and like I’m not doing a good job.",
+                        "preview": "I just started an internship where I’m in charge of their Instagram and honestly, I’m feeling frustrated. Usually, I have to go to their events (like an inauguration or club gathering since they’re a small local newspaper), take pics & videos, post stories, interview at least one person, and then pu"
+                      },
+                      "domain": "self.SocialMediaMarketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 9,
+                      "commentCount": 11,
+                      "authorInfo": {
+                        "id": "t2_9r15dy90",
+                        "name": "Doodle_F",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_4xltvi/styles/profileIcon_snoo6af4f2ea-e400-4039-88bb-c57137939b76-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=366a7976d379e34fac8bacd83d85b7dc84b0b4a4",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_4xltvi/styles/profileIcon_snoo6af4f2ea-e400-4039-88bb-c57137939b76-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=4615902c7bc2a58e1ba865b926ad4c97aa0db04d",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/6af4f2ea-e400-4039-88bb-c57137939b76.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/SocialMediaMarketing/comments/1n7zfgw/is_it_normal_for_editing_to_take_this_long/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qsd3",
+                        "name": "SocialMediaMarketing",
+                        "prefixedName": "r/SocialMediaMarketing",
+                        "isQuarantined": false,
+                        "title": "Social Media Marketing",
+                        "type": "PUBLIC",
+                        "subscribersCount": 302813,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "primaryColor": "#7D0016",
+                          "legacyPrimaryColor": "#24A0ED"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1n7zfgw/is_it_normal_for_editing_to_take_this_long/",
+                        "expiresAt": "2026-07-21T09:45:13.852024+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qsd3",
+                        "name": "SocialMediaMarketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1n7zfgw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is it normal for editing to take this long?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_9r15dy90",
+                              "name": "Doodle_F"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1n7zfgw",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1n7zfgw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is it normal for editing to take this long?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_9r15dy90",
+                              "name": "Doodle_F"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_4xltvi",
+                        "name": "u_Doodle_F",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1n7zfgw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is it normal for editing to take this long?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_9r15dy90",
+                              "name": "Doodle_F"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1n7zfgw",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1n7zfgw",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Is it normal for editing to take this long?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_9r15dy90",
+                              "name": "Doodle_F"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1n7zfgw",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Is it normal for editing to take this long?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qsd3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "SocialMediaMarketing"
+                        },
+                        "profile": {
+                          "id": "t2_9r15dy90",
+                          "name": "Doodle_F"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1u8orey",
+                      "createdAt": "2026-06-17T22:29:39.572000+0000",
+                      "editedAt": "2026-06-23T00:56:50.887000+0000",
+                      "postTitle": "Which app is easiest for editing reels without overcomplicating everything?",
+                      "url": "https://www.reddit.com/r/ContentCreators/comments/1u8orey/which_app_is_easiest_for_editing_reels_without/",
+                      "content": {
+                        "markdown": "Something funny happened after posting content consistently for a while like the better I got at editing the longer everything started taking. What used to be a quick reel somehow turned into checking transitions, adjusting captions, tweaking cuts and then watching the same video over and over before posting. But there are creators uploading multiple reels a day and somehow not spending their entire evening inside an editor. A lot of my content gets recorded when Im out so being able to edit straight from my phone matters more than having a bunch of advanced features. If I need to wait until Im back at my desk, there is a good chance that video sits in my camera roll for days lol. What editing app would you reco with your own exprience?\n\nJust to add up on this, a few people mentioned Capcut and I kept seeing the same recommendation in other creator communities which made me realize I was probably making this decision way harder than it needed to be. And I learn that its okay not to overcomplicate the edits and learn to make it clean as posible. Gonna try using Capcut and lets see what will happen next.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Something funny happened after posting content consistently for a while like the better I got at editing the longer everything started taking. What used to be a quick reel somehow turned into checking transitions, adjusting captions, tweaking cuts and then watching the same video over and over before posting. But there are creators uploading multiple reels a day and somehow not spending their entire evening inside an editor. A lot of my content gets recorded when Im out so being able to edit straight from my phone matters more than having a bunch of advanced features. If I need to wait until Im back at my desk, there is a good chance that video sits in my camera roll for days lol. What editing app would you reco with your own exprience?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Just to add up on this, a few people mentioned Capcut and I kept seeing the same recommendation in other creator communities which made me realize I was probably making this decision way harder than it needed to be. And I learn that its okay not to overcomplicate the edits and learn to make it clean as posible. Gonna try using Capcut and lets see what will happen next.\"}],\"e\":\"par\"}]}",
+                        "html": "Something funny happened after posting content consistently for a while like the better I got at editing the longer everything started taking. What used to be a quick reel somehow turned into checking transitions, adjusting captions, tweaking cuts and then watching the same video over and over before posting. But there are creators uploading multiple reels a day and somehow not spending their entire evening inside an editor. A lot of my content gets recorded when Im out so being able to edit straight from my phone matters more than having a bunch of advanced features. If I need to wait until Im back at my desk, there is a good chance that video sits in my camera roll for days lol. What editing app would you reco with your own exprience?\nJust to add up on this, a few people mentioned Capcut and I kept seeing the same recommendation in other creator communities which made me realize I was probably making this decision way harder than it needed to be. And I learn that its okay not to overcomplicate the edits and learn to make it clean as posible. Gonna try using Capcut and lets see what will happen next.",
+                        "preview": "Something funny happened after posting content consistently for a while like the better I got at editing the longer everything started taking. What used to be a quick reel somehow turned into checking transitions, adjusting captions, tweaking cuts and then watching the same video over and over befor"
+                      },
+                      "domain": "self.ContentCreators",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 12,
+                      "commentCount": 16,
+                      "flair": {
+                        "type": "text",
+                        "text": "Question",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "b9ba6e1c-82a8-11ed-9165-8226867e6003",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_21crs4ot32",
+                        "name": "Mzshaeshae-Half",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/ContentCreators/comments/1u8orey/which_app_is_easiest_for_editing_reels_without/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "prefixedName": "r/ContentCreators",
+                        "isQuarantined": false,
+                        "title": "Content Creators",
+                        "type": "PUBLIC",
+                        "subscribersCount": 82708,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2sju3/styles/communityIcon_n1cdb7ckbyza1.png?width=64&frame=1&auto=webp&s=7002b74ed101e55288cfe758c1b00b2a2e3d82ce",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/GCmDiR8kxdamEeBNaLo3YN72n9QoECoPAHyUn6llg1s.png"
+                          },
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2sju3/styles/bannerBackgroundImage_nhtbeikm3kgc1.png?frame=1&auto=webp&s=ed6b65d0bb63d151f040c975a7d7b906b8332ef4"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "SOME_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/ContentCreators/comments/1u8orey/which_app_is_easiest_for_editing_reels_without/",
+                        "expiresAt": "2026-07-21T09:45:13.850530+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2sju3",
+                        "name": "ContentCreators",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u8orey",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Which app is easiest for editing reels without overcomplicating everything?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_21crs4ot32",
+                              "name": "Mzshaeshae-Half"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1u8orey",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u8orey",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Which app is easiest for editing reels without overcomplicating everything?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_21crs4ot32",
+                              "name": "Mzshaeshae-Half"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_ftplza",
+                        "name": "u_Mzshaeshae-Half",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u8orey",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Which app is easiest for editing reels without overcomplicating everything?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_21crs4ot32",
+                              "name": "Mzshaeshae-Half"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1u8orey",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1u8orey",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Which app is easiest for editing reels without overcomplicating everything?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2sju3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "ContentCreators"
+                            },
+                            "profile": {
+                              "id": "t2_21crs4ot32",
+                              "name": "Mzshaeshae-Half"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1u8orey",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Which app is easiest for editing reels without overcomplicating everything?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2sju3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "ContentCreators"
+                        },
+                        "profile": {
+                          "id": "t2_21crs4ot32",
+                          "name": "Mzshaeshae-Half"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1taeutf",
+                      "createdAt": "2026-05-11T20:08:35.794000+0000",
+                      "postTitle": "How long does editing actually take you per minute of finished video?",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1taeutf/how_long_does_editing_actually_take_you_per/",
+                      "content": {
+                        "markdown": "I keep seeing people in here mention that editing eats their week, and honestly same. I tracked it last month and a 4-minute video took me almost 6 hours from raw footage to upload.\n\nWhat kills me isn't even the creative cutting, it's the stuff around it. Captions, resizing for shorts, re-exporting because I missed something. The actual \"making the video good\" part feels like maybe a third of the time.\n\nCurious where everyone else lands:\n\n* What's your rough ratio (hours of editing per minute of final video)?\n* And what's the *specific* part that drags the most for you?\n\nTrying to figure out if I'm just slow or if this is universal.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I keep seeing people in here mention that editing eats their week, and honestly same. I tracked it last month and a 4-minute video took me almost 6 hours from raw footage to upload.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"What kills me isn't even the creative cutting, it's the stuff around it. Captions, resizing for shorts, re-exporting because I missed something. The actual \\\"making the video good\\\" part feels like maybe a third of the time.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious where everyone else lands:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"What's your rough ratio (hours of editing per minute of final video)?\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"f\":[[2,15,8]],\"t\":\"And what's the specific part that drags the most for you?\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"t\":\"Trying to figure out if I'm just slow or if this is universal.\"}],\"e\":\"par\"}]}",
+                        "html": "I keep seeing people in here mention that editing eats their week, and honestly same. I tracked it last month and a 4-minute video took me almost 6 hours from raw footage to upload.\nWhat kills me isn't even the creative cutting, it's the stuff around it. Captions, resizing for shorts, re-exporting because I missed something. The actual \"making the video good\" part feels like maybe a third of the time.\nCurious where everyone else lands:\nWhat's your rough ratio (hours of editing per minute of final video)?\nAnd what's the specific part that drags the most for you?\nTrying to figure out if I'm just slow or if this is universal.",
+                        "preview": "I keep seeing people in here mention that editing eats their week, and honestly same. I tracked it last month and a 4-minute video took me almost 6 hours from raw footage to upload. What kills me isn't even the creative cutting, it's the stuff around it. Captions, resizing for shorts, re-exporting b"
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 10,
+                      "commentCount": 34,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "DISCUSSION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"DISCUSSION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "355cb0ac-4610-11e6-a543-0e2dce434799",
+                          "isEditable": false,
+                          "backgroundColor": "#595757"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_4e2u3tl2",
+                        "name": "Larry_33",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_23mjxd/styles/profileIcon_kn1t0r2b9r9h1.jpg?frame=1&auto=webp&crop=256%3A256%2Csmart&s=25f325d1fd225e1a203a2a308db2aa6fef67d58c",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_23mjxd/styles/profileIcon_kn1t0r2b9r9h1.jpg?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=0323bf40dd9c091a194c896873b279caacf67dbf",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1taeutf/how_long_does_editing_actually_take_you_per/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707556,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1taeutf/how_long_does_editing_actually_take_you_per/",
+                        "expiresAt": "2026-07-21T09:45:13.850567+0000"
+                      },
+                      "upvoteRatio": 0.9166666666666666,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1taeutf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does editing actually take you per minute of finished video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_4e2u3tl2",
+                              "name": "Larry_33"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1taeutf",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1taeutf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does editing actually take you per minute of finished video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_4e2u3tl2",
+                              "name": "Larry_33"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_23mjxd",
+                        "name": "u_Larry_33",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1taeutf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does editing actually take you per minute of finished video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_4e2u3tl2",
+                              "name": "Larry_33"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1taeutf",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1taeutf",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does editing actually take you per minute of finished video?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_4e2u3tl2",
+                              "name": "Larry_33"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1taeutf",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How long does editing actually take you per minute of finished video?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_4e2u3tl2",
+                          "name": "Larry_33"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1tch9tl",
+                      "createdAt": "2026-05-13T23:55:21.916000+0000",
+                      "postTitle": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+                      "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1tch9tl/dropped_my_reels_production_time_from_1h30m_to/",
+                      "content": {
+                        "markdown": "**The Problem**\n\nRight now I have a startup, offer some growth mentorships and create content for IG/TikTok. My goal is to post 3 times per day (2 on my profile and 1 on my startup's), but it was getting hard to maintain the consistency.\n\nMy videos are almost always talking head style, with low editing efforts. Usually I'm able to spent 2h/day to make them, but lately I was skipping some days.\n\n**The Solution**\n\nSInce I know how to program, I decided to test some things on Claude Code! Seriously, the result is insane.\n\nI created a system that is connected to my accounts. It starts by analyzing my previous content (the videos, captions, everything). Then it explores my niche, specially the 10 reference creators I inputed.\n\nIt then generates content ideas based on:\n\n* What's performing well with my audience\n* Which contents got a high engagement, but low reach (hook tests)\n* What's trending on my niche\n* The content gaps on the niche that I could tackle\n* My current ToFu, MoFu and BoFu distribution\n\n**The Result**\n\nMy backlog of ideas is full for weeks.\n\n**But here's the best part:** since my editing is low effort (cuts, captions and zooms), I was able to also **automate this part too**.\n\nI just record the script, drop the raw video on the system and it **edits for me**. Of course I need to tweak the scripts sometimes, that part is hard for AI to get it right, but the overall results are crazy.\n\nI'm even thinking about increasing to more posts per day. Also planning on structuring this system as a product, would appreciate feedbacks!",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"f\":[[1,0,11]],\"t\":\"The Problem\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Right now I have a startup, offer some growth mentorships and create content for IG/TikTok. My goal is to post 3 times per day (2 on my profile and 1 on my startup's), but it was getting hard to maintain the consistency.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"My videos are almost always talking head style, with low editing efforts. Usually I'm able to spent 2h/day to make them, but lately I was skipping some days.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,12]],\"t\":\"The Solution\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"SInce I know how to program, I decided to test some things on Claude Code! Seriously, the result is insane.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I created a system that is connected to my accounts. It starts by analyzing my previous content (the videos, captions, everything). Then it explores my niche, specially the 10 reference creators I inputed.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It then generates content ideas based on:\"}],\"e\":\"par\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"What's performing well with my audience\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"Which contents got a high engagement, but low reach (hook tests)\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"What's trending on my niche\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"The content gaps on the niche that I could tackle\"}],\"e\":\"par\"}],\"e\":\"li\"},{\"c\":[{\"c\":[{\"e\":\"text\",\"t\":\"My current ToFu, MoFu and BoFu distribution\"}],\"e\":\"par\"}],\"e\":\"li\"}],\"e\":\"list\",\"o\":false},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,10]],\"t\":\"The Result\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"My backlog of ideas is full for weeks.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,0,25],[1,104,22]],\"t\":\"But here's the best part:\\u00a0since my editing is low effort (cuts, captions and zooms), I was able to also\\u00a0automate this part too.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"f\":[[1,66,12]],\"t\":\"I just record the script, drop the raw video on the system and it\\u00a0edits for me. Of course I need to tweak the scripts sometimes, that part is hard for AI to get it right, but the overall results are crazy.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'm even thinking about increasing to more posts per day. Also planning on structuring this system as a product, would appreciate feedbacks!\"}],\"e\":\"par\"}]}",
+                        "html": "The Problem\nRight now I have a startup, offer some growth mentorships and create content for IG/TikTok. My goal is to post 3 times per day (2 on my profile and 1 on my startup's), but it was getting hard to maintain the consistency.\nMy videos are almost always talking head style, with low editing efforts. Usually I'm able to spent 2h/day to make them, but lately I was skipping some days.\nThe Solution\nSInce I know how to program, I decided to test some things on Claude Code! Seriously, the result is insane.\nI created a system that is connected to my accounts. It starts by analyzing my previous content (the videos, captions, everything). Then it explores my niche, specially the 10 reference creators I inputed.\nIt then generates content ideas based on:\nWhat's performing well with my audience\nWhich contents got a high engagement, but low reach (hook tests)\nWhat's trending on my niche\nThe content gaps on the niche that I could tackle\nMy current ToFu, MoFu and BoFu distribution\nThe Result\nMy backlog of ideas is full for weeks.\nBut here's the best part: since my editing is low effort (cuts, captions and zooms), I was able to also automate this part too.\nI just record the script, drop the raw video on the system and it edits for me. Of course I need to tweak the scripts sometimes, that part is hard for AI to get it right, but the overall results are crazy.\nI'm even thinking about increasing to more posts per day. Also planning on structuring this system as a product, would appreciate feedbacks!",
+                        "preview": "The Problem Right now I have a startup, offer some growth mentorships and create content for IG/TikTok. My goal is to post 3 times per day (2 on my profile and 1 on my startup's), but it was getting hard to maintain the consistency. My videos are almost always talking head style, with low editing ef"
+                      },
+                      "domain": "self.SocialMediaMarketing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 17,
+                      "commentCount": 13,
+                      "authorInfo": {
+                        "id": "t2_gr8hsqvxn",
+                        "name": "SameProcedure3173",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/SocialMediaMarketing/comments/1tch9tl/dropped_my_reels_production_time_from_1h30m_to/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qsd3",
+                        "name": "SocialMediaMarketing",
+                        "prefixedName": "r/SocialMediaMarketing",
+                        "isQuarantined": false,
+                        "title": "Social Media Marketing",
+                        "type": "PUBLIC",
+                        "subscribersCount": 302813,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "primaryColor": "#7D0016",
+                          "legacyPrimaryColor": "#24A0ED"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1tch9tl/dropped_my_reels_production_time_from_1h30m_to/",
+                        "expiresAt": "2026-07-21T09:45:13.850010+0000"
+                      },
+                      "upvoteRatio": 0.9047619047619048,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qsd3",
+                        "name": "SocialMediaMarketing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tch9tl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_gr8hsqvxn",
+                              "name": "SameProcedure3173"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1tch9tl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tch9tl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_gr8hsqvxn",
+                              "name": "SameProcedure3173"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_90kplp",
+                        "name": "u_SameProcedure3173",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tch9tl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_gr8hsqvxn",
+                              "name": "SameProcedure3173"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1tch9tl",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1tch9tl",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qsd3",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SocialMediaMarketing"
+                            },
+                            "profile": {
+                              "id": "t2_gr8hsqvxn",
+                              "name": "SameProcedure3173"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1tch9tl",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qsd3",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "SocialMediaMarketing"
+                        },
+                        "profile": {
+                          "id": "t2_gr8hsqvxn",
+                          "name": "SameProcedure3173"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1uqe0zg",
+                      "createdAt": "2026-07-08T01:04:59.852000+0000",
+                      "postTitle": "Editing take so long that videos are released months after the event",
+                      "url": "https://www.reddit.com/r/NewTubers/comments/1uqe0zg/editing_take_so_long_that_videos_are_released/",
+                      "content": {
+                        "markdown": "I attend events and film them. Every week I go out to film 2-3 events, but the problem is that video editing takes so long that by the time I finish a video, it would have been a month since the event happens which means noone really care anymore to watch that event. I know if it is an annual event then next year people will be searching for it but I want to release faster, anyone have advice or faces the same problem as me?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I attend events and film them. Every week I go out to film 2-3 events, but the problem is that video editing takes so long that by the time I finish a video, it would have been a month since the event happens which means noone really care anymore to watch that event. I know if it is an annual event then next year people will be searching for it but I want to release faster, anyone have advice or faces the same problem as me?\"}],\"e\":\"par\"}]}",
+                        "html": "I attend events and film them. Every week I go out to film 2-3 events, but the problem is that video editing takes so long that by the time I finish a video, it would have been a month since the event happens which means noone really care anymore to watch that event. I know if it is an annual event then next year people will be searching for it but I want to release faster, anyone have advice or faces the same problem as me?",
+                        "preview": "I attend events and film them. Every week I go out to film 2-3 events, but the problem is that video editing takes so long that by the time I finish a video, it would have been a month since the event happens which means noone really care anymore to watch that event. I know if it is an annual event "
+                      },
+                      "domain": "self.NewTubers",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 36,
+                      "flair": {
+                        "type": "richtext",
+                        "text": "DISCUSSION",
+                        "richtext": "[{\"e\":\"text\",\"t\":\"DISCUSSION\"}]",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "355cb0ac-4610-11e6-a543-0e2dce434799",
+                          "isEditable": false,
+                          "backgroundColor": "#595757"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2ftat96yib",
+                        "name": "wanderinnow",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/NewTubers/comments/1uqe0zg/editing_take_so_long_that_videos_are_released/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "prefixedName": "r/NewTubers",
+                        "isQuarantined": false,
+                        "title": "NewTubers - The Premiere Small Content Creator Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 707556,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ujnz/styles/communityIcon_l1kshjt6toq61.png?width=64&frame=1&auto=webp&s=71380c77e5fc33a7d92dbf93b421f3afa43e57b8",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/ThaLQZZPVhm_52e0TUitrd90acbWEW07e7pZpOtha1k.png"
+                          },
+                          "primaryColor": "#FF0006",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ujnz/styles/bannerBackgroundImage_coxepd4atoq61.png?frame=1&auto=webp&s=699f5857cea9dba935f5614479c64ecbb58f96af",
+                          "legacyPrimaryColor": "#EA0027"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/NewTubers/comments/1uqe0zg/editing_take_so_long_that_videos_are_released/",
+                        "expiresAt": "2026-07-21T09:45:13.848203+0000"
+                      },
+                      "upvoteRatio": 0.6153846153846154,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ujnz",
+                        "name": "NewTubers",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uqe0zg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing take so long that videos are released months after the event",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2ftat96yib",
+                              "name": "wanderinnow"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1uqe0zg",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uqe0zg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing take so long that videos are released months after the event",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2ftat96yib",
+                              "name": "wanderinnow"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_i9bk5l",
+                        "name": "u_wanderinnow",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uqe0zg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing take so long that videos are released months after the event",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2ftat96yib",
+                              "name": "wanderinnow"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1uqe0zg",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1uqe0zg",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing take so long that videos are released months after the event",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ujnz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "NewTubers"
+                            },
+                            "profile": {
+                              "id": "t2_2ftat96yib",
+                              "name": "wanderinnow"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1uqe0zg",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Editing take so long that videos are released months after the event",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ujnz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "NewTubers"
+                        },
+                        "profile": {
+                          "id": "t2_2ftat96yib",
+                          "name": "wanderinnow"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1t6kqv6",
+                      "createdAt": "2026-05-07T19:27:19.427000+0000",
+                      "postTitle": "Editing is so time consuming",
+                      "url": "https://www.reddit.com/r/VideoEditors/comments/1t6kqv6/editing_is_so_time_consuming/",
+                      "content": {
+                        "markdown": "I edit videos for a content creator who makes talking-head videos. He’s a doctor, and most of his content is analyzing other videos, so the edits require a lot of graphs, added frames, visual references, and motion graphics.\n\nThe original reaction clip might only be around 10 seconds long, but the final reel ends up being over a minute because of all the added context and visuals.\n\nThe hard part is that I also want the edits to feel viral and engaging — not just simple cuts and subtitles. Balancing quality, speed, and creativity is exhausting sometimes.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I edit videos for a content creator who makes talking-head videos. He\\u2019s a doctor, and most of his content is analyzing other videos, so the edits require a lot of graphs, added frames, visual references, and motion graphics.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The original reaction clip might only be around 10 seconds long, but the final reel ends up being over a minute because of all the added context and visuals.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The hard part is that I also want the edits to feel viral and engaging \\u2014 not just simple cuts and subtitles. Balancing quality, speed, and creativity is exhausting sometimes.\"}],\"e\":\"par\"}]}",
+                        "html": "I edit videos for a content creator who makes talking-head videos. He’s a doctor, and most of his content is analyzing other videos, so the edits require a lot of graphs, added frames, visual references, and motion graphics.\nThe original reaction clip might only be around 10 seconds long, but the final reel ends up being over a minute because of all the added context and visuals.\nThe hard part is that I also want the edits to feel viral and engaging — not just simple cuts and subtitles. Balancing quality, speed, and creativity is exhausting sometimes.",
+                        "preview": "I edit videos for a content creator who makes talking-head videos. He’s a doctor, and most of his content is analyzing other videos, so the edits require a lot of graphs, added frames, visual references, and motion graphics. The original reaction clip might only be around 10 seconds long, but the fi"
+                      },
+                      "domain": "self.VideoEditors",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 2,
+                      "commentCount": 20,
+                      "flair": {
+                        "type": "text",
+                        "text": "Help",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "b2c367f8-c5e0-11ea-924e-0e06b21a20ed",
+                          "isEditable": false,
+                          "backgroundColor": "#0DD3BB"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_5opcb62bk",
+                        "name": "Candid-Pumpkin855",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditors/comments/1t6kqv6/editing_is_so_time_consuming/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "prefixedName": "r/VideoEditors",
+                        "isQuarantined": false,
+                        "title": "Video Editors",
+                        "type": "PUBLIC",
+                        "subscribersCount": 71642,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_38zd8/styles/communityIcon_xqh9cnx7a8b51.png?width=64&frame=1&auto=webp&s=bbdd407361c9bf9cb82e6c5247dc570aedb3a8db",
+                          "primaryColor": "#5A74CC"
+                        },
+                        "communityStatus": {
+                          "description": {
+                            "markdown": "Find Video Editors on [Videiro.com](http://Videiro.com)",
+                            "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Find Video Editors on \"},{\"e\":\"link\",\"t\":\"Videiro.com\",\"u\":\"http://Videiro.com\"}],\"e\":\"par\"}]}"
+                          },
+                          "emoji": {
+                            "name": "redditgold",
+                            "url": "https://emoji.redditmedia.com/5knu5pox1guz_t5_3nqvj/redditgold"
+                          }
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditors/comments/1t6kqv6/editing_is_so_time_consuming/",
+                        "expiresAt": "2026-07-21T09:45:13.848698+0000"
+                      },
+                      "upvoteRatio": 0.6,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_38zd8",
+                        "name": "VideoEditors",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t6kqv6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing is so time consuming",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_5opcb62bk",
+                              "name": "Candid-Pumpkin855"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1t6kqv6",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t6kqv6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing is so time consuming",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_5opcb62bk",
+                              "name": "Candid-Pumpkin855"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_7yb08y",
+                        "name": "u_Candid-Pumpkin855",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t6kqv6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing is so time consuming",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_5opcb62bk",
+                              "name": "Candid-Pumpkin855"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1t6kqv6",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "editing reels takes hours",
+                              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1t6kqv6",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Editing is so time consuming",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_38zd8",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditors"
+                            },
+                            "profile": {
+                              "id": "t2_5opcb62bk",
+                              "name": "Candid-Pumpkin855"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "editing reels takes hours",
+                          "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1t6kqv6",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Editing is so time consuming",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_38zd8",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditors"
+                        },
+                        "profile": {
+                          "id": "t2_5opcb62bk",
+                          "name": "Candid-Pumpkin855"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "editing reels takes hours",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "editing reels takes hours",
+                        "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "editing reels takes hours",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "editing reels takes hours",
+                      "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "editing reels takes hours",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "editing reels takes hours",
+                      "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "editing reels takes hours",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "editing reels takes hours",
+                      "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "editing reels takes hours",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "editing reels takes hours",
+                      "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "editing reels takes hours",
+              "queryID": "334a2019-9064-4719-8421-d4e4db6794a6"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

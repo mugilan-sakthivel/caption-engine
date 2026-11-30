@@ -1,0 +1,212 @@
+[
+ {
+  "beat": {
+   "i": 0,
+   "t0": 0,
+   "t1": 5,
+   "layout": "hook-split",
+   "must_be_real": true,
+   "what": "HOOK \u2014 the rejection sting: someone just turned down / walking away defeated from a job",
+   "feeling": "rejection defeat humiliation being turned down walking away dejected head down",
+   "queries": [
+    "dejected man walking away after job interview rejection",
+    "cinematic job rejection disappointment sad scene",
+    "candidate rejected leaving office interview"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "Y-qlqBkceEQ",
+    "title": "Everything Is Broken (Multifandom)",
+    "start": 173.44,
+    "end": 178.31,
+    "dur": 4.87,
+    "motion": 3.06,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/cinematic_job_rejection_disappointment_s/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/cinematic_job_rejection_disappointment_s/cand00.jpg",
+    "query": "cinematic job rejection disappointment sad scene",
+    "desc": "This is a dynamic, emotionally charged scene from a television show, likely a drama or sitcom, featuring two male characters in a tense indoor setting. The foreground is dominated by a man in a white shirt and tie, visibly screaming or yelling with an intense, contorted facial expression \u2014 his mouth open wide, eyes narrowed, and face illuminated by a strong light source. Behind him and slightly to the right, another man in a chef\u2019s uniform stands with a stoic, unimpressed or weary expression, looking toward the first man. There is minimal motion beyond the screaming man\u2019s head and shoulders, suggesting a moment of high tension. The background is dimly lit, with a window or light source creating a soft glow on the right. The scene has a \u201cGlobal HD\u201d watermark in the bottom right corner, indicating it\u2019s a broadcast or streaming clip, and the \u201cSony Web\u201d watermark in the top left suggests it\u2019s a screenshot or edited clip from a video source. The lighting and composition suggest a real-time, cinematic shot \u2014 likely from a TV show, not a static screenshot or movie scene \u2014 capturing a moment of conflict or confrontation. The human faces are clearly visible, with strong emotional",
+    "desc_ok": true
+   },
+   {
+    "video_id": "Y-qlqBkceEQ",
+    "title": "Everything Is Broken (Multifandom)",
+    "start": 122.92,
+    "end": 126.49,
+    "dur": 3.57,
+    "motion": 2.966,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/cinematic_job_rejection_disappointment_s/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/cinematic_job_rejection_disappointment_s/cand01.jpg",
+    "query": "cinematic job rejection disappointment sad scene",
+    "desc": "This is a single, low-light, medium close-up shot of a woman (recognizable as Jennifer Aniston from \u201cFriends\u201d) in a dimly lit bar or caf\u00e9 setting. Her face is clearly visible, showing a surprised or shocked expression with wide eyes and an open mouth, suggesting she\u2019s reacting to something unexpected. There\u2019s minimal motion \u2014 the woman\u2019s head is slightly turned, and her expression is dynamic but the shot is static, likely a single frame or a very brief moment. Behind her, the background is blurred, with warm lighting and indistinct objects like jars and a counter, suggesting a real bar environment. No text or headline appears on screen. The image quality and lighting suggest it\u2019s real footage, likely from a television episode, not a movie scene or static screenshot. The motion is minimal \u2014 primarily the woman\u2019s facial expression and a slight head turn \u2014 with no camera movement or other dynamic action.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "Y-qlqBkceEQ",
+    "title": "Everything Is Broken (Multifandom)",
+    "start": 140.24,
+    "end": 144.14,
+    "dur": 3.9,
+    "motion": 2.522,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/cinematic_job_rejection_disappointment_s/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/cinematic_job_rejection_disappointment_s/cand02.jpg",
+    "query": "cinematic job rejection disappointment sad scene",
+    "desc": "This is a single, static frame from a television show, not a video clip with motion. The main subject is Michael Scott from \u201cThe Office,\u201d clearly visible in a close-up shot of his face and upper body. His expression is animated \u2014 he appears to be mid-sentence, with furrowed brows and a slightly open mouth, suggesting he\u2019s speaking with intensity or frustration. There is minimal movement \u2014 the frame is still, capturing a moment in time. In the background, a green \u201cSaguaro\u201d sculpture and a framed painting are visible, along with a window with blinds. A \u201cGlobal TV\u201d logo appears in the bottom right corner. The image has the look of a broadcast-quality television production, not a movie scene or static screenshot \u2014 it\u2019s clearly real footage from a TV show, likely from a commercial or interview segment. No other text or headlines are visible.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "9ESTmjsHi3M",
+    "title": "Failed Job Interview? Depressed? Here's How to Recover from a Bad Interview",
+    "start": 14.0,
+    "end": 19.25,
+    "dur": 5.25,
+    "motion": 1.073,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/dejected_man_walking_away_after_job_inte/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat00/dejected_man_walking_away_after_job_inte/cand00.jpg",
+    "query": "dejected man walking away after job interview rejection",
+    "desc": "This is a dynamic, real-time video clip of a bald man in glasses and a navy shirt speaking directly to the camera in a well-lit, modern office or studio setting. He is animated, gesturing with both hands as he speaks, with clear facial expressions\u2014his mouth moves and eyes engage, indicating active communication. The background includes a whiteboard with a graph, a shelving unit with small plants and books, and a desk with a mug that reads \u201cYou are the Boss\u201d and two glasses of water. The text on the mug is legible and prominent. The scene is clearly real footage\u2014natural lighting, slight camera shake, and authentic environmental details like the whiteboard markers and books\u2014indicating a live or professionally shot video, likely for a vlog or educational video. There is minimal motion beyond the speaker\u2019s gestures and subtle head movement, keeping the focus on his engaging delivery.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 1,
+   "t0": 7.2,
+   "t1": 10.5,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "The two WhatsApp founders Jan Koum and Brian Acton \u2014 the real men",
+   "feeling": "Jan Koum and Brian Acton the two WhatsApp founders real men faces interview",
+   "queries": [
+    "Jan Koum Brian Acton together",
+    "Jan Koum interview WhatsApp founder",
+    "Brian Acton WhatsApp founder interview"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "36TH33mAzrk",
+    "title": "WhatsApp Messenger: Meet the Founders | The New York Times",
+    "start": 99.87,
+    "end": 104.87,
+    "dur": 5.0,
+    "motion": 1.865,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_Brian_Acton_together/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_Brian_Acton_together/cand00.jpg",
+    "query": "Jan Koum Brian Acton together",
+    "desc": "This is a single, static shot of Mark Zuckerberg working at a desk in what appears to be an office environment, likely from a documentary or news segment (indicated by the \u201cThe New York Times\u201d logo in the corner). He is focused on a bright orange Apple laptop, wearing a dark t-shirt, with his expression neutral and concentrated. There is minimal to no motion in the frame \u2014 the shot is still, with no camera movement or action. The background is slightly blurred, suggesting a shallow depth of field, and the lighting is natural and even. A small, semi-transparent overlay appears in the center of the frame \u2014 a digital graphic showing the Facebook and WhatsApp app icons \u2014 which is likely a visual effect added for editorial or explanatory purposes. The overall look is authentic, resembling real footage from a documentary or news report rather than a scripted movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "36TH33mAzrk",
+    "title": "WhatsApp Messenger: Meet the Founders | The New York Times",
+    "start": 99.87,
+    "end": 104.87,
+    "dur": 5.0,
+    "motion": 1.865,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_interview_WhatsApp_founder/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_interview_WhatsApp_founder/cand00.jpg",
+    "query": "Jan Koum interview WhatsApp founder",
+    "desc": "This is a single, static shot of Mark Zuckerberg in what appears to be a real office environment, likely from a documentary or news segment (indicated by the \u201cThe New York Times\u201d watermark in the corner). He is seated at a desk, focused on an orange Apple laptop, wearing a dark t-shirt. His face is clearly visible in profile, with a neutral, concentrated expression as he looks down at the screen. There is no motion in the frame \u2014 the shot is still, with no camera movement or action. The foreground is blurred with office clutter (a pen holder, a glass), while the background shows a modern office with orange and white walls. A small, semi-transparent overlay of two app icons \u2014 Facebook and WhatsApp \u2014 appears over the lower portion of the frame, suggesting a graphic element added for context or commentary. The overall look is authentic, documentary-style footage, not a movie scene or screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "NsHv0Q1s06k",
+    "title": "Jan Koum - WhatsApp founder - interview",
+    "start": 33.72,
+    "end": 38.2,
+    "dur": 4.48,
+    "motion": 0.907,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_interview_WhatsApp_founder/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_interview_WhatsApp_founder/cand01.jpg",
+    "query": "Jan Koum interview WhatsApp founder",
+    "desc": "This is real footage, likely from a live panel or conference, captured in a medium close-up shot. The main subject is a man with receding dark hair, wearing a black hoodie over a green t-shirt with a yellow graphic, and a lavalier mic. He\u2019s speaking or reacting, with subtle head and hand movements \u2014 his right hand is slightly raised and clenched, suggesting emphasis or gesturing. His face is clearly visible, showing a focused, slightly intense expression as he looks down and to his right. The background is a white wall with repeating \u201cDLD\u201d logos (black text with a star) and a watermark \u201cdld.com\u201d in the top right. The shot is dynamic, with the man\u2019s motion and expression changing subtly across frames \u2014 not static \u2014 indicating a live, unscripted moment. The lighting and grain suggest a professional but candid conference video, not a movie scene or static screenshot.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "bll_uSYcaNM",
+    "title": "Whatsapp Developer's's Life Story",
+    "start": 80.59,
+    "end": 82.76,
+    "dur": 2.17,
+    "motion": 0.749,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_Brian_Acton_together/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat01/Jan_Koum_Brian_Acton_together/cand01.jpg",
+    "query": "Jan Koum Brian Acton together",
+    "desc": "This is a static screenshot, not a video clip with motion. There is no movement or action \u2014 the two men are standing still, and the background, logo, and text are fixed. The main subjects are two men posing in front of a large WhatsApp logo against a green backdrop. Their faces are clearly visible; both are looking toward the camera with neutral or slightly smiling expressions. A bold white text headline \u201cWHATS APP\u201d (with a spelling error) is centered on a black bar across the lower third of the frame. The \u201cIE\u201d logo appears in the top-left corner. The image has the clean, stylized look of a promotional or informational graphic, likely from a news or tech segment, not a live-action movie or real footage.",
+    "desc_ok": true
+   }
+  ]
+ },
+ {
+  "beat": {
+   "i": 8,
+   "t0": 70.5,
+   "t1": 74,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "Triumph \u2014 a runner breaking away ahead of the pack, victory",
+   "feeling": "triumphant runner breaking away ahead of the pack victory momentum winning",
+   "queries": [
+    "marathon runner breaking away from pack leading",
+    "runner sprinting ahead finish line victory",
+    "athlete leading race cinematic triumph"
+   ]
+  },
+  "candidates": [
+   {
+    "video_id": "HRa7mQg73Eg",
+    "title": "The Best Race Comeback You Will Ever See",
+    "start": 16.5,
+    "end": 20.25,
+    "dur": 3.75,
+    "motion": 6.88,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/runner_sprinting_ahead_finish_line_victo/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/runner_sprinting_ahead_finish_line_victo/cand00.jpg",
+    "query": "runner sprinting ahead finish line victory",
+    "desc": "This is a real-time, slightly shaky outdoor sports footage shot from a high angle, likely a drone or elevated camera, capturing a running track and field facility on a bright day. There is moderate motion \u2014 athletes are seen sprinting along the red track, with one runner approaching a set of hurdles, and a few others standing still on the grass or track edge. The main subject is the athletes in motion, but their faces are not clearly visible due to distance and angle. No discernible facial expressions are visible. Text overlays include \u201cVIRAL GMA\u201d and \u201cabcNEWS\u201d in the bottom corners, suggesting it\u2019s a news segment or viral clip. The scene looks like authentic real footage \u2014 not a movie scene or static screenshot \u2014 with natural lighting, realistic athlete movement, and a background of residential houses and trees.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "s9hZ4icD0eM",
+    "title": "How To Effectively Fuel For An Ultra Marathon",
+    "start": 113.08,
+    "end": 115.56,
+    "dur": 2.48,
+    "motion": 5.682,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/marathon_runner_breaking_away_from_pack_/cand00.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/marathon_runner_breaking_away_from_pack_/cand00.jpg",
+    "query": "marathon runner breaking away from pack leading",
+    "desc": "This is a dynamic, low-angle shot of a person running, likely a trail or urban path. There\u2019s significant motion blur and movement, with the runner\u2019s legs and feet in mid-stride, emphasizing speed and forward momentum. The subject is a human, but only the lower half of the body is visible \u2014 no face or expression is shown. There is no text or headline on screen. The footage looks like real, unedited handheld or action-captured video, not a movie scene or static screenshot \u2014 it\u2019s energetic, immersive, and captures motion in a natural, unscripted way.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "HRa7mQg73Eg",
+    "title": "The Best Race Comeback You Will Ever See",
+    "start": 11.0,
+    "end": 14.75,
+    "dur": 3.75,
+    "motion": 5.597,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/runner_sprinting_ahead_finish_line_victo/cand01.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/runner_sprinting_ahead_finish_line_victo/cand01.jpg",
+    "query": "runner sprinting ahead finish line victory",
+    "desc": "This is a dynamic, wide-angle shot of a running track during what appears to be a live or recorded athletic event. There\u2019s significant motion \u2014 multiple runners are sprinting along the curved red track, their bodies in mid-stride as they move from left to right across the frame. The camera remains static, capturing the scene from a high vantage point, likely a broadcast camera. No human faces or expressions are clearly visible due to the distance and angle. On-screen text includes \u201cYouTube/Ntral\u201d in the top-left corner, \u201cVIRAL GMA\u201d and \u201cFyfles\u201d logos in the bottom-left, and \u201cabc NEWS\u201d in the bottom-right \u2014 all suggesting this is a real broadcast clip, likely from a news segment or viral social media video. The footage looks like authentic, real-world sports footage, not a movie scene or static screenshot \u2014 it\u2019s fluid, unedited, and captures the energy of a live athletic event.",
+    "desc_ok": true
+   },
+   {
+    "video_id": "HRa7mQg73Eg",
+    "title": "The Best Race Comeback You Will Ever See",
+    "start": 5.5,
+    "end": 9.25,
+    "dur": 3.75,
+    "motion": 5.099,
+    "seg_path": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/runner_sprinting_ahead_finish_line_victo/cand02.mp4",
+    "thumb": "/Users/mugilansakthivel/Developer/learning/caption-engine/rawcut/broll/auto/wa_gated/beat08/runner_sprinting_ahead_finish_line_victo/cand02.jpg",
+    "query": "runner sprinting ahead finish line victory",
+    "desc": "This is a dynamic, high-angle shot of an outdoor athletic track during what appears to be a track and field event, likely a long jump or triple jump competition. There\u2019s significant motion: athletes are sprinting down the track, a jumper is mid-air over the sandpit, and officials and staff are moving around the field. The main subject is a jumper in a blue and white uniform, captured in motion as they leap into the pit. No human faces or expressions are clearly visible due to the wide-angle, elevated perspective and motion blur. On-screen text includes \u201cYouTube/Ntrai,\u201d \u201cVIRAL GMA,\u201d \u201cFyfies,\u201d and \u201cabc NEWS\u201d logos \u2014 indicating this is a real broadcast or edited clip from a news source. The footage looks like authentic, real-time sports broadcast footage, not a movie scene or static screenshot \u2014 it\u2019s a moving, live-action sports capture with natural lighting and ambient crowd activity.",
+    "desc_ok": true
+   }
+  ]
+ }
+]

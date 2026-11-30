@@ -1,0 +1,3945 @@
+{
+  "search": {
+    "dynamic": {
+      "components": {
+        "appliedState": {
+          "pane": "posts",
+          "filters": [
+            {
+              "key": "component",
+              "value": "SearchAppliedState"
+            },
+            {
+              "key": "experience_selection",
+              "value": "post"
+            },
+            {
+              "key": "safe_search",
+              "value": "unset"
+            },
+            {
+              "key": "sort",
+              "value": "RELEVANCE"
+            },
+            {
+              "key": "structure_type",
+              "value": "search"
+            },
+            {
+              "key": "time_range",
+              "value": "year"
+            }
+          ]
+        },
+        "main": {
+          "edges": [
+            {
+              "node": {
+                "presentation": {
+                  "isDefaultPresentation": false
+                },
+                "children": [
+                  {
+                    "post": {
+                      "id": "t3_1trzpig",
+                      "createdAt": "2026-05-30T13:16:16.731000+0000",
+                      "postTitle": "How do you structure B-roll so it actually makes sense?",
+                      "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                      "content": {
+                        "markdown": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.  \nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.  \nDo you have a mental framework or formula you use when editing?  \nFor example:  \nDo you think in terms of wide → medium → close?\n\nStory beats?\n\nMovement matching?\n\nMusic first, footage second?\n\nLocation → details → people?\n\nI'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.  \nWhat goes through your mind when deciding:  \nWhich shot comes first?\n\nWhich shot comes next?\n\nHow do you know when a sequence is finished?\n\nCurious to hear how more experienced filmmakers think about this.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"I can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you have a mental framework or formula you use when editing?\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"For example:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Do you think in terms of wide \\u2192 medium \\u2192 close?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Story beats?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Movement matching?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Music first, footage second?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Location \\u2192 details \\u2192 people?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"I'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"What goes through your mind when deciding:\"},{\"e\":\"br\"},{\"e\":\"text\",\"t\":\"Which shot comes first?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Which shot comes next?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"How do you know when a sequence is finished?\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Curious to hear how more experienced filmmakers think about this.\"}],\"e\":\"par\"}]}",
+                        "html": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.\nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.\nDo you have a mental framework or formula you use when editing?\nFor example:\nDo you think in terms of wide → medium → close?\nStory beats?\nMovement matching?\nMusic first, footage second?\nLocation → details → people?\nI'd be really interested to hear how you approach building a sequence from a folder full of random B-roll clips.\nWhat goes through your mind when deciding:\nWhich shot comes first?\nWhich shot comes next?\nHow do you know when a sequence is finished?\nCurious to hear how more experienced filmmakers think about this.",
+                        "preview": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck. I can make individual shots look nice, but turning a collection of clips into a s"
+                      },
+                      "domain": "self.videography",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 10,
+                      "commentCount": 23,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion / Other",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "478b2ef8-19c3-11eb-9fa3-0e9e45af8083",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_13gdwx",
+                        "name": "AndyD89",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_dktb4/styles/profileIcon_snoo76fdb77e-b8f0-4857-80f8-87f4e517e279-headshot-f.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=fdf89e3c1698429a0b509240f1afdc2b69586492",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_dktb4/styles/profileIcon_snoo76fdb77e-b8f0-4857-80f8-87f4e517e279-headshot-f.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=bd0047663bab40c5018828094c070eea650c1aed",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/76fdb77e-b8f0-4857-80f8-87f4e517e279.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "prefixedName": "r/videography",
+                        "isQuarantined": false,
+                        "title": "Videography",
+                        "type": "PUBLIC",
+                        "subscribersCount": 449580,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qwgz/styles/communityIcon_ai25di8tmqd21.png?width=64&frame=1&auto=webp&s=16410d66a1fb9bf767342e8c420fe9b2e5a0d130",
+                          "primaryColor": "#CC1F07"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+                        "expiresAt": "2026-07-21T09:45:00.105020+0000"
+                      },
+                      "upvoteRatio": 0.75,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "community",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1trzpig",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "post",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_dktb4",
+                        "name": "u_AndyD89",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "profile",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1trzpig",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 0,
+                              "type": "thumbnail",
+                              "relativePosition": 0
+                            },
+                            "post": {
+                              "id": "t3_1trzpig",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How do you structure B-roll so it actually makes sense?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_13gdwx",
+                              "name": "AndyD89"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 0,
+                          "relativePosition": 0
+                        },
+                        "post": {
+                          "id": "t3_1trzpig",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How do you structure B-roll so it actually makes sense?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qwgz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "videography"
+                        },
+                        "profile": {
+                          "id": "t2_13gdwx",
+                          "name": "AndyD89"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1tuts7q",
+                      "createdAt": "2026-06-02T15:08:33.815000+0000",
+                      "postTitle": "Has anyone else stopped overshooting B-roll?",
+                      "url": "https://www.reddit.com/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+                      "content": {
+                        "markdown": "When I started, I thought more footage was always better.\n\nNow I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\n\nDid anyone else go through that transition, or do you still prefer capturing as much as possible?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"When I started, I thought more footage was always better.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Now I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Did anyone else go through that transition, or do you still prefer capturing as much as possible?\"}],\"e\":\"par\"}]}",
+                        "html": "When I started, I thought more footage was always better.\nNow I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\nDid anyone else go through that transition, or do you still prefer capturing as much as possible?",
+                        "preview": "When I started, I thought more footage was always better. Now I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits. Did anyone else go through that transition, or do you still prefer capturing as much as possible?"
+                      },
+                      "domain": "self.videography",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 29,
+                      "commentCount": 15,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion / Other",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "478b2ef8-19c3-11eb-9fa3-0e9e45af8083",
+                          "isEditable": false,
+                          "backgroundColor": "#FF4500"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_27q7yn1fd0",
+                        "name": "SomaSuryagniLochana",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "suggestedCommentSort": "CONFIDENCE",
+                      "permalink": "/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "prefixedName": "r/videography",
+                        "isQuarantined": false,
+                        "title": "Videography",
+                        "type": "PUBLIC",
+                        "subscribersCount": 449580,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2qwgz/styles/communityIcon_ai25di8tmqd21.png?width=64&frame=1&auto=webp&s=16410d66a1fb9bf767342e8c420fe9b2e5a0d130",
+                          "primaryColor": "#CC1F07"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+                        "expiresAt": "2026-07-21T09:45:00.105079+0000"
+                      },
+                      "upvoteRatio": 0.9393939393939394,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2qwgz",
+                        "name": "videography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "community",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1tuts7q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "post",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_gk35rk",
+                        "name": "u_SomaSuryagniLochana",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "profile",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1tuts7q",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 1,
+                              "type": "thumbnail",
+                              "relativePosition": 1
+                            },
+                            "post": {
+                              "id": "t3_1tuts7q",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Has anyone else stopped overshooting B-roll?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2qwgz",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "videography"
+                            },
+                            "profile": {
+                              "id": "t2_27q7yn1fd0",
+                              "name": "SomaSuryagniLochana"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 1,
+                          "relativePosition": 1
+                        },
+                        "post": {
+                          "id": "t3_1tuts7q",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Has anyone else stopped overshooting B-roll?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2qwgz",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "videography"
+                        },
+                        "profile": {
+                          "id": "t2_27q7yn1fd0",
+                          "name": "SomaSuryagniLochana"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1q0o6de",
+                      "createdAt": "2025-12-31T21:42:03.207000+0000",
+                      "editedAt": "2026-01-01T00:20:29.053000+0000",
+                      "postTitle": "I made an automatic B-Roll footage Generator!",
+                      "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "content": {
+                        "markdown": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\n\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\n\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\n\n[https://github.com/eshaan-mehta/B-Roller](https://github.com/eshaan-mehta/B-Roller)\n\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: [https://clipabit.streamlit.app](https://clipabit.streamlit.app)\n\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\n\n![video](szq4zp15smag1)\n\n",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Here's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"The plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"link\",\"t\":\"https://github.com/eshaan-mehta/B-Roller\",\"u\":\"https://github.com/eshaan-mehta/B-Roller\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"BTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: \"},{\"e\":\"link\",\"t\":\"https://clipabit.streamlit.app\",\"u\":\"https://clipabit.streamlit.app\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"It will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!\"}],\"e\":\"par\"},{\"e\":\"video\",\"id\":\"szq4zp15smag1\"}]}",
+                        "html": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-roll footage to accompany your audio. Here is an example of me using it to create overlay footage using South Park clips. Also, idk why during the screen recording, the Mac menu bar becomes invisible...\nThe plugin is free and open source on GitHub if you want to try it for yourself or contribute to it by submitting a PR! If people are interested in it, I might expand its functionality :)\nhttps://github.com/eshaan-mehta/B-Roller\nBTW, I'm also working on creating an NLP-powered search engine for finding exact moments within your clips in your media pool. The engine understands the context of all your clips, so you can search with natural language and find the exact moment something happens. Here's a tech demo if you would like to see how it works: https://clipabit.streamlit.app\nIt will be completely free and also work in the Resolve Free version. I'm looking for people to try it out in actual projects to see how it helps them, so if this sounds interesting, please let me know. I'd love to chat with you!",
+                        "richtextMedia": [
+                          {
+                            "id": "szq4zp15smag1",
+                            "mimetype": "video/quicktime",
+                            "width": 1920,
+                            "height": 1080,
+                            "dashUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/DASHPlaylist.mpd?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201100%2CN2U0NDhiMGY5MDNkM2ZiMmQ0OWZlNWIyYWM0ODIwMzNhZjZiMWVhOTJhNjRkNDY4ZGIwOGE0Nzg4ODJmYTM1ZA%3D%3D",
+                            "hlsUrl": "https://v.redd.it/link/1q0o6de/asset/szq4zp15smag1/HLSPlaylist.m3u8?f=hd%2CsubsAll%2ChlsSpecOrder%2Cvp9&v=1&a=1787201100%2CY2FiYWI4NDAxY2Y1YWM3MmI2MTQ0Njc0MjQwZWVjODg5ZjM5MmQ2MjliNDVlNDgwNWUzZjJmZjAwOWEwNmNmYQ%3D%3D"
+                          }
+                        ],
+                        "preview": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve) Here's how the script works: When you run the script, it opens a new window. You select clips from your medi"
+                      },
+                      "domain": "self.davinciresolve",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 118,
+                      "commentCount": 44,
+                      "flair": {
+                        "type": "text",
+                        "text": "Feedback | Share Your Work",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "8468a78a-27ae-11eb-9f73-0e0481edaa81",
+                          "isEditable": false,
+                          "backgroundColor": "#DADADA"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_14400wz8zk",
+                        "name": "One-Technology-1371",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?auto=webp&s=2ccf0b888731d71fd340220aa14518ac0ed1a3e7",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097-headshot.png?width=50&height=50&auto=webp&s=755fdd6bf2ca5656017e2f9eb9c3193143e70004",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/e97b8464-4185-4ef9-8ef6-8ca535f1b097.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "thumbnail": {
+                        "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=140&height=70&auto=webp&s=7109a2831fc0ad1934202f5362747436667c7351",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 70
+                        }
+                      },
+                      "media": {
+                        "previewMediaId": "lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ",
+                        "still": {
+                          "source": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?auto=webp&s=7c5d14f6e02573d3437b1b44001366f496369a7e",
+                            "dimensions": {
+                              "width": 1200,
+                              "height": 600
+                            }
+                          },
+                          "small": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=108&auto=webp&s=d0a88faabca4932bca25d09a53b58e33414ee24b",
+                            "dimensions": {
+                              "width": 108,
+                              "height": 54
+                            }
+                          },
+                          "medium": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=216&auto=webp&s=eb0f655238ca8676bfb73f737362825b63318892",
+                            "dimensions": {
+                              "width": 216,
+                              "height": 108
+                            }
+                          },
+                          "large": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=320&auto=webp&s=481b55e42d84648e894508ce3ba2c01fdd1cc686",
+                            "dimensions": {
+                              "width": 320,
+                              "height": 160
+                            }
+                          },
+                          "xlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=640&auto=webp&s=8ae18cd004d253004b01bcfdad2975f32a77c8e1",
+                            "dimensions": {
+                              "width": 640,
+                              "height": 320
+                            }
+                          },
+                          "xxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=960&auto=webp&s=cd18b9a639b614359151cbe4d1afd66b5a98a083",
+                            "dimensions": {
+                              "width": 960,
+                              "height": 480
+                            }
+                          },
+                          "xxxlarge": {
+                            "url": "https://external-preview.redd.it/lihtInvKcJew0mOzvnwDL8sd8h6aTU-hf9vwR2x98VQ.png?width=1080&auto=webp&s=f9330c452b099a82909c14128c5be6dda079375b",
+                            "dimensions": {
+                              "width": 1080,
+                              "height": 540
+                            }
+                          }
+                        }
+                      },
+                      "permalink": "/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                      "isSelfPost": true,
+                      "postHint": "SELF",
+                      "subreddit": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "prefixedName": "r/davinciresolve",
+                        "isQuarantined": false,
+                        "title": "DaVinci Resolve",
+                        "type": "PUBLIC",
+                        "subscribersCount": 222570,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": false,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2z61j/styles/communityIcon_sq2pwrvd9mu41.jpg?width=64&frame=1&auto=webp&s=f7204972cc4430bb7c9764b4f7423fe5f9afbe4b",
+                          "primaryColor": "#373C3F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2z61j/styles/bannerBackgroundImage_rj6ssjqj8mu41.jpg?frame=1&auto=webp&format=pjpg&s=8fc5d5fb71cf971ecd7e3c21eaf8dbc2298ed79b"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+                        "expiresAt": "2026-07-21T09:45:00.104979+0000"
+                      },
+                      "upvoteRatio": 0.9338235294117647,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2z61j",
+                        "name": "davinciresolve",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "community",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "post",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_bwwqdh",
+                        "name": "u_One-Technology-1371",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "profile",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1q0o6de",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 2,
+                              "type": "thumbnail",
+                              "relativePosition": 2
+                            },
+                            "post": {
+                              "id": "t3_1q0o6de",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "I made an automatic B-Roll footage Generator!",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2z61j",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "davinciresolve"
+                            },
+                            "profile": {
+                              "id": "t2_14400wz8zk",
+                              "name": "One-Technology-1371"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 2,
+                          "relativePosition": 2
+                        },
+                        "post": {
+                          "id": "t3_1q0o6de",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "I made an automatic B-Roll footage Generator!",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2z61j",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "davinciresolve"
+                        },
+                        "profile": {
+                          "id": "t2_14400wz8zk",
+                          "name": "One-Technology-1371"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1p6ju5s",
+                      "createdAt": "2025-11-25T18:13:36.025000+0000",
+                      "postTitle": "Question about B-roll",
+                      "url": "https://www.reddit.com/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+                      "content": {
+                        "markdown": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\n\nIs this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"Is this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.\"}],\"e\":\"par\"}]}",
+                        "html": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\nIs this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.",
+                        "preview": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream. Is this legal? Won't th"
+                      },
+                      "domain": "self.VideoEditing",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": true,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 3,
+                      "commentCount": 10,
+                      "flair": {
+                        "type": "text",
+                        "text": "How did they do that?",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "87adee34-44fb-11e8-838d-0e66f0202814",
+                          "isEditable": false,
+                          "backgroundColor": "#FFD635"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_2ylig31j",
+                        "name": "thatdutchguy96",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/c7452f4b-25f8-41c2-873a-0968d3d38db9-headshot.png?auto=webp&s=85bd193816b1877e2ace7807a8e6d91b51f937af",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://preview.redd.it/snoovatar/avatars/c7452f4b-25f8-41c2-873a-0968d3d38db9-headshot.png?width=50&height=50&auto=webp&s=ed1277a325b139cc4429e097f898951a77fdb22f",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/c7452f4b-25f8-41c2-873a-0968d3d38db9.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "prefixedName": "r/VideoEditing",
+                        "isQuarantined": false,
+                        "title": "Video Editing (non professionals)",
+                        "type": "PUBLIC",
+                        "subscribersCount": 519935,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri0h/styles/communityIcon_fqy1rqv5p2m11.png?width=64&frame=1&auto=webp&s=25aad25d4eb116c56359980aec1f637e81fcdfdf",
+                          "primaryColor": "#373C3F",
+                          "legacyPrimaryColor": "#94E044"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+                        "expiresAt": "2026-07-21T09:45:00.105164+0000"
+                      },
+                      "upvoteRatio": 1,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri0h",
+                        "name": "VideoEditing",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "community",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1p6ju5s",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "post",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_uds1g",
+                        "name": "u_thatdutchguy96",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "profile",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1p6ju5s",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 3,
+                              "type": "thumbnail",
+                              "relativePosition": 3
+                            },
+                            "post": {
+                              "id": "t3_1p6ju5s",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "Question about B-roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri0h",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "VideoEditing"
+                            },
+                            "profile": {
+                              "id": "t2_2ylig31j",
+                              "name": "thatdutchguy96"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 3,
+                          "relativePosition": 3
+                        },
+                        "post": {
+                          "id": "t3_1p6ju5s",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "Question about B-roll",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri0h",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "VideoEditing"
+                        },
+                        "profile": {
+                          "id": "t2_2ylig31j",
+                          "name": "thatdutchguy96"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1so1fh1",
+                      "createdAt": "2026-04-17T13:44:54.508000+0000",
+                      "postTitle": "On lighting b-roll when you really don't have to",
+                      "url": "https://www.reddit.com/gallery/1so1fh1",
+                      "domain": "reddit.com",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 130,
+                      "commentCount": 7,
+                      "flair": {
+                        "type": "text",
+                        "text": "Original Content",
+                        "textColor": "LIGHT",
+                        "template": {
+                          "id": "0999e4f8-3fb7-11e6-b801-0ed4591c9d27",
+                          "isEditable": false,
+                          "backgroundColor": "#FF6800"
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_4d6ceyxh",
+                        "name": "RAM1919",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://styles.redditmedia.com/t5_26xqef/styles/profileIcon_snoo46b74411-7c1b-4115-b772-602834dcfec9-headshot.png?frame=1&auto=webp&crop=256%3A256%2Csmart&s=5d5c1db16180d25c64dc48822b06013e9cf426dc",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://styles.redditmedia.com/t5_26xqef/styles/profileIcon_snoo46b74411-7c1b-4115-b772-602834dcfec9-headshot.png?width=50&height=50&frame=1&auto=webp&crop=50%3A50%2Csmart&s=3ab2dca7d83b0cfc96be0d383d73c6111f95d479",
+                          "dimensions": {
+                            "width": 50,
+                            "height": 50
+                          }
+                        },
+                        "snoovatarIcon": {
+                          "url": "https://i.redd.it/snoovatar/avatars/46b74411-7c1b-4115-b772-602834dcfec9.png",
+                          "dimensions": {
+                            "width": 380,
+                            "height": 600
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": true,
+                      "thumbnail": {
+                        "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=140&height=70&auto=webp&s=0db0f30f32a5cbf5189d8bfb8ec2c409a82807e9",
+                        "dimensions": {
+                          "width": 140,
+                          "height": 70
+                        }
+                      },
+                      "permalink": "/r/cinematography/comments/1so1fh1/on_lighting_broll_when_you_really_dont_have_to/",
+                      "isSelfPost": false,
+                      "gallery": {
+                        "items": [
+                          {
+                            "id": "914480512",
+                            "media": {
+                              "id": "z631sf1x4rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/z631sf1x4rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=108&auto=webp&s=e5fbf3965bea0feb1a0c9ef66425f5695f90c1d6",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=216&auto=webp&s=f50b40b210335441523911c7abe4b0e0efc61efe",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=320&auto=webp&s=af8b191216c848596eabe7fcb556c64a80c5c0e0",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=640&auto=webp&s=ab9419f0bb50b08cd27dc41d2b7de01a1f3754d2",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=960&auto=webp&s=e84d2e53250476110b782baf221f27064089a908",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/z631sf1x4rvg1.jpg?width=1080&auto=webp&s=4e6941c4dccb670d90721c800952a5a8c95511fc",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480513",
+                            "media": {
+                              "id": "rzzf2fcy4rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/rzzf2fcy4rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/rzzf2fcy4rvg1.jpg?width=108&auto=webp&s=b0eea4f3b2f63ef8f41a65294469e639504a41dd",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/rzzf2fcy4rvg1.jpg?width=216&auto=webp&s=b101468518593693054be89681ef69f7ae42b979",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/rzzf2fcy4rvg1.jpg?width=320&auto=webp&s=c7d18921a5882d9d10d3e6c5302f6cf2c4550900",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/rzzf2fcy4rvg1.jpg?width=640&auto=webp&s=9c92507a5c423e2ff4d9678a24c8923017f0f052",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/rzzf2fcy4rvg1.jpg?width=960&auto=webp&s=36d9b6c2ba1d1242c9584adbc9b70ff9b6205cbc",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/rzzf2fcy4rvg1.jpg?width=1080&auto=webp&s=1732a0eed9861683ded41bbd4a294d5d513d008b",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480514",
+                            "media": {
+                              "id": "9cgc0hfz4rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/9cgc0hfz4rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/9cgc0hfz4rvg1.jpg?width=108&auto=webp&s=ae25cce4955dfa24c26e831c2a249dc9f984160d",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/9cgc0hfz4rvg1.jpg?width=216&auto=webp&s=1757e9a13fdfe98b0edbb8c5d0a861075b928e8b",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/9cgc0hfz4rvg1.jpg?width=320&auto=webp&s=1103de750d56f5ead12f0be83df2f4297dea82ac",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/9cgc0hfz4rvg1.jpg?width=640&auto=webp&s=802bcc81c041b7ce4dde6fe0a384ea0ba60960c6",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/9cgc0hfz4rvg1.jpg?width=960&auto=webp&s=043bbffd8d6ba651b2643bbb7055e237460b4470",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/9cgc0hfz4rvg1.jpg?width=1080&auto=webp&s=044351136368b7b1e7677e081088c610a31d1eae",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480515",
+                            "media": {
+                              "id": "2rbuzzm05rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/2rbuzzm05rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/2rbuzzm05rvg1.jpg?width=108&auto=webp&s=51f3303ff76f144832c0cd88b5b69a866ffe149d",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/2rbuzzm05rvg1.jpg?width=216&auto=webp&s=51dfba0b4006ae84e47cf89a17ab7dff8105e8b5",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/2rbuzzm05rvg1.jpg?width=320&auto=webp&s=3e579ccae22f582e965e97a490feed50de0b147d",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/2rbuzzm05rvg1.jpg?width=640&auto=webp&s=f964d21ad9e3118ad305ecd62c72b7f9711b1dda",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/2rbuzzm05rvg1.jpg?width=960&auto=webp&s=3605552cfa2415c6dcbe63d9a851555ace0e196a",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/2rbuzzm05rvg1.jpg?width=1080&auto=webp&s=35f322a33c03e6235662eee8e97750917cb3b870",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480516",
+                            "media": {
+                              "id": "aa1239325rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/aa1239325rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/aa1239325rvg1.jpg?width=108&auto=webp&s=94943a9ced7b2bd3f6574f50372627c1b2c37475",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/aa1239325rvg1.jpg?width=216&auto=webp&s=75fab93078a0b56e295321815d6136d431351f5c",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/aa1239325rvg1.jpg?width=320&auto=webp&s=7e8457d79b18001a34757dd5012afe486c8da8ef",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/aa1239325rvg1.jpg?width=640&auto=webp&s=247d1a7414ab8945de04fa0b2634bedbbdf7cf1e",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/aa1239325rvg1.jpg?width=960&auto=webp&s=3eaf1958349bfd29bc0851e4f3f2d24c17d96e6f",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/aa1239325rvg1.jpg?width=1080&auto=webp&s=a14bbffc5019bc6d81498dfe72173ef03ceb9e74",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480517",
+                            "media": {
+                              "id": "qghke0135rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/qghke0135rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/qghke0135rvg1.jpg?width=108&auto=webp&s=40d8ea73634803c705796c36f0d8e8fd1dd562c8",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/qghke0135rvg1.jpg?width=216&auto=webp&s=c13862081369387a371541ab11831472495e5fe1",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/qghke0135rvg1.jpg?width=320&auto=webp&s=832b3772c76405e5ac4ca9a132a43167d1c1643c",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/qghke0135rvg1.jpg?width=640&auto=webp&s=ab7a52f2b10c338cdaeca1ffab0545ac376f605a",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/qghke0135rvg1.jpg?width=960&auto=webp&s=2fa85a4a72a009cbf6dd827d2ae5c8fd742eab9d",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/qghke0135rvg1.jpg?width=1080&auto=webp&s=5c5f3ba409c864e25b271a36fce00937c8857ffd",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480518",
+                            "media": {
+                              "id": "kt34dh445rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/kt34dh445rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/kt34dh445rvg1.jpg?width=108&auto=webp&s=c79ed96bdb2b6e97f59720b41057a85d728431da",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/kt34dh445rvg1.jpg?width=216&auto=webp&s=d06e015a8da6abe79985bb17f9a7154cb0d89a33",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/kt34dh445rvg1.jpg?width=320&auto=webp&s=c93108fc87d6ee5a77523266f67ecd39eb3352a2",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/kt34dh445rvg1.jpg?width=640&auto=webp&s=40d25c945baf5c597be45577e36849d57902736a",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/kt34dh445rvg1.jpg?width=960&auto=webp&s=8d5d06a532bcec7bd90cebc741a45af490d5adfd",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/kt34dh445rvg1.jpg?width=1080&auto=webp&s=4b670e82a83f91b52c95ede84a4843a673dc6067",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480519",
+                            "media": {
+                              "id": "0246s9355rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/0246s9355rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/0246s9355rvg1.jpg?width=108&auto=webp&s=50aab0c28dcf459d8e1d6fe04070a6effe1bab78",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/0246s9355rvg1.jpg?width=216&auto=webp&s=069d9b54e729587125ea3d0234e33601e31be3ff",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/0246s9355rvg1.jpg?width=320&auto=webp&s=0aba603a65b8fd6751a5c1bc4c6914f807fb4028",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/0246s9355rvg1.jpg?width=640&auto=webp&s=9c8640b69bcf49f50f8b5f7e4087c17f46d4c022",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/0246s9355rvg1.jpg?width=960&auto=webp&s=0f5b2e4b26605d92a5adcd66e147f7725fb8ce5d",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/0246s9355rvg1.jpg?width=1080&auto=webp&s=385d61289b7825f2a7206f3d37a6b3ad92003b25",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "id": "914480520",
+                            "media": {
+                              "id": "pn8u43w55rvg1",
+                              "userId": "t2_4d6ceyxh",
+                              "mimetype": "image/jpg",
+                              "width": 4096,
+                              "height": 2048,
+                              "status": "VALID",
+                              "url": "https://i.redd.it/pn8u43w55rvg1.jpg",
+                              "small": {
+                                "url": "https://preview.redd.it/pn8u43w55rvg1.jpg?width=108&auto=webp&s=8e17f56a676c6718cf5a45f01faa07276f6816db",
+                                "dimensions": {
+                                  "width": 108,
+                                  "height": 54
+                                }
+                              },
+                              "medium": {
+                                "url": "https://preview.redd.it/pn8u43w55rvg1.jpg?width=216&auto=webp&s=d370102202ac3308d21d87c84f0a91205bfdcaad",
+                                "dimensions": {
+                                  "width": 216,
+                                  "height": 108
+                                }
+                              },
+                              "large": {
+                                "url": "https://preview.redd.it/pn8u43w55rvg1.jpg?width=320&auto=webp&s=960d9cd85c00116c2a7de9c9cfedf27f2f10ea4b",
+                                "dimensions": {
+                                  "width": 320,
+                                  "height": 160
+                                }
+                              },
+                              "xlarge": {
+                                "url": "https://preview.redd.it/pn8u43w55rvg1.jpg?width=640&auto=webp&s=874593643a9d7891cad9633ee496123a5d83b292",
+                                "dimensions": {
+                                  "width": 640,
+                                  "height": 320
+                                }
+                              },
+                              "xxlarge": {
+                                "url": "https://preview.redd.it/pn8u43w55rvg1.jpg?width=960&auto=webp&s=2a98d2126139eac0411e26e528d56c799a08eff3",
+                                "dimensions": {
+                                  "width": 960,
+                                  "height": 480
+                                }
+                              },
+                              "xxxlarge": {
+                                "url": "https://preview.redd.it/pn8u43w55rvg1.jpg?width=1080&auto=webp&s=0360a6b5146e6d5624c59f7e3fa50856f372429c",
+                                "dimensions": {
+                                  "width": 1080,
+                                  "height": 540
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      "subreddit": {
+                        "id": "t5_2ri38",
+                        "name": "cinematography",
+                        "prefixedName": "r/cinematography",
+                        "isQuarantined": false,
+                        "title": "Cinematography: An online resource for filmmakers",
+                        "type": "PUBLIC",
+                        "subscribersCount": 441992,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2ri38/styles/communityIcon_i3j0kolh34f11.png?width=64&frame=1&auto=webp&s=ef2379b0a8cd2d8d7e1601d28b5f3799891aab03",
+                          "primaryColor": "#90AFC5",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2ri38/styles/bannerBackgroundImage_jz6cpkw314f11.jpg?frame=1&auto=webp&format=pjpg&s=ca3fdc417766340ff1d0788b2f33b8b6e1a21835",
+                          "legacyPrimaryColor": "#A5A4A4"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/gallery/1so1fh1",
+                        "expiresAt": "2026-07-21T09:45:00.105036+0000"
+                      },
+                      "upvoteRatio": 0.9710144927536232,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2ri38",
+                        "name": "cinematography",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "community",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1so1fh1",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "On lighting b-roll when you really don't have to",
+                              "type": "GALLERY"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri38",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "cinematography"
+                            },
+                            "profile": {
+                              "id": "t2_4d6ceyxh",
+                              "name": "RAM1919"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1so1fh1",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "post",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1so1fh1",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "On lighting b-roll when you really don't have to",
+                              "type": "GALLERY"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri38",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "cinematography"
+                            },
+                            "profile": {
+                              "id": "t2_4d6ceyxh",
+                              "name": "RAM1919"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_26xqef",
+                        "name": "u_RAM1919",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "profile",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1so1fh1",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "On lighting b-roll when you really don't have to",
+                              "type": "GALLERY"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri38",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "cinematography"
+                            },
+                            "profile": {
+                              "id": "t2_4d6ceyxh",
+                              "name": "RAM1919"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1so1fh1",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 4,
+                              "type": "thumbnail",
+                              "relativePosition": 4
+                            },
+                            "post": {
+                              "id": "t3_1so1fh1",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "On lighting b-roll when you really don't have to",
+                              "type": "GALLERY"
+                            },
+                            "subreddit": {
+                              "id": "t5_2ri38",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "cinematography"
+                            },
+                            "profile": {
+                              "id": "t2_4d6ceyxh",
+                              "name": "RAM1919"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 4,
+                          "relativePosition": 4
+                        },
+                        "post": {
+                          "id": "t3_1so1fh1",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "On lighting b-roll when you really don't have to",
+                          "type": "GALLERY"
+                        },
+                        "subreddit": {
+                          "id": "t5_2ri38",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "cinematography"
+                        },
+                        "profile": {
+                          "id": "t2_4d6ceyxh",
+                          "name": "RAM1919"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1utc3cb",
+                      "createdAt": "2026-07-11T06:14:45.973000+0000",
+                      "postTitle": "How long does a roll usually sit in your camera before you finish it?",
+                      "url": "https://www.reddit.com/r/AnalogCommunity/comments/1utc3cb/how_long_does_a_roll_usually_sit_in_your_camera/",
+                      "content": {
+                        "markdown": "Curious what’s normal here, some rolls I’ve had loaded for months (working on one since February, still not done), and I’m realizing that’s probably not everyone’s experience. For those of you who take a while: by the time you get it developed, do you remember what each shot was of and why you took it, or does that part fade? And for people who blow through a roll in a day or two — does that even come up for you, or is it a non-issue?",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"Curious what\\u2019s normal here, some rolls I\\u2019ve had loaded for months (working on one since February, still not done), and I\\u2019m realizing that\\u2019s probably not everyone\\u2019s experience. For those of you who take a while: by the time you get it developed, do you remember what each shot was of and why you took it, or does that part fade? And for people who blow through a roll in a day or two \\u2014 does that even come up for you, or is it a non-issue?\"}],\"e\":\"par\"}]}",
+                        "html": "Curious what’s normal here, some rolls I’ve had loaded for months (working on one since February, still not done), and I’m realizing that’s probably not everyone’s experience. For those of you who take a while: by the time you get it developed, do you remember what each shot was of and why you took it, or does that part fade? And for people who blow through a roll in a day or two — does that even come up for you, or is it a non-issue?",
+                        "preview": "Curious what’s normal here, some rolls I’ve had loaded for months (working on one since February, still not done), and I’m realizing that’s probably not everyone’s experience. For those of you who take a while: by the time you get it developed, do you remember what each shot was of and why you took "
+                      },
+                      "domain": "self.AnalogCommunity",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 44,
+                      "commentCount": 63,
+                      "flair": {
+                        "type": "text",
+                        "text": "Discussion",
+                        "textColor": "DARK",
+                        "template": {
+                          "id": "a0362c38-1a5b-11e9-adea-0e9aae79a1e6",
+                          "isEditable": false
+                        }
+                      },
+                      "authorInfo": {
+                        "id": "t2_dxkarcqp",
+                        "name": "laisseraidesm0ts",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": false
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/AnalogCommunity/comments/1utc3cb/how_long_does_a_roll_usually_sit_in_your_camera/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_3k1ng",
+                        "name": "AnalogCommunity",
+                        "prefixedName": "r/AnalogCommunity",
+                        "isQuarantined": false,
+                        "title": "Analog Community",
+                        "type": "PUBLIC",
+                        "subscribersCount": 415955,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_3k1ng/styles/communityIcon_b3ldr25exyo91.png?width=64&frame=1&auto=webp&s=5e49c24faa8c99706ccf898f18b0d6d2a7a380dc",
+                          "legacyIcon": {
+                            "url": "https://b.thumbs.redditmedia.com/pHEUnPBAUa3QIhCTZW3eNsTSl3tkqtpurbAPAqmy_Cc.png"
+                          },
+                          "primaryColor": "#A5A4A4",
+                          "legacyPrimaryColor": "#0079D3"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/AnalogCommunity/comments/1utc3cb/how_long_does_a_roll_usually_sit_in_your_camera/",
+                        "expiresAt": "2026-07-21T09:45:00.105118+0000"
+                      },
+                      "upvoteRatio": 0.9387755102040817,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_3k1ng",
+                        "name": "AnalogCommunity",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "community",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1utc3cb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does a roll usually sit in your camera before you finish it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3k1ng",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AnalogCommunity"
+                            },
+                            "profile": {
+                              "id": "t2_dxkarcqp",
+                              "name": "laisseraidesm0ts"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1utc3cb",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "post",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1utc3cb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does a roll usually sit in your camera before you finish it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3k1ng",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AnalogCommunity"
+                            },
+                            "profile": {
+                              "id": "t2_dxkarcqp",
+                              "name": "laisseraidesm0ts"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_4z15al",
+                        "name": "u_laisseraidesm0ts",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "profile",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1utc3cb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does a roll usually sit in your camera before you finish it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3k1ng",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AnalogCommunity"
+                            },
+                            "profile": {
+                              "id": "t2_dxkarcqp",
+                              "name": "laisseraidesm0ts"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1utc3cb",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 5,
+                              "type": "thumbnail",
+                              "relativePosition": 5
+                            },
+                            "post": {
+                              "id": "t3_1utc3cb",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "How long does a roll usually sit in your camera before you finish it?",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_3k1ng",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "AnalogCommunity"
+                            },
+                            "profile": {
+                              "id": "t2_dxkarcqp",
+                              "name": "laisseraidesm0ts"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 5,
+                          "relativePosition": 5
+                        },
+                        "post": {
+                          "id": "t3_1utc3cb",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "How long does a roll usually sit in your camera before you finish it?",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_3k1ng",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "AnalogCommunity"
+                        },
+                        "profile": {
+                          "id": "t2_dxkarcqp",
+                          "name": "laisseraidesm0ts"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "post": {
+                      "id": "t3_1qzwehp",
+                      "createdAt": "2026-02-09T06:02:20.986000+0000",
+                      "postTitle": "B Roll",
+                      "url": "https://www.reddit.com/r/SkyDiving/comments/1qzwehp/b_roll/",
+                      "content": {
+                        "markdown": "The more I skydive i think i appreciate b roll from pre and post jump more than the jump itself these days. \n\nroast me with your opinions. ",
+                        "richtext": "{\"document\":[{\"c\":[{\"e\":\"text\",\"t\":\"The more I skydive i think i appreciate b roll from pre and post jump more than the jump itself these days.\"}],\"e\":\"par\"},{\"c\":[{\"e\":\"text\",\"t\":\"roast me with your opinions.\"}],\"e\":\"par\"}]}",
+                        "html": "The more I skydive i think i appreciate b roll from pre and post jump more than the jump itself these days. \nroast me with your opinions.",
+                        "preview": "The more I skydive i think i appreciate b roll from pre and post jump more than the jump itself these days. roast me with your opinions."
+                      },
+                      "domain": "self.SkyDiving",
+                      "isSpoiler": false,
+                      "isNsfw": false,
+                      "isCommercialCommunication": false,
+                      "isLocked": false,
+                      "isSaved": false,
+                      "isReactAllowed": false,
+                      "isHidden": false,
+                      "isGildable": true,
+                      "isCrosspostable": true,
+                      "isScoreHidden": false,
+                      "isArchived": false,
+                      "isStickied": false,
+                      "isPollIncluded": false,
+                      "isFollowed": false,
+                      "isContestMode": false,
+                      "voteState": "NONE",
+                      "score": 12,
+                      "commentCount": 8,
+                      "authorInfo": {
+                        "id": "t2_13pmvh",
+                        "name": "guard19",
+                        "isBlocked": false,
+                        "isCakeDayNow": false,
+                        "newIcon": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "iconSmall": {
+                          "url": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_5.png",
+                          "dimensions": {
+                            "width": 256,
+                            "height": 256
+                          }
+                        },
+                        "profile": {
+                          "isNsfw": true
+                        },
+                        "accountType": "USER"
+                      },
+                      "isThumbnailEnabled": false,
+                      "permalink": "/r/SkyDiving/comments/1qzwehp/b_roll/",
+                      "isSelfPost": true,
+                      "subreddit": {
+                        "id": "t5_2rkgw",
+                        "name": "SkyDiving",
+                        "prefixedName": "r/SkyDiving",
+                        "isQuarantined": false,
+                        "title": "Skydiving - There is no such thing as a perfectly good airplane",
+                        "type": "PUBLIC",
+                        "subscribersCount": 58671,
+                        "isNsfw": false,
+                        "isSubscribed": false,
+                        "isThumbnailsEnabled": true,
+                        "styles": {
+                          "icon": "https://styles.redditmedia.com/t5_2rkgw/styles/communityIcon_n4erb4w7zk861.png?width=64&frame=1&auto=webp&s=aa25b463430882c042f871578b0bc75bfcadf1a8",
+                          "primaryColor": "#B8001F",
+                          "bannerBackgroundImage": "https://styles.redditmedia.com/t5_2rkgw/styles/bannerBackgroundImage_svfz2x08kgx21.jpg?frame=1&auto=webp&format=pjpg&s=d02cc6bc2c328266c6732402c93cd20b728b984d"
+                        },
+                        "isTitleSafe": true,
+                        "isUserBanned": false,
+                        "whitelistStatus": "ALL_ADS"
+                      },
+                      "outboundLink": {
+                        "url": "https://www.reddit.com/r/SkyDiving/comments/1qzwehp/b_roll/",
+                        "expiresAt": "2026-07-21T09:45:00.104931+0000"
+                      },
+                      "upvoteRatio": 0.9285714285714286,
+                      "crowdControlLevel": "OFF",
+                      "isCrowdControlFilterEnabled": false,
+                      "languageCode": "en",
+                      "isTranslatable": true,
+                      "isTranslated": false
+                    },
+                    "behaviors": {
+                      "community": {
+                        "id": "t5_2rkgw",
+                        "name": "SkyDiving",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "community",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qzwehp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2rkgw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SkyDiving"
+                            },
+                            "profile": {
+                              "id": "t2_13pmvh",
+                              "name": "guard19"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "default": {
+                        "id": "t3_1qzwehp",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "post",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qzwehp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2rkgw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SkyDiving"
+                            },
+                            "profile": {
+                              "id": "t2_13pmvh",
+                              "name": "guard19"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "profile": {
+                        "id": "t5_c2bkz",
+                        "name": "u_guard19",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "profile",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qzwehp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2rkgw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SkyDiving"
+                            },
+                            "profile": {
+                              "id": "t2_13pmvh",
+                              "name": "guard19"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      },
+                      "thumbnail": {
+                        "id": "t3_1qzwehp",
+                        "telemetry": {
+                          "trackingContext": {
+                            "search": {
+                              "isNsfw": false,
+                              "range": "year",
+                              "safeSearch": "UNAVAILABLE",
+                              "scope": {
+                                "path": "/",
+                                "type": "GLOBAL"
+                              },
+                              "sort": "RELEVANCE",
+                              "query": "adding b-roll takes forever",
+                              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                            },
+                            "actionInfo": {
+                              "paneName": "posts",
+                              "position": 6,
+                              "type": "thumbnail",
+                              "relativePosition": 6
+                            },
+                            "post": {
+                              "id": "t3_1qzwehp",
+                              "isNsfw": false,
+                              "isSpoiler": false,
+                              "title": "B Roll",
+                              "type": "TEXT"
+                            },
+                            "subreddit": {
+                              "id": "t5_2rkgw",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "name": "SkyDiving"
+                            },
+                            "profile": {
+                              "id": "t2_13pmvh",
+                              "name": "guard19"
+                            }
+                          },
+                          "events": [
+                            {
+                              "source": "search",
+                              "action": "click",
+                              "noun": "post",
+                              "trigger": "CLICK"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "telemetry": {
+                      "trackingContext": {
+                        "search": {
+                          "isNsfw": false,
+                          "range": "year",
+                          "safeSearch": "UNAVAILABLE",
+                          "scope": {
+                            "path": "/",
+                            "type": "GLOBAL"
+                          },
+                          "sort": "RELEVANCE",
+                          "query": "adding b-roll takes forever",
+                          "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                        },
+                        "actionInfo": {
+                          "paneName": "posts",
+                          "position": 6,
+                          "relativePosition": 6
+                        },
+                        "post": {
+                          "id": "t3_1qzwehp",
+                          "isNsfw": false,
+                          "isSpoiler": false,
+                          "title": "B Roll",
+                          "type": "TEXT"
+                        },
+                        "subreddit": {
+                          "id": "t5_2rkgw",
+                          "isNsfw": false,
+                          "isQuarantined": false,
+                          "name": "SkyDiving"
+                        },
+                        "profile": {
+                          "id": "t2_13pmvh",
+                          "name": "guard19"
+                        }
+                      },
+                      "events": [
+                        {
+                          "source": "search",
+                          "action": "view",
+                          "noun": "post",
+                          "trigger": "VIEW"
+                        },
+                        {
+                          "source": "post",
+                          "action": "consume",
+                          "noun": "post",
+                          "trigger": "CONSUME"
+                        },
+                        {
+                          "source": "post",
+                          "action": "leave",
+                          "noun": "post",
+                          "trigger": "LEAVE"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "pageInfo": {
+            "hasNextPage": true,
+            "hasPreviousPage": false,
+            "endCursor": "eyJjYW5kaWRhdGVzX3JldHVybmVkIjoie1wic2VjdGlvbl8xX3BpcGVsaW5lXzBfZ2xvYmFsX21vZGlmaWVyc1wiOlwiM1wiLFwic2VjdGlvbl8xX3BpcGVsaW5lXzFfbG9jYWxfbW9kaWZpZXJzXCI6XCIzXCIsXCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaFwiOlwiN1wifSIsImV4cGVyaWVuY2Vfc2VsZWN0aW9uIjoicG9zdCIsImV4cGVyaWVuY2VfdmVyc2lvbiI6ImRlZmF1bHQiLCJzZWN0aW9uXzJfcGlwZWxpbmVfOF9wb3N0X3NlYXJjaCI6IjcifQ=="
+          }
+        },
+        "top": {
+          "filterBar": [
+            {
+              "presentation": {
+                "id": "post_sort",
+                "title": "排序方式",
+                "buttonText": "相关性",
+                "options": [
+                  {
+                    "text": "相关性",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "热门",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "最受欢迎",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "新",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "评论计数",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "relevance",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "RELEVANCE"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hot",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "HOT"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "hot",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "top",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "TOP"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "top",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "new",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "NEW"
+                    },
+                    {
+                      "key": "time_range"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "new",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "comments",
+                  "filters": [
+                    {
+                      "key": "sort",
+                      "value": "COMMENTS"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "comments",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "sort",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "presentation": {
+                "id": "time_range",
+                "title": "按时间筛选",
+                "buttonText": "去年",
+                "options": [
+                  {
+                    "text": "所有时间",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "去年",
+                    "isSelected": true
+                  },
+                  {
+                    "text": "上个月",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "上周",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "今天",
+                    "isSelected": false
+                  },
+                  {
+                    "text": "过去 1 小时",
+                    "isSelected": false
+                  }
+                ]
+              },
+              "behaviors": [
+                {
+                  "id": "all",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "all"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "all",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "year",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "year"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "year",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "month",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "month"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "month",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "week",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "week"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "week",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "day",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "day"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "day",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "hour",
+                  "filters": [
+                    {
+                      "key": "time_range",
+                      "value": "hour"
+                    }
+                  ],
+                  "pane": "posts",
+                  "isAppliedFiltersRemoved": false,
+                  "isAppliedOptionsRemoved": false,
+                  "query": "adding b-roll takes forever",
+                  "telemetry": {
+                    "trackingContext": {
+                      "search": {
+                        "isNsfw": false,
+                        "range": "hour",
+                        "safeSearch": "UNAVAILABLE",
+                        "scope": {
+                          "path": "/",
+                          "type": "GLOBAL"
+                        },
+                        "sort": "relevance",
+                        "query": "adding b-roll takes forever",
+                        "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                      },
+                      "actionInfo": {
+                        "paneName": "posts",
+                        "type": "bottom_sheet"
+                      }
+                    },
+                    "events": [
+                      {
+                        "source": "search",
+                        "action": "click",
+                        "noun": "filter",
+                        "trigger": "CLICK"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "navigation": {
+            "listPresentation": {
+              "items": [
+                {
+                  "id": "posts",
+                  "text": "帖子",
+                  "isSelected": true
+                },
+                {
+                  "id": "communities",
+                  "text": "社区",
+                  "isSelected": false
+                },
+                {
+                  "id": "comments",
+                  "text": "评论",
+                  "isSelected": false
+                },
+                {
+                  "id": "media",
+                  "text": "媒体",
+                  "isSelected": false
+                },
+                {
+                  "id": "people",
+                  "text": "个人资料",
+                  "isSelected": false
+                }
+              ]
+            },
+            "behaviors": [
+              {
+                "isNoOpBehavior": true
+              },
+              {
+                "id": "communities",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "communities",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll takes forever",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll takes forever",
+                      "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "communities"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "comments",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "comments",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll takes forever",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll takes forever",
+                      "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "comments"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "media",
+                "filters": [
+                  {
+                    "key": "post_types",
+                    "value": "image,gif,video,gallery"
+                  },
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "media",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll takes forever",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll takes forever",
+                      "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "media"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "people",
+                "filters": [
+                  {
+                    "key": "safe_search",
+                    "value": "unset"
+                  }
+                ],
+                "pane": "people",
+                "isAppliedFiltersRemoved": true,
+                "isAppliedOptionsRemoved": false,
+                "query": "adding b-roll takes forever",
+                "telemetry": {
+                  "trackingContext": {
+                    "search": {
+                      "isNsfw": false,
+                      "range": "year",
+                      "safeSearch": "UNAVAILABLE",
+                      "scope": {
+                        "path": "/",
+                        "type": "GLOBAL"
+                      },
+                      "sort": "relevance",
+                      "query": "adding b-roll takes forever",
+                      "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+                    },
+                    "actionInfo": {
+                      "paneName": "posts",
+                      "type": "people"
+                    }
+                  },
+                  "events": [
+                    {
+                      "source": "search",
+                      "action": "click",
+                      "noun": "tab",
+                      "trigger": "CLICK"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "telemetry": {
+          "trackingContext": {
+            "search": {
+              "isNsfw": false,
+              "range": "year",
+              "safeSearch": "UNAVAILABLE",
+              "scope": {
+                "path": "/",
+                "type": "GLOBAL"
+              },
+              "sort": "RELEVANCE",
+              "query": "adding b-roll takes forever",
+              "queryID": "86d3faa7-dba0-4f40-81d5-5bd69215354d"
+            },
+            "actionInfo": {
+              "paneName": "posts"
+            }
+          },
+          "events": [
+            {
+              "source": "search",
+              "action": "load",
+              "noun": "feed",
+              "trigger": "LOAD"
+            },
+            {
+              "source": "search",
+              "action": "view",
+              "noun": "dwell",
+              "trigger": "DWELL",
+              "triggerConfiguration": {
+                "timerDurations": [
+                  3000,
+                  5000,
+                  10000,
+                  15000,
+                  30000
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

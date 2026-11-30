@@ -1,0 +1,20 @@
+[
+ {"i":0,"t0":0.1,"t1":3.5,"type":"movie","layout":"center-card","his":null,
+  "what":"someone repeatedly trying / restarting / filming themselves (the 4th attempt at content)",
+  "queries":["Tamil movie try again restart montage scene","vlogger filming himself camera setup"],"img_query":null},
+ {"i":1,"t0":3.9,"t1":7.0,"type":"movie","layout":"center-card","his":null,
+  "what":"failure / giving up / defeated feeling",
+  "queries":["Tamil movie failure defeated giving up scene","man disappointed walking away sad scene movie"],"img_query":null},
+ {"i":2,"t0":7.4,"t1":10.7,"type":"movie","layout":"center-card","his":null,
+  "what":"people judging / staring / whispering about someone",
+  "queries":["Tamil movie people judging staring whispering scene","crowd mocking judging person scene movie"],"img_query":null},
+ {"i":3,"t0":11.1,"t1":14.5,"type":"movie","layout":"center-card","his":null,
+  "what":"determination / resolve / deciding to not care and push forward",
+  "queries":["Tamil movie motivation determination rise scene","never give up determined focused scene movie"],"img_query":null},
+ {"i":4,"t0":14.7,"t1":18.0,"type":"crowd","layout":"center-card","his":null,
+  "what":"content creation / editing / learning at a laptop (posting progress)",
+  "queries":["content creator editing video laptop desk","student learning online laptop notes"],"img_query":null},
+ {"i":5,"t0":22.0,"t1":25.4,"type":"crowd","layout":"center-card","his":null,
+  "what":"learning AI / artificial intelligence technology visual",
+  "queries":["artificial intelligence learning technology montage","person using AI chatgpt laptop demo"],"img_query":null}
+]

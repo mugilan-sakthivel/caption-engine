@@ -1,0 +1,83 @@
+[
+ {
+  "beat": {
+   "i": 0,
+   "t0": 0.1,
+   "t1": 3.8,
+   "layout": "hook-split",
+   "hook_type": "visual",
+   "must_be_real": true,
+   "what": "HOOK: AI photo editing reveal",
+   "feeling": "AI transforming and editing a photo on screen dramatic before after",
+   "queries": [
+    "ai photo editing transformation screen recording",
+    "ai image edit before after demo"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 1,
+   "t0": 8.3,
+   "t1": 12.0,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "AI assistant in chat app",
+   "feeling": "person chatting with an AI assistant inside a phone messaging app",
+   "queries": [
+    "ai chatbot inside whatsapp phone screen",
+    "meta ai assistant chat phone demo"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 2,
+   "t0": 16.8,
+   "t1": 20.5,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "AI answering live question",
+   "feeling": "AI answering a question in real time typing response on screen",
+   "queries": [
+    "ai answering question real time screen recording",
+    "chatbot live answer demo screen"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 4,
+   "t0": 25.9,
+   "t1": 29.5,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "AI writing code",
+   "feeling": "code being written line by line on a dark screen developer coding",
+   "queries": [
+    "ai writing code screen recording",
+    "code typing on screen fast developer"
+   ]
+  },
+  "candidates": []
+ },
+ {
+  "beat": {
+   "i": 5,
+   "t0": 30.2,
+   "t1": 33.6,
+   "layout": "center-card",
+   "must_be_real": true,
+   "what": "AI reasoning",
+   "feeling": "AI thinking reasoning process neural network visualization abstract",
+   "queries": [
+    "ai reasoning thinking visualization",
+    "neural network animation ai thinking"
+   ]
+  },
+  "candidates": []
+ }
+]

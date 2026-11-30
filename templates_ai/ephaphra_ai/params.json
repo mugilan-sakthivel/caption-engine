@@ -1,1 +1,18 @@
-{"mode":"selftest","pagesPath":"/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/ephaphra_ai/selftest_pages.json","srcComp":"TEXT GLOW + INVERT + ANIMATION","masterLayer":null,"outComp":"CE_RECREATION","logPath":"/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/ephaphra_ai/assembler.log","saveAs":"/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/ephaphra_ai/selftest.aep"}
+{
+  "mode": "inplace",
+  "pagesPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/ephaphra_ai/video_pages.json",
+  "srcComp": "TEXT GLOW + INVERT + ANIMATION",
+  "masterLayer": null,
+  "outComp": "CE_CAPTIONS",
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-08-03T17-32-35/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 46.914
+  },
+  "logPath": "/Users/mugilansakthivel/Developer/learning/caption-engine/templates_ai/ephaphra_ai/assembler_video.log",
+  "saveAs": null
+}

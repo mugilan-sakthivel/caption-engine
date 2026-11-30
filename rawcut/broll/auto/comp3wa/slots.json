@@ -1,0 +1,152 @@
+[
+ {
+  "i": 0,
+  "t0": 0,
+  "t1": 5,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "A cinematic job-interview rejection: a candidate across a desk gets the head-shake 'no', stands and walks out dejected \u2014 the sting of being turned down. Real movie scene, faces and body language carrying the rejection.",
+  "queries": [
+   "job interview rejection scene movie",
+   "candidate rejected walks out office scene",
+   "tamil interview rejection film scene"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 1,
+  "t0": 7.2,
+  "t1": 10.5,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "Real footage of Jan Koum and Brian Acton, the actual WhatsApp founders \u2014 an interview clip or archival shot of the two men. Slow push-in if the source is a still photo to give it motion.",
+  "queries": [
+   "Jan Koum Brian Acton interview footage",
+   "WhatsApp founders documentary scene",
+   "Jan Koum Brian Acton archival footage b roll"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 2,
+  "t0": 13.1,
+  "t1": 16,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "A rejection landing: a screen-recording of a 'We regret to inform you / not moving forward' rejection email scrolling in, or the Facebook HQ thumbs-up sign \u2014 the door closing on them.",
+  "queries": [
+   "job rejection email screen recording",
+   "Facebook headquarters sign entrance footage",
+   "rejection email we regret to inform you screen recording"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 3,
+  "t0": 20,
+  "t1": 23.4,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "Two founders building late at night \u2014 hunched over laptops in a dim room, code and focus, the startup grind moment. Cinematic, moving, driven.",
+  "queries": [
+   "startup founders coding late night scene",
+   "two men building app laptop cinematic b roll",
+   "programmers working hard night office footage"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 4,
+  "t0": 28.4,
+  "t1": 31.6,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "A phone screen-recording of an app absolutely drowning in ads \u2014 full-screen popup, banner, an interstitial the user frantically taps the X on while more keep appearing. Annoying, chaotic.",
+  "queries": [
+   "mobile app full of ads popup screen recording",
+   "annoying app ads spam phone screen recording",
+   "app interstitial ads closing screen recording"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 5,
+  "t0": 37.8,
+  "t1": 41.5,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "A real screen-recording of WhatsApp's phone-number signup actually happening \u2014 typing the number, the OTP verifying, chats appearing. The whole 'just a phone number' login in motion.",
+  "queries": [
+   "WhatsApp phone number signup screen recording",
+   "WhatsApp setup verify number OTP screen recording",
+   "WhatsApp registration new account screen recording"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 6,
+  "t0": 48.6,
+  "t1": 52.2,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "End-to-end encryption in motion: a padlock animation sealing a chat, or a WhatsApp conversation with the yellow 'Messages are end-to-end encrypted' banner appearing as a message sends and locks.",
+  "queries": [
+   "end to end encryption lock animation motion graphics",
+   "WhatsApp end to end encrypted message screen recording",
+   "encrypted message padlock animation footage"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 7,
+  "t0": 60,
+  "t1": 63.5,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "The real 2014 news moment: 'Facebook to acquire WhatsApp for $19 billion' headline slamming in on a news broadcast or ticker, with motion/zoom. The world reacting to the deal.",
+  "queries": [
+   "Facebook acquires WhatsApp 19 billion news broadcast footage",
+   "WhatsApp acquisition 2014 news report footage",
+   "Facebook buys WhatsApp headline news motion"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 8,
+  "t0": 70.5,
+  "t1": 74,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "A cinematic triumph beat for 'ahead of 95%' \u2014 a lone figure cresting a summit at sunrise / arms raised, or an athlete breaking away from the pack ahead of everyone. Motion, victory, momentum.",
+  "queries": [
+   "runner ahead of pack finish line cinematic footage",
+   "person reaching mountain summit sunrise cinematic",
+   "athlete breaking away winning slow motion footage"
+  ],
+  "img_query": null
+ },
+ {
+  "i": 9,
+  "t0": 79.8,
+  "t1": 83,
+  "type": "crowd",
+  "layout": "center-card",
+  "his": null,
+  "what": "A focused, controlled moment for 'focus on what you can control' \u2014 an athlete or artist in deep, calm concentration locking in before the moment (a shooter steadying aim, a fighter breathing, hands settling). Intense, deliberate.",
+  "queries": [
+   "athlete deep focus concentration cinematic slow motion",
+   "person locking in focused before moment film scene",
+   "calm intense focus determination cinematic b roll"
+  ],
+  "img_query": null
+ }
+]

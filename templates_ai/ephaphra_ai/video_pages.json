@@ -1,0 +1,1626 @@
+{
+  "schema": "word-layer-lockup-v1",
+  "sourceComp": "TEXT GLOW + INVERT + ANIMATION",
+  "video": {
+    "path": "/Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-08-03T17-32-35/comp_preview.aif",
+    "srcWidth": 1080,
+    "srcHeight": 1920,
+    "width": 1080,
+    "height": 1920,
+    "fps": 29.97,
+    "duration": 46.914
+  },
+  "pages": [
+    {
+      "text": "google\n*ai*\nruns business ?",
+      "in": 0.04,
+      "out": 5.25,
+      "elements": [
+        {
+          "text": "google",
+          "sourceLayer": "indha ",
+          "in": 0.04,
+          "out": 3.73,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 0.04,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 0.8,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 0.04,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 0.8,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "ai",
+          "sourceLayer": "video",
+          "in": 0.72,
+          "out": 4.41,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 0.72,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 1.48,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 0.72,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 1.48,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "runs",
+          "sourceLayer": "namma",
+          "in": 1.08,
+          "out": 4.77,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 1.08,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 1.84,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 1.08,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 1.84,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "business ?",
+          "sourceLayer": "enna ?",
+          "in": 1.56,
+          "out": 5.25,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 1.56,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 2.32,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 1.56,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 2.32,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "create\n*marketing*\nimages free",
+      "in": 5.25,
+      "out": 10.45,
+      "elements": [
+        {
+          "text": "create",
+          "sourceLayer": "indha ",
+          "in": 5.25,
+          "out": 8.93,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 5.25,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 6.01,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 5.25,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 6.01,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "marketing",
+          "sourceLayer": "video",
+          "in": 5.93,
+          "out": 9.61,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 5.93,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 6.69,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 5.93,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 6.69,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "images",
+          "sourceLayer": "namma",
+          "in": 6.29,
+          "out": 9.97,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 6.29,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 7.05,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 6.29,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 7.05,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "free",
+          "sourceLayer": "enna ?",
+          "in": 6.77,
+          "out": 10.45,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 6.77,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 7.53,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 6.77,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 7.53,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "automate\n*business*\nwith agents",
+      "in": 10.45,
+      "out": 15.65,
+      "elements": [
+        {
+          "text": "automate",
+          "sourceLayer": "indha ",
+          "in": 10.45,
+          "out": 14.13,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 10.45,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 11.21,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 10.45,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 11.21,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "business",
+          "sourceLayer": "video",
+          "in": 11.13,
+          "out": 14.81,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 11.13,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 11.89,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 11.13,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 11.89,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "with",
+          "sourceLayer": "namma",
+          "in": 11.49,
+          "out": 15.17,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 11.49,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 12.25,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 11.49,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 12.25,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "agents",
+          "sourceLayer": "enna ?",
+          "in": 11.97,
+          "out": 15.65,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 11.97,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 12.73,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 11.97,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 12.73,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "opal\n*builds*\ncodeless agents",
+      "in": 15.65,
+      "out": 20.85,
+      "elements": [
+        {
+          "text": "opal",
+          "sourceLayer": "indha ",
+          "in": 15.65,
+          "out": 19.33,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 15.65,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 16.41,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 15.65,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 16.41,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "builds",
+          "sourceLayer": "video",
+          "in": 16.33,
+          "out": 20.01,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 16.33,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 17.09,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 16.33,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 17.09,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "codeless",
+          "sourceLayer": "namma",
+          "in": 16.69,
+          "out": 20.37,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 16.69,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 17.45,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 16.69,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 17.45,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "agents",
+          "sourceLayer": "enna ?",
+          "in": 17.17,
+          "out": 20.85,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 17.17,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 17.93,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 17.17,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 17.93,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "pomeli\n*creates*\nmarketing assets",
+      "in": 20.85,
+      "out": 26.05,
+      "elements": [
+        {
+          "text": "pomeli",
+          "sourceLayer": "indha ",
+          "in": 20.85,
+          "out": 24.53,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 20.85,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 21.61,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 20.85,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 21.61,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "creates",
+          "sourceLayer": "video",
+          "in": 21.53,
+          "out": 25.21,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 21.53,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 22.29,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 21.53,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 22.29,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "marketing",
+          "sourceLayer": "namma",
+          "in": 21.89,
+          "out": 25.57,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 21.89,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 22.65,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 21.89,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 22.65,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "assets",
+          "sourceLayer": "enna ?",
+          "in": 22.37,
+          "out": 26.05,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 22.37,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 23.13,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 22.37,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 23.13,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "flow\n*generates*\nai videos",
+      "in": 26.05,
+      "out": 31.25,
+      "elements": [
+        {
+          "text": "flow",
+          "sourceLayer": "indha ",
+          "in": 26.05,
+          "out": 29.73,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 26.05,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 26.81,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 26.05,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 26.81,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "generates",
+          "sourceLayer": "video",
+          "in": 26.73,
+          "out": 30.41,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 26.73,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 27.49,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 26.73,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 27.49,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "ai",
+          "sourceLayer": "namma",
+          "in": 27.09,
+          "out": 30.77,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 27.09,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 27.85,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 27.09,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 27.85,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "videos",
+          "sourceLayer": "enna ?",
+          "in": 27.57,
+          "out": 31.25,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 27.57,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 28.33,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 27.57,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 28.33,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "google\n*free*\ntools exist",
+      "in": 31.25,
+      "out": 36.45,
+      "elements": [
+        {
+          "text": "google",
+          "sourceLayer": "indha ",
+          "in": 31.25,
+          "out": 34.93,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 31.25,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 32.01,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 31.25,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 32.01,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "free",
+          "sourceLayer": "video",
+          "in": 31.93,
+          "out": 35.61,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 31.93,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 32.69,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 31.93,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 32.69,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "tools",
+          "sourceLayer": "namma",
+          "in": 32.29,
+          "out": 35.97,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 32.29,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 33.05,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 32.29,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 33.05,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "exist",
+          "sourceLayer": "enna ?",
+          "in": 32.77,
+          "out": 36.45,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 32.77,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 33.53,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 32.77,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 33.53,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "comment\n*google*\nget details",
+      "in": 36.45,
+      "out": 41.65,
+      "elements": [
+        {
+          "text": "comment",
+          "sourceLayer": "indha ",
+          "in": 36.45,
+          "out": 40.13,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 36.45,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 37.21,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 36.45,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 37.21,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "google",
+          "sourceLayer": "video",
+          "in": 37.13,
+          "out": 40.81,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 37.13,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 37.89,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 37.13,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 37.89,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "get",
+          "sourceLayer": "namma",
+          "in": 37.49,
+          "out": 41.17,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 37.49,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 38.25,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 37.49,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 38.25,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "details",
+          "sourceLayer": "enna ?",
+          "in": 37.97,
+          "out": 41.65,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 37.97,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 38.73,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 37.97,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 38.73,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "i\n*send*\nlist dm",
+      "in": 41.65,
+      "out": 46.914,
+      "elements": [
+        {
+          "text": "i",
+          "sourceLayer": "indha ",
+          "in": 41.65,
+          "out": 45.394,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 41.65,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 42.41,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 41.65,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 42.41,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "send",
+          "sourceLayer": "video",
+          "in": 42.33,
+          "out": 46.074,
+          "blend": 5233,
+          "positionKeys": [
+            {
+              "t": 42.33,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 43.09,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 42.33,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 43.09,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "list",
+          "sourceLayer": "namma",
+          "in": 42.69,
+          "out": 46.434,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 42.69,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 43.45,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 42.69,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 43.45,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        },
+        {
+          "text": "dm",
+          "sourceLayer": "enna ?",
+          "in": 43.17,
+          "out": 46.914,
+          "blend": 5212,
+          "positionKeys": [
+            {
+              "t": 43.17,
+              "v": [
+                265,
+                1192,
+                0
+              ],
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 43.93,
+              "v": [
+                265,
+                1080,
+                0
+              ],
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ],
+          "opacityKeys": [
+            {
+              "t": 43.17,
+              "v": 0,
+              "easeIn": 33,
+              "easeOut": 33
+            },
+            {
+              "t": 43.93,
+              "v": 100,
+              "easeIn": 100,
+              "easeOut": 33
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

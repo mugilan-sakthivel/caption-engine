@@ -1,8 +1,0 @@
-{
-  "violations": [
-    "page 4: casing policy violation: uses capitalized “Every” instead of mostly lowercase casing with only “I”/“In” style capitalization",
-    "page 16: standalone-word rule violation: the middle line isolates filler/preposition “about” just to wrap before the emphasized final “AI”",
-    "page 17: standalone-word rule violation: the first line isolates auxiliary/filler “do” before the emphasized punch word “follow”"
-  ],
-  "pass": false
-}

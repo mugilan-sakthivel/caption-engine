@@ -1,2 +1,0 @@
-duration match: PASS
-sampled 6 page-midpoint frames -> /Users/mugilansakthivel/Developer/learning/caption-engine/agent/runs/2026-07-06T13-00-49/frames

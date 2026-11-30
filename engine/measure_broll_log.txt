@@ -1,0 +1,1 @@
+OK: 6 comps -> /Users/mugilansakthivel/Developer/learning/caption-engine/engine/measure_loyola collage.json

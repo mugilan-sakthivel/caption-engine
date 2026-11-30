@@ -1,0 +1,45 @@
+{
+ "layers": [
+  "Pre-comp 2"
+ ],
+ "segments": [
+  {
+   "name": "S1 origin",
+   "src": 0.0,
+   "srcEnd": 29.8298,
+   "new": 0.0,
+   "dur": 29.8298
+  },
+  {
+   "name": "S4 agent",
+   "src": 153.8537,
+   "srcEnd": 187.6875,
+   "new": 29.8298,
+   "dur": 33.8338
+  },
+  {
+   "name": "S3 result+kora",
+   "src": 54.5545,
+   "srcEnd": 153.8537,
+   "new": 63.6636,
+   "dur": 99.2992
+  },
+  {
+   "name": "S2 safety",
+   "src": 29.8298,
+   "srcEnd": 54.5545,
+   "new": 162.9628,
+   "dur": 24.7247
+  },
+  {
+   "name": "S5 bench+k8s+close",
+   "src": 190.723867,
+   "srcEnd": 302.368733,
+   "new": 187.6875,
+   "dur": 111.644867
+  }
+ ],
+ "total": 299.332367,
+ "srcIn": 0.0,
+ "srcOut": 302.368733
+}

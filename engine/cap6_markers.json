@@ -1,0 +1,28 @@
+{
+ "markers": [
+  {
+   "name": "Every choice has a name",
+   "t": 30.159
+  },
+  {
+   "name": "This customer promised to pay",
+   "t": 33.48
+  },
+  {
+   "name": "This customer says the invoice is wrong",
+   "t": 37.679
+  },
+  {
+   "name": "Connected Cora to Supermemory open source memory bench",
+   "t": 194.46
+  },
+  {
+   "name": "Razorpay agent uses Python to talk to Cora",
+   "t": 240.159
+  },
+  {
+   "name": "Cora is open source",
+   "t": 283.199
+  }
+ ]
+}

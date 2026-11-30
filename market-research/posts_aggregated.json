@@ -1,0 +1,1062 @@
+[
+ {
+  "title": "What B Roll Tools Do You Use?",
+  "sub": "r/aitubers",
+  "score": 3,
+  "comments": 9,
+  "date": "2026-02-19",
+  "url": "https://www.reddit.com/r/aitubers/comments/1r8ro27/what_b_roll_tools_do_you_use/",
+  "body": "Quick question for the group. I have been using pictory for b-roll since I started my YouTube journey back in April.\u00a0\u00a0\n\nI think I\u2019ve outgrown it and I find the cost excessive.\u00a0\u00a0I asked a few AI tools (CoPilot, ChatGPT, Gemini) and was told that Runway Gen-2, Pika, OpusClip, or Magic Hour would be suitable for my retire overseas channel.\u00a0\u00a0\n\nWhat are your preferences out there and why.\n\nTIA",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "I made an automatic B-Roll footage Generator!",
+  "sub": "r/davinciresolve",
+  "score": 118,
+  "comments": 44,
+  "date": "2025-12-31",
+  "url": "https://www.reddit.com/r/davinciresolve/comments/1q0o6de/i_made_an_automatic_broll_footage_generator/",
+  "body": "I make commentary videos on YouTube, and manually creating short and varied b-roll footage to display over my recording is super tedious, so I automated it. (works in free version of Resolve)\n\nHere's how the script works: When you run the script, it opens a new window. You select clips from your media pool, and it will create a random variety of slices to add to a destination track in the timeline based on your desired duration. Really useful for creating a commentary video that requires some b-",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "I was tired of wasting hours searching for B-roll clips, so I made a tool to automate it",
+  "sub": "r/SideProject",
+  "score": 1,
+  "comments": 4,
+  "date": "2026-05-22",
+  "url": "https://www.reddit.com/r/SideProject/comments/1tkaqis/i_was_tired_of_wasting_hours_searching_for_broll/",
+  "body": "Hey everyone,\n\nI just made a simple tool to make your video editing much easier when searching for b-roll videos. I used to spend too much time looking for B-roll for my videos on Pexels or Pixabay, downloading clips for every part of my script, that is incredibly tedious.... so I created Broll Flow.\n\nThis is how it works: you just paste your script, and it reads the text, finds matching free footage from Pexels, and structures your timeline automatically.\n\nIt's 100% free because you just bring ",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "I had no idea such a thing existed",
+  "sub": "r/Tools",
+  "score": 1763,
+  "comments": 312,
+  "date": "2026-07-16",
+  "url": "https://v.redd.it/y5b01xlsnndh1",
+  "body": "caveat:  not my video.  really like the device.",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "I made a plugin that automatically Generates a B roll based on the media you imported",
+  "sub": "r/davinciresolve",
+  "score": 286,
+  "comments": 38,
+  "date": "2026-02-15",
+  "url": "https://v.redd.it/8yg1zxcjppjg1",
+  "body": "I use resolve to make yt shorts, and one of the most time consuming task is creating a b roll even though it is one of the simplist task.\n\nI made a script to automate it. If people find this useful I am thinking about releasing it. but the use case is v niche.\n\nEDIT:  \nOkay here is the github : [https://github.com/ZDPS121/ResolveAutoRoll](https://github.com/ZDPS121/ResolveAutoRoll)\n\nYou might need a little techinal knowledge to install it correctly and I only tested on windows.\n\nEDIT 2: I ADDED ",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "How are you handling AI B-roll generation for marketing videos?",
+  "sub": "r/AskMarketing",
+  "score": 6,
+  "comments": 16,
+  "date": "2026-04-03",
+  "url": "https://www.reddit.com/r/AskMarketing/comments/1sb7f3j/how_are_you_handling_ai_broll_generation_for/",
+  "body": "Curious how everyone\u2019s building their workflow around B-roll and supporting visuals. Over the past few months, our team tried a \u201cthree-tool stack\u201d: one AI image generator for stills, a separate video generator for B-roll/visual inserts, and then a regular editor to stitch everything together. It *works*, but the constant context switching is brutal. Every switch means export \u2192 import \u2192 find the right version \u2192 hunt for the insert point\u2026 and suddenly a promo that should take 2 hours turns into a ",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "Where y'all getting b-rolls from?",
+  "sub": "r/VideoEditing",
+  "score": 12,
+  "comments": 31,
+  "date": "2025-07-15",
+  "url": "https://www.reddit.com/r/VideoEditing/comments/1m0uwgu/where_yall_getting_brolls_from/",
+  "body": "I am newbie and I am struggling to find b-rolls/stock footages. \n\nFor example I wanted a clip of a frustrated factory worker for that one clip I have tried multiple websites like pexels, pixabay, freepik,etc and I also asked perplexity, but it didn't worked well.\n\nHow can I find good quality stock footages?",
+  "q": "comp_auto_tool"
+ },
+ {
+  "title": "Captions app",
+  "sub": "r/videography",
+  "score": 0,
+  "comments": 7,
+  "date": "2026-06-11",
+  "url": "https://i.redd.it/5jx4anhifn6h1.jpeg",
+  "body": "Does anyone know what app editors are using for this captions? It\u2019s mostly used on real estate videos. ",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Is there any free auto caption apps or website?",
+  "sub": "r/ask",
+  "score": 2,
+  "comments": 15,
+  "date": "2026-04-29",
+  "url": "https://www.reddit.com/r/ask/comments/1sylr19/is_there_any_free_auto_caption_apps_or_website/",
+  "body": "I'm having a hard time trying to find an app with free auto captions",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Honestly is Captions.ai worth it? my take after using it a while + the alternatives I landed on",
+  "sub": "r/ReelShorts",
+  "score": 1,
+  "comments": 3,
+  "date": "2026-06-15",
+  "url": "https://www.reddit.com/r/ReelShorts/comments/1u6l56t/honestly_is_captionsai_worth_it_my_take_after/",
+  "body": "  I've been using captions.ai for a good few months now, mostly for short-form, and I wanted to share an honest take since I see it recommended a lot. Also ended up finding an alternative\n  that fit me better, so I'll mention that too in case it helps someone.\n\n  **What Captions ai does well:**\n\n  - The captions themselves are genuinely good \u2014 accurate, nicely styled, and quick to apply.\n  - The AI features are impressive on paper: eye-contact correction, AI avatars, dubbing/translation, the AI ",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Best Captions.ai Alternatives in 2026: Honest Comparison for Creators Who Need More",
+  "sub": "r/AIVideoCut",
+  "score": 2,
+  "comments": 14,
+  "date": "2026-03-05",
+  "url": "https://www.reddit.com/r/AIVideoCut/comments/1rledho/best_captionsai_alternatives_in_2026_honest/",
+  "body": "If you've been searching for the perfect video captioning tool, you're not alone. The short answer: the best [Captions.ai](http://Captions.ai) alternatives in 2026 are\u00a0[**AI Video Cut**](https://www.aivideocut.com/),\u00a0**Submagic**,\u00a0[**VEED.io**](http://VEED.io), and\u00a0**Kapwing**, each suited to different workflows and budgets. This article breaks down every option with real pricing, real user feedback, and a head-to-head comparison so you can pick the right tool without guessing.\n\n# Why People Are",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Best captioning app?",
+  "sub": "r/opencaptions",
+  "score": 7,
+  "comments": 10,
+  "date": "2026-05-08",
+  "url": "https://www.reddit.com/r/opencaptions/comments/1t7hvef/best_captioning_app/",
+  "body": "Hi all! I'm wondering if anyone has found a captioning app that works well in movie theaters? I have zero love for the weird creations they currently offer for CCs (the cupholder ones are my worst enemies). I haven't been to a theater where they had the glasses yet (but I wear prescription glasses and am skeptical of having to layer up my eyewear).\n\nI use iOS, and it would have to be one that does well with meetings in bad acoustics, too \ud83e\udd79 if possible.\n\nThank you!!",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Made Our AI Captions & Replies App Lifetime Free for the Next 48 Hours! (Usually $89.97) \ud83c\udf89",
+  "sub": "r/iosapps",
+  "score": 6,
+  "comments": 19,
+  "date": "2025-10-01",
+  "url": "https://i.redd.it/t84epvbynhsf1.png",
+  "body": "  \nHi everyone! My girlfriend and I made this silly little app that helps you come up with captions for your photos and replies for your chats.   \nWe're making one of our plans lifetime free for the next 48 hours in hope to gather feedback and just get some eyeballs on what we made...  \nYou can get Gigavibe here: [https://apps.apple.com/app/id6746839879](https://apps.apple.com/app/id6746839879)\n\n**Why**\n\nIt started as my own problem (wish it was my only and biggest problem in life lol).  \nThere ",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Good free caption apps or online programs?",
+  "sub": "r/NewTubers",
+  "score": 2,
+  "comments": 36,
+  "date": "2026-03-30",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1s7jik8/good_free_caption_apps_or_online_programs/",
+  "body": "I\u2019m trying to look for a free captions generator for shorts, with using vozo ai it currently says I got 3 more uses. Does anyone know of good auto captioning software or Apple that allow me to use them for free?",
+  "q": "comp_captions"
+ },
+ {
+  "title": "Opus Clip? Anyone use it yet?",
+  "sub": "r/podcasting",
+  "score": 6,
+  "comments": 52,
+  "date": "2026-04-27",
+  "url": "https://www.reddit.com/r/podcasting/comments/1sxe0qm/opus_clip_anyone_use_it_yet/",
+  "body": "My audio podcast growth has been good, but really struggling on the YouTube/video side of things. I'm considering launching a clipping strategy to see what happens. Anyone out there try OpusClip? Would love to hear your thoughts. \n\nTHANKS!",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "Can you share good alternatives of Opus Clip",
+  "sub": "r/YouTubeCreators",
+  "score": 2,
+  "comments": 19,
+  "date": "2026-06-14",
+  "url": "https://www.reddit.com/r/YouTubeCreators/comments/1u5jc9u/can_you_share_good_alternatives_of_opus_clip/",
+  "body": "Hey guys,\n\nI\u2019ve been creating long-form YouTube videos for a while and I\u2019m getting tired of the repurposing process. \n\nI tried Opus Clip, Castmagic, and even manual work with Claude, but almost every time the output feels generic, and I end up rewriting most of the text anyway.\n\nDoes anyone else face the same pain? Can you share alternatives and advantages of it",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "Looking for a free Opus Clip alternative",
+  "sub": "r/NewTubers",
+  "score": 6,
+  "comments": 73,
+  "date": "2026-02-23",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1rcfk20/looking_for_a_free_opus_clip_alternative/",
+  "body": "Hey everyone,\n\nI\u2019ve been using Opus Clip for turning long videos into short clips, but I\u2019m trying to find a free alternative that actually works well. Ideally something that can automatically detect good moments, add captions, and format for TikTok or Reels without a huge watermark.\n\nI don\u2019t mind signing up for an account, I just don\u2019t want something that locks everything behind a paywall after one export.\n\nWhat are you all using right now? Any solid free tools you\u2019d recommend?\n\nAppreciate any s",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "Are there any alternatives to Opus Clip?",
+  "sub": "r/AIVideoCut",
+  "score": 6,
+  "comments": 25,
+  "date": "2026-04-20",
+  "url": "https://www.reddit.com/r/AIVideoCut/comments/1sqrbbs/are_there_any_alternatives_to_opus_clip/",
+  "body": "Are there any Hello\uff0ceveryone,\n\nI\u2019ve been using Opus Clip and CapCut to create my videos. What I value most about Opus Clip is its ability to turn long videos into short clips, but AI\u2019s understanding of context is still limited. It often cuts at random or awkward moments. I\u2019ve spent a lot of credits without getting the results I want, and I don\u2019t have control over what gets generated. Its virality score isn\u2019t entirely reliable either. I don\u2019t want AI deciding which content is worth sharing.\n\nAs f",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "what do you guys actually think about tools like Opus Clip for cutting long videos into shorts?",
+  "sub": "r/editing",
+  "score": 2,
+  "comments": 14,
+  "date": "2026-03-24",
+  "url": "https://www.reddit.com/r/editing/comments/1s2b7i7/what_do_you_guys_actually_think_about_tools_like/",
+  "body": "been seeing it everywhere lately. curious if people actually use it or if it's just hype. does it save time or is the output still mid?\n\ngenuinely asking \u2014 worth paying for or nah?",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "Tired of getting 30 clips from Opus Clip and only using 2 of them",
+  "sub": "r/opusclip",
+  "score": 4,
+  "comments": 15,
+  "date": "2026-06-20",
+  "url": "https://www.reddit.com/r/opusclip/comments/1uavudm/tired_of_getting_30_clips_from_opus_clip_and_only/",
+  "body": "I\u2019ve been using Opus Clip for a few months on my youtube videos.\n\nSo I end up spending around 40 minutes going through them, and in the end I only post 1 or 2, or maximum 4. Most of them either feel generic, start in the middle of a thought, or just aren\u2019t strong enough on their own. Seems to be it just gives you shorter version of your video.\n\nAt this point it feels like I\u2019m not really saving time.\n\nHas anyone else experienced this? How do you deal with it? Can you share your experience in this",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "I still spend hours editing after using Opus Clip",
+  "sub": "r/ContentCreators",
+  "score": 3,
+  "comments": 15,
+  "date": "2026-06-20",
+  "url": "https://www.reddit.com/r/ContentCreators/comments/1uavwy8/i_still_spend_hours_editing_after_using_opus_clip/",
+  "body": "I started using Opus Clip because I wanted to save time on repurposing my long videos on YouTube\n\nIn real, I still spend a lot of time fixing the clips, adjusting start/end points, editing some parts.\n\nIt feels like the tool creates more work in a different form instead of actually reducing it.\n\nAlso it has strange scoring system.\n\nCurious if this is a common experience or if I\u2019m using it wrong",
+  "q": "comp_opusclip"
+ },
+ {
+  "title": "Submagic review",
+  "sub": "r/ContentCreators",
+  "score": 2,
+  "comments": 3,
+  "date": "2026-06-12",
+  "url": "https://www.reddit.com/r/ContentCreators/comments/1u4a08f/submagic_review/",
+  "body": "I have been using Submagic for quite a while. It used to be a ok tool. It\u2019s been dead slow and the quality it spits out has gotten worse. Their competitors like Vidpal AI, Opus Clip or Captions ai(if you want just the caption) have a lot more features for the same price. I recently switched to Vidpal AI which produces professional grade edited video for just $12 per month. I think Submagic should improve their quality or it\u2019s going to be downhill from here.",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "Submagic alternatives",
+  "sub": "r/AIAssisted",
+  "score": 3,
+  "comments": 12,
+  "date": "2026-06-17",
+  "url": "https://www.reddit.com/r/AIAssisted/comments/1u87pfq/submagic_alternatives/",
+  "body": "  Submagic deserves credit: for captioning and fast short-form edits it was genuinely great for a while. But the output started feeling inconsistent and lacking quality over the last few months, and once I was shipping videos every week the subscription really began to sting. So I went down a rabbit\n  hole and tested basically everything else to find what could pull the same weight \u2014 cheaper, or with fewer manual steps.\n\n  Here's what actually held up, and who each one is really for:\n\n  **Vidpal",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "Submagic alternatives I actually ended up using",
+  "sub": "r/VideoEditingTips",
+  "score": 1,
+  "comments": 6,
+  "date": "2026-06-16",
+  "url": "https://www.reddit.com/r/VideoEditingTips/comments/1u7bt3z/submagic_alternatives_i_actually_ended_up_using/",
+  "body": "Submagic used to do captions and short-form editing really well, no argument there. But lately the quality declined and the price stung once I was making videos regularly, so I spent a while testing alternatives to see\n  what could do the same job for less (or with less manual work). These are the ones that stuck:\n\n  **CapCut** \u2014 The free workhorse. Captions, trendy text styles, effects, transitions \u2014 covers a big chunk of what Submagic does without costing anything. The animated caption presets",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "For Short form edits, is Submagic the best?",
+  "sub": "r/VideoEditors",
+  "score": 2,
+  "comments": 7,
+  "date": "2026-01-18",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1qg090m/for_short_form_edits_is_submagic_the_best/",
+  "body": "I recently uploaded a fully edited 8 min video on my youtube with DaVinci Resolve. For long form, I have never used a better software - very happy and satisfied.\n\nI was planning to pump out short form sludge not because I want to, but because it's part of the game of YouTube now. I had a few moments of my 8 min video I wanted to feature as shorts.\n\nI just heard of Submagic, I threw my 8 min video into Submagic and it developed 20 clips for me thatt had editing, captchas,  zooms,  cuts. And guess",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "Submagic alternatives",
+  "sub": "r/TheSpreadContent",
+  "score": 1,
+  "comments": 1,
+  "date": "2026-07-14",
+  "url": "https://www.reddit.com/r/TheSpreadContent/comments/1uwnjrw/submagic_alternatives/",
+  "body": "If you're leaning on Submagic right now, that makes complete sense \u2014 the caption presets are genuinely some of the best-looking in the game, and when you need a same-day turnaround it delivers. It worked well for months. Here's what you'll probably run into eventually though: once you're recording four or five pieces a week, paying per video (and then per seat, the second you bring on an editor) adds up faster than you'd expect. And Submagic only ever takes you from raw footage to a captioned ed",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "Submagic is great for captions, but it doesnt actually edit anything?",
+  "sub": "r/contentcreation",
+  "score": 1,
+  "comments": 2,
+  "date": "2026-07-16",
+  "url": "https://www.reddit.com/r/contentcreation/comments/1uxy77z/submagic_is_great_for_captions_but_it_doesnt/",
+  "body": "Maybe i misunderstood what it was but i thought submagic would help me make the clip. It just does (admittedly nice) captions on a clip I already cut myself. I still have to find the moment, cut it, reframe it, the actual time-consuming part, by hand first. I'm trying to find something that does the finding + cutting + reframing orrr maybe u know adding cinematic angles and all (maybe im expecting toomuch). Submagic only does captions. \n\n\n\nIs there one tool that does the whole thing?",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "I quit paying $30/mo for AI clip tools - built a free unlimited one and it's been doing the same job for my Shorts grind",
+  "sub": "r/passive_income",
+  "score": 132,
+  "comments": 117,
+  "date": "2026-05-03",
+  "url": "https://v.redd.it/d24vosa3qzyg1",
+  "body": "Quick context: I'm into the YouTube Shorts / TikTok / Reels , Whop clipping grind for the passive income side of things. The whole loop is \"long video \u2192 clip 5-10 short ones \u2192 schedule \u2192 repeat.\" Tools like Opus Clip, Submagic, etc. all run $30-50/mo and most of them either watermark, cap your clips, or hide the \"no watermark\" tier behind a $99 plan.\n\nI got tired of paying for it so I built a free alternative called Maveform. Disclaimer: it's mine. Not affiliated with anything else, no referral ",
+  "q": "comp_submagic"
+ },
+ {
+  "title": "Best AI video editing platforms for content? I don\u2019t mind paying",
+  "sub": "r/ContentCreators",
+  "score": 2,
+  "comments": 28,
+  "date": "2026-07-08",
+  "url": "https://www.reddit.com/r/ContentCreators/comments/1uqfy7x/best_ai_video_editing_platforms_for_content_i/",
+  "body": "I\u2019m looking for high quality AI video editing platforms that I can use to up my content creation game. Currently just using CapCut and TikTok. But I know there\u2019s better out there. I don\u2019t mind using more than one and I don\u2019t mind paying. I just need to find a good stack.",
+  "q": "comp_worth"
+ },
+ {
+  "title": "Has AI actually replaced video editing workflows? (From a full-time editor)",
+  "sub": "r/editing",
+  "score": 3,
+  "comments": 14,
+  "date": "2026-05-14",
+  "url": "https://www.reddit.com/r/editing/comments/1td336d/has_ai_actually_replaced_video_editing_workflows/",
+  "body": "Hey redditors!\n\nI\u2019ve been seeing this question everywhere lately: \"is AI actually replacing video editing workflows?\"\n\n**My short answer**: no.\u2028   \nAI isn\u2019t replacing ***entire*** workflows. It\u2019s just speeding up parts of them. \n\n**My long answer**:\u2028 As a full-time editor, I use AI tools all the time, but never as a full replacement. I haven\u2019t come across a single tool I\u2019d trust to take over an entire edit. What AI is good at is removing friction. I find AI tools to be helpful when it comes to s",
+  "q": "comp_worth"
+ },
+ {
+  "title": "Ai tools for video editing",
+  "sub": "r/contentcreation",
+  "score": 2,
+  "comments": 16,
+  "date": "2026-07-02",
+  "url": "https://www.reddit.com/r/contentcreation/comments/1uldmjk/ai_tools_for_video_editing/",
+  "body": "Hello fellow creators. What are some of the best ai tools/platform you have been using for your post production ? Eg : cuts, captions, multiple shots, video editing, color grading. Also open to paid options.\n\n  \nJust need the best easy to use platform",
+  "q": "comp_worth"
+ },
+ {
+  "title": "What\u2019s actually working for AI-assisted editing right now, curious what people are using",
+  "sub": "r/VideoEditingTips",
+  "score": 0,
+  "comments": 6,
+  "date": "2026-07-17",
+  "url": "https://www.reddit.com/r/VideoEditingTips/comments/1uytnfp/whats_actually_working_for_aiassisted_editing/",
+  "body": "I\u2019ve been trying to speed up my workflow lately and have been experimenting with AI tools for the parts that used to eat up the most time mostly generating rough scene drafts from a script, and cleaning up shaky or cluttered footage before the real edit begins. I use filmora\u2019s AI text to video for the early drafts and the object remover for the cleanup so that I can save myself a good chunk of time on the boring parts and focus on the actual creative editing. I'm curious what the rest of you are",
+  "q": "comp_worth"
+ },
+ {
+  "title": "Is there actually an ai video editor that does the editing FOR you?",
+  "sub": "r/aitubers",
+  "score": 0,
+  "comments": 44,
+  "date": "2026-05-13",
+  "url": "https://www.reddit.com/r/aitubers/comments/1tccbvf/is_there_actually_an_ai_video_editor_that_does/",
+  "body": "I feel like i've been gaslit by the marketing because every tool i've tested calls itself an \"ai video editor\" but when i open it, it's a timeline with a cursor. and i still have to drag clips, pick where the captions go, choose the b-roll, decide the cuts.\n\nThe only \"ai\" part is autocaptioning and maybe a magic-cut feature that removes silences.\n\nWhat I actually need right now for my work is to paste a script, get back a finished video. no timeline, no nothing, and definitely not a static avata",
+  "q": "comp_worth"
+ },
+ {
+  "title": "AI video editors: worth it?",
+  "sub": "r/aitubers",
+  "score": 4,
+  "comments": 25,
+  "date": "2025-12-25",
+  "url": "https://www.reddit.com/r/aitubers/comments/1pv51lj/ai_video_editors_worth_it/",
+  "body": "Hi everyone \ud83d\udc4b\nQuick question for those of you who produce and edit videos regularly:\nDo you use any AI-powered video editing tools (like automatic editors, \"direct\", etc.) in your workflow?\nIf yes:\nWhich tools are you using?\nWhat parts of the editing process are handled by AI (cuts, pacing, captions, B-roll, transitions, storytelling, etc.)?\nRoughly how much time does AI save compared to a fully manual edit?\nFor example: a 1\u20132 hour manual edit \u2192 X minutes/hours with AI\nI\u2019m especially curious abo",
+  "q": "comp_worth"
+ },
+ {
+  "title": "Do you think AI will change the video editing industry?",
+  "sub": "r/editing",
+  "score": 18,
+  "comments": 33,
+  "date": "2026-03-11",
+  "url": "https://www.reddit.com/r/editing/comments/1rqwarj/do_you_think_ai_will_change_the_video_editing/",
+  "body": "Automatic editing, AI-generated graphics, AI presenters, and script-to-video platforms are just a few of the rapidly evolving AI video capabilities.  \n  \nWhile some feel professional editing will always require human creativity, others think these tools will replace a lot of editing effort.  \n  \nWhat impact do you think AI will have on the industry in the next years, editors?",
+  "q": "comp_worth"
+ },
+ {
+  "title": "after 12 years editing, here is where AI generated b roll actually fits and where it does not",
+  "sub": "r/VideoEditing",
+  "score": 0,
+  "comments": 4,
+  "date": "2026-06-24",
+  "url": "https://www.reddit.com/r/VideoEditing/comments/1uebuzl/after_12_years_editing_here_is_where_ai_generated/",
+  "body": "Been editing professionally for a long time, mostly corporate and ad work, the unglamorous stuff that pays the bills. There is a lot of fear in this trade about AI right now, so I want to give a grounded take from someone using it in real client work, not a hype thread.\n\nFiller b roll nobody is going to scrutinize, abstract textures, generic city motion, a slow push on an object, I have mostly stopped buying stock for that and just generate it now. Faster and exactly the framing I want rather th",
+  "q": "dem_ai_broll"
+ },
+ {
+  "title": "built an AI that generates B-roll from your script \u2013 honest feedback from editors?",
+  "sub": "r/VideoEditors",
+  "score": 0,
+  "comments": 10,
+  "date": "2026-02-26",
+  "url": "https://v.redd.it/jbrf8up65xlg1",
+  "body": "not a video editor. had to edit a video for a project and got completely stuck on B-roll. kept searching stock sites, finding something close but not quite right, downloading, trying it, going back to search again.\n\nat some point i just thought - the script already says exactly what's being talked about, why can't something just generate the right footage automatically?\n\nso i built compledio. you upload audio/video, it figures out what each section is about and generates matching B-roll clips. a",
+  "q": "dem_ai_broll"
+ },
+ {
+  "title": "Honest verdict on AI-generated B-roll for corporate work? I have feelings about it.",
+  "sub": "r/videography",
+  "score": 0,
+  "comments": 8,
+  "date": "2026-05-31",
+  "url": "https://www.reddit.com/r/videography/comments/1tsskpz/honest_verdict_on_aigenerated_broll_for_corporate/",
+  "body": "[](https://www.reddit.com/r/VideoEditing/?f=flair_name%3A%22Production%20Q%22)I recently found myself in a situation where I missed an establishing shot during a corporate shoot.\n\nThe funny thing is, I actually have a really good still photo of the location, just not the video shot I wanted.\n\nA client suggested using AI to animate or generate the missing B-roll, and I'm a bit torn.\n\nPart of me thinks it's a practical solution for a simple corporate video. Another part of me feels weird about rep",
+  "q": "dem_ai_broll"
+ },
+ {
+  "title": "ai generated b roll is saving me so much time on client projects",
+  "sub": "r/Filmmakers",
+  "score": 0,
+  "comments": 7,
+  "date": "2026-03-29",
+  "url": "https://www.reddit.com/r/Filmmakers/comments/1s70k3q/ai_generated_b_roll_is_saving_me_so_much_time_on/",
+  "body": "hear me out before anyone rolls their eyes. i was skeptical for a long time but i started using ai video generation specifically for b roll on corporate explainer projects and the time savings are real. clients are not asking for ultra cinematic b roll, they want clean visuals that match the narrative and ai tools are delivering that consistently now.\n\nwhat i am finding is that the image to video tools have gotten particularly good. you can take a single product photo or brand asset and animate ",
+  "q": "dem_ai_broll"
+ },
+ {
+  "title": "What is b-roll in AI video? Can AI generate b-roll for my video?",
+  "sub": "r/AI_UGC_Marketing",
+  "score": 7,
+  "comments": 19,
+  "date": "2026-01-18",
+  "url": "https://www.reddit.com/r/AI_UGC_Marketing/comments/1qgfb6k/what_is_broll_in_ai_video_can_ai_generate_broll/",
+  "body": "I\u2019m pretty new to video editing and AI tools, so sorry if this is a basic question. The term B-roll is mentioned in videos, but I don\u2019t really understand what it means. From what I can tell, it seems like extra footage that gets added on top of the main video.\n\nAlso, I wanted to ask, can AI actually generate B-roll based on what I need?",
+  "q": "dem_ai_broll"
+ },
+ {
+  "title": "Best Online Tool To Automatically Add B-Rolls to Videos?",
+  "sub": "r/StableDiffusion",
+  "score": 0,
+  "comments": 4,
+  "date": "2025-10-09",
+  "url": "https://www.reddit.com/r/StableDiffusion/comments/1o2lc5t/best_online_tool_to_automatically_add_brolls_to/",
+  "body": "Hey guys ,  Are there any online tools or services to getting **large (ideally unlimited) amounts of B-roll** that can be **automatically added/imported into a video project based on the script**?   \n  \nMost paid services  give very few videos/month, which doesn\u2019t work for us I\u2019m open to:\n\n* **Free options** (watermark is fine as long as no limits)\n* **Paid options** that let you download/generate a large number of clips without insane per-clip fees\n\nI know this is ideally a video editor's job a",
+  "q": "dem_auto_broll"
+ },
+ {
+  "title": "AI tool to automatically add b-roll?",
+  "sub": "r/VIDEOENGINEERING",
+  "score": 0,
+  "comments": 4,
+  "date": "2025-08-26",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/18gdykz/ai_tool_to_automatically_add_broll/",
+  "body": "",
+  "q": "dem_auto_broll"
+ },
+ {
+  "title": "Mid-roll ads - Do you also add manual slots to what YouTube chooses automatically?",
+  "sub": "r/PartneredYoutube",
+  "score": 2,
+  "comments": 16,
+  "date": "2026-02-25",
+  "url": "https://www.reddit.com/r/PartneredYoutube/comments/1refhh3/midroll_ads_do_you_also_add_manual_slots_to_what/",
+  "body": "As the title states, just wanted to know is it worth adding more mid-roll advert slots, or just let YT do the placement automatically?  \n\n\n\nThanks ",
+  "q": "dem_auto_broll"
+ },
+ {
+  "title": "How to add (Al-generated) B-Rolls to a YouTube video?",
+  "sub": "r/NewTubers",
+  "score": 0,
+  "comments": 1,
+  "date": "2025-08-14",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1mq1l8y/how_to_add_algenerated_brolls_to_a_youtube_video/",
+  "body": "I make YouTube videos that are mostly PowerPoint slides with me narrating over them. I'd like to add relevant b-rolls like images and short clips to a lot of scenes to make the videos more engaging.\n\nIdeally I'm looking for an Al tool that can analyze my script/audio and automatically suggest or add b-rolls that matches what I'm saying, instead of me manually searching for every clip.\n\nDoes anyone know tools or methods that can do this?\n\nIn case this is not possible/too expensive etc. I'd love t",
+  "q": "dem_auto_broll"
+ },
+ {
+  "title": "How to generate b-roll",
+  "sub": "r/content_marketing",
+  "score": 7,
+  "comments": 10,
+  "date": "2026-04-25",
+  "url": "https://www.reddit.com/r/content_marketing/comments/1svjlnv/how_to_generate_broll/",
+  "body": "I would like to hear from content creators that post multiple times a day on how they schedule, set up, and make enough b-roll. \n\nI want to start posting multiple times a day for my business and can't figure out how to generate that much content without it ruining your quality of life (ie: every time you try to do something you have to film it), or enjoy the videos you make (ie: not having to get hair and make up done every time), or have brilliant things to talk about every time (ie: this topic",
+  "q": "dem_broll_gen"
+ },
+ {
+  "title": "How do you structure B-roll so it actually makes sense?",
+  "sub": "r/videography",
+  "score": 10,
+  "comments": 23,
+  "date": "2026-05-30",
+  "url": "https://www.reddit.com/r/videography/comments/1trzpig/how_do_you_structure_broll_so_it_actually_makes/",
+  "body": "I've been shooting for years and have accumulated a lot of B-roll from trips around the world. I feel pretty confident capturing footage, but when it comes to putting everything together in the edit, I often get stuck.  \nI can make individual shots look nice, but turning a collection of clips into a sequence that flows naturally and keeps people engaged is where I struggle.  \nDo you have a mental framework or formula you use when editing?  \nFor example:  \nDo you think in terms of wide \u2192 medium \u2192",
+  "q": "dem_broll_gen"
+ },
+ {
+  "title": "AI Stocks are being manipulated by big whales - Am I wrong?",
+  "sub": "r/stocks",
+  "score": 0,
+  "comments": 28,
+  "date": "2026-07-03",
+  "url": "https://www.reddit.com/r/stocks/comments/1umbyz0/ai_stocks_are_being_manipulated_by_big_whales_am/",
+  "body": "Hello everyone, \n\n  \nSo I read the other day that almost 90% of all stocks are roughly owned by the richest 10% of individuals (directly or through institutions).\n\nI'm really new to the game of investing in stocks. I have however, completed my higher education in Finance, so I know the fundamentals of how the stock market works. My first \"investment\" was on 6th of May of this year, total of 6, all AI related. \n\n  \nAm I correct to assume that these \"whales\" (a group of individuals acting simultan",
+  "q": "diff_ai_generic"
+ },
+ {
+  "title": "The Real AI Bottleneck Might Not Be Chips\u2026 It Might Be Power",
+  "sub": "r/StockMarket",
+  "score": 0,
+  "comments": 44,
+  "date": "2026-05-14",
+  "url": "https://www.reddit.com/r/StockMarket/comments/1tcx3ua/the_real_ai_bottleneck_might_not_be_chips_it/",
+  "body": "If AI demand keeps accelerating, the real winner may not only be the best model, it may be whoever controls power and infrastructure.\n\nThe IEA projects (link below) global data centre electricity consumption could reach \\\\\\~945 TWh by 2030, nearly double current levels. Goldman Sachs also estimates data centre power demand could rise as much as 165% by the end of the decade (link below). \n\nThat explains why energy, grids, nuclear, copper, and data centre infrastructure are suddenly becoming part",
+  "q": "diff_ai_generic"
+ },
+ {
+  "title": "BBAI undervalued AI stock",
+  "sub": "r/stocks",
+  "score": 1,
+  "comments": 15,
+  "date": "2026-06-16",
+  "url": "https://www.reddit.com/r/stocks/comments/1u7fia1/bbai_undervalued_ai_stock/",
+  "body": "I'm sure many of us are keeping an eye on Big Ber AI shares. I think the stock is really underperforming, given the current state of AI speculation, especially regarding a company that's actually building a solid structure.  \nBBAI is not focused on consumer's market, rather on contracting for construction, defense and general infrastructure (private and public).\n\nIn the panorama of AI rush, BBAI does not seem to pour outrageous amounts of liquidity in their assets compared to other big companies",
+  "q": "diff_ai_generic"
+ },
+ {
+  "title": "For Those Interested In The Clipping Income Post From Yesterday",
+  "sub": "r/passive_income",
+  "score": 132,
+  "comments": 63,
+  "date": "2026-07-10",
+  "url": "https://i.redd.it/ahlf9unp1ech1.jpeg",
+  "body": "Hi guys! Didn\u2019t expect the post from yesterday to blow up as much as it did! Anyways I wanted to provide proof to the numbers I claimed from the post. Like I said May and July have been so so months but June it really did well. While I\u2019m struggling to make the income consistent for now one thing I have cracked the code with is how videos can go viral in short form content, (or at least how to increase the odds of it going viral). I have a lot of ways I can share on how I\u2019ve done it consistently ",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "Cliping platforms",
+  "sub": "r/passive_income",
+  "score": 1,
+  "comments": 29,
+  "date": "2026-06-15",
+  "url": "https://www.reddit.com/r/passive_income/comments/1u6rq90/cliping_platforms/",
+  "body": "Guys please list the platforms or websites that have cliping campaigns in which I can take part and earn with some decent payrate please let me know all the big / small / medium platforms. ",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "decent money selling faceless youtube shorts with AI. is it worth the time?",
+  "sub": "r/HustleHacks",
+  "score": 9,
+  "comments": 7,
+  "date": "2026-04-28",
+  "url": "https://www.reddit.com/r/HustleHacks/comments/1sy4jan/decent_money_selling_faceless_youtube_shorts_with/",
+  "body": "been running 2 faceless youtube shorts channels for 5 months. one on \"weird history facts\" and one on \"money tips.\"\n\n**the workflow:**\n1. generate script with claude (2 min)\n2. generate voiceover with elevenlabs (1 min)\n3. generate visuals with midjourney or stock footage (5 min)\n4. edit in capcut (10 min)\n5. upload with SEO title + tags (3 min)\n\ntotal per short: ~20 minutes\n\n**the numbers:**\n- channel 1 (history): 4.2k subs, 1.8M views total, $180/month from YPP\n- channel 2 (money): 2.8k subs, ",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "What AI tools are you guys using for faceless short-form videos? Trying to build a side hustle",
+  "sub": "r/generativeAI",
+  "score": 2,
+  "comments": 25,
+  "date": "2026-04-26",
+  "url": "https://www.reddit.com/r/generativeAI/comments/1swlylu/what_ai_tools_are_you_guys_using_for_faceless/",
+  "body": "I\u2019m trying to start a side hustle creating **faceless short-form videos** (TikTok, YouTube Shorts, Reels), and I\u2019m looking for recommendations on **AI video generators/tools** that actually work.\n\nI\u2019m open to experimenting with **different niches** (motivation, storytelling, facts, finance, fitness, etc.), so I\u2019d love to know:\n\nWhat AI tools are you using for video creation (script \u2192 voice \u2192 visuals)?\n\nWhich ones are beginner-friendly but still high quality?\n\nAre there any tools that can automat",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "Faceless Short-Form Content with AI Tools (TikTok/Reels/YouTube Shorts)",
+  "sub": "r/MakeMoneyHacks",
+  "score": 9,
+  "comments": 18,
+  "date": "2026-04-25",
+  "url": "https://www.reddit.com/r/MakeMoneyHacks/comments/1sv0bpx/faceless_shortform_content_with_ai_tools/",
+  "body": "2026 money hack: Faceless TikTok/Reels using AI voice + stock clips. Made my first $420 in month 2 with zero face time. Batch 5 videos in an hour. Anyone else scaling this?\"\n\nCreate 15\u201360 second videos using stock footage, AI voiceovers (ElevenLabs or CapCut), and screen recordings demonstrating apps, life hacks, or product reviews. Monetize via Creator Funds, affiliate links (Amazon, app referrals), or TikTok Shop. Consistent posters hit $500\u2013$2k+/month once momentum builds.\n\nHack tip: Post the",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+  "sub": "r/FacelessVideos",
+  "score": 57,
+  "comments": 18,
+  "date": "2026-05-08",
+  "url": "https://www.reddit.com/r/FacelessVideos/comments/1t7k3pl/how_to_make_10k_a_month_passive_income_by/",
+  "body": "I want to be real with you\u2014making **$10k a month in passive income** is the dream, but let\u2019s face it: it is NOT easy. I\u2019ve been grinding in the digital space for a long time, and after countless trials, I\u2019ve realized one thing: in the world of Faceless YouTube and Facebook, **Quantity + Quality is the only way to win.**\n\nI\u2019ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently\u2014not just once ",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "How to make $10k a month passive income by automating Faceless YouTube Channels (My 2026 Strategy)",
+  "sub": "r/MakeMoneyHacks",
+  "score": 30,
+  "comments": 33,
+  "date": "2026-05-08",
+  "url": "https://www.reddit.com/r/MakeMoneyHacks/comments/1t7k67h/how_to_make_10k_a_month_passive_income_by/",
+  "body": "I want to be real with you\u2014making **$10k a month in passive income** is the dream, but let\u2019s face it: it is NOT easy. I\u2019ve been grinding in the digital space for a long time, and after countless trials, I\u2019ve realized one thing: in the world of Faceless YouTube and Facebook, **Quantity + Quality is the only way to win.**\n\nI\u2019ve officially taken on a challenge to hit that $10k/month mark, and I'm documenting the process. To make this happen, I realized I needed to upload consistently\u2014not just once ",
+  "q": "icp_clipper"
+ },
+ {
+  "title": "hiring for a faceless channel ($600 per month)",
+  "sub": "r/VideoEditor_forhire",
+  "score": 28,
+  "comments": 79,
+  "date": "2026-07-10",
+  "url": "https://www.reddit.com/r/VideoEditor_forhire/comments/1usjdad/hiring_for_a_faceless_channel_600_per_month/",
+  "body": "I'm looking for a Youtube editor for long form content for a faceless tech & educational channel / tutorial style (10-15 min length)\n\n\\- Please send your portfolios (especially if you have tutorial style videos)\n\n\\- Turnaround time\n\n\\- How many long forms can you do for $600 per month",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "[Hiring] Video Editors for long-form faceless content (Beginners Only)",
+  "sub": "r/FindVideoEditors",
+  "score": 7,
+  "comments": 8,
+  "date": "2026-07-19",
+  "url": "https://www.reddit.com/r/FindVideoEditors/comments/1v0xm20/hiring_video_editors_for_longform_faceless/",
+  "body": "\\[Hiring\\] Video Editors for long-form faceless content (Beginners Only)\n\nI'm looking for a few video editors who can follow instructions, edit like the reference I will share, and deliver on time.\n\nWhat I'm looking for:\n\nGood editing and pacing that keeps viewers engaged without repeating same footage.\n\nAbility to use right captions, transitions, sound effects, and background music.\n\nStrong communication and quick submission.\n\nOpen to feedback and making revisions when needed.\n\nLooking for some",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "\ud83c\udfac Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+  "sub": "r/indianyoutubers",
+  "score": 4,
+  "comments": 3,
+  "date": "2026-07-15",
+  "url": "https://www.reddit.com/r/indianyoutubers/comments/1uwxn9p/hiring_a_video_editor_hindi_faceless_documentary/",
+  "body": "I'm launching **Bina Chehre Ke** \u2014 a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production \u2014 looking for the right editor to build this from the ground up.\n\n**What I need from you:**  \n\u2192 Long-form documentary editing (7\u20138 min videos)  \n\u2192 Motion graphics, map animations, data visualizations  \n\u2192 DaVinci Resolve 21 (preferred)  \n\u2192 B-roll sourcing from movies, TV shows, commercials, stock platforms",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "Is It Better to Edit for Faceless Channels or Build Your Own?",
+  "sub": "r/NewTubers",
+  "score": 18,
+  "comments": 36,
+  "date": "2026-05-09",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1t7uhnr/is_it_better_to_edit_for_faceless_channels_or/",
+  "body": "I\u2019ve been working as a video editor for faceless YouTube channels for years, but I\u2019m still earning only around $130/month.\n\nShould I start my own faceless YouTube channel instead of working for clients, or focus only on finding better video editing clients?",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "\ud83c\udfac Hiring a Video Editor | Hindi Faceless Documentary Channel (Pre-Launch)",
+  "sub": "r/YouTubeCreators",
+  "score": 1,
+  "comments": 2,
+  "date": "2026-07-15",
+  "url": "https://www.reddit.com/r/YouTubeCreators/comments/1uwxpca/hiring_a_video_editor_hindi_faceless_documentary/",
+  "body": "I'm launching **Bina Chehre Ke** \u2014 a Dhruv Rathee / Nitish Rajput-style channel but faceless. Covering politics, business & social issues in Hindi. Channel is currently in pre-launch production \u2014 looking for the right editor to build this from the ground up.\n\n**What I need from you:**  \n\u2192 Long-form documentary editing (7\u20138 min videos)  \n\u2192 Motion graphics, map animations, data visualizations  \n\u2192 DaVinci Resolve 21 (preferred)  \n\u2192 B-roll sourcing from movies, TV shows, commercials, stock platforms",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "[PAID] Hiring Video Editor for Faceless Tech Channel ($20-$30 per video) - Long Term",
+  "sub": "r/CreatorServices",
+  "score": 2,
+  "comments": 6,
+  "date": "2026-02-16",
+  "url": "https://www.reddit.com/r/CreatorServices/comments/1r62np3/paid_hiring_video_editor_for_faceless_tech/",
+  "body": "I am looking for a reliable video editor for a Faceless Tech Channel. I am looking for a long-term partner who can turn my scripts and ideas into engaging videos.\n\nThe Job:\n\nNiche: Technology / Tech News / Explainers.\n\nWork: I will provide the idea/script (and voiceover if applicable). You will need to source relevant stock footage, screen recordings, add transitions, and text overlays.\n\nStyle: Clean, fast-paced, and engaging (similar to ColdFusion)\n\nRequirements:\n\nExperience with stock footage ",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "HIRING VIDEO EDITOR FOR FACELESS TUTORIAL CHANNEL",
+  "sub": "r/CreatorServices",
+  "score": 2,
+  "comments": 1,
+  "date": "2026-04-06",
+  "url": "https://www.reddit.com/r/CreatorServices/comments/1sdw4fv/hiring_video_editor_for_faceless_tutorial_channel/",
+  "body": "Yo, I am\u00a0**looking for someone**\u00a0who will do\u00a0**PC optimization and some type of Windows tips and tricks videos**\u00a0for me. I will provide voiceover and a \"plan\" of how the video should be, but most of the time we will just be replicating other viral videos in the same niche.\u00a0**You as the editor will need to record footage and edit it**, but tbh this isn't really some crazy type of edit that you need much skill to do.\n\nThe first video that we are going to\u00a0**replicate**\u00a0is this one:\u00a0[https://www.you",
+  "q": "icp_faceless"
+ },
+ {
+  "title": "[Hiring] Short-Form Video Editor for Instagram Reels & YouTube Shorts",
+  "sub": "r/HireAnEditor",
+  "score": 4,
+  "comments": 13,
+  "date": "2026-07-14",
+  "url": "https://www.reddit.com/r/HireAnEditor/comments/1uwjczm/hiring_shortform_video_editor_for_instagram_reels/",
+  "body": "I'm looking for a reliable short-form video editor for ongoing work.\n\nDetails:\n\n30 short-form videos per month\n\nInstagram Reels & YouTube Shorts\n\nBudget: \\*\\*$40 per video\\*\\*\n\nLong-term opportunity for the right editor",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "Hiring Semi- Experienced Short-Form Editor (Reels/Shorts/TikTok) \u2013 $1.5K\u2013$2K/month \u2013 Podcast/Growth Brand",
+  "sub": "r/HireAnEditor",
+  "score": 11,
+  "comments": 36,
+  "date": "2026-02-21",
+  "url": "https://www.reddit.com/r/HireAnEditor/comments/1rb3t2x/hiring_semi_experienced_shortform_editor/",
+  "body": "I have a YT channel which is growing rapidly (80K subs) and I want to scale it.   \n  \nLooking to hire an experienced short-form video editor for a growing podcast/media brand. This is not basic clipping.\n\nI\u2019m looking for someone who understands retention, hooks, pacing, and platform-native editing.   \n\n\n# Scope\n\n* Deliverables:\n   * 12\u201320 high-quality short-form clips per month\n   * 2 polished long-form YouTube edits\n* Work delivered in **2 batches per week**\n* Ongoing monthly engagement\n\n# What",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "Hiring: Short-Form Video Editor $6-8 per reel (200$+ per month)",
+  "sub": "r/VideoEditingRequests",
+  "score": 8,
+  "comments": 38,
+  "date": "2026-07-09",
+  "url": "https://www.reddit.com/r/VideoEditingRequests/comments/1urmovj/hiring_shortform_video_editor_68_per_reel_200_per/",
+  "body": "**Hiring: Short-Form Video Editor**\n\nHey everyone!\n\nI'm looking for a **long-term short-form video editor** who can consistently deliver **1 reel per day**.\n\n**Requirements:**\n\n* Able to recreate the editing style in the reference.\n* Serious about long-term work.\n* Reliable with daily uploads.\n\n**Details:**\n\n* **Budget:** $6\u20138 per reel (with increases based on performance).\n* **Volume:** Around 30 reels per month.\n\n**Reference:**  \n[https://www.instagram.com/reel/DaVmmhQK690/?utm\\_source=ig\\_web",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "[Hiring] Freelance Video Editor for Short-Form Content (Instagram Reels) | 20\u201330s Edits (From India)",
+  "sub": "r/VideoEditingJobs",
+  "score": 3,
+  "comments": 10,
+  "date": "2026-06-14",
+  "url": "https://www.reddit.com/r/VideoEditingJobs/comments/1u5fmid/hiring_freelance_video_editor_for_shortform/",
+  "body": "We are looking for a reliable freelance video editor to help us create clean, engaging Instagram Reels. If you have experience with short-form vertical content and a good eye for pacing, we\u2019d love to connect.\n\n\ud83d\udd39\u00a0**Scope of Work**:\n\nContent Length: 20\u201330 seconds per reel.\n\nEditing Style: Clean and professional edits featuring precise cuts, seamless transitions, color correction and basic music synchronization.  \nThe edits mainly include B-rolls.\n\nTurnaround: Quick and consistent delivery.\n\n\ud83d\udcb0\u00a0**Co",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "[HIRING] Video Editor for Reels/Shorts and Social Media Content",
+  "sub": "r/VideoEditors_forhire",
+  "score": 6,
+  "comments": 25,
+  "date": "2026-07-14",
+  "url": "https://www.reddit.com/r/VideoEditors_forhire/comments/1uwezqi/hiring_video_editor_for_reelsshorts_and_social/",
+  "body": "Hi,\n\nI'm looking to hire a video editor for short-form content, such as Reels, YouTube Shorts, and videos for social media.\n\n\n\nWhat the work involves:\n\n\\* Editing Reels / Shorts\n\n\\* Clean cuts and dynamic pacing\n\n\\* Captions / on-screen text\n\n\\* B-roll and basic motion graphics\n\n\\* Music and sound effects\n\n\\* Zooms, transitions, and dynamic visual effects\n\n\\* Editing for business promo / branded content, when needed\n\n\n\nRequirements:\n\n\\* Previous editing samples or a portfolio\n\n\\* Able to edit sh",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "[Hiring] \ud83c\udfac Short-Form Video Editor (Reels/TikTok) | $3/hr | Remote, Ongoing",
+  "sub": "r/JobPH",
+  "score": 12,
+  "comments": 66,
+  "date": "2026-06-27",
+  "url": "https://www.reddit.com/r/JobPH/comments/1uhanx2/hiring_shortform_video_editor_reelstiktok_3hr/",
+  "body": "Hi everyone! \ud83d\udc4b\n\nWe're looking for a reliable video editor to turn raw clips into finished vertical reels for one of our social media accounts. This is **ongoing, long-term work** \u2014 not a one-time gig.\n\n**Day-to-day, here's exactly what you'll do:**\n\n* \ud83d\udcc2 We drop raw clips into a shared Google Drive / Dropbox folder\n* \u2702\ufe0f You cut them into finished 9:16 reels (Instagram / TikTok style)\n* \ud83c\udfaf Around 5\u201310 videos per day\n* \ud83d\udce4 You upload the finished versions back into a designated folder\n* We handle the ",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "[HIRING] Short-Form Video Editor (TikTok/Reels) | Long-Term Position",
+  "sub": "r/HireAnEditor",
+  "score": 0,
+  "comments": 9,
+  "date": "2026-07-18",
+  "url": "https://www.reddit.com/r/HireAnEditor/comments/1v0aj7n/hiring_shortform_video_editor_tiktokreels/",
+  "body": "Hey everyone! \ud83d\udc4b\n\nWe're looking for a **reliable short-form video editor** to join our team.\n\nWe produce **a LOT of content every day**, so we're looking for someone who enjoys fast-paced editing and can be consistent with deadlines.\n\n**The content:**\n\n* TikTok-style short-form videos\n* Viral trends\n* Games & challenges\n* Pranks\n* Funny/social content\n\nThis **isn't heavy cinematic editing** or complicated VFX. Most of the edits are simple, fast-paced TikTok-style videos using captions, sound effe",
+  "q": "icp_hire_editor"
+ },
+ {
+  "title": "Hot take: Most editors are wasting their time.",
+  "sub": "r/VideoEditors",
+  "score": 37,
+  "comments": 22,
+  "date": "2026-07-20",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1v1s29r/hot_take_most_editors_are_wasting_their_time/",
+  "body": "What's the point of all these flashy edits?\n\nI've noticed something after watching hundreds of reels across TikTok, Instagram, and YouTube Shorts.\n\nThe vast majority of the ones with millions of views don't rely on crazy motion graphics, endless sound effects, or hyperactive editing.\n\nThey're just... good content.\n\nTake storytellers like Ashleythebaronness. Millions of views. Most of the time it's just a talking head. No fancy B-roll every three seconds. No over-the-top motion graphics. Sometime",
+  "q": "pain_broll_tedious"
+ },
+ {
+  "title": "Is anyone else burning out just doing the boring parts of editing?",
+  "sub": "r/NewTubers",
+  "score": 0,
+  "comments": 21,
+  "date": "2026-07-05",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1uo9c2w/is_anyone_else_burning_out_just_doing_the_boring/",
+  "body": "Honestly, writing and recording is great, but I am losing my mind spending hours doing the exact same manual tasks.\n\nFor me, it\u2019s the endless cycle of editing that doesn't seems to end.\n\nI got so fed up that I actually started cobbling together a basic browser tool for myself where I can just type in what I want and get the edits automatically, but still manually tweak the cuts myself.\n\nHow are you guys surviving the editing grind? Are you just outsourcing it?",
+  "q": "pain_broll_tedious"
+ },
+ {
+  "title": "New job: 14TB of unprocessed b-roll footage",
+  "sub": "r/davinciresolve",
+  "score": 89,
+  "comments": 47,
+  "date": "2026-06-19",
+  "url": "https://www.reddit.com/r/davinciresolve/comments/1u9yo4e/new_job_14tb_of_unprocessed_broll_footage/",
+  "body": "I\u2019ve started a new job and received a Synology NAS *chock full* of best intentions.\n\nThere are folders named with the date and roughly the event, but the files are almost entirely MXFs and CRMs, so I can\u2019t even quickly preview them. Each event folder is roughly 100GB, with 50-100 clips.\n\nAnd while my computer is speedy, and my SSDs are locked and loaded, doing any work directly on the NAS feels like a recipe for disaster. (Maybe I\u2019m wrong about that.)\n\nThe good news is that from what I can tell,",
+  "q": "pain_broll_tedious"
+ },
+ {
+  "title": "Has anyone else stopped overshooting B-roll?",
+  "sub": "r/videography",
+  "score": 29,
+  "comments": 15,
+  "date": "2026-06-02",
+  "url": "https://www.reddit.com/r/videography/comments/1tuts7q/has_anyone_else_stopped_overshooting_broll/",
+  "body": "When I started, I thought more footage was always better.\n\nNow I find that the shoots where I come back with less footage, but more intentional footage, are usually the easiest and strongest edits.\n\nDid anyone else go through that transition, or do you still prefer capturing as much as possible?",
+  "q": "pain_broll_tedious"
+ },
+ {
+  "title": "Is B-roll becoming overused on YouTube?",
+  "sub": "r/VideoEditors",
+  "score": 25,
+  "comments": 17,
+  "date": "2025-09-29",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1ntr5vz/is_broll_becoming_overused_on_youtube/",
+  "body": "I\u2019ve noticed some creators fill every gap with stock footage or random visuals, and it almost feels distracting. On the other hand, a well-placed B-roll clip can add a ton of context. Do you think B-roll is becoming overused, or is it still essential for good pacing?",
+  "q": "pain_broll_tedious"
+ },
+ {
+  "title": "Question about B-roll",
+  "sub": "r/VideoEditing",
+  "score": 3,
+  "comments": 10,
+  "date": "2025-11-25",
+  "url": "https://www.reddit.com/r/VideoEditing/comments/1p6ju5s/question_about_broll/",
+  "body": "I've been wondering something about B-roll. I see a lot of YouTubers use video clips (5-10 sec) that showcases products that they did not shoot themselves. Or another example, when Nvidia announces a new piece of hardware, they'll use a clip from the announcement live stream.\n\nIs this legal? Won't these people get into trouble for using this? I've been wanting to use that kind of footage but I'm scared to death about getting sued.",
+  "q": "pain_broll_time"
+ },
+ {
+  "title": "On lighting b-roll when you really don't have to",
+  "sub": "r/cinematography",
+  "score": 130,
+  "comments": 7,
+  "date": "2026-04-17",
+  "url": "https://www.reddit.com/gallery/1so1fh1",
+  "body": "",
+  "q": "pain_broll_time"
+ },
+ {
+  "title": "How long does a roll usually sit in your camera before you finish it?",
+  "sub": "r/AnalogCommunity",
+  "score": 44,
+  "comments": 63,
+  "date": "2026-07-11",
+  "url": "https://www.reddit.com/r/AnalogCommunity/comments/1utc3cb/how_long_does_a_roll_usually_sit_in_your_camera/",
+  "body": "Curious what\u2019s normal here, some rolls I\u2019ve had loaded for months (working on one since February, still not done), and I\u2019m realizing that\u2019s probably not everyone\u2019s experience. For those of you who take a while: by the time you get it developed, do you remember what each shot was of and why you took it, or does that part fade? And for people who blow through a roll in a day or two \u2014 does that even come up for you, or is it a non-issue?",
+  "q": "pain_broll_time"
+ },
+ {
+  "title": "B Roll",
+  "sub": "r/SkyDiving",
+  "score": 12,
+  "comments": 8,
+  "date": "2026-02-09",
+  "url": "https://www.reddit.com/r/SkyDiving/comments/1qzwehp/b_roll/",
+  "body": "The more I skydive i think i appreciate b roll from pre and post jump more than the jump itself these days. \n\nroast me with your opinions. ",
+  "q": "pain_broll_time"
+ },
+ {
+  "title": "Where to find B-roll footage for a video essay about a tv show",
+  "sub": "r/NewTubers",
+  "score": 1,
+  "comments": 1,
+  "date": "2025-11-09",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1osg7wb/where_to_find_broll_footage_for_a_video_essay/",
+  "body": "I have written an script for a video essay about a character from Squid Game. I have done everything except the editing. I really want to use footage from the show, but I don't know where I can download entire episodes or just longer clips for the video. Does anyone know where I can find good quality B-roll with longer clips from tv shows and movies?",
+  "q": "pain_find_broll"
+ },
+ {
+  "title": "How do you usually find short B-Roll clips for your videos?",
+  "sub": "r/NewTubers",
+  "score": 2,
+  "comments": 16,
+  "date": "2026-01-23",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1qkqtdd/how_do_you_usually_find_short_broll_clips_for/",
+  "body": "I\u2019m curious how other creators handle B-Roll.\n\n\n\nWhen you need short filler clips (background shots, transitions, mood clips, etc.),\n\nwhat do you usually do?\n\n\n\n\u2013 Search stock sites?\n\n\u2013 Reuse old footage?\n\n\u2013 Shoot everything yourself?\n\n\u2013 Skip B-Roll entirely?\n\n\n\nFor me, searching stock footage breaks my editing flow a lot,\n\nso I\u2019m wondering if this is a common pain point or just me.\n\n\n\nWould love to hear how you deal with it.\n\n",
+  "q": "pain_find_broll"
+ },
+ {
+  "title": "Where Do You Get Your B-Roll",
+  "sub": "r/NewTubers",
+  "score": 6,
+  "comments": 9,
+  "date": "2026-06-01",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1ttxvly/where_do_you_get_your_broll/",
+  "body": "I do movie/tv reviews and the most time consuming part is finding B Roll. Where do you guys get yours from. Is there an app or site that helps you find your specific clips?",
+  "q": "pain_find_broll"
+ },
+ {
+  "title": "B-Roll/Promotion Footage",
+  "sub": "r/JazzlandThemePark",
+  "score": 56,
+  "comments": 5,
+  "date": "2026-03-19",
+  "url": "https://v.redd.it/stlord8p6ypg1",
+  "body": "This is one of the videos of SFNO that actually make me very happy, joyous and such. Everything in this footage is energetic and joy. Only thing is that the people in this video don't know what's coming soon.",
+  "q": "pain_find_broll"
+ },
+ {
+  "title": "Home B-Roll Footage",
+  "sub": "r/CouplesTherapyShow",
+  "score": 29,
+  "comments": 24,
+  "date": "2025-09-28",
+  "url": "https://www.reddit.com/r/CouplesTherapyShow/comments/1nsjpy6/home_broll_footage/",
+  "body": "I\u2019ve done a bunch of search terms on this sub Reddit but can only find stuff about the footage in the office. \n\nDoes anyone know how the home footage is done? I\u2019m not talking guesses. Has anyone actually said? \n\nJust want to know if it\u2019s an actual crew vs. hidden cameras. They seem really unaware of being watched but the cameras move like they\u2019re being operated by someone and not hidden. \n\nThen there\u2019s things like footage in s1 of Lauren getting out of bed and bringing Sam coffee. That would hav",
+  "q": "pain_find_broll"
+ },
+ {
+  "title": "taking too long to edit reels - is this normal? how can i speed up the process?",
+  "sub": "r/VideoEditing",
+  "score": 2,
+  "comments": 21,
+  "date": "2026-03-19",
+  "url": "https://www.reddit.com/r/VideoEditing/comments/1rxnbzv/taking_too_long_to_edit_reels_is_this_normal_how/",
+  "body": "i\u2019ve been editing videos for tv and youtube for years, usually 5-10 minute videos that i\u2019d finish within a week at most.\n\nabout 6 months ago i started working with reels/social media content, and it takes so damn long, even though the videos are super short. earlier today it took me 4 hours to edit two 1-minute reels. and by editing i mean everything, organizing footage, finding audio, all of it.\n\nstill, it feels wrong. it shouldn\u2019t take 2 hours to edit a 1-minute video. i\u2019m editing on mobile ri",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "Is it normal for editing to take this long?",
+  "sub": "r/SocialMediaMarketing",
+  "score": 9,
+  "comments": 11,
+  "date": "2025-09-04",
+  "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1n7zfgw/is_it_normal_for_editing_to_take_this_long/",
+  "body": "I just started an internship where I\u2019m in charge of their Instagram and honestly, I\u2019m feeling frustrated. Usually, I have to go to their events (like an inauguration or club gathering since they\u2019re a small local newspaper), take pics & videos, post stories, interview at least one person, and then put together a reel or carousel for the same day. Sometimes the events are 2 hours, sometimes 4\u2026 but it\u2019s been taking me around 5 hours just to make a reel that\u2019s under a minute.\n\nThey\u2019ve been complaini",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "Which app is easiest for editing reels without overcomplicating everything?",
+  "sub": "r/ContentCreators",
+  "score": 12,
+  "comments": 16,
+  "date": "2026-06-17",
+  "url": "https://www.reddit.com/r/ContentCreators/comments/1u8orey/which_app_is_easiest_for_editing_reels_without/",
+  "body": "Something funny happened after posting content consistently for a while like the better I got at editing the longer everything started taking. What used to be a quick reel somehow turned into checking transitions, adjusting captions, tweaking cuts and then watching the same video over and over before posting. But there are creators uploading multiple reels a day and somehow not spending their entire evening inside an editor. A lot of my content gets recorded when Im out so being able to edit str",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "How long does editing actually take you per minute of finished video?",
+  "sub": "r/NewTubers",
+  "score": 10,
+  "comments": 34,
+  "date": "2026-05-11",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1taeutf/how_long_does_editing_actually_take_you_per/",
+  "body": "I keep seeing people in here mention that editing eats their week, and honestly same. I tracked it last month and a 4-minute video took me almost 6 hours from raw footage to upload.\n\nWhat kills me isn't even the creative cutting, it's the stuff around it. Captions, resizing for shorts, re-exporting because I missed something. The actual \"making the video good\" part feels like maybe a third of the time.\n\nCurious where everyone else lands:\n\n* What's your rough ratio (hours of editing per minute of",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "Dropped my Reels production time from 1h30m to less than 30 minutes (blank page -> posted video)",
+  "sub": "r/SocialMediaMarketing",
+  "score": 17,
+  "comments": 13,
+  "date": "2026-05-13",
+  "url": "https://www.reddit.com/r/SocialMediaMarketing/comments/1tch9tl/dropped_my_reels_production_time_from_1h30m_to/",
+  "body": "**The Problem**\n\nRight now I have a startup, offer some growth mentorships and create content for IG/TikTok. My goal is to post 3 times per day (2 on my profile and 1 on my startup's), but it was getting hard to maintain the consistency.\n\nMy videos are almost always talking head style, with low editing efforts. Usually I'm able to spent 2h/day to make them, but lately I was skipping some days.\n\n**The Solution**\n\nSInce I know how to program, I decided to test some things on Claude Code! Seriously",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "Editing take so long that videos are released months after the event",
+  "sub": "r/NewTubers",
+  "score": 3,
+  "comments": 36,
+  "date": "2026-07-08",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1uqe0zg/editing_take_so_long_that_videos_are_released/",
+  "body": "I attend events and film them. Every week I go out to film 2-3 events, but the problem is that video editing takes so long that by the time I finish a video, it would have been a month since the event happens which means noone really care anymore to watch that event. I know if it is an annual event then next year people will be searching for it but I want to release faster, anyone have advice or faces the same problem as me?",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "Editing is so time consuming",
+  "sub": "r/VideoEditors",
+  "score": 2,
+  "comments": 20,
+  "date": "2026-05-07",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1t6kqv6/editing_is_so_time_consuming/",
+  "body": "I edit videos for a content creator who makes talking-head videos. He\u2019s a doctor, and most of his content is analyzing other videos, so the edits require a lot of graphs, added frames, visual references, and motion graphics.\n\nThe original reaction clip might only be around 10 seconds long, but the final reel ends up being over a minute because of all the added context and visuals.\n\nThe hard part is that I also want the edits to feel viral and engaging \u2014 not just simple cuts and subtitles. Balanc",
+  "q": "pain_reels_hours"
+ },
+ {
+  "title": "Hot take? Submakers charging for subliminals is ridiculous and we shouldn't entertain it.",
+  "sub": "r/Subliminal",
+  "score": 47,
+  "comments": 19,
+  "date": "2026-01-26",
+  "url": "https://www.reddit.com/r/Subliminal/comments/1qnjoik/hot_take_submakers_charging_for_subliminals_is/",
+  "body": "I may or may not just be upset that my fav submaker aka the only submaker that's ever worked for me has all of her body subs behind paywalls...",
+  "q": "price_submagic"
+ },
+ {
+  "title": "DONT buy paid subs- they're a waste of money (not talking abt custom subs btw)",
+  "sub": "r/Subliminal",
+  "score": 61,
+  "comments": 11,
+  "date": "2026-01-24",
+  "url": "https://www.reddit.com/r/Subliminal/comments/1qlbhp0/dont_buy_paid_subs_theyre_a_waste_of_money_not/",
+  "body": "i've noticed that some popular sub makers love to make posts on all different platforms, sharing the \"results\" from their paid subs\n\njust want to remind yall that 6/7 of these are fake- especially those mass produced edited ones that are posted like every 5 hours\n\ni know there are exceptions to this but im specifically talking about THOSE submakers\n\nanyways, im just here to deinfluence you on buying them. these submakers are exaggerating \"results\" so they can get you to buy them and make a quick",
+  "q": "price_submagic"
+ },
+ {
+  "title": "Subsidized subscriptions and pay per token",
+  "sub": "r/PiCodingAgent",
+  "score": 12,
+  "comments": 20,
+  "date": "2026-06-03",
+  "url": "https://www.reddit.com/r/PiCodingAgent/comments/1tvqwlf/subsidized_subscriptions_and_pay_per_token/",
+  "body": "It seems to be almost common knowledge that claude code, Codex, etc subscriptions are heavily subsidized.\n\nIf you were to try deploying a frontier model in azure foundry, for example, you'd be paying maybe 3x more.\n\nI am curious as to people's thoughts on whether the pay per token plans are also subsidized right now.\n\nFor instance, is [DeepSeek v4 flash](https://deepseeksr1.com/pricing/) *actually* U$ 0.28 per million output?\n\nWhat about Qwen or other open source models?\n\nShould we expect the co",
+  "q": "price_submagic"
+ },
+ {
+  "title": "Anyone here using OpusClip regularly? Is it really worth $30/month?",
+  "sub": "r/youtubers",
+  "score": 3,
+  "comments": 16,
+  "date": "2025-10-27",
+  "url": "https://www.reddit.com/r/youtubers/comments/1ohl6oe/anyone_here_using_opusclip_regularly_is_it_really/",
+  "body": "Anyone here using Opus clip regularly.\n\nI\u2019ve seen a lot of good reviews on their site, but I wanted to hear from actual users. Do you think it\u2019s really worth paying $30/month?\n\nI post YouTube Shorts almost every day, and the pricing feels a bit steep if it doesn\u2019t really save that much time.\n\nAlso, are there any tools you\u2019ve tried that let you pay once instead of monthly, and still handle the clipping/subtitles part decently?\n\nWhat are the tools you are using for youtube shorts. I have heard nic",
+  "q": "price_worth_tool"
+ },
+ {
+  "title": "Finding B-roll for faceless long-form content",
+  "sub": "r/davinciresolve",
+  "score": 11,
+  "comments": 18,
+  "date": "2026-07-06",
+  "url": "https://www.reddit.com/r/davinciresolve/comments/1up5g61/finding_broll_for_faceless_longform_content/",
+  "body": "Guys, I need help with this one question.\n\nHow do you find the right B-roll for faceless long-form videos? I've spent entirely all day looking for the right B-roll for my videos, and I can't seem to finda any.\n\nAnybody please? I'm a beginner video editor, and I'm trying to build my portfolio. ",
+  "q": "probe_broll"
+ },
+ {
+  "title": "How do you usually add B-roll when editing in Premiere Pro?",
+  "sub": "r/VideoEditors",
+  "score": 1,
+  "comments": 6,
+  "date": "2026-03-25",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1s3ehx5/how_do_you_usually_add_broll_when_editing_in/",
+  "body": "When I was editing my videos, the thing that frustrated me most was constantly alt-tabbing between Premiere and stock footage websites.  \n  \nIt completely broke my focus. I\u2019d be in the middle of a cut, alt-tab to find some B-roll, then have to get back into the zone once I returned to the timeline.  \n  \nAfter talking with other editors, I realized I definitely wasn\u2019t the only one dealing with this. That constant friction just to grab a simple shot keeps coming up a lot.  \n  \nI\u2019m working on a plu",
+  "q": "probe_broll"
+ },
+ {
+  "title": "Apps with auto edit B rolls, zooms",
+  "sub": "r/NewTubers",
+  "score": 0,
+  "comments": 8,
+  "date": "2026-07-03",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1umb93q/apps_with_auto_edit_b_rolls_zooms/",
+  "body": "Hi everyone, \n\nI'm fairly new to YouTube and I see a lot of these creators have amazing edits in terms of b-rolls, automatic zooms, automatic captions which apply unique effects when they emphasize on a given word or talk about a specific topic.\n\nWhat apps are popular that automate all of this? I'm sure nobody is spending 3 hours on one YouTube video. My content is focused on tech & lifestyle with videos shorter than 5 minutes. How can I automate major parts of this? \n\nI've tried Submagic, Capcu",
+  "q": "probe_broll"
+ },
+ {
+  "title": "AI video editing/auto B-roll stuff",
+  "sub": "r/DigitalMarketing",
+  "score": 1,
+  "comments": 4,
+  "date": "2026-02-27",
+  "url": "https://www.reddit.com/r/DigitalMarketing/comments/1rg5ipx/ai_video_editingauto_broll_stuff/",
+  "body": "Hi,\n\nI've seen a few answers to this dotting around but thought I'd be a bit more specific with my request. \n\nI basically want to be able to record a video of myself speaking to camera for, say, 60 seconds on 'the top 3 most expensive trading cards ever', then have this auto generate captions but also auto generate GOOD b roll footage, or at least let me edit this stuff well.\n\nI've been using OpusClip today but I've actually found the B-roll stuff pretty bad, and the editing options for what b-r",
+  "q": "wtp_comments"
+ },
+ {
+  "title": "How much do you guys make as video editors?",
+  "sub": "r/VideoEditors",
+  "score": 34,
+  "comments": 111,
+  "date": "2025-11-13",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1owaojw/how_much_do_you_guys_make_as_video_editors/",
+  "body": "If you don\u2019t mind me asking and you feel comfortable sharing your salary here it would be much appreciated, I am a beginner video editor and I want to know how far can video editing get me, what are some realistic salaries and stuff like that, Let me know!",
+  "q": "wtp_editor_cost"
+ },
+ {
+  "title": "How much do you pay your editors?",
+  "sub": "r/NewTubers",
+  "score": 43,
+  "comments": 86,
+  "date": "2026-06-28",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1ui5ez3/how_much_do_you_pay_your_editors/",
+  "body": "Hey, I wanted to ask how much I should be paying editors. Currently, We post weekly shorts and monthly videos. The videos are around 10-15 minutes. \n\nI create the scripts, and do the voiceover. After cleaning and tightening the audio, I send a B-roll with the Script, music request, and editing files to the editors.\n\nI\u2019m planning to hire editors, and was told $75 per short and $250 per long term video was the sweet spot. Is this over or under average pay? ",
+  "q": "wtp_editor_cost"
+ },
+ {
+  "title": "How much are you paying your current video editor?",
+  "sub": "r/PartneredYoutube",
+  "score": 8,
+  "comments": 40,
+  "date": "2026-07-03",
+  "url": "https://www.reddit.com/r/PartneredYoutube/comments/1um7nq6/how_much_are_you_paying_your_current_video_editor/",
+  "body": "Do you pay on a monthly basis? Or is it per video/gig?\n\nIs it a combined package like thumbnail+shorts+editing, or just editing?",
+  "q": "wtp_editor_cost"
+ },
+ {
+  "title": "I hired a video editor at $2500 per month, how much you guys are paying normally?",
+  "sub": "r/smallbusiness",
+  "score": 4,
+  "comments": 21,
+  "date": "2026-04-17",
+  "url": "https://www.reddit.com/r/smallbusiness/comments/1soa9b9/i_hired_a_video_editor_at_2500_per_month_how_much/",
+  "body": "Please help me to understand the paying structure",
+  "q": "wtp_editor_cost"
+ },
+ {
+  "title": "New to editing\u2026how much should I charge?",
+  "sub": "r/VideoEditors",
+  "score": 1,
+  "comments": 8,
+  "date": "2025-11-12",
+  "url": "https://www.reddit.com/r/VideoEditors/comments/1ovkhti/new_to_editinghow_much_should_i_charge/",
+  "body": "I have always edited videos for just myself so I have no idea where to begin in terms of my price. I would love some ideas of where to start! \n\nAbout my project: I am creating a highlight video for a youth football team to show at their end of year banquet. This included going through film from 9 full football games and clipping the highlights, professional photos from each of the 9 games, and a couple funny moments. I am using iMovie for piecing the clips from the games together and then using ",
+  "q": "wtp_editor_cost"
+ },
+ {
+  "title": "How much should I pay a basic editor?",
+  "sub": "r/NewTubers",
+  "score": 2,
+  "comments": 8,
+  "date": "2026-07-11",
+  "url": "https://www.reddit.com/r/NewTubers/comments/1uta9hg/how_much_should_i_pay_a_basic_editor/",
+  "body": "Hey everyone, \n\nI am somewhat new to YouTube and I am enjoying sharing my information but I am super busy and editing takes me forever. \n\nHow much would an editor cost to do basic stuff like pacing, zooms, a few graph visualization, etc? For context I am a self-help channel (finance, productivity, career development, etc) and I utilize data and a Christian lens.\n\nThanks!",
+  "q": "wtp_editor_cost"
+ },
+ {
+  "title": "How much would I get paid as a video editor?",
+  "sub": "r/filmmaking",
+  "score": 0,
+  "comments": 34,
+  "date": "2025-07-27",
+  "url": "https://v.redd.it/rjvx49bhlbff1",
+  "body": "**How much would I get paid as a video editor?**\n\nMy instagram: [instagram.com/i3laags](http://instagram.com/i3laags)",
+  "q": "wtp_editor_cost"
+ }
+]

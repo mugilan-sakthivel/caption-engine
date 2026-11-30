@@ -1,0 +1,93 @@
+{
+  "schema": "kineticTextPages.v1",
+  "notes": "Elements with preserveText=true copy the original scanned source layer and do not rewrite its TextDocument, preserving original inline runs/effects. Text fields are still present for validation/composer reference.",
+  "pages": [
+    {
+      "id": "p00_opening_attention",
+      "in": 0.083,
+      "out": 1.367,
+      "elements": [
+        { "master": "$", "text": "$", "in": 0.583, "out": 1.367, "preserveText": true },
+        { "master": "$ 2", "text": "$", "in": 0.667, "out": 1.367, "preserveText": true },
+        { "master": "$ 6", "text": "$", "in": 0.750, "out": 1.367, "preserveText": true },
+        { "master": "$ 3", "text": "$", "in": 0.833, "out": 1.367, "preserveText": true },
+        { "master": "$ 5", "text": "$", "in": 0.917, "out": 1.367, "preserveText": true },
+        { "master": "$ 4", "text": "$", "in": 1.000, "out": 1.367, "preserveText": true },
+        { "master": "is expensive", "text": "is expensive", "in": 0.533, "out": 1.367, "preserveText": true },
+        { "master": "Attention ", "text": "Attention ", "in": 0.083, "out": 1.367, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p01_audience_spends",
+      "in": 2.450,
+      "out": 4.267,
+      "elements": [
+        { "master": "Your audience spends seconds  deciding if you’re worth their attention.", "text": "Your audience spends seconds\n deciding if you’re worth their attention.", "in": 2.450, "out": 4.267, "preserveText": true },
+        { "master": "Your audience  spends", "text": "Your audience\n spends", "in": 2.450, "out": 4.267, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p02_trying_understand_question",
+      "in": 3.517,
+      "out": 6.767,
+      "elements": [
+        { "master": "???", "text": "???", "in": 3.517, "out": 6.767, "preserveText": true },
+        { "master": "Trying to understand 2", "text": "Trying to understand", "in": 3.517, "out": 6.767, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p03_second_counter",
+      "in": 5.850,
+      "out": 6.917,
+      "elements": [
+        { "master": "30", "text": "0", "in": 5.850, "out": 6.917, "preserveText": true },
+        { "master": "Is a second ", "text": "Is a second ", "in": 5.850, "out": 6.917, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p04_green_word_cascade",
+      "in": 11.233,
+      "out": 13.167,
+      "elements": [
+        { "master": "market.", "text": "market.", "in": 12.150, "out": 13.167, "preserveText": true },
+        { "master": "the", "text": "the", "in": 12.000, "out": 12.150, "preserveText": true },
+        { "master": "leading", "text": "leading", "in": 11.717, "out": 12.000, "preserveText": true },
+        { "master": "brands", "text": "brands", "in": 11.450, "out": 11.717, "preserveText": true },
+        { "master": "The", "text": "The", "in": 11.233, "out": 11.450, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p05_arent_louder",
+      "in": 12.967,
+      "out": 13.883,
+      "elements": [
+        { "master": "Aren't louder.", "text": "Aren't louder.", "in": 12.967, "out": 13.883, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p06_because_clarity",
+      "in": 21.317,
+      "out": 23.433,
+      "elements": [
+        { "master": "Because clarity isn't an advantage ", "text": "Because clarity isn't an advantage ", "in": 21.317, "out": 23.433, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p07_because_clarity_exit_and_leverage",
+      "in": 23.433,
+      "out": 24.500,
+      "elements": [
+        { "master": "Because clarity isn't an advantage 2", "text": "Because clarity isn't an advantage ", "in": 23.433, "out": 24.500, "preserveText": true },
+        { "master": " It's leverage.", "text": " It's leverage.", "in": 23.433, "out": 24.500, "preserveText": true }
+      ]
+    },
+    {
+      "id": "p08_final_signature",
+      "in": 24.500,
+      "out": 26.350,
+      "elements": [
+        { "master": "divyansh.fx_", "text": "divyansh.fx_", "in": 24.500, "out": 26.350, "preserveText": true }
+      ]
+    }
+  ]
+}
